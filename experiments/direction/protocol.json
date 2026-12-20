@@ -1,0 +1,10 @@
+{
+  "status":"New prospective comparison. WIDER val was seen repeatedly. It is a public regression benchmark only. UFDD annotations are not opened before hashing the selected model, controls, evaluator and inference code. The local external check is single-use, not an official hidden WIDER test.",
+  "base":"scrfd34plain, previously reported without_neighbor_geometry. Freeze own logit, second logit, and own box inputs. Reconstruct and verify 85.576% via direct forward.",
+  "primary":"For each of WIDER validation Easy, Medium and Hard, beat both stock and start; report point estimates, per-endpoint paired intervals and simultaneous lower bounds. No SOTA claim based on public WIDER validation or untested methods.",
+  "independent":"Use all validation images in the external UFDD-384 mirror, with exact duplicates vs WIDER train/val removed. Also do a separate blind check on the first 2048 untouched WIDER train images after the old 4096+1024+2048. Original pretraining overlap is possible in both. Do not select models from either check.",
+  "blind_endpoint":"AP50, 1000 thresholds, inclusive xywh, one-to-one matches. Include empty images as negatives. Report overall plus face height >=50, >=25, >=10 pixels at annotated size as proxies, never official difficulties. Paired cluster resampling for WIDER events and per-image for UFDD. Expose all failures. No adjustment after unblinding.",
+  "fit":"Same 1024 WIDER fit frames as 85.576, same 1024 dev only. No validation labels in choices. Horizontal and vertical displacement, size and score controls trained or specified separately. Freeze one final candidate before full evaluation.",
+  "budget":"Same graph, no extra inference, letterbox 640x640 batch 1, score>0.05, max 5000 before NMS, 0.4 NMS top 750. Keep any extra training separate. Paired steady-state timing with randomized rotation; flag >3% median regression.",
+  "external":{"repo":"hieupth/ufdd_384","revision":"d3d6995f87baa8055dc072a4e5ffd283a2bfa94a","images.zip":"efea985bdc91e121d8305e7eb76cfe39fa3fb6b0cec4946292ef8be6ce45eed9","annotations.zip":"254df3f9e147c25c77a98494f2d7fba35491be282a2c30b31711dbb298853c58"}
+}
