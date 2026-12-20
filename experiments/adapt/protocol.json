@@ -1,0 +1,15 @@
+{
+ "id": "weight-transfer-v1",
+ "scope": "Single backbone, one 640x640 forward per model, no new nodes or initializers, no changed tensor shapes, MAC identical to that model before fitting. Same decoder, score >.05, greedy NMS .4, 5000/750 caps. Measure latency separately. Over-24G versions are transfer stress tests only.",
+ "weight_set": "All 20 original FP32 weights in experiments.l4 across 8 families. Pruned y5p is a separate control, never a family vote or training source. YOLO12l is a prospective additional weight if compatible, not a vote or source. A second YOLO11m export sharing 94 of 113 kernels with the existing export is excluded. No replacement by observed score.",
+ "inputs": "No new evaluation images or scores before freezing all operators and rules. Use only weight statistics on the target. No target labels or image activations for fitting, selecting or stopping. Numerical compilation checks only on previous fit data. All previous validations are treated as development experience.",
+ "methods": {
+   "pure": "Primary A. Analytic zero-activation centering and class attenuation using only the target graph weights, no labeled or unlabeled images and no fitted source coefficients. Size off.",
+   "adapt": "Primary B. Weight conditioned transfer learned from sources outside the entire target family. Five source bootstraps on previous WIDER/UFDD fit statistics, 64 images/domain/source. Weight descriptors, family-balanced similarity and confidence. Robust to log-size ambiguity. No target-data calibration. Distinguish source supervision from A."
+ },
+ "controls":["base","pure","pure_center","pure_rank","fixed_v1","fixed_shift","equal","shuffle","no_trust","no_guard","legacy_projection","center","scale","rank","center_scale","center_rank","scale_rank","adapt"],
+ "statistics":"Freeze original vs pure and adapt. Main four panels: 256 new each for UFDD, Open Images (128+128), FDDB tight boxes and Make ML Face Mask (all three categories merged). Overall inclusive AP50, WIDER 1000 bins. Secondary AP75 and displays at .5. Paired 4000 resamples by image with identical weights for all models. Mean within architecture family and then equal family macro. 8 one-sided tests (2 methods x 4 panels), lower bound at .05/8. Must be positive on every panel, >4/8 positive families on each, and no panel mean AP75 loss beyond 1 pp. Require no architecture or arithmetic increase. No cross-domain winner substitution.",
+ "attribution": "For B to establish weight-specific utility, require positive paired lower bounds vs equal source and shuffled-descriptor controls on all panels (8 further tests, separately corrected). Pure control never receives supervised coefficients. All component and per-weight intervals descriptive. Report degeneracies, failures and the retrospective origin of the design.",
+ "capture":"Each main panel captured on original output tensors, with independent direct compiled model checks. Full controls via sparse counterfactual replay. WIDER val remains a public reference with previous same-provider original scores when comparable. No official test submission.",
+ "seed":813410
+}
