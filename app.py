@@ -66,6 +66,15 @@ class DetectionOnly:
 
         if not LOW <= threshold <= 1:
             raise ValueError("偵測分數門檻需在 0.05 到 1 之間。")
+        if variant in ("l4", "l4-base", "l4-16"):
+            from experiments.l4.deploy import detector as transfer_detector
+
+            arm = {"l4": "zero", "l4-base": "base", "l4-16": "few16"}[variant]
+            self.det = transfer_detector(backbone, arm, coreml)
+            self.threshold = threshold
+            return
+        if backbone not in ("scrfd34", "scrfd10", "scrfd34plain", "yolo5m", "yolo11s"):
+            raise ValueError("此骨幹請指定 --variant l4、l4-base 或 l4-16。")
         if variant == "budget" or backbone in ("yolo5m", "yolo11s"):
             from experiments.budget.run import LOCK, MODELS
             from experiments.budget.run import detector as budget_detector
@@ -381,12 +390,19 @@ def main():
     detect.add_argument("--out", type=Path, help="另存標註照片")
     detect.add_argument(
         "--backbone",
-        choices=("scrfd34", "scrfd10", "scrfd34plain", "yolo5m", "yolo11s"),
+        choices=(
+            "scrfd34", "scrfd10", "scrfd34plain", "yolo5m", "yolo11s",
+            "scrfd05", "scrfd25", "scrfd1g", "scrfd05plain", "yolo8n", "yolo11n",
+            "yolo11m", "yolo12s", "yolo12m", "y7s", "y7", "y5p", "y5n", "y5s", "yunet", "retina50",
+        ),
         default="scrfd34",
     )
     detect.add_argument(
         "--variant",
         choices=(
+            "l4",
+            "l4-base",
+            "l4-16",
             "budget",
             "center",
             "original",

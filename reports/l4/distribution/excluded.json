@@ -1,0 +1,13 @@
+{
+  "yolo8m": {
+    "input": [
+      "batch",
+      3,
+      960,
+      960
+    ],
+    "url": "https://huggingface.co/mobilint/YOLOv8m-face/resolve/be7cfd061155fdecea8ca1613ebe553885cb71a8/yolov8m-face.onnx",
+    "sha256": "216f9263bffa05223ec99fec9d617ee6ea8dda662a0d7aec4b8623884a9cc59b",
+    "reason": "Fixed 960x960 graph. ORT CPU rejects 640x640 input. No graph or input modifications were made to admit this weight."
+  }
+}

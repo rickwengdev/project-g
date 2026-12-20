@@ -1,0 +1,1677 @@
+{
+  "files": {
+    "experiments/l4/protocol.json": "2db1a58b1dbcd2f7cfb9ae9790e23a60a8b2265c043a759000422198c833f5b1",
+    "experiments/l4/common.py": "6bbbbdc01f2841660d463c5d7a505e07ae37d400b227f7ed1439211ea3d48f72",
+    "experiments/l4/panels.py": "01a33c3c3dc6b4497760f28471dd3409f8378aa49f1c5eddccead9ede5c8668f",
+    "experiments/l4/registry.py": "20d8ef7991fee860730d77aff22aedb0869c5cb9cc495e6864f288abc6b09472",
+    "experiments/l4/build.py": "1de87fa3d1fe8578947dc52995d3eddcebc3ff910c980668ae876d997c13cd30",
+    "experiments/l4/fit.py": "6cfe97ffb6c8c03ee905fe089730d84ae53dca59eb8e759bf5b67abb7233060a",
+    "experiments/l4/distance.py": "f91fbe48b3c85b7cf72d17af48b950344823d07fb0422f86987db69a0737a630",
+    "experiments/l4/distribution.py": "61294589970f2b950562f0d66a4f7e190e55f5e9ef68777b99546c3c473690cb",
+    "experiments/l4/anchors.py": "30153a8d333d857839c9edd316f7e00c00bd1b841b226956aef0c143ddfe4e30",
+    "experiments/l4/exponential.py": "f0650af86c527d93ed438d6a0d5806ee0bbc57b39f5b2ede2a91b01d541aafee",
+    "experiments/l4/capture.py": "ae6cb73b40fe3bf73ce02089aa67b42daa23f1de046511733e6beaa0df5a18a1",
+    "experiments/l4/evaluate.py": "faf3ca64263e1a9d8ee28d6be3cc4350dd4d8588e86896d9fe0bff98ef6ae66d",
+    "data/l4/audit_ufdd.json": "20780424840666226e96fa7286854fa3e4547eeb83e48d6f99db493b3b39d480",
+    "data/l4/audit_oi.json": "1f7f9abe38f8ec39c63e95a47b8b763ab79a1319f52af7719ea91de5d9590ee1",
+    "reports/l4/training.json": "352796389d75f514ac0425a6e0170e352c50268b130c9d58b665edf28a30575d",
+    "data/l4/anonymous.npz": "e2345cefaadf8c5ca470c75004595190e80be86e53506e365abd89f2fa91da36",
+    "experiments/frontier/wider_ap.py": "b65defa0f94327dc652d9d5142669c592d1a94dcb49400839e8232a9f2e63d41",
+    "experiments/direction/verify_results.py": "83ae0161ee401b26bfac5474dfe132393c528260012a17359e84751bfb768e15",
+    "experiments/robust/data.py": "e9ef6d5b85176333b0513ef7bca1e6ce21a6e19a731b99896216186a13746057",
+    "silicon.py": "76c0072840cde9a8bc7672e6bc2b95abaf27b45a3a49518f4916a5e2f4a61935",
+    "kernels.cpp": "ce654818b8c0be0a43f4d6b04e857635f0e4d85a7759f19d3d86d7f5f74cc0d0",
+    "data/direction/annotations.zip": "254df3f9e147c25c77a98494f2d7fba35491be282a2c30b31711dbb298853c58",
+    "data/direction/images.zip": "efea985bdc91e121d8305e7eb76cfe39fa3fb6b0cec4946292ef8be6ce45eed9"
+  },
+  "models": {
+    "scrfd05": {
+      "model": "scrfd05",
+      "architecture": "SCRFD",
+      "adapter": "distance",
+      "source": "models/det_500m.onnx",
+      "before": {
+        "sha256": "5e4447f50245bbd7966bd6c0fa52938c61474a04ec7def48753668a9d8b4ea3a",
+        "nodes": 146,
+        "file_bytes": 2524817,
+        "conv_mac": 733545600,
+        "matmul_mac": 0,
+        "conv": 60,
+        "matmul": 0,
+        "total_mac": 733545600
+      },
+      "after": {
+        "sha256": "d35fc36daf1bd707d6a091f6b858b47c7706193ee960c4f7fd63ce7d3f393b6e",
+        "nodes": 146,
+        "file_bytes": 2524817,
+        "conv_mac": 733545600,
+        "matmul_mac": 0,
+        "conv": 60,
+        "matmul": 0,
+        "total_mac": 733545600
+      },
+      "changed": [
+        "bbox_head.stride_cls.(16, 16).bias",
+        "bbox_head.stride_cls.(16, 16).weight",
+        "bbox_head.stride_cls.(32, 32).bias",
+        "bbox_head.stride_cls.(32, 32).weight",
+        "bbox_head.stride_reg.(16, 16).bias",
+        "bbox_head.stride_reg.(16, 16).weight",
+        "bbox_head.stride_reg.(32, 32).bias",
+        "bbox_head.stride_reg.(32, 32).weight",
+        "bbox_head.stride_reg.(8, 8).bias",
+        "bbox_head.stride_reg.(8, 8).weight"
+      ],
+      "few16": [
+        [
+          -0.014277766142553147,
+          0.021089931582570623,
+          -0.03621404224989611,
+          -0.013512396945729168,
+          0.0
+        ],
+        [
+          0.012345143194709505,
+          0.017353364853067446,
+          -0.03508181378922679,
+          -0.012320143690744004,
+          -0.00019437726587057114
+        ],
+        [
+          -0.001135379419182286,
+          0.010397746030128363,
+          -0.039146924786495445,
+          -0.02897457693562363,
+          -0.01637430675327778
+        ]
+      ],
+      "few_sha": "18782ac98bde1a2172af3898219becbf192c43c94109aba2b5a69543be81b30d",
+      "over_24g": false,
+      "dev": {
+        "rows_compared": 2640,
+        "count_mismatch_images": 0,
+        "max_abs_xywh": 0.000244140625,
+        "max_abs_score": 3.2782554626464844e-07
+      }
+    },
+    "scrfd25": {
+      "model": "scrfd25",
+      "architecture": "SCRFD",
+      "adapter": "distance",
+      "source": "data/frontier/scrfd25.onnx",
+      "before": {
+        "sha256": "3f1ac54e769cb5fd76eda11ac3c088eed78d1f51a935a839d04d49b0e770219e",
+        "nodes": 139,
+        "file_bytes": 3291737,
+        "conv_mac": 3428121600,
+        "matmul_mac": 0,
+        "conv": 57,
+        "matmul": 0,
+        "total_mac": 3428121600
+      },
+      "after": {
+        "sha256": "e244139afc7d5686594e3df95fa9230a53f8f79c92f29625998490f0d20fd107",
+        "nodes": 139,
+        "file_bytes": 3291737,
+        "conv_mac": 3428121600,
+        "matmul_mac": 0,
+        "conv": 57,
+        "matmul": 0,
+        "total_mac": 3428121600
+      },
+      "changed": [
+        "bbox_head.stride_cls.(16, 16).weight",
+        "bbox_head.stride_cls.(16, 16).bias",
+        "bbox_head.stride_cls.(32, 32).weight",
+        "bbox_head.stride_cls.(32, 32).bias",
+        "bbox_head.stride_reg.(8, 8).weight",
+        "bbox_head.stride_reg.(8, 8).bias",
+        "bbox_head.stride_reg.(16, 16).weight",
+        "bbox_head.stride_reg.(16, 16).bias",
+        "bbox_head.stride_reg.(32, 32).weight",
+        "bbox_head.stride_reg.(32, 32).bias"
+      ],
+      "few16": [
+        [
+          -0.00947172474116087,
+          0.018425696672728427,
+          -0.041366493759246975,
+          -0.019247207504052382,
+          0.0
+        ],
+        [
+          0.011242811190518174,
+          0.018291115358069137,
+          -0.03509048873407616,
+          -0.014372895194872008,
+          -0.00019437726587057114
+        ],
+        [
+          -0.001458308951400999,
+          0.009601555387194115,
+          -0.039355251673998226,
+          -0.02595425174057261,
+          -0.01637430675327778
+        ]
+      ],
+      "few_sha": "dc23b4f65b338342db65e1536d77b3c1d353b070fc22771af9bd44d51bdac124",
+      "over_24g": false,
+      "dev": {
+        "rows_compared": 2371,
+        "count_mismatch_images": 0,
+        "max_abs_xywh": 0.0001220703125,
+        "max_abs_score": 2.086162567138672e-07
+      }
+    },
+    "scrfd10": {
+      "model": "scrfd10",
+      "architecture": "SCRFD",
+      "adapter": "distance",
+      "source": "data/frontier/scrfd10.onnx",
+      "before": {
+        "sha256": "5838f7fe053675b1c7a08b633df49e7af5495cee0493c7dcf6697200b85b5b91",
+        "nodes": 158,
+        "file_bytes": 16923827,
+        "conv_mac": 13340684800,
+        "matmul_mac": 0,
+        "conv": 58,
+        "matmul": 0,
+        "total_mac": 13340684800
+      },
+      "after": {
+        "sha256": "1f6010bbf6798eab7d14bbf09d7ff33c46a73ebd15496d4f93455d4d999f57f3",
+        "nodes": 158,
+        "file_bytes": 16923827,
+        "conv_mac": 13340684800,
+        "matmul_mac": 0,
+        "conv": 58,
+        "matmul": 0,
+        "total_mac": 13340684800
+      },
+      "changed": [
+        "bbox_head.stride_cls.(16, 16).bias",
+        "bbox_head.stride_cls.(16, 16).weight",
+        "bbox_head.stride_cls.(32, 32).bias",
+        "bbox_head.stride_cls.(32, 32).weight",
+        "bbox_head.stride_reg.(16, 16).bias",
+        "bbox_head.stride_reg.(16, 16).weight",
+        "bbox_head.stride_reg.(32, 32).bias",
+        "bbox_head.stride_reg.(32, 32).weight",
+        "bbox_head.stride_reg.(8, 8).bias",
+        "bbox_head.stride_reg.(8, 8).weight"
+      ],
+      "few16": [
+        [
+          -0.007960587387307753,
+          0.022275541809577384,
+          -0.031601266628040844,
+          -0.02539407696972773,
+          0.0
+        ],
+        [
+          0.011972191582123438,
+          0.017709701539327702,
+          -0.03136361853530009,
+          -0.01870120065907637,
+          -0.00019437726587057114
+        ],
+        [
+          -0.0018980850776036582,
+          0.010759543966163288,
+          -0.04052516027833477,
+          -0.02897457693562363,
+          -0.01637430675327778
+        ]
+      ],
+      "few_sha": "791640624bc158cfcb823a392d517721d0dd5d7612d5773ea5c7fc602445bd45",
+      "over_24g": false,
+      "dev": {
+        "rows_compared": 1201,
+        "count_mismatch_images": 0,
+        "max_abs_xywh": 0.00018310546875,
+        "max_abs_score": 2.682209014892578e-07
+      }
+    },
+    "scrfd34": {
+      "model": "scrfd34",
+      "architecture": "SCRFD",
+      "adapter": "distance",
+      "source": "data/frontier/scrfd34.onnx",
+      "before": {
+        "sha256": "aa19f0e7f4d120d4cf990086639ab74a0136adceaebd232e0dc4745e0cfd4257",
+        "nodes": 407,
+        "file_bytes": 39424525,
+        "conv_mac": 45262745600,
+        "matmul_mac": 0,
+        "conv": 161,
+        "matmul": 0,
+        "total_mac": 45262745600
+      },
+      "after": {
+        "sha256": "08b8464ff08f23b6dbea6ff7d31dd0ad07218eddef175a263a60a43171fa4ce7",
+        "nodes": 407,
+        "file_bytes": 39424525,
+        "conv_mac": 45262745600,
+        "matmul_mac": 0,
+        "conv": 161,
+        "matmul": 0,
+        "total_mac": 45262745600
+      },
+      "changed": [
+        "bbox_head.stride_cls.0.weight",
+        "bbox_head.stride_cls.0.bias",
+        "bbox_head.stride_reg.0.weight",
+        "bbox_head.stride_reg.0.bias"
+      ],
+      "few16": [
+        [
+          -0.0131856516778174,
+          0.02574139044131383,
+          -0.043084880244908946,
+          -0.017003395622319513,
+          0.0
+        ],
+        [
+          0.011504738169411817,
+          0.0166002461190025,
+          -0.029914084474245706,
+          -0.014489010920127231,
+          -0.00019437726587057114
+        ],
+        [
+          -0.0022466713280388803,
+          0.01079201618830363,
+          -0.04075742885470391,
+          -0.02897457693562363,
+          -0.01637430675327778
+        ]
+      ],
+      "few_sha": "8dcbe79b94f0c4a345e48c5399f9f84ba9e1934719dd477a875d2bb1e30e94f1",
+      "over_24g": true,
+      "dev": {
+        "rows_compared": 2434,
+        "count_mismatch_images": 0,
+        "max_abs_xywh": 0.000213623046875,
+        "max_abs_score": 5.066394805908203e-07
+      }
+    },
+    "scrfd34plain": {
+      "model": "scrfd34plain",
+      "architecture": "SCRFD",
+      "adapter": "distance",
+      "source": "data/frontier/scrfd34plain.onnx",
+      "before": {
+        "sha256": "5fb6dce6dbdb3a2866ec401297fca008fbd48ea768ed2edb33546a8d7c3ae39d",
+        "nodes": 398,
+        "file_bytes": 39169161,
+        "conv_mac": 44875673600,
+        "matmul_mac": 0,
+        "conv": 158,
+        "matmul": 0,
+        "total_mac": 44875673600
+      },
+      "after": {
+        "sha256": "250b9179d417ec2dfa4e7ab7bdb6a250e81460e60cf086fc854e8acadf7242b4",
+        "nodes": 398,
+        "file_bytes": 39169161,
+        "conv_mac": 44875673600,
+        "matmul_mac": 0,
+        "conv": 158,
+        "matmul": 0,
+        "total_mac": 44875673600
+      },
+      "changed": [
+        "bbox_head.stride_cls.0.weight",
+        "bbox_head.stride_cls.0.bias",
+        "bbox_head.stride_reg.0.weight",
+        "bbox_head.stride_reg.0.bias"
+      ],
+      "few16": [
+        [
+          -0.0145611863735379,
+          0.023047111890449817,
+          -0.03978638107679328,
+          -0.019090425147085775,
+          0.0
+        ],
+        [
+          0.011453135417321245,
+          0.02051905920175282,
+          -0.034411702707812596,
+          -0.018427578996665576,
+          -0.00019437726587057114
+        ],
+        [
+          -0.0018435820203387375,
+          0.01079201618830363,
+          -0.03951789143100155,
+          -0.02897457693562363,
+          -0.01637430675327778
+        ]
+      ],
+      "few_sha": "d7e1d5f68d19a518902dfebb79c47ed9b82e9af980cca6fd83fb8b3d8108ab0b",
+      "over_24g": true,
+      "dev": {
+        "rows_compared": 1570,
+        "count_mismatch_images": 0,
+        "max_abs_xywh": 0.000152587890625,
+        "max_abs_score": 4.172325134277344e-07
+      }
+    },
+    "scrfd1g": {
+      "model": "scrfd1g",
+      "architecture": "SCRFD",
+      "adapter": "distance",
+      "source": "data/l4/distance/1g.onnx",
+      "before": {
+        "sha256": "17c53cd387483b5b14f342568b1f23d9f15ee89b460e432c96dc1f273dc0ec92",
+        "nodes": 174,
+        "file_bytes": 2546618,
+        "conv_mac": 1234489600,
+        "matmul_mac": 0,
+        "conv": 53,
+        "matmul": 0,
+        "total_mac": 1234489600
+      },
+      "after": {
+        "sha256": "215579924a774db65c8516a007b33caa6f1b09e470ad057a5e67373a7d70afa8",
+        "nodes": 174,
+        "file_bytes": 2546618,
+        "conv_mac": 1234489600,
+        "matmul_mac": 0,
+        "conv": 53,
+        "matmul": 0,
+        "total_mac": 1234489600
+      },
+      "changed": [
+        "bbox_head.stride_cls.0.weight",
+        "bbox_head.stride_cls.0.bias",
+        "bbox_head.stride_reg.0.weight",
+        "bbox_head.stride_reg.0.bias"
+      ],
+      "few16": [
+        [
+          -0.012049846199094032,
+          0.0207673899677335,
+          -0.04747873483871927,
+          -0.020851653905547395,
+          0.0
+        ],
+        [
+          0.011992630412181217,
+          0.01901830087105433,
+          -0.033513972135066676,
+          -0.01797886718685428,
+          -0.00019437726587057114
+        ],
+        [
+          -0.0020325410131142654,
+          0.010167174833590415,
+          -0.03965103398285695,
+          -0.02664765579375758,
+          -0.01637430675327778
+        ]
+      ],
+      "few_sha": "b550ff86a8e5ff5d3e4e5e22c6767a986265f0d98fc3de2047b79fecace2a72f",
+      "over_24g": false,
+      "dev": {
+        "rows_compared": 3396,
+        "count_mismatch_images": 0,
+        "max_abs_xywh": 0.0001220703125,
+        "max_abs_score": 4.76837158203125e-07
+      }
+    },
+    "scrfd05plain": {
+      "model": "scrfd05plain",
+      "architecture": "SCRFD",
+      "adapter": "distance",
+      "source": "data/l4/distance/500m.onnx",
+      "before": {
+        "sha256": "72ce8732254ed6678d78e8a8c4b8bf2d4258128afe714edec877eaa90f7b7958",
+        "nodes": 182,
+        "file_bytes": 2296021,
+        "conv_mac": 636777600,
+        "matmul_mac": 0,
+        "conv": 57,
+        "matmul": 0,
+        "total_mac": 636777600
+      },
+      "after": {
+        "sha256": "e126b430d1137c739093407081b1fbc1fc750262523919682147d281186ffad2",
+        "nodes": 182,
+        "file_bytes": 2296021,
+        "conv_mac": 636777600,
+        "matmul_mac": 0,
+        "conv": 57,
+        "matmul": 0,
+        "total_mac": 636777600
+      },
+      "changed": [
+        "bbox_head.stride_cls.0.weight",
+        "bbox_head.stride_cls.0.bias",
+        "bbox_head.stride_reg.0.weight",
+        "bbox_head.stride_reg.0.bias"
+      ],
+      "few16": [
+        [
+          -0.012737951588396933,
+          0.014698967666310422,
+          -0.052128909054924455,
+          -0.014725597100514992,
+          0.0
+        ],
+        [
+          0.010750264100109536,
+          0.017603430468589067,
+          -0.035093602711955704,
+          -0.014234815264741579,
+          -0.00019437726587057114
+        ],
+        [
+          -0.0018813572198486152,
+          0.010606217378778243,
+          -0.039150775917597226,
+          -0.027247978707970077,
+          -0.01637430675327778
+        ]
+      ],
+      "few_sha": "6398521d20404ae8d8a2ec0db9005c3276eb4d0217d2d57aa306d6c5a57e8211",
+      "over_24g": false,
+      "dev": {
+        "rows_compared": 2983,
+        "count_mismatch_images": 0,
+        "max_abs_xywh": 0.0001220703125,
+        "max_abs_score": 1.7881393432617188e-07
+      }
+    },
+    "yolo8n": {
+      "model": "yolo8n",
+      "architecture": "YOLOv8",
+      "adapter": "distribution",
+      "source": "models/yoloface_8n.onnx",
+      "before": {
+        "sha256": "821cdbb1e65fbbabdde7dd0933f754797a343e56fd962729c61ffcefcd135929",
+        "nodes": 350,
+        "file_bytes": 12659761,
+        "conv_mac": 4165958400,
+        "matmul_mac": 0,
+        "conv": 73,
+        "matmul": 0,
+        "total_mac": 4165958400
+      },
+      "after": {
+        "sha256": "225a864af63884f82dee55826b63eddb75a70bbc356b9a06d33c5f2beea39488",
+        "nodes": 350,
+        "file_bytes": 12659761,
+        "conv_mac": 4165958400,
+        "matmul_mac": 0,
+        "conv": 73,
+        "matmul": 0,
+        "total_mac": 4165958400
+      },
+      "changed": [
+        "model.22.cv2.0.2.bias",
+        "model.22.cv2.1.2.bias",
+        "model.22.cv2.2.2.bias",
+        "model.22.cv3.1.2.weight",
+        "model.22.cv3.1.2.bias",
+        "model.22.cv3.2.2.weight",
+        "model.22.cv3.2.2.bias"
+      ],
+      "few16": [
+        [
+          -0.006871058466393002,
+          0.026870988655028884,
+          -0.03539533847846936,
+          -0.0023125966953248087,
+          0.0
+        ],
+        [
+          0.01202989707567862,
+          0.02190629297069141,
+          -0.040490834095648354,
+          -0.016227318665810994,
+          -0.00019437726587057114
+        ],
+        [
+          -0.0008778398966088014,
+          0.010001182172666578,
+          -0.03704815620885176,
+          -0.025725369821028674,
+          -0.01637430675327778
+        ]
+      ],
+      "few_sha": "10780b3da9c5c9fb6696f1e2237e4d2d1c0fb1672836863134b75aaa18fcaf80",
+      "over_24g": false,
+      "dev": {
+        "rows_compared": 363,
+        "count_mismatch_images": 0,
+        "max_abs_xywh": 0.000244140625,
+        "max_abs_score": 4.76837158203125e-07
+      }
+    },
+    "yolo11n": {
+      "model": "yolo11n",
+      "architecture": "YOLO11",
+      "adapter": "distribution",
+      "source": "data/l4/distribution/yolo11n.onnx",
+      "before": {
+        "sha256": "50a7bd72ef7eede3f0948eab1ea4b8dc0f8fc9dae01774e41bf437cf611204a5",
+        "nodes": 439,
+        "file_bytes": 10570416,
+        "conv_mac": 3155276800,
+        "matmul_mac": 30720000,
+        "conv": 88,
+        "matmul": 2,
+        "total_mac": 3185996800
+      },
+      "after": {
+        "sha256": "2fc36adff2e02dff3bc9f4a89eafb478e29e92f5b5ea170fc90d699eb6201744",
+        "nodes": 439,
+        "file_bytes": 10570416,
+        "conv_mac": 3155276800,
+        "matmul_mac": 30720000,
+        "conv": 88,
+        "matmul": 2,
+        "total_mac": 3185996800
+      },
+      "changed": [
+        "model.model.23.cv2.0.2.bias",
+        "model.model.23.cv2.1.2.bias",
+        "model.model.23.cv2.2.2.bias",
+        "model.model.23.cv3.1.2.bias",
+        "model.model.23.cv3.1.2.weight",
+        "model.model.23.cv3.2.2.bias",
+        "model.model.23.cv3.2.2.weight"
+      ],
+      "few16": [
+        [
+          -0.010983910981793793,
+          0.018646451863175147,
+          -0.038940077305448295,
+          -0.01256554839866502,
+          0.0
+        ],
+        [
+          0.01209788944791345,
+          0.018051264706779927,
+          -0.03811501985525384,
+          -0.016560960780171788,
+          -0.00019437726587057114
+        ],
+        [
+          -0.0027704330134219017,
+          0.010703715131334637,
+          -0.0375806931844926,
+          -0.02565633718504746,
+          -0.01637430675327778
+        ]
+      ],
+      "few_sha": "a2df3a04dd77b5954f4d2b3a69fba17c5573cfa2b3dcbd277a0562c3093da6ab",
+      "over_24g": false,
+      "dev": {
+        "rows_compared": 391,
+        "count_mismatch_images": 0,
+        "max_abs_xywh": 0.000244140625,
+        "max_abs_score": 4.76837158203125e-07
+      }
+    },
+    "yolo11s": {
+      "model": "yolo11s",
+      "architecture": "YOLO11",
+      "adapter": "distribution",
+      "source": "data/budget/other/yolo11s.onnx",
+      "before": {
+        "sha256": "f32d722e99d818c35d04a650a27f98e7f42a7010290542eb263fd79ae4bb148e",
+        "nodes": 439,
+        "file_bytes": 37893898,
+        "conv_mac": 10648499200,
+        "matmul_mac": 61440000,
+        "conv": 88,
+        "matmul": 2,
+        "total_mac": 10709939200
+      },
+      "after": {
+        "sha256": "f6a2d35483c24c420a45b4c51d9aa4da233cb8c8ed70816b27cc68908be11c98",
+        "nodes": 439,
+        "file_bytes": 37893898,
+        "conv_mac": 10648499200,
+        "matmul_mac": 61440000,
+        "conv": 88,
+        "matmul": 2,
+        "total_mac": 10709939200
+      },
+      "changed": [
+        "model.model.23.cv2.0.2.bias",
+        "model.model.23.cv2.1.2.bias",
+        "model.model.23.cv2.2.2.bias",
+        "model.model.23.cv3.1.2.bias",
+        "model.model.23.cv3.1.2.weight",
+        "model.model.23.cv3.2.2.bias",
+        "model.model.23.cv3.2.2.weight"
+      ],
+      "few16": [
+        [
+          -0.006327035153088601,
+          0.023956666102534843,
+          -0.03760565037005826,
+          -0.010344038795875875,
+          0.0
+        ],
+        [
+          0.009810796568859113,
+          0.019470407404260683,
+          -0.04426705308156471,
+          -0.01872961934375232,
+          -0.00019437726587057114
+        ],
+        [
+          -0.0023926479161541533,
+          0.009620820853751207,
+          -0.03784705283275495,
+          -0.024052421494886497,
+          -0.01637430675327778
+        ]
+      ],
+      "few_sha": "78809edacb9d610a25c55770c65bb93bcfd68a2fb0fc96917b4b25dc9223791b",
+      "over_24g": false,
+      "dev": {
+        "rows_compared": 395,
+        "count_mismatch_images": 0,
+        "max_abs_xywh": 0.00018310546875,
+        "max_abs_score": 6.556510925292969e-07
+      }
+    },
+    "yolo11m": {
+      "model": "yolo11m",
+      "architecture": "YOLO11",
+      "adapter": "distribution",
+      "source": "data/direction/yolo11m.onnx",
+      "before": {
+        "sha256": "0c8d44c97d890fb3f199a818abf510c48fc0a937f0c3daec26c221ec802123f5",
+        "nodes": 506,
+        "file_bytes": 80307675,
+        "conv_mac": 33820902400,
+        "matmul_mac": 61440000,
+        "conv": 113,
+        "matmul": 2,
+        "total_mac": 33882342400
+      },
+      "after": {
+        "sha256": "3cb9b11917bc469987941ded303363def08f6e4cb4e75f90ad6c42d4263fa3ce",
+        "nodes": 506,
+        "file_bytes": 80307675,
+        "conv_mac": 33820902400,
+        "matmul_mac": 61440000,
+        "conv": 113,
+        "matmul": 2,
+        "total_mac": 33882342400
+      },
+      "changed": [
+        "model.23.cv2.0.2.bias",
+        "model.23.cv2.1.2.bias",
+        "model.23.cv3.1.2.weight",
+        "model.23.cv3.1.2.bias",
+        "model.23.cv2.2.2.bias",
+        "model.23.cv3.2.2.weight",
+        "model.23.cv3.2.2.bias"
+      ],
+      "few16": [
+        [
+          -0.005169080298704406,
+          0.022850160797437034,
+          -0.03529270738363266,
+          -0.009951124899089336,
+          0.0
+        ],
+        [
+          0.00975458360718269,
+          0.021414358855078093,
+          -0.03454078425114092,
+          -0.026429855117672367,
+          -0.00019437726587057114
+        ],
+        [
+          -0.002768231410246629,
+          0.009926981636537956,
+          -0.03884996150090145,
+          -0.02624893497962218,
+          -0.01637430675327778
+        ]
+      ],
+      "few_sha": "b55a30e5c5b6b2002625c22bd2ec60c82a674f6a869748932df8c76c9546888d",
+      "over_24g": true,
+      "dev": {
+        "rows_compared": 423,
+        "count_mismatch_images": 0,
+        "max_abs_xywh": 0.00018310546875,
+        "max_abs_score": 6.854534149169922e-07
+      }
+    },
+    "yolo12s": {
+      "model": "yolo12s",
+      "architecture": "YOLO12",
+      "adapter": "distribution",
+      "source": "data/budget/other/yolo12s.onnx",
+      "before": {
+        "sha256": "eda67a31b399d663edb490f107ff72927ea56c8af263bccd6c9a432cc3d88b4e",
+        "nodes": 1071,
+        "file_bytes": 37258941,
+        "conv_mac": 10602931200,
+        "matmul_mac": 983040000,
+        "conv": 120,
+        "matmul": 16,
+        "total_mac": 11585971200
+      },
+      "after": {
+        "sha256": "5b4b251bd73e8f0d991f37a6443b8bb1996f18c6f078ea8fb6e94857e055fb39",
+        "nodes": 1071,
+        "file_bytes": 37258941,
+        "conv_mac": 10602931200,
+        "matmul_mac": 983040000,
+        "conv": 120,
+        "matmul": 16,
+        "total_mac": 11585971200
+      },
+      "changed": [
+        "model.model.21.cv2.0.2.bias",
+        "model.model.21.cv2.1.2.bias",
+        "model.model.21.cv2.2.2.bias",
+        "model.model.21.cv3.1.2.bias",
+        "model.model.21.cv3.1.2.weight",
+        "model.model.21.cv3.2.2.bias",
+        "model.model.21.cv3.2.2.weight"
+      ],
+      "few16": [
+        [
+          -0.003940078366155687,
+          0.02197693058926808,
+          -0.03538666057743524,
+          -0.01216446078921619,
+          0.0
+        ],
+        [
+          0.01054887269550052,
+          0.020970528259089117,
+          -0.041244159403600184,
+          -0.025510031533868688,
+          -0.00019437726587057114
+        ],
+        [
+          -0.0032565915403944077,
+          0.0095689539007391,
+          -0.037049204508463544,
+          -0.024126092087138784,
+          -0.01637430675327778
+        ]
+      ],
+      "few_sha": "09958a3717eaf32eb81491658e0802f9c4b52b2d7f1dd3a24b3ba22146095b8a",
+      "over_24g": false,
+      "dev": {
+        "rows_compared": 404,
+        "count_mismatch_images": 0,
+        "max_abs_xywh": 0.000244140625,
+        "max_abs_score": 1.043081283569336e-06
+      }
+    },
+    "yolo12m": {
+      "model": "yolo12m",
+      "architecture": "YOLO12",
+      "adapter": "distribution",
+      "source": "data/l4/distribution/yolo12m.onnx",
+      "before": {
+        "sha256": "293aaf9fd1498ff82fc3e3e166aecd152647c63669f1736c4d40879dda3b9cbd",
+        "nodes": 1105,
+        "file_bytes": 80763603,
+        "conv_mac": 33553331200,
+        "matmul_mac": 1638400000,
+        "conv": 130,
+        "matmul": 16,
+        "total_mac": 35191731200
+      },
+      "after": {
+        "sha256": "dca7346f9e102cb3de9294eab7bb628f513c293d0e8d7f2bb5a398d481d966ba",
+        "nodes": 1105,
+        "file_bytes": 80763603,
+        "conv_mac": 33553331200,
+        "matmul_mac": 1638400000,
+        "conv": 130,
+        "matmul": 16,
+        "total_mac": 35191731200
+      },
+      "changed": [
+        "model.model.21.cv2.0.2.bias",
+        "model.model.21.cv2.1.2.bias",
+        "model.model.21.cv2.2.2.bias",
+        "model.model.21.cv3.1.2.bias",
+        "model.model.21.cv3.1.2.weight",
+        "model.model.21.cv3.2.2.bias",
+        "model.model.21.cv3.2.2.weight"
+      ],
+      "few16": [
+        [
+          -0.008620531813612262,
+          0.01953506269899097,
+          -0.026816022889779027,
+          -0.010013431862213658,
+          0.0
+        ],
+        [
+          0.011043997407680983,
+          0.020659769373670433,
+          -0.0367163558766036,
+          -0.019075987926146513,
+          -0.00019437726587057114
+        ],
+        [
+          -0.0022646100260317326,
+          0.010035516694188118,
+          -0.04070699214935303,
+          -0.02738003246486187,
+          -0.01637430675327778
+        ]
+      ],
+      "few_sha": "24bb304254f406153928901cbc7e285a3b12faeedcdde35190c0c9a1d8191031",
+      "over_24g": true,
+      "dev": {
+        "rows_compared": 368,
+        "count_mismatch_images": 0,
+        "max_abs_xywh": 0.000152587890625,
+        "max_abs_score": 7.748603820800781e-07
+      }
+    },
+    "y7s": {
+      "model": "y7s",
+      "architecture": "YOLOv7",
+      "adapter": "anchors",
+      "source": "data/l4/anchors/y7s.onnx",
+      "before": {
+        "sha256": "df058f9346d534403dfc0e64360be99f5e7afe8b408c6707c98c78f70babbf65",
+        "nodes": 357,
+        "file_bytes": 17160014,
+        "conv_mac": 8264591200,
+        "matmul_mac": 0,
+        "conv": 92,
+        "matmul": 0,
+        "total_mac": 8264591200
+      },
+      "after": {
+        "sha256": "d81d8de23fa59fbee444bd54b3fbfa39c24c07e7224ffc86a6c442be27edcb54",
+        "nodes": 357,
+        "file_bytes": 17160014,
+        "conv_mac": 8264591200,
+        "matmul_mac": 0,
+        "conv": 92,
+        "matmul": 0,
+        "total_mac": 8264591200
+      },
+      "changed": [
+        "model.104.m.0.weight",
+        "model.104.m.0.bias",
+        "model.104.m.1.weight",
+        "model.104.m.1.bias",
+        "model.104.m.2.weight",
+        "model.104.m.2.bias",
+        "model.104.m_kpt.0.weight",
+        "model.104.m_kpt.0.bias",
+        "model.104.m_kpt.1.weight",
+        "model.104.m_kpt.1.bias",
+        "model.104.m_kpt.2.weight",
+        "model.104.m_kpt.2.bias"
+      ],
+      "few16": [
+        [
+          -0.010724634284704503,
+          0.024995835196279306,
+          -0.034575230638745805,
+          -0.004280568008691492,
+          0.0
+        ],
+        [
+          0.005006357107633426,
+          0.024228222222975743,
+          -0.0382958635871793,
+          -0.02264106034496684,
+          -0.00019437726587057114
+        ],
+        [
+          -0.0029410434709418384,
+          0.011349185325560115,
+          -0.04355419604551224,
+          -0.024960589018606004,
+          -0.01637430675327778
+        ]
+      ],
+      "few_sha": "789f08e02e3241e629d5721ace1833bbab53d63308c5fda4bce673897840e155",
+      "over_24g": false,
+      "dev": {
+        "rows_compared": 1011,
+        "count_mismatch_images": 0,
+        "max_abs_xywh": 0.00030517578125,
+        "max_abs_score": 2.3245811462402344e-06
+      }
+    },
+    "y7": {
+      "model": "y7",
+      "architecture": "YOLOv7",
+      "adapter": "anchors",
+      "source": "data/l4/anchors/y7.onnx",
+      "before": {
+        "sha256": "dfc48fa65e6b8f1ce645f2dc9080bfd993b5df1d5c0708cad057cf632190061d",
+        "nodes": 376,
+        "file_bytes": 146338824,
+        "conv_mac": 51714562400,
+        "matmul_mac": 0,
+        "conv": 98,
+        "matmul": 0,
+        "total_mac": 51714562400
+      },
+      "after": {
+        "sha256": "90c329fb2b5d0e297bda11257f859f3d05486ad9b34e6eae2412e3a0a929d167",
+        "nodes": 376,
+        "file_bytes": 146338824,
+        "conv_mac": 51714562400,
+        "matmul_mac": 0,
+        "conv": 98,
+        "matmul": 0,
+        "total_mac": 51714562400
+      },
+      "changed": [
+        "model.105.m.0.weight",
+        "model.105.m.0.bias",
+        "model.105.m.1.weight",
+        "model.105.m.1.bias",
+        "model.105.m.2.weight",
+        "model.105.m.2.bias",
+        "model.105.m_kpt.0.weight",
+        "model.105.m_kpt.0.bias",
+        "model.105.m_kpt.1.weight",
+        "model.105.m_kpt.1.bias",
+        "model.105.m_kpt.2.weight",
+        "model.105.m_kpt.2.bias"
+      ],
+      "few16": [
+        [
+          -0.005128493946459558,
+          0.027181051241026984,
+          -0.03482088901930385,
+          -0.002215575840738084,
+          0.0
+        ],
+        [
+          0.0035584243861111744,
+          0.025085068182511765,
+          -0.03324159437959845,
+          -0.01658126140352,
+          -0.00019437726587057114
+        ],
+        [
+          -0.0008765794159962405,
+          0.010642381691479984,
+          -0.038384978624084326,
+          -0.024104935187799267,
+          -0.01637430675327778
+        ]
+      ],
+      "few_sha": "6f2303817a9d7216c400da1892d2615d3150421b672e5d6a290fb23a1f17caa3",
+      "over_24g": true,
+      "dev": {
+        "rows_compared": 1081,
+        "count_mismatch_images": 0,
+        "max_abs_xywh": 0.000579833984375,
+        "max_abs_score": 3.159046173095703e-06
+      }
+    },
+    "y5p": {
+      "model": "y5p",
+      "architecture": "YOLOv5",
+      "adapter": "anchors",
+      "source": "data/budget/yolo/pruned.onnx",
+      "before": {
+        "sha256": "668dc6e5bb84f646f39b6d8ae6679452703d52b7f7e066af60dc7efeb9a83e5a",
+        "nodes": 342,
+        "file_bytes": 83773026,
+        "conv_mac": 23999385600,
+        "matmul_mac": 0,
+        "conv": 88,
+        "matmul": 0,
+        "total_mac": 23999385600
+      },
+      "after": {
+        "sha256": "6c4ae50d828e95f1530d4d29056aa8f19d9366db73865eab406a829f8a7237e5",
+        "nodes": 342,
+        "file_bytes": 83773026,
+        "conv_mac": 23999385600,
+        "matmul_mac": 0,
+        "conv": 88,
+        "matmul": 0,
+        "total_mac": 23999385600
+      },
+      "changed": [
+        "model.23.m.0.weight",
+        "model.23.m.0.bias",
+        "model.23.m.1.weight",
+        "model.23.m.1.bias",
+        "model.23.m.2.weight",
+        "model.23.m.2.bias"
+      ],
+      "few16": [
+        [
+          -0.011818216137942813,
+          0.0205660217796408,
+          -0.04615653242383684,
+          -0.016328150672571998,
+          0.0
+        ],
+        [
+          0.00841919936458854,
+          0.020721000783583698,
+          -0.04931170441122616,
+          -0.02177549661958919,
+          -0.00019437726587057114
+        ],
+        [
+          -0.0011674669854666877,
+          0.00985859037525412,
+          -0.03911231023569902,
+          -0.029477560271819435,
+          -0.01637430675327778
+        ]
+      ],
+      "few_sha": "e70a861ffcbf37443d2db2487c180abfef5ba34d25f74546880e782f6d0480b8",
+      "over_24g": false,
+      "dev": {
+        "rows_compared": 1080,
+        "count_mismatch_images": 0,
+        "max_abs_xywh": 0.00042724609375,
+        "max_abs_score": 1.1324882507324219e-06
+      }
+    },
+    "yolo5m": {
+      "model": "yolo5m",
+      "architecture": "YOLOv5",
+      "adapter": "anchors",
+      "source": "data/direction/yolo5m.onnx",
+      "before": {
+        "sha256": "034013964231fc6d9f14b1a03bab9986747ec8cc1c9c22ea8f50cdbf3455baa2",
+        "nodes": 347,
+        "file_bytes": 84265369,
+        "conv_mac": 24101568000,
+        "matmul_mac": 0,
+        "conv": 91,
+        "matmul": 0,
+        "total_mac": 24101568000
+      },
+      "after": {
+        "sha256": "61bcf56be1eab1e7c4dc2479f511e4af390529a9e943daffa1cde137471c6cda",
+        "nodes": 347,
+        "file_bytes": 84265369,
+        "conv_mac": 24101568000,
+        "matmul_mac": 0,
+        "conv": 91,
+        "matmul": 0,
+        "total_mac": 24101568000
+      },
+      "changed": [
+        "model.23.m.0.weight",
+        "model.23.m.0.bias",
+        "model.23.m.1.weight",
+        "model.23.m.1.bias",
+        "model.23.m.2.weight",
+        "model.23.m.2.bias"
+      ],
+      "few16": [
+        [
+          -0.011818216137942813,
+          0.0205660217796408,
+          -0.04615653242383684,
+          -0.016328150672571998,
+          0.0
+        ],
+        [
+          0.00841919936458854,
+          0.020721000783583698,
+          -0.04931170441122616,
+          -0.02177549661958919,
+          -0.00019437726587057114
+        ],
+        [
+          -0.001170961199787216,
+          0.009860645696196869,
+          -0.039084203865217125,
+          -0.02943342368023983,
+          -0.01637430675327778
+        ]
+      ],
+      "few_sha": "5b723458af8f0577bd79561c589899c533de212de2629ed8998c7408ae57f17d",
+      "over_24g": true,
+      "dev": {
+        "rows_compared": 1080,
+        "count_mismatch_images": 0,
+        "max_abs_xywh": 0.00042724609375,
+        "max_abs_score": 1.1324882507324219e-06
+      }
+    },
+    "y5n": {
+      "model": "y5n",
+      "architecture": "YOLOv5",
+      "adapter": "anchors",
+      "source": "data/l4/anchors/y5n.onnx",
+      "before": {
+        "sha256": "c42beee6b9c3d3081de6545c0f18bae3dff0604638a63bee3eefe5f3813a2f7c",
+        "nodes": 556,
+        "file_bytes": 7000153,
+        "conv_mac": 2770521600,
+        "matmul_mac": 0,
+        "conv": 88,
+        "matmul": 0,
+        "total_mac": 2770521600
+      },
+      "after": {
+        "sha256": "35cf0f7a1564569a524f11a8d38371d0fb44bf49cd3b6f166d9bf29751203ff5",
+        "nodes": 556,
+        "file_bytes": 7000153,
+        "conv_mac": 2770521600,
+        "matmul_mac": 0,
+        "conv": 88,
+        "matmul": 0,
+        "total_mac": 2770521600
+      },
+      "changed": [
+        "model.21.m.0.weight",
+        "model.21.m.0.bias",
+        "model.21.m.1.weight",
+        "model.21.m.1.bias",
+        "model.21.m.2.weight",
+        "model.21.m.2.bias"
+      ],
+      "few16": [
+        [
+          -0.005351939612286694,
+          0.027858780398045055,
+          -0.04490307066175672,
+          -0.02177007652727174,
+          0.0
+        ],
+        [
+          0.002695070872648377,
+          0.0173853616062761,
+          -0.05069095365117106,
+          -0.03214495637443628,
+          -0.00019437726587057114
+        ],
+        [
+          -0.0005285584408303966,
+          0.01009024330077396,
+          -0.04146655130645503,
+          -0.028412047881579056,
+          -0.01637430675327778
+        ]
+      ],
+      "few_sha": "35e385ff715c865bd51a2d84a67134d19e3e2dcdb349aa215d21ac2ab01f5ab0",
+      "over_24g": false,
+      "dev": {
+        "rows_compared": 1168,
+        "count_mismatch_images": 0,
+        "max_abs_xywh": 0.000244140625,
+        "max_abs_score": 8.046627044677734e-07
+      }
+    },
+    "y5s": {
+      "model": "y5s",
+      "architecture": "YOLOv5",
+      "adapter": "anchors",
+      "source": "data/l4/anchors/y5s.onnx",
+      "before": {
+        "sha256": "9d8f8755b1fd6e5716d44fea7ae36b5fc252cc5309f81531ce766417dcf11719",
+        "nodes": 268,
+        "file_bytes": 28326879,
+        "conv_mac": 7622540800,
+        "matmul_mac": 0,
+        "conv": 67,
+        "matmul": 0,
+        "total_mac": 7622540800
+      },
+      "after": {
+        "sha256": "684289bae895bb86199f12b2c96bb3803c901400afa50f09f11529527d080a6d",
+        "nodes": 268,
+        "file_bytes": 28326879,
+        "conv_mac": 7622540800,
+        "matmul_mac": 0,
+        "conv": 67,
+        "matmul": 0,
+        "total_mac": 7622540800
+      },
+      "changed": [
+        "model.23.m.0.weight",
+        "model.23.m.0.bias",
+        "model.23.m.1.weight",
+        "model.23.m.1.bias",
+        "model.23.m.2.weight",
+        "model.23.m.2.bias"
+      ],
+      "few16": [
+        [
+          -0.0074246473679388005,
+          0.02321109380343078,
+          -0.04490307066175672,
+          -0.01750665916888802,
+          0.0
+        ],
+        [
+          0.005432846024632456,
+          0.01753222773020918,
+          -0.050357896306298,
+          -0.030167160725051705,
+          -0.00019437726587057114
+        ],
+        [
+          -0.0011420152892453084,
+          0.00901633497003628,
+          -0.0408230673359788,
+          -0.02811701271844947,
+          -0.01637430675327778
+        ]
+      ],
+      "few_sha": "f54993b66dfa8f798107dea37c472f491efee2dcfa784c3339027795b697e0f3",
+      "over_24g": false,
+      "dev": {
+        "rows_compared": 1094,
+        "count_mismatch_images": 0,
+        "max_abs_xywh": 0.000518798828125,
+        "max_abs_score": 9.5367431640625e-07
+      }
+    },
+    "yunet": {
+      "model": "yunet",
+      "architecture": "YuNet",
+      "adapter": "exponential",
+      "source": "models/yunet.onnx",
+      "before": {
+        "sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+        "nodes": 106,
+        "file_bytes": 232589,
+        "conv_mac": 344224000,
+        "matmul_mac": 0,
+        "conv": 53,
+        "matmul": 0,
+        "total_mac": 344224000
+      },
+      "after": {
+        "sha256": "320d82ed0a081968b3036e2dd05acc36a47ef76c3c083c1653593bc4257aac44",
+        "nodes": 106,
+        "file_bytes": 232589,
+        "conv_mac": 344224000,
+        "matmul_mac": 0,
+        "conv": 53,
+        "matmul": 0,
+        "total_mac": 344224000
+      },
+      "changed": [
+        "bbox_head.multi_level_bbox.0.conv2.bias",
+        "bbox_head.multi_level_bbox.1.conv2.bias",
+        "bbox_head.multi_level_bbox.2.conv2.bias",
+        "bbox_head.multi_level_obj.1.conv2.bias",
+        "bbox_head.multi_level_obj.1.conv2.weight",
+        "bbox_head.multi_level_obj.2.conv2.bias",
+        "bbox_head.multi_level_obj.2.conv2.weight"
+      ],
+      "few16": [
+        [
+          -0.008274177519174723,
+          0.016355121132129658,
+          -0.047642084841544814,
+          -0.013918248506692741,
+          0.0
+        ],
+        [
+          0.007546257871977042,
+          0.02101267260355009,
+          -0.03196399454289759,
+          -0.026173236470826915,
+          -0.00019437726587057114
+        ],
+        [
+          0.0009294994047709879,
+          0.007270734278219088,
+          -0.03601857532880136,
+          -0.021880643921239035,
+          -0.01637430675327778
+        ]
+      ],
+      "few_sha": "b08521e5c45d478d779a686136e4f4deebc39cc0552903186739e4feb005e3b8",
+      "over_24g": false,
+      "dev": {
+        "rows_compared": 1317,
+        "count_mismatch_images": 0,
+        "max_abs_xywh": 7.62939453125e-05,
+        "max_abs_score": 5.960464477539063e-08
+      }
+    },
+    "retina50": {
+      "model": "retina50",
+      "architecture": "RetinaFace",
+      "adapter": "exponential",
+      "source": "data/frontier/retina50.onnx",
+      "before": {
+        "sha256": "ea3f7d12894980d52d3fd7f3f5cab463d48e9cfbcc06f40616bdeeab3e3f31d1",
+        "nodes": 290,
+        "file_bytes": 109110500,
+        "conv_mac": 44264652800,
+        "matmul_mac": 0,
+        "conv": 82,
+        "matmul": 0,
+        "total_mac": 44264652800
+      },
+      "after": {
+        "sha256": "5e60dbb19077206231903254c3dad3a91f71b7b83af1f5fb3f46077d6ac6be2c",
+        "nodes": 290,
+        "file_bytes": 109110500,
+        "conv_mac": 44264652800,
+        "matmul_mac": 0,
+        "conv": 82,
+        "matmul": 0,
+        "total_mac": 44264652800
+      },
+      "changed": [
+        "ClassHead.1.conv1x1.weight",
+        "ClassHead.1.conv1x1.bias",
+        "ClassHead.2.conv1x1.weight",
+        "ClassHead.2.conv1x1.bias",
+        "BboxHead.0.conv1x1.weight",
+        "BboxHead.0.conv1x1.bias",
+        "BboxHead.1.conv1x1.weight",
+        "BboxHead.1.conv1x1.bias",
+        "BboxHead.2.conv1x1.weight",
+        "BboxHead.2.conv1x1.bias"
+      ],
+      "few16": [
+        [
+          -0.015167383397830294,
+          0.024287300778830304,
+          -0.044263998244671116,
+          -0.016930384838834724,
+          0.0
+        ],
+        [
+          0.012400606999526154,
+          0.018722273865588817,
+          -0.0343335800351122,
+          -0.00974092511711894,
+          -0.00019437726587057114
+        ],
+        [
+          -0.001135379419182286,
+          0.010110501256404501,
+          -0.03835739466277036,
+          -0.02897457693562363,
+          -0.01637430675327778
+        ]
+      ],
+      "few_sha": "6d0d04cfa5c5bb35ab83402654b57ef59ad230f8425e1e058ef7e92da059fac7",
+      "over_24g": true,
+      "dev": {
+        "rows_compared": 912,
+        "count_mismatch_images": 0,
+        "max_abs_xywh": 6.103515625e-05,
+        "max_abs_score": 1.7881393432617188e-07
+      }
+    }
+  },
+  "rules": {
+    "base": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "shift": [
+      [
+        -0.008069516159594059,
+        0.026203682646155357,
+        -0.0,
+        -0.0,
+        0.0
+      ],
+      [
+        0.01219975482672453,
+        0.021366968750953674,
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      [
+        -0.0022646100260317326,
+        0.010035516694188118,
+        -0.0,
+        -0.0,
+        -0.0
+      ]
+    ],
+    "size": [
+      [
+        -0.0,
+        0.0,
+        -0.03558044880628586,
+        -0.008630490861833096,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        -0.039242107421159744,
+        -0.02028593420982361,
+        -0.0
+      ],
+      [
+        -0.0,
+        0.0,
+        -0.04070699214935303,
+        -0.02738003246486187,
+        -0.0
+      ]
+    ],
+    "rank": [
+      [
+        -0.0,
+        0.0,
+        -0.0,
+        -0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        -0.0,
+        -0.0,
+        -0.00019437726587057114
+      ],
+      [
+        -0.0,
+        0.0,
+        -0.0,
+        -0.0,
+        -0.01637430675327778
+      ]
+    ],
+    "geometry": [
+      [
+        -0.008069516159594059,
+        0.026203682646155357,
+        -0.03558044880628586,
+        -0.008630490861833096,
+        0.0
+      ],
+      [
+        0.01219975482672453,
+        0.021366968750953674,
+        -0.039242107421159744,
+        -0.02028593420982361,
+        -0.0
+      ],
+      [
+        -0.0022646100260317326,
+        0.010035516694188118,
+        -0.04070699214935303,
+        -0.02738003246486187,
+        -0.0
+      ]
+    ],
+    "shift_rank": [
+      [
+        -0.008069516159594059,
+        0.026203682646155357,
+        -0.0,
+        -0.0,
+        0.0
+      ],
+      [
+        0.01219975482672453,
+        0.021366968750953674,
+        -0.0,
+        -0.0,
+        -0.00019437726587057114
+      ],
+      [
+        -0.0022646100260317326,
+        0.010035516694188118,
+        -0.0,
+        -0.0,
+        -0.01637430675327778
+      ]
+    ],
+    "size_rank": [
+      [
+        -0.0,
+        0.0,
+        -0.03558044880628586,
+        -0.008630490861833096,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        -0.039242107421159744,
+        -0.02028593420982361,
+        -0.00019437726587057114
+      ],
+      [
+        -0.0,
+        0.0,
+        -0.04070699214935303,
+        -0.02738003246486187,
+        -0.01637430675327778
+      ]
+    ],
+    "zero": [
+      [
+        -0.008069516159594059,
+        0.026203682646155357,
+        -0.03558044880628586,
+        -0.008630490861833096,
+        0.0
+      ],
+      [
+        0.01219975482672453,
+        0.021366968750953674,
+        -0.039242107421159744,
+        -0.02028593420982361,
+        -0.00019437726587057114
+      ],
+      [
+        -0.0022646100260317326,
+        0.010035516694188118,
+        -0.04070699214935303,
+        -0.02738003246486187,
+        -0.01637430675327778
+      ]
+    ],
+    "isotropic": [
+      [
+        0.0,
+        0.0,
+        -0.022105469834059477,
+        -0.022105469834059477,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        -0.029764020815491676,
+        -0.029764020815491676,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        -0.03404351230710745,
+        -0.03404351230710745,
+        0.0
+      ]
+    ],
+    "wider_only": [
+      [
+        -0.028158260509371758,
+        0.011846794746816158,
+        -0.06908148527145386,
+        -0.04998784139752388,
+        -4.4792250264436007e-05
+      ],
+      [
+        -0.009047765284776688,
+        0.0044180406257510185,
+        -0.05685415491461754,
+        -0.03159737586975098,
+        0.0
+      ],
+      [
+        0.00026919302763417363,
+        0.0003707566938828677,
+        -0.02804757095873356,
+        -0.018486106768250465,
+        -0.0002474894863553345
+      ]
+    ],
+    "pooled": [
+      [
+        -0.0018224550876766443,
+        0.027703404426574707,
+        -0.02424098178744316,
+        0.0002585462643764913,
+        0.0
+      ],
+      [
+        0.0149984797462821,
+        0.023397542536258698,
+        -0.036338962614536285,
+        -0.017100492492318153,
+        -7.455702871084213e-05
+      ],
+      [
+        -0.0023551161866635084,
+        0.011264719069004059,
+        -0.04218806326389313,
+        -0.028155576437711716,
+        -0.021586710587143898
+      ]
+    ]
+  },
+  "primary": "direct base vs direct zero; counterfactuals diagnostic only"
+}

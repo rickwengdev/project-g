@@ -1,0 +1,220 @@
+{
+  "test_theta": [
+    [
+      0.008,
+      -0.01,
+      0.012,
+      -0.005,
+      -0.06
+    ],
+    [
+      -0.012,
+      0.006,
+      -0.045,
+      0.013,
+      -0.03
+    ],
+    [
+      0.024,
+      -0.005,
+      0.016,
+      0.024,
+      -0.045
+    ]
+  ],
+  "inputs": "First image of previous WIDER train dev and first image of previous UFDD dev. No fitting or external test access.",
+  "coreml": false,
+  "models": {
+    "y7s": {
+      "sha256": "df058f9346d534403dfc0e64360be99f5e7afe8b408c6707c98c78f70babbf65",
+      "test_fold_sha256": "cbf886cb49ae46b29ce77c82fad64c8160f91ce014ca77aaf13f5f78c88aca10",
+      "changed": [
+        "model.104.m.0.weight",
+        "model.104.m.0.bias",
+        "model.104.m.1.weight",
+        "model.104.m.1.bias",
+        "model.104.m.2.weight",
+        "model.104.m.2.bias",
+        "model.104.m_kpt.0.weight",
+        "model.104.m_kpt.0.bias",
+        "model.104.m_kpt.1.weight",
+        "model.104.m_kpt.1.bias",
+        "model.104.m_kpt.2.weight",
+        "model.104.m_kpt.2.bias"
+      ],
+      "conv_mac": 8264591200,
+      "nodes": 357,
+      "source": "https://huggingface.co/mobilint/YOLOv7s-face/resolve/ed43b16959f7ad1ba5fc595b248ed56eb2902309/yolov7s-face.onnx",
+      "contract": "https://github.com/mobilint/mblt-model-arxiv/blob/5cc9c55c4085e53d954c54afca84b1cc6be6f9ba/models/face_detection/YOLOv7s_face/model_contract.json",
+      "accepted": 128,
+      "accepted_by_level": [
+        8,
+        75,
+        45
+      ],
+      "max_errors_xywh_score_level": [
+        6.103515625e-05,
+        6.103515625e-05,
+        0.0001220703125,
+        0.0001220703125,
+        1.1920928955078125e-06,
+        0.0
+      ]
+    },
+    "y7": {
+      "sha256": "dfc48fa65e6b8f1ce645f2dc9080bfd993b5df1d5c0708cad057cf632190061d",
+      "test_fold_sha256": "bf7b1db0537b4a4f9d46bc3c53717d09343d5c17b58ef93ad0824da6d6f83a01",
+      "changed": [
+        "model.105.m.0.weight",
+        "model.105.m.0.bias",
+        "model.105.m.1.weight",
+        "model.105.m.1.bias",
+        "model.105.m.2.weight",
+        "model.105.m.2.bias",
+        "model.105.m_kpt.0.weight",
+        "model.105.m_kpt.0.bias",
+        "model.105.m_kpt.1.weight",
+        "model.105.m_kpt.1.bias",
+        "model.105.m_kpt.2.weight",
+        "model.105.m_kpt.2.bias"
+      ],
+      "conv_mac": 51714562400,
+      "nodes": 376,
+      "source": "https://huggingface.co/mobilint/YOLOv7-face/resolve/4b1d7bb5ef5922786ae875fce06f58ca93b41aa5/yolov7-face.onnx",
+      "contract": "https://github.com/mobilint/mblt-model-arxiv/blob/5cc9c55c4085e53d954c54afca84b1cc6be6f9ba/models/face_detection/YOLOv7_face/model_contract.json",
+      "accepted": 170,
+      "accepted_by_level": [
+        15,
+        100,
+        55
+      ],
+      "max_errors_xywh_score_level": [
+        6.103515625e-05,
+        6.103515625e-05,
+        0.0001220703125,
+        9.1552734375e-05,
+        8.642673492431641e-07,
+        0.0
+      ]
+    },
+    "y5p": {
+      "sha256": "668dc6e5bb84f646f39b6d8ae6679452703d52b7f7e066af60dc7efeb9a83e5a",
+      "test_fold_sha256": "5f52e547d9e113ab161b0a4af13482e2e42202d950640a6c3b9530ab2a4c6f57",
+      "changed": [
+        "model.23.m.0.weight",
+        "model.23.m.0.bias",
+        "model.23.m.1.weight",
+        "model.23.m.1.bias",
+        "model.23.m.2.weight",
+        "model.23.m.2.bias"
+      ],
+      "conv_mac": 23999385600,
+      "nodes": 342,
+      "source": "Project G pre-existing YOLOv5m pruned derivative, same lineage as yolo5m",
+      "accepted": 191,
+      "accepted_by_level": [
+        43,
+        116,
+        32
+      ],
+      "max_errors_xywh_score_level": [
+        6.103515625e-05,
+        9.1552734375e-05,
+        9.1552734375e-05,
+        0.000152587890625,
+        7.152557373046875e-07,
+        0.0
+      ]
+    },
+    "yolo5m": {
+      "sha256": "034013964231fc6d9f14b1a03bab9986747ec8cc1c9c22ea8f50cdbf3455baa2",
+      "test_fold_sha256": "97f791cd9b738a0e6773222bf05e69dcc70151fdca2b46b42d857ae93a7ecd16",
+      "changed": [
+        "model.23.m.0.weight",
+        "model.23.m.0.bias",
+        "model.23.m.1.weight",
+        "model.23.m.1.bias",
+        "model.23.m.2.weight",
+        "model.23.m.2.bias"
+      ],
+      "conv_mac": 24101568000,
+      "nodes": 347,
+      "source": "https://huggingface.co/mobilint/YOLOv5m-face/resolve/8597d3360f935fb06c6a8b9cf19a5a14d3294396/yolov5m-face.onnx",
+      "contract": "https://github.com/mobilint/mblt-model-arxiv/blob/5cc9c55c4085e53d954c54afca84b1cc6be6f9ba/models/face_detection/YOLOv5m_face/model_contract.json",
+      "accepted": 191,
+      "accepted_by_level": [
+        43,
+        116,
+        32
+      ],
+      "max_errors_xywh_score_level": [
+        6.103515625e-05,
+        6.103515625e-05,
+        6.103515625e-05,
+        0.0001220703125,
+        7.152557373046875e-07,
+        0.0
+      ]
+    },
+    "y5n": {
+      "sha256": "c42beee6b9c3d3081de6545c0f18bae3dff0604638a63bee3eefe5f3813a2f7c",
+      "test_fold_sha256": "d8fedfb6157746ee43bb5e544168e2616a89198629ff8cfb17c4b8ac8132a5fa",
+      "changed": [
+        "model.21.m.0.weight",
+        "model.21.m.0.bias",
+        "model.21.m.1.weight",
+        "model.21.m.1.bias",
+        "model.21.m.2.weight",
+        "model.21.m.2.bias"
+      ],
+      "conv_mac": 2770521600,
+      "nodes": 556,
+      "source": "https://huggingface.co/mobilint/YOLOv5n-face/resolve/6c66b28af296a64f582a094f5cc3765ddf4830e1/yolov5n-face.onnx",
+      "contract": "https://github.com/mobilint/mblt-model-arxiv/blob/5cc9c55c4085e53d954c54afca84b1cc6be6f9ba/models/face_detection/YOLOv5n_face/model_contract.json",
+      "accepted": 189,
+      "accepted_by_level": [
+        37,
+        119,
+        33
+      ],
+      "max_errors_xywh_score_level": [
+        6.103515625e-05,
+        0.0001220703125,
+        0.0001220703125,
+        0.000213623046875,
+        8.344650268554688e-07,
+        0.0
+      ]
+    },
+    "y5s": {
+      "sha256": "9d8f8755b1fd6e5716d44fea7ae36b5fc252cc5309f81531ce766417dcf11719",
+      "test_fold_sha256": "56b16a0fdbfa3ca26f67cce4a9c80c85d56fe92bab6805b6bf6a7f9820fa564b",
+      "changed": [
+        "model.23.m.0.weight",
+        "model.23.m.0.bias",
+        "model.23.m.1.weight",
+        "model.23.m.1.bias",
+        "model.23.m.2.weight",
+        "model.23.m.2.bias"
+      ],
+      "conv_mac": 7622540800,
+      "nodes": 268,
+      "source": "https://huggingface.co/mobilint/YOLOv5s-face/resolve/3ababecb6e3e63b636062b2fd6da7334382d8fa9/yolov5s-face.onnx",
+      "contract": "https://github.com/mobilint/mblt-model-arxiv/blob/5cc9c55c4085e53d954c54afca84b1cc6be6f9ba/models/face_detection/YOLOv5s_face/model_contract.json",
+      "accepted": 163,
+      "accepted_by_level": [
+        34,
+        99,
+        30
+      ],
+      "max_errors_xywh_score_level": [
+        0.0001220703125,
+        9.1552734375e-05,
+        6.103515625e-05,
+        0.000152587890625,
+        3.5762786865234375e-07,
+        0.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "rule": [
+    [
+      0.017,
+      -0.03,
+      0.04,
+      0.06,
+      0.08
+    ],
+    [
+      -0.02,
+      0.03,
+      -0.07,
+      0.02,
+      -0.12
+    ],
+    [
+      0.01,
+      0.025,
+      0.03,
+      -0.045,
+      0.13
+    ]
+  ],
+  "provider": "cpu",
+  "images": "First two WIDER train fit + first UFDD dev. No tuning or AP.",
+  "median_abs_rule_residual": "Difference of achieved vs requested dx,dy,log width ratio,log height ratio. DFL approximation.",
+  "models": {
+    "yolo8n": {
+      "key": "yolo8n",
+      "source": "https://huggingface.co/facefusion/models-3.0.0/resolve/728b9659bd9691bf32cbf7f61af478d94b7ba81e/yoloface_8n.onnx",
+      "sha256": "821cdbb1e65fbbabdde7dd0933f754797a343e56fd962729c61ffcefcd135929",
+      "graph_nodes": 350,
+      "changed_initializers": [
+        "model.22.cv2.0.2.bias",
+        "model.22.cv2.1.2.bias",
+        "model.22.cv2.2.2.bias",
+        "model.22.cv3.0.2.weight",
+        "model.22.cv3.0.2.bias",
+        "model.22.cv3.1.2.weight",
+        "model.22.cv3.1.2.bias",
+        "model.22.cv3.2.2.weight",
+        "model.22.cv3.2.2.bias"
+      ],
+      "rows_by_stride": [
+        89,
+        69,
+        0
+      ],
+      "max_abs_probe": 0.0,
+      "max_abs_xywh_px": 0.0001220703125,
+      "max_abs_score": 5.960464477539062e-07,
+      "median_abs_rule_residual": [
+        0.012713445950674078,
+        0.021492031836374326,
+        0.03230774477654626,
+        0.0239648615506117
+      ]
+    },
+    "yolo11n": {
+      "key": "yolo11n",
+      "source": "https://huggingface.co/mobilint/YOLO11n-face/resolve/9eb5e464ea61567e8f911db366a3383fe4d7624f/yolo11n-face.onnx",
+      "sha256": "50a7bd72ef7eede3f0948eab1ea4b8dc0f8fc9dae01774e41bf437cf611204a5",
+      "graph_nodes": 439,
+      "changed_initializers": [
+        "model.model.23.cv2.0.2.bias",
+        "model.model.23.cv2.1.2.bias",
+        "model.model.23.cv2.2.2.bias",
+        "model.model.23.cv3.0.2.bias",
+        "model.model.23.cv3.0.2.weight",
+        "model.model.23.cv3.1.2.bias",
+        "model.model.23.cv3.1.2.weight",
+        "model.model.23.cv3.2.2.bias",
+        "model.model.23.cv3.2.2.weight"
+      ],
+      "rows_by_stride": [
+        117,
+        56,
+        1
+      ],
+      "max_abs_probe": 0.0,
+      "max_abs_xywh_px": 0.00018310546875,
+      "max_abs_score": 7.748603820800781e-07,
+      "median_abs_rule_residual": [
+        0.012636479911363517,
+        0.02152669911213851,
+        0.03119943045449381,
+        0.03387577320711664
+      ]
+    },
+    "yolo11s": {
+      "key": "yolo11s",
+      "source": "https://huggingface.co/mobilint/YOLO11s-face/resolve/54bf8091c878b9e56c3c88bca8c7af9ae0ae1095/yolo11s-face.onnx",
+      "sha256": "f32d722e99d818c35d04a650a27f98e7f42a7010290542eb263fd79ae4bb148e",
+      "graph_nodes": 439,
+      "changed_initializers": [
+        "model.model.23.cv2.0.2.bias",
+        "model.model.23.cv2.1.2.bias",
+        "model.model.23.cv2.2.2.bias",
+        "model.model.23.cv3.0.2.bias",
+        "model.model.23.cv3.0.2.weight",
+        "model.model.23.cv3.1.2.bias",
+        "model.model.23.cv3.1.2.weight",
+        "model.model.23.cv3.2.2.bias",
+        "model.model.23.cv3.2.2.weight"
+      ],
+      "rows_by_stride": [
+        117,
+        56,
+        1
+      ],
+      "max_abs_probe": 0.0,
+      "max_abs_xywh_px": 0.0001220703125,
+      "max_abs_score": 1.1324882507324219e-06,
+      "median_abs_rule_residual": [
+        0.012687318238505031,
+        0.02249552035922199,
+        0.03006797967058799,
+        0.03780941409051463
+      ]
+    },
+    "yolo11m": {
+      "key": "yolo11m",
+      "source": "https://huggingface.co/astaileyyoung/yolov11m-face-onnx/resolve/9bf9b191dda00653b40085b3fb7649bd6225e786/yolov11m-face-dynamic.onnx",
+      "sha256": "0c8d44c97d890fb3f199a818abf510c48fc0a937f0c3daec26c221ec802123f5",
+      "graph_nodes": 506,
+      "changed_initializers": [
+        "model.23.cv2.0.2.bias",
+        "model.23.cv3.0.2.weight",
+        "model.23.cv3.0.2.bias",
+        "model.23.cv2.1.2.bias",
+        "model.23.cv3.1.2.weight",
+        "model.23.cv3.1.2.bias",
+        "model.23.cv2.2.2.bias",
+        "model.23.cv3.2.2.weight",
+        "model.23.cv3.2.2.bias"
+      ],
+      "rows_by_stride": [
+        119,
+        45,
+        1
+      ],
+      "max_abs_probe": 0.0,
+      "max_abs_xywh_px": 0.0001220703125,
+      "max_abs_score": 1.2516975402832031e-06,
+      "median_abs_rule_residual": [
+        0.012821922189129626,
+        0.02225708757358,
+        0.030525663260227723,
+        0.03823128039884256
+      ]
+    },
+    "yolo12s": {
+      "key": "yolo12s",
+      "source": "https://huggingface.co/mobilint/YOLO12s-face/resolve/07438ef88052879caf9f454666825cae3524c7c7/yolo12s-face.onnx",
+      "sha256": "eda67a31b399d663edb490f107ff72927ea56c8af263bccd6c9a432cc3d88b4e",
+      "graph_nodes": 1071,
+      "changed_initializers": [
+        "model.model.21.cv2.0.2.bias",
+        "model.model.21.cv2.1.2.bias",
+        "model.model.21.cv2.2.2.bias",
+        "model.model.21.cv3.0.2.bias",
+        "model.model.21.cv3.0.2.weight",
+        "model.model.21.cv3.1.2.bias",
+        "model.model.21.cv3.1.2.weight",
+        "model.model.21.cv3.2.2.bias",
+        "model.model.21.cv3.2.2.weight"
+      ],
+      "rows_by_stride": [
+        122,
+        41,
+        1
+      ],
+      "max_abs_probe": 0.0,
+      "max_abs_xywh_px": 0.000152587890625,
+      "max_abs_score": 9.5367431640625e-07,
+      "median_abs_rule_residual": [
+        0.012722205748163424,
+        0.022317662821398396,
+        0.03050843442778143,
+        0.0408484569550789
+      ]
+    },
+    "yolo12m": {
+      "key": "yolo12m",
+      "source": "https://huggingface.co/mobilint/YOLO12m-face/resolve/d19a688dc95f4b2d98b8529c291d97b540d1e0f1/yolo12m-face.onnx",
+      "sha256": "293aaf9fd1498ff82fc3e3e166aecd152647c63669f1736c4d40879dda3b9cbd",
+      "graph_nodes": 1105,
+      "changed_initializers": [
+        "model.model.21.cv2.0.2.bias",
+        "model.model.21.cv2.1.2.bias",
+        "model.model.21.cv2.2.2.bias",
+        "model.model.21.cv3.0.2.bias",
+        "model.model.21.cv3.0.2.weight",
+        "model.model.21.cv3.1.2.bias",
+        "model.model.21.cv3.1.2.weight",
+        "model.model.21.cv3.2.2.bias",
+        "model.model.21.cv3.2.2.weight"
+      ],
+      "rows_by_stride": [
+        149,
+        12,
+        0
+      ],
+      "max_abs_probe": 0.0,
+      "max_abs_xywh_px": 0.0001220703125,
+      "max_abs_score": 1.0728836059570312e-06,
+      "median_abs_rule_residual": [
+        0.01274331149417278,
+        0.02314077868805952,
+        0.030027489272754525,
+        0.046110139551784786
+      ]
+    }
+  }
+}

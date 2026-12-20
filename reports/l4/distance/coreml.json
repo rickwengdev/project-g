@@ -1,0 +1,197 @@
+{
+  "backend": "Core ML",
+  "samples": "first fit and dev in WIDER train and UFDD",
+  "theta": [
+    [
+      -0.013,
+      0.023,
+      0.04,
+      -0.009,
+      -0.1
+    ],
+    [
+      0.008,
+      -0.002,
+      -0.022,
+      0.012,
+      0.063
+    ],
+    [
+      0.005,
+      0.019,
+      0.01,
+      0.027,
+      0.19
+    ]
+  ],
+  "checks": {
+    "scrfd05": {
+      "source_sha256": "5e4447f50245bbd7966bd6c0fa52938c61474a04ec7def48753668a9d8b4ea3a",
+      "output_sha256": "251ea6f7b31f850916e846360ef64106dc100aec1b87a7ca742ca664c76945f0",
+      "nodes": 146,
+      "changed": [
+        "bbox_head.stride_cls.(16, 16).bias",
+        "bbox_head.stride_cls.(16, 16).weight",
+        "bbox_head.stride_cls.(32, 32).bias",
+        "bbox_head.stride_cls.(32, 32).weight",
+        "bbox_head.stride_cls.(8, 8).bias",
+        "bbox_head.stride_cls.(8, 8).weight",
+        "bbox_head.stride_reg.(16, 16).bias",
+        "bbox_head.stride_reg.(16, 16).weight",
+        "bbox_head.stride_reg.(32, 32).bias",
+        "bbox_head.stride_reg.(32, 32).weight",
+        "bbox_head.stride_reg.(8, 8).bias",
+        "bbox_head.stride_reg.(8, 8).weight"
+      ],
+      "max_abs_box_px": 0.0001220703125,
+      "max_abs_score": 2.086162567138672e-07,
+      "proposals": 681,
+      "outputs": 9,
+      "non_output_conv_count": 51,
+      "non_output_conv_sha256": "248d5c45e89d263ea1c79fe3e5e8b97ee38a664e80b1026cd94cdf9085537cf1"
+    },
+    "scrfd25": {
+      "source_sha256": "3f1ac54e769cb5fd76eda11ac3c088eed78d1f51a935a839d04d49b0e770219e",
+      "output_sha256": "452dc0e9242df90607a26357dafa9219293469db2da1050c133ee654fd48ebb8",
+      "nodes": 139,
+      "changed": [
+        "bbox_head.stride_cls.(8, 8).weight",
+        "bbox_head.stride_cls.(8, 8).bias",
+        "bbox_head.stride_cls.(16, 16).weight",
+        "bbox_head.stride_cls.(16, 16).bias",
+        "bbox_head.stride_cls.(32, 32).weight",
+        "bbox_head.stride_cls.(32, 32).bias",
+        "bbox_head.stride_reg.(8, 8).weight",
+        "bbox_head.stride_reg.(8, 8).bias",
+        "bbox_head.stride_reg.(16, 16).weight",
+        "bbox_head.stride_reg.(16, 16).bias",
+        "bbox_head.stride_reg.(32, 32).weight",
+        "bbox_head.stride_reg.(32, 32).bias"
+      ],
+      "max_abs_box_px": 0.000152587890625,
+      "max_abs_score": 2.682209014892578e-07,
+      "proposals": 650,
+      "outputs": 9,
+      "non_output_conv_count": 48,
+      "non_output_conv_sha256": "1f047f4f49854188ad8069308337a551d70207b352e9ae6e9244731e7423c54a"
+    },
+    "scrfd10": {
+      "source_sha256": "5838f7fe053675b1c7a08b633df49e7af5495cee0493c7dcf6697200b85b5b91",
+      "output_sha256": "ce6d0b8181a653acc3e64700b0988be55916050c8807de08d4f1bafa273fe40c",
+      "nodes": 158,
+      "changed": [
+        "bbox_head.stride_cls.(16, 16).bias",
+        "bbox_head.stride_cls.(16, 16).weight",
+        "bbox_head.stride_cls.(32, 32).bias",
+        "bbox_head.stride_cls.(32, 32).weight",
+        "bbox_head.stride_cls.(8, 8).bias",
+        "bbox_head.stride_cls.(8, 8).weight",
+        "bbox_head.stride_reg.(16, 16).bias",
+        "bbox_head.stride_reg.(16, 16).weight",
+        "bbox_head.stride_reg.(32, 32).bias",
+        "bbox_head.stride_reg.(32, 32).weight",
+        "bbox_head.stride_reg.(8, 8).bias",
+        "bbox_head.stride_reg.(8, 8).weight"
+      ],
+      "max_abs_box_px": 0.000152587890625,
+      "max_abs_score": 3.5762786865234375e-07,
+      "proposals": 338,
+      "outputs": 9,
+      "non_output_conv_count": 49,
+      "non_output_conv_sha256": "9aa6fbbb05232051201f3649a8e39a2bcd3512920773654d7eca126242d01bdc"
+    },
+    "scrfd34": {
+      "source_sha256": "aa19f0e7f4d120d4cf990086639ab74a0136adceaebd232e0dc4745e0cfd4257",
+      "output_sha256": "77ceaf53a96fe3c21c5b7ad8d335fd4078d03e84274b71765a24a206204210d3",
+      "nodes": 407,
+      "changed": [
+        "bbox_head.stride_cls.0.weight",
+        "bbox_head.stride_cls.0.bias",
+        "bbox_head.stride_reg.0.weight",
+        "bbox_head.stride_reg.0.bias"
+      ],
+      "max_abs_box_px": 0.000152587890625,
+      "max_abs_score": 4.172325134277344e-07,
+      "proposals": 638,
+      "outputs": 9,
+      "non_output_conv_count": 152,
+      "non_output_conv_sha256": "11b142d359967df117f38e11ede5c6972dba80a5a46747042af7702fd345eb22"
+    },
+    "scrfd34plain": {
+      "source_sha256": "5fb6dce6dbdb3a2866ec401297fca008fbd48ea768ed2edb33546a8d7c3ae39d",
+      "output_sha256": "74cbef2eac2261610428783a73419cc26f224c41fcdb27e942cefbf3b423e089",
+      "nodes": 398,
+      "changed": [
+        "bbox_head.stride_cls.0.weight",
+        "bbox_head.stride_cls.0.bias",
+        "bbox_head.stride_reg.0.weight",
+        "bbox_head.stride_reg.0.bias"
+      ],
+      "max_abs_box_px": 0.000152587890625,
+      "max_abs_score": 3.427267074584961e-07,
+      "proposals": 570,
+      "outputs": 6,
+      "non_output_conv_count": 152,
+      "non_output_conv_sha256": "de5c8f619c4276b04ad362b75e4451cef99d20efb61c46ca93b1e2b828e3440d"
+    },
+    "scrfd1g": {
+      "source_sha256": "17c53cd387483b5b14f342568b1f23d9f15ee89b460e432c96dc1f273dc0ec92",
+      "output_sha256": "2ba88c42ef30d7114947c2a04561ba225513a9e5f7a3f71ffcad63333a62858f",
+      "nodes": 174,
+      "changed": [
+        "bbox_head.stride_cls.0.weight",
+        "bbox_head.stride_cls.0.bias",
+        "bbox_head.stride_reg.0.weight",
+        "bbox_head.stride_reg.0.bias"
+      ],
+      "max_abs_box_px": 9.1552734375e-05,
+      "max_abs_score": 2.980232238769531e-07,
+      "proposals": 1065,
+      "outputs": 6,
+      "non_output_conv_count": 47,
+      "non_output_conv_sha256": "a79d62f54a55d6389eae449e82efa33d905ef762ccb3e51120ede12875ef07c6",
+      "source": "https://huggingface.co/RuteNL/SCRFD-face-detection-ONNX/resolve/3d9a1b3bc9f8a50635817929118fb9184f5bc30b/1g.onnx"
+    },
+    "scrfd05plain": {
+      "source_sha256": "72ce8732254ed6678d78e8a8c4b8bf2d4258128afe714edec877eaa90f7b7958",
+      "output_sha256": "a0ee99b843e6362d7356278781caca30bf1dbd6d174168bc814c9d8f226f7dfc",
+      "nodes": 182,
+      "changed": [
+        "bbox_head.stride_cls.0.weight",
+        "bbox_head.stride_cls.0.bias",
+        "bbox_head.stride_reg.0.weight",
+        "bbox_head.stride_reg.0.bias"
+      ],
+      "max_abs_box_px": 0.0001220703125,
+      "max_abs_score": 1.7881393432617188e-07,
+      "proposals": 907,
+      "outputs": 6,
+      "non_output_conv_count": 51,
+      "non_output_conv_sha256": "23b6f8e9d66f8c2bc9f23af03bae37b094315e33daf86dc442f4932878e1405c",
+      "source": "https://huggingface.co/RuteNL/SCRFD-face-detection-ONNX/resolve/3d9a1b3bc9f8a50635817929118fb9184f5bc30b/500m.onnx"
+    }
+  },
+  "shared_non_output_kernels": {
+    "scrfd05 vs scrfd25": 0,
+    "scrfd05 vs scrfd10": 0,
+    "scrfd05 vs scrfd34": 0,
+    "scrfd05 vs scrfd34plain": 0,
+    "scrfd05 vs scrfd1g": 0,
+    "scrfd05 vs scrfd05plain": 0,
+    "scrfd25 vs scrfd10": 0,
+    "scrfd25 vs scrfd34": 0,
+    "scrfd25 vs scrfd34plain": 0,
+    "scrfd25 vs scrfd1g": 0,
+    "scrfd25 vs scrfd05plain": 0,
+    "scrfd10 vs scrfd34": 0,
+    "scrfd10 vs scrfd34plain": 0,
+    "scrfd10 vs scrfd1g": 0,
+    "scrfd10 vs scrfd05plain": 0,
+    "scrfd34 vs scrfd34plain": 0,
+    "scrfd34 vs scrfd1g": 0,
+    "scrfd34 vs scrfd05plain": 0,
+    "scrfd34plain vs scrfd1g": 0,
+    "scrfd34plain vs scrfd05plain": 0,
+    "scrfd1g vs scrfd05plain": 0
+  }
+}
