@@ -1,0 +1,851 @@
+{
+  "method_sha256": "b48a00e0ed18b13a2f866716e5eac1a6d99c5b8335da769af4179c9c1bafd2c5",
+  "rule": "Conditional algebra audit only. No inference, images, labels or task metrics.",
+  "thresholds": [
+    0.6,
+    0.75,
+    0.9
+  ],
+  "gammas": [
+    0.25,
+    4.0
+  ],
+  "rows": {
+    "scrfd05": {
+      "anchors": 6,
+      "references": 72,
+      "already_high": 0,
+      "infeasible": 0,
+      "max_box_error": 1.1102230246251565e-16,
+      "max_confidence_shortfall": 1.1102230246251565e-16,
+      "max_kkt_error": 1.2299543777942418e-16,
+      "negative_feature_references": 72,
+      "relu_references": 72,
+      "relu_clipped_below_target": 72,
+      "reparameterization": "channel_scale_at_relu",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 0,
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "scrfd25": {
+      "anchors": 6,
+      "references": 72,
+      "already_high": 0,
+      "infeasible": 0,
+      "max_box_error": 1.1102230246251565e-16,
+      "max_confidence_shortfall": 1.1102230246251565e-16,
+      "max_kkt_error": 8.897017864761559e-17,
+      "negative_feature_references": 72,
+      "relu_references": 72,
+      "relu_clipped_below_target": 72,
+      "reparameterization": "opposite_distance_scales",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 0,
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "scrfd10": {
+      "anchors": 6,
+      "references": 72,
+      "already_high": 0,
+      "infeasible": 0,
+      "max_box_error": 1.1102230246251565e-16,
+      "max_confidence_shortfall": 1.1102230246251565e-16,
+      "max_kkt_error": 5.353568676867379e-17,
+      "negative_feature_references": 72,
+      "relu_references": 72,
+      "relu_clipped_below_target": 72,
+      "reparameterization": "opposite_distance_scales",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 2,
+      "theta": [
+        [
+          -7.648619545952083e-07,
+          -3.715135974018107e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "scrfd34": {
+      "anchors": 6,
+      "references": 72,
+      "already_high": 0,
+      "infeasible": 0,
+      "max_box_error": 2.220446049250313e-16,
+      "max_confidence_shortfall": 1.1102230246251565e-16,
+      "max_kkt_error": 2.352571612216627e-17,
+      "negative_feature_references": 72,
+      "relu_references": 72,
+      "relu_clipped_below_target": 72,
+      "reparameterization": "opposite_distance_scales",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 3,
+      "theta": [
+        [
+          0.0,
+          -6.73459134515393e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -6.734591345153926e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -6.734591345153929e-05,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "scrfd34plain": {
+      "anchors": 6,
+      "references": 72,
+      "already_high": 0,
+      "infeasible": 0,
+      "max_box_error": 2.220446049250313e-16,
+      "max_confidence_shortfall": 1.1102230246251565e-16,
+      "max_kkt_error": 6.225202476779544e-18,
+      "negative_feature_references": 72,
+      "relu_references": 72,
+      "relu_clipped_below_target": 72,
+      "reparameterization": "opposite_distance_scales",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 0,
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "scrfd1g": {
+      "anchors": 6,
+      "references": 72,
+      "already_high": 0,
+      "infeasible": 0,
+      "max_box_error": 2.220446049250313e-16,
+      "max_confidence_shortfall": 1.1102230246251565e-16,
+      "max_kkt_error": 8.037365774268544e-18,
+      "negative_feature_references": 72,
+      "relu_references": 72,
+      "relu_clipped_below_target": 72,
+      "reparameterization": "opposite_distance_scales",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 6,
+      "theta": [
+        [
+          4.379101824296442e-05,
+          -6.38911836759908e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          4.379101824296435e-05,
+          -6.389118367599068e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          4.3791018242964324e-05,
+          -6.389118367599062e-05,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "scrfd05plain": {
+      "anchors": 6,
+      "references": 72,
+      "already_high": 0,
+      "infeasible": 0,
+      "max_box_error": 2.220446049250313e-16,
+      "max_confidence_shortfall": 1.1102230246251565e-16,
+      "max_kkt_error": 2.9934870952256665e-17,
+      "negative_feature_references": 72,
+      "relu_references": 72,
+      "relu_clipped_below_target": 72,
+      "reparameterization": "opposite_distance_scales",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 3,
+      "theta": [
+        [
+          0.0,
+          -2.5888584659789732e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -2.5888584659789664e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -2.588858465978967e-05,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "yolo8n": {
+      "anchors": 0,
+      "references": 0,
+      "already_high": 0,
+      "infeasible": 0,
+      "max_box_error": 0.0,
+      "max_confidence_shortfall": 0.0,
+      "max_kkt_error": 0.0,
+      "negative_feature_references": 0,
+      "relu_references": 0,
+      "relu_clipped_below_target": 0,
+      "reparameterization": "additive_bin_gauge",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 0,
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "yolo11n": {
+      "anchors": 0,
+      "references": 0,
+      "already_high": 0,
+      "infeasible": 0,
+      "max_box_error": 0.0,
+      "max_confidence_shortfall": 0.0,
+      "max_kkt_error": 0.0,
+      "negative_feature_references": 0,
+      "relu_references": 0,
+      "relu_clipped_below_target": 0,
+      "reparameterization": "additive_bin_gauge",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 0,
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "yolo11s": {
+      "anchors": 0,
+      "references": 0,
+      "already_high": 0,
+      "infeasible": 0,
+      "max_box_error": 0.0,
+      "max_confidence_shortfall": 0.0,
+      "max_kkt_error": 0.0,
+      "negative_feature_references": 0,
+      "relu_references": 0,
+      "relu_clipped_below_target": 0,
+      "reparameterization": "additive_bin_gauge",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 0,
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "yolo11m": {
+      "anchors": 0,
+      "references": 0,
+      "already_high": 0,
+      "infeasible": 0,
+      "max_box_error": 0.0,
+      "max_confidence_shortfall": 0.0,
+      "max_kkt_error": 0.0,
+      "negative_feature_references": 0,
+      "relu_references": 0,
+      "relu_clipped_below_target": 0,
+      "reparameterization": "additive_bin_gauge",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 0,
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "yolo12s": {
+      "anchors": 0,
+      "references": 0,
+      "already_high": 0,
+      "infeasible": 0,
+      "max_box_error": 0.0,
+      "max_confidence_shortfall": 0.0,
+      "max_kkt_error": 0.0,
+      "negative_feature_references": 0,
+      "relu_references": 0,
+      "relu_clipped_below_target": 0,
+      "reparameterization": "additive_bin_gauge",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 0,
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "yolo12m": {
+      "anchors": 0,
+      "references": 0,
+      "already_high": 0,
+      "infeasible": 0,
+      "max_box_error": 0.0,
+      "max_confidence_shortfall": 0.0,
+      "max_kkt_error": 0.0,
+      "negative_feature_references": 0,
+      "relu_references": 0,
+      "relu_clipped_below_target": 0,
+      "reparameterization": "additive_bin_gauge",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 0,
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "y7s": {
+      "anchors": 9,
+      "references": 54,
+      "already_high": 0,
+      "infeasible": 0,
+      "max_box_error": 1.7763568394002505e-15,
+      "max_confidence_shortfall": 3.3306690738754696e-16,
+      "max_kkt_error": 1.716331865546473e-14,
+      "negative_feature_references": 54,
+      "relu_references": 0,
+      "relu_clipped_below_target": 0,
+      "reparameterization": "output_gain_compensation",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 1,
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0008147810834634684,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "y7": {
+      "anchors": 9,
+      "references": 54,
+      "already_high": 0,
+      "infeasible": 0,
+      "max_box_error": 5.551115123125783e-16,
+      "max_confidence_shortfall": 3.3306690738754696e-16,
+      "max_kkt_error": 2.091208198408887e-15,
+      "negative_feature_references": 54,
+      "relu_references": 0,
+      "relu_clipped_below_target": 0,
+      "reparameterization": "output_gain_compensation",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 2,
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          8.675658970677929e-05,
+          9.41175922685737e-05,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "y5p": {
+      "anchors": 9,
+      "references": 54,
+      "already_high": 0,
+      "infeasible": 0,
+      "max_box_error": 4.440892098500626e-16,
+      "max_confidence_shortfall": 0.0,
+      "max_kkt_error": 3.959377193258085e-16,
+      "negative_feature_references": 54,
+      "relu_references": 0,
+      "relu_clipped_below_target": 0,
+      "reparameterization": "channel_permutation_at_silu",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 3,
+      "theta": [
+        [
+          -0.0007573632071372846,
+          -0.00046629966071952747,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.0001557010865267751,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "yolo5m": {
+      "anchors": 9,
+      "references": 54,
+      "already_high": 0,
+      "infeasible": 0,
+      "max_box_error": 4.440892098500626e-16,
+      "max_confidence_shortfall": 0.0,
+      "max_kkt_error": 3.959377193258085e-16,
+      "negative_feature_references": 54,
+      "relu_references": 0,
+      "relu_clipped_below_target": 0,
+      "reparameterization": "channel_permutation_at_silu",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 3,
+      "theta": [
+        [
+          -0.0007573632071372846,
+          -0.00046629966071952747,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.0001557010865267751,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "y5n": {
+      "anchors": 9,
+      "references": 54,
+      "already_high": 0,
+      "infeasible": 0,
+      "max_box_error": 8.881784197001252e-16,
+      "max_confidence_shortfall": 0.0,
+      "max_kkt_error": 6.813429823333371e-16,
+      "negative_feature_references": 54,
+      "relu_references": 0,
+      "relu_clipped_below_target": 0,
+      "reparameterization": "channel_permutation_at_silu",
+      "max_abs_rule_delta": 2.168404344971009e-19,
+      "active_axes": 3,
+      "theta": [
+        [
+          0.0,
+          -0.0030044024698036684,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.00034586234595728686,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.0012295859096919674,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "y5s": {
+      "anchors": 9,
+      "references": 54,
+      "already_high": 0,
+      "infeasible": 0,
+      "max_box_error": 4.440892098500626e-16,
+      "max_confidence_shortfall": 0.0,
+      "max_kkt_error": 6.501567600347872e-16,
+      "negative_feature_references": 54,
+      "relu_references": 0,
+      "relu_clipped_below_target": 0,
+      "reparameterization": "channel_permutation_at_silu",
+      "max_abs_rule_delta": 8.199278929421627e-19,
+      "active_axes": 3,
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.0009888049867498097,
+          0.00045562759010797145,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          2.8334792977633027e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "yunet": {
+      "anchors": 3,
+      "references": 28,
+      "already_high": 8,
+      "infeasible": 0,
+      "max_box_error": 4.440892098500626e-16,
+      "max_confidence_shortfall": 1.1102230246251565e-16,
+      "max_kkt_error": 1.2323682443935104e-15,
+      "negative_feature_references": 28,
+      "relu_references": 28,
+      "relu_clipped_below_target": 28,
+      "reparameterization": "pointwise_depthwise_compensation",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 5,
+      "theta": [
+        [
+          -0.0004970130345547481,
+          -0.0025045398507797883,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.0017425819883380444,
+          -0.0003051175263864361,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.0007051876022524395,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "retina50": {
+      "anchors": 6,
+      "references": 36,
+      "already_high": 0,
+      "infeasible": 0,
+      "max_box_error": 1.1102230246251565e-16,
+      "max_confidence_shortfall": 1.1102230246251565e-16,
+      "max_kkt_error": 1.5340605529327773e-18,
+      "negative_feature_references": 36,
+      "relu_references": 36,
+      "relu_clipped_below_target": 36,
+      "reparameterization": "additive_class_gauge",
+      "max_abs_rule_delta": 1.7832014890303144e-12,
+      "active_axes": 1,
+      "theta": [
+        [
+          0.0,
+          7.957967696457419e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "yolo12l": {
+      "anchors": 0,
+      "references": 0,
+      "already_high": 0,
+      "infeasible": 0,
+      "max_box_error": 0.0,
+      "max_confidence_shortfall": 0.0,
+      "max_kkt_error": 0.0,
+      "negative_feature_references": 0,
+      "relu_references": 0,
+      "relu_clipped_below_target": 0,
+      "reparameterization": "additive_bin_gauge",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 0,
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  }
+}

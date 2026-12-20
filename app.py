@@ -66,6 +66,15 @@ class DetectionOnly:
 
         if not LOW <= threshold <= 1:
             raise ValueError("偵測分數門檻需在 0.05 到 1 之間。")
+        if variant in ("weight-base", "weight-only", "weight-transfer"):
+            from experiments.adapt.deploy import detector as adaptive_detector
+
+            arm = {"weight-base": "base", "weight-only": "pure", "weight-transfer": "adapt"}[variant]
+            self.det = adaptive_detector(backbone, arm, coreml)
+            self.threshold = threshold
+            return
+        if backbone == "yolo12l":
+            raise ValueError("yolo12l 請指定 --variant weight-base、weight-only 或 weight-transfer。")
         if variant in ("l4", "l4-base", "l4-16", "l4-shift"):
             from experiments.l4.deploy import detector as transfer_detector
 
@@ -74,7 +83,7 @@ class DetectionOnly:
             self.threshold = threshold
             return
         if backbone not in ("scrfd34", "scrfd10", "scrfd34plain", "yolo5m", "yolo11s"):
-            raise ValueError("此骨幹請指定 --variant l4、l4-base、l4-shift 或 l4-16。")
+            raise ValueError("此骨幹請指定 L4 或 weight 系列版本，請查看 detect --help。")
         if variant == "budget" or backbone in ("yolo5m", "yolo11s"):
             from experiments.budget.run import LOCK, MODELS
             from experiments.budget.run import detector as budget_detector
@@ -393,7 +402,7 @@ def main():
         choices=(
             "scrfd34", "scrfd10", "scrfd34plain", "yolo5m", "yolo11s",
             "scrfd05", "scrfd25", "scrfd1g", "scrfd05plain", "yolo8n", "yolo11n",
-            "yolo11m", "yolo12s", "yolo12m", "y7s", "y7", "y5p", "y5n", "y5s", "yunet", "retina50",
+            "yolo11m", "yolo12s", "yolo12m", "yolo12l", "y7s", "y7", "y5p", "y5n", "y5s", "yunet", "retina50",
         ),
         default="scrfd34",
     )
@@ -401,6 +410,9 @@ def main():
         "--variant",
         choices=(
             "l4",
+            "weight-base",
+            "weight-only",
+            "weight-transfer",
             "l4-base",
             "l4-16",
             "l4-shift",

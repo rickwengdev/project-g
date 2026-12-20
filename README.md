@@ -1,5 +1,17 @@
 # Project G｜本機人臉辨識與外觀年齡估計
 
+## 只讀權重的人臉偵測自適應
+
+[研究結果](reports/adapt/README.md)　[八個架構系列互動比較](reports/adapt/comparison.html)　[離線轉換器](output/adapt/weight-transfer.zip)　[方法與重現](experiments/adapt/README.md)
+
+兩個版本都不需要目標校準照片。A 只依預訓練權重推導校正，B 向其他家族的舊標註學習，按目標權重統計決定修正量。22 份模型轉換前後的網路運算量相等。A 沒有穩定的跨域收益，B 在 UFDD 與 Make ML 有改善，但未能證實比來源等權平均更好。保留原有預設，只透過以下研究選項啟用。
+
+```sh
+./face --coreml detect ~/Pictures/group.jpg --backbone y7s --variant weight-base
+./face --coreml detect ~/Pictures/group.jpg --backbone y7s --variant weight-only
+./face --coreml detect ~/Pictures/group.jpg --backbone y7s --variant weight-transfer
+```
+
 ## 不用目標影像擬合的跨架構偵測實驗
 
 [研究結果](reports/l4/README.md)　[跨架構互動比較](reports/l4/comparison.html)　[單獨使用的轉換工具](output/l4/project-g-transfer.zip)　[方法與重現](experiments/l4/README.md)

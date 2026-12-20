@@ -1,0 +1,1140 @@
+{
+  "sha256": {
+    "cone": "63674c7841224a3e35b8e4acbd93b2f821565a6794e405132abbe170c730eb61",
+    "conditional": "b48a00e0ed18b13a2f866716e5eac1a6d99c5b8335da769af4179c9c1bafd2c5",
+    "prior": "d35f0b0631c102d3aa0d232e4b8f8623724f075215400c93622f1ea622c4f099"
+  },
+  "rows": {
+    "scrfd05": {
+      "anchor_status": [
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 0,
+          "uncertified": 0,
+          "infeasible": 12
+        }
+      ],
+      "impossible": {
+        "5": {
+          "max_weight": -0.0030648759566247463,
+          "bias": -0.2314131259918213,
+          "upper_bound": 0.44240352342610717
+        }
+      },
+      "max_residual": {
+        "target_shortfall": 1.1102230246251565e-16,
+        "negative_feature": 0.0,
+        "primal": 1.3322676295501878e-15,
+        "dual": 2.498001805406602e-16,
+        "score_complementarity": 1.1605342320139025e-15,
+        "feature_complementarity": 1.7932092289360178e-16,
+        "duality_gap": 8.881784197001252e-16
+      },
+      "mode": "nonnegative",
+      "synthetic_change": "channel_scale_at_relu",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 0,
+      "previous_active_axes": 0,
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "scrfd25": {
+      "anchor_status": [
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 0,
+          "uncertified": 0,
+          "infeasible": 12
+        }
+      ],
+      "impossible": {
+        "5": {
+          "max_weight": -0.003912352025508881,
+          "bias": -0.2167331576347351,
+          "upper_bound": 0.4460278161673891
+        }
+      },
+      "max_residual": {
+        "target_shortfall": 2.220446049250313e-16,
+        "negative_feature": 0.0,
+        "primal": 1.3322676295501878e-15,
+        "dual": 2.498001805406602e-16,
+        "score_complementarity": 1.126032943519564e-15,
+        "feature_complementarity": 3.0880925330241883e-16,
+        "duality_gap": 1.3322676295501878e-15
+      },
+      "mode": "nonnegative",
+      "synthetic_change": "opposite_distance_scales",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 0,
+      "previous_active_axes": 0,
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "scrfd10": {
+      "anchor_status": [
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 0,
+          "uncertified": 0,
+          "infeasible": 12
+        }
+      ],
+      "impossible": {
+        "5": {
+          "max_weight": -0.00556030822917819,
+          "bias": -0.21380756795406342,
+          "upper_bound": 0.44675080499927916
+        }
+      },
+      "max_residual": {
+        "target_shortfall": 2.220446049250313e-16,
+        "negative_feature": 0.0,
+        "primal": 2.220446049250313e-15,
+        "dual": 1.7694179454963432e-16,
+        "score_complementarity": 2.7011005931664927e-15,
+        "feature_complementarity": 2.569514801680944e-16,
+        "duality_gap": 2.6645352591003757e-15
+      },
+      "mode": "nonnegative",
+      "synthetic_change": "opposite_distance_scales",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 0,
+      "previous_active_axes": 2,
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "scrfd34": {
+      "anchor_status": [
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        }
+      ],
+      "impossible": {},
+      "max_residual": {
+        "target_shortfall": 1.1102230246251565e-16,
+        "negative_feature": 0.0,
+        "primal": 1.3322676295501878e-15,
+        "dual": 2.2551405187698492e-17,
+        "score_complementarity": 1.2441648613108163e-16,
+        "feature_complementarity": 1.4654847070383637e-18,
+        "duality_gap": 1.6653345369377348e-16
+      },
+      "mode": "nonnegative",
+      "synthetic_change": "opposite_distance_scales",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 3,
+      "previous_active_axes": 3,
+      "theta": [
+        [
+          2.1173258465512655e-06,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          2.1173258465512736e-06,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          2.117325846551279e-06,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "scrfd34plain": {
+      "anchor_status": [
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        }
+      ],
+      "impossible": {},
+      "max_residual": {
+        "target_shortfall": 1.1102230246251565e-16,
+        "negative_feature": 0.0,
+        "primal": 1.3322676295501878e-15,
+        "dual": 3.2959746043559335e-17,
+        "score_complementarity": 7.434988305603795e-17,
+        "feature_complementarity": 2.3850721622326112e-18,
+        "duality_gap": 8.326672684688674e-17
+      },
+      "mode": "nonnegative",
+      "synthetic_change": "opposite_distance_scales",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 0,
+      "previous_active_axes": 0,
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "scrfd1g": {
+      "anchor_status": [
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        }
+      ],
+      "impossible": {},
+      "max_residual": {
+        "target_shortfall": 1.1102230246251565e-16,
+        "negative_feature": 0.0,
+        "primal": 4.440892098500626e-16,
+        "dual": 6.591949208711867e-17,
+        "score_complementarity": 3.544663975353355e-16,
+        "feature_complementarity": 1.3592427373895409e-17,
+        "duality_gap": 4.440892098500626e-16
+      },
+      "mode": "nonnegative",
+      "synthetic_change": "opposite_distance_scales",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 0,
+      "previous_active_axes": 6,
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "scrfd05plain": {
+      "anchor_status": [
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        }
+      ],
+      "impossible": {},
+      "max_residual": {
+        "target_shortfall": 1.1102230246251565e-16,
+        "negative_feature": 0.0,
+        "primal": 4.440892098500626e-16,
+        "dual": 1.1102230246251565e-16,
+        "score_complementarity": 3.0463464812086744e-16,
+        "feature_complementarity": 2.1996589275726845e-17,
+        "duality_gap": 4.440892098500626e-16
+      },
+      "mode": "nonnegative",
+      "synthetic_change": "opposite_distance_scales",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 0,
+      "previous_active_axes": 3,
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "yolo8n": {
+      "anchor_status": [],
+      "impossible": {},
+      "max_residual": {},
+      "mode": "separate_head_abstention",
+      "synthetic_change": "additive_bin_gauge",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 0,
+      "previous_active_axes": 0,
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "yolo11n": {
+      "anchor_status": [],
+      "impossible": {},
+      "max_residual": {},
+      "mode": "separate_head_abstention",
+      "synthetic_change": "additive_bin_gauge",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 0,
+      "previous_active_axes": 0,
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "yolo11s": {
+      "anchor_status": [],
+      "impossible": {},
+      "max_residual": {},
+      "mode": "separate_head_abstention",
+      "synthetic_change": "additive_bin_gauge",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 0,
+      "previous_active_axes": 0,
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "yolo11m": {
+      "anchor_status": [],
+      "impossible": {},
+      "max_residual": {},
+      "mode": "separate_head_abstention",
+      "synthetic_change": "additive_bin_gauge",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 0,
+      "previous_active_axes": 0,
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "yolo12s": {
+      "anchor_status": [],
+      "impossible": {},
+      "max_residual": {},
+      "mode": "separate_head_abstention",
+      "synthetic_change": "additive_bin_gauge",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 0,
+      "previous_active_axes": 0,
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "yolo12m": {
+      "anchor_status": [],
+      "impossible": {},
+      "max_residual": {},
+      "mode": "separate_head_abstention",
+      "synthetic_change": "additive_bin_gauge",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 0,
+      "previous_active_axes": 0,
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "y7s": {
+      "anchor_status": [],
+      "impossible": {},
+      "max_residual": {},
+      "mode": "unchanged_baseline",
+      "synthetic_change": "output_gain_compensation",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 1,
+      "previous_active_axes": 1,
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0008147810834634684,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "y7": {
+      "anchor_status": [],
+      "impossible": {},
+      "max_residual": {},
+      "mode": "unchanged_baseline",
+      "synthetic_change": "output_gain_compensation",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 2,
+      "previous_active_axes": 2,
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          8.675658970677929e-05,
+          9.41175922685737e-05,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "y5p": {
+      "anchor_status": [],
+      "impossible": {},
+      "max_residual": {},
+      "mode": "unchanged_baseline",
+      "synthetic_change": "channel_permutation_at_silu",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 3,
+      "previous_active_axes": 3,
+      "theta": [
+        [
+          -0.0007573632071372846,
+          -0.00046629966071952747,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.0001557010865267751,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "yolo5m": {
+      "anchor_status": [],
+      "impossible": {},
+      "max_residual": {},
+      "mode": "unchanged_baseline",
+      "synthetic_change": "channel_permutation_at_silu",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 3,
+      "previous_active_axes": 3,
+      "theta": [
+        [
+          -0.0007573632071372846,
+          -0.00046629966071952747,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.0001557010865267751,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "y5n": {
+      "anchor_status": [],
+      "impossible": {},
+      "max_residual": {},
+      "mode": "unchanged_baseline",
+      "synthetic_change": "channel_permutation_at_silu",
+      "max_abs_rule_delta": 2.168404344971009e-19,
+      "active_axes": 3,
+      "previous_active_axes": 3,
+      "theta": [
+        [
+          0.0,
+          -0.0030044024698036684,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.00034586234595728686,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.0012295859096919674,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "y5s": {
+      "anchor_status": [],
+      "impossible": {},
+      "max_residual": {},
+      "mode": "unchanged_baseline",
+      "synthetic_change": "channel_permutation_at_silu",
+      "max_abs_rule_delta": 8.199278929421627e-19,
+      "active_axes": 3,
+      "previous_active_axes": 3,
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.0009888049867498097,
+          0.00045562759010797145,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          2.8334792977633027e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "yunet": {
+      "anchor_status": [
+        {
+          "inactive": 4,
+          "optimal": 8,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 12,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 4,
+          "optimal": 8,
+          "uncertified": 0,
+          "infeasible": 0
+        }
+      ],
+      "impossible": {},
+      "max_residual": {
+        "target_shortfall": 3.3306690738754696e-16,
+        "negative_feature": 0.0,
+        "primal": 3.9968028886505635e-15,
+        "dual": 4.440892098500626e-16,
+        "score_complementarity": 2.1908126838889247e-14,
+        "feature_complementarity": 1.02706159020113e-15,
+        "duality_gap": 7.105427357601002e-15
+      },
+      "mode": "nonnegative",
+      "synthetic_change": "pointwise_depthwise_compensation",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 6,
+      "previous_active_axes": 5,
+      "theta": [
+        [
+          -0.0006415660621169691,
+          -0.002914962425915539,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.003814206182296337,
+          -0.0002057214497799216,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.003318550903773069,
+          -0.00041633679304785737,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "retina50": {
+      "anchor_status": [
+        {
+          "inactive": 0,
+          "optimal": 6,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 6,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 6,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 6,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 6,
+          "uncertified": 0,
+          "infeasible": 0
+        },
+        {
+          "inactive": 0,
+          "optimal": 6,
+          "uncertified": 0,
+          "infeasible": 0
+        }
+      ],
+      "impossible": {},
+      "max_residual": {
+        "target_shortfall": 1.1102230246251565e-16,
+        "negative_feature": 0.0,
+        "primal": 8.881784197001252e-16,
+        "dual": 0.0,
+        "score_complementarity": 1.2813867475280761e-16,
+        "feature_complementarity": 0.0,
+        "duality_gap": 1.6653345369377348e-16
+      },
+      "mode": "nonnegative",
+      "synthetic_change": "additive_class_gauge",
+      "max_abs_rule_delta": 4.694911926133964e-13,
+      "active_axes": 1,
+      "previous_active_axes": 1,
+      "theta": [
+        [
+          2.825883796054744e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "yolo12l": {
+      "anchor_status": [],
+      "impossible": {},
+      "max_residual": {},
+      "mode": "separate_head_abstention",
+      "synthetic_change": "additive_bin_gauge",
+      "max_abs_rule_delta": 0.0,
+      "active_axes": 0,
+      "previous_active_axes": 0,
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project G · 讀取權重，能改善人臉偵測嗎？</title>
+<style>
+:root{--ink:#182f3f;--cream:#f7f6f1;--muted:#51616e;--line:#cdd5d8;--blue:#20558a;--teal:#006654;--rust:#ac421d;--pale:#deeee9}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 -apple-system,system-ui,"PingFang TC",sans-serif;font-variant-numeric:tabular-nums}
+main,.head,.tabs{max-width:1200px;margin:auto;padding:0 clamp(14px,4vw,50px)}header{background:#102d3d;color:white}
+.head{padding-top:27px;padding-bottom:30px}h1,h2,p,h3{margin:0 0 10px}h1{font-size:clamp(27px,4vw,43px);font-weight:630;line-height:1.3;letter-spacing:-.042em;margin-top:25px}h2{font-size:23px;font-weight:620}h3{font-size:17px}p{max-width:60em;color:var(--muted)}.head p{color:#d7e5e7}.over{font:13px ui-monospace,monospace;color:#91dacb;letter-spacing:.11em}
+.flex,.switch,.opts{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.flex{justify-content:space-between}small{font-size:13px;color:var(--muted)}header small{color:#cfdee6}
+button,select{padding:6px 12px;font:inherit;font-size:14px;cursor:pointer;border:1px solid #adbcc1;background:white;color:var(--ink);border-radius:5px}
+button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}header button{background:#244555;border-color:#587281;color:#e7f4f4}header button[aria-pressed=true]{background:#98e1d4;color:#0f3439;border-color:#98e1d4}button:hover,select:hover{border-color:#158c7a}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0}.card{padding:13px 15px;border-radius:4px;background:#fff;color:var(--ink)}.card small{color:var(--muted)}.card b{display:block;font-size:clamp(23px,3.1vw,36px);font-weight:580;letter-spacing:-.025em;line-height:1.4}
+.up{color:var(--teal)}.down{color:var(--rust)}.tag{font-size:13px;color:#8ed9c8;border:1px solid #3e6c72;padding:3px 7px}#verdict{font-size:15px;margin:0}#explain{font-size:15px;margin-top:10px}nav{position:sticky;top:0;z-index:5;background:var(--cream);border-bottom:1px solid var(--line)}.tabs{padding-top:12px;padding-bottom:12px}
+section{padding:25px 0 20px;border-bottom:1px solid var(--line)}.scroll{overflow:auto;margin:13px 0}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px;text-align:right}td,th{padding:8px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-size:13px;font-weight:550}td:first-child,th:first-child{text-align:left;position:sticky;left:0;background:var(--cream);padding-left:6px}
+tr.active td{background:var(--pale);font-weight:600}tr.alt td{background:#e5ebf1}.split{display:grid;grid-template-columns:1fr 1fr;gap:27px}.split>div{min-width:0}
+#plot{background:white;border:1px solid var(--line);padding:9px 18px;margin:12px 0}.row{display:grid;grid-template-columns:138px 1fr 228px;gap:18px;align-items:center;margin:7px 0}
+.row .track{position:relative;height:24px;background:linear-gradient(90deg,transparent 49.8%,#a4b6be 49.8% 50.2%,transparent 50.2%)}
+.track span{position:absolute;height:3px;top:10px;background:currentColor}.track i{position:absolute;border-radius:50%;height:11px;width:11px;top:6px;transform:translateX(-50%);background:currentColor}.row em{font-size:14px;font-style:normal;text-align:right}.row.focus{font-weight:650}
+#matrix td{border:2px solid var(--cream);padding:10px 8px}#matrix td.outline{outline:1px dashed #485965;outline-offset:-4px}
+.num{font-size:20px;font-weight:600}#chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}.chip{background:#ebece7;flex:1;padding:12px;min-width:140px}.chip strong{display:block;font-size:20px}
+footer{font-size:14px;color:var(--muted);padding:20px 0 60px}
+@media(max-width:790px){.cards{grid-template-columns:repeat(2,1fr)}.card{padding:10px 11px}.split{grid-template-columns:1fr;gap:12px}.row{grid-template-columns:1fr 1fr;gap:0}.row em{white-space:nowrap;font-size:12px}.row .track{grid-area:2/1/3/3}.row strong{font-size:13px}#plot{padding:7px 10px}.flex{align-items:flex-start}td,th{padding:7px;font-size:13px}button,select{padding:6px 8px;font-size:13px}nav{position:static}.over{font-size:11px}h2{font-size:20px}.switch,.opts{gap:6px}.card small{font-size:11px}}
+</style>
+<header><div class="head">
+<div class="flex"><span class="over">PROJECT G　 /　 WEIGHT TRANSFER</span><small>8 個架構系列　·　22 組權重　·　640 × 640　·　單次前向</small></div>
+<h1>只看權重，能改善人臉偵測嗎？</h1>
+<div class="flex"><div id="modes" class="switch"><button data-mode="pure">A　純權重</button><button data-mode="adapt">B　跨家族學習</button></div><span id="badge" class="tag"></span></div>
+<p id="explain"></p>
+<div class="cards" id="cards"></div>
+<p id="verdict"></p>
+</div></header>
+<nav><div class="tabs flex"><div id="panels" class="switch"><button data-panel="ufdd">UFDD</button><button data-panel="oi">Open Images</button><button data-panel="fddb">FDDB</button><button data-panel="extra">Make ML 口罩</button></div><div class="opts"><select id="metric" aria-label="評估指標"><option value="ap50">AP50</option><option value="ap75">AP75</option></select><select id="model" aria-label="目標權重"></select></div></div></nav>
+<main>
+<section>
+<h2 id="title"></h2>
+<p id="domain"></p>
+<div id="plot"></div>
+<small>差值為修正減原版，單位為百分點。橫線是單項 95% 配對區間，直線為零。每個資料域以同一批圖片重抽 4,000 次，家族內先平均，八個家族再等權平均。</small>
+</section>
+<section>
+<div class="flex"><h2>權重資訊的獨立貢獻</h2><small>跨家族版 B　·　AP50</small></div>
+<p>與等權平均、打亂權重描述子及移除個別步驟的版本比較。正值代表 B 較高。只有前兩列用於判定讀取目標權重是否有獨立價值。</p>
+<div id="effects" class="scroll"></div>
+<p id="weightnote"></p>
+</section>
+<section>
+<div class="flex"><h2>逐組精度與延遲</h2><select id="filter" aria-label="模型篩選"><option value="all">全部 22 份</option><option value="main">主比較 20 份</option><option value="small">卷積 ≤ 24G</option><option value="hold">額外驗證與衍生對照</option></select></div>
+<div id="results" class="scroll"></div>
+<small>卷積量以十億次乘加計。端到端延遲單位為毫秒，Apple M1 Pro、Core ML 可回退 CPU，60 張相同的已解碼照片交替先後次序。每一對 ONNX 都保持節點和參數形狀不變。y5p 為 yolo5m 的剪枝版，yolo12l 是額外權重，兩者都不參與主排名。</small>
+</section>
+<section><h2 id="abtitle"></h2>
+<p>原版與 A、B 使用真實模型輸出。其餘組合重放凍結的候選。關閉尺度保護、移除權重資訊或只啟用部分係數後，若參數相同，會得到相同分數。</p>
+<div class="split"><div class="scroll" id="ablation"></div><div>
+<h3>從權重推導出的 15 個係數</h3>
+<div class="scroll" id="coef"></div>
+<p>前三層分別對應步幅 8、16、32。中心位移以原框寬高為單位，尺度取對數，ρ 調整分數斜率。共用頭會在編譯時合併指令。</p>
+<div id="chips"></div>
+<h3 style="margin-top:21px">非線性投影的幾何誤差</h3><div id="projection" class="scroll"></div>
+<small>在相同候選上比較 B 的理想幾何與實際解碼偏差。RMSE 單位為原邊長百分比，數值低代表較接近指定變換。逼近得準確仍可能使 AP 下降。</small>
+</div></div>
+</section>
+<section>
+<h2>逐一更換來源</h2>
+<div class="flex"><p>每次只用一個來源學到的係數，套用目標權重的信任和尺度規則。此圖為探索性 AP50 差值。列為來源、欄為目標，虛線代表同家族。</p>
+<select id="resolution" aria-label="展開來源矩陣"><option value="family">8 × 8 架構</option><option value="detail">20 × 22 權重</option></select></div>
+<div class="scroll" id="matrix"></div><p id="rotation"></p>
+</section>
+<section>
+<h2>WIDER FACE 公開驗證</h2>
+<p>3,226 張影像，NVIDIA L4，固定 640 × 640。下表的差值與相同權重的原版比較，跟上次研究的最優版本分開。未提交官方隱藏測試。</p>
+<div id="wider" class="scroll"></div>
+<small id="baseline"></small>
+</section>
+<footer>主測試使用新影像。既有資料域曾用於方法開發，無法排除第三方預訓練重疊。FDDB 採橢圓外接矩形的本地評估。Make ML 三類均作為人臉，可能有未標背景人物。結果只涉及臉框與置信度，不能推論身分辨識或估齡精度。</footer>
+</main>
+<script>
+const D=__DATA__;
+const e=k=>document.getElementById(k),fmt=(x,n=3)=>Number(x).toFixed(n),sg=(x,n=3)=>(x>=0?'+':'')+fmt(x,n),pct=x=>fmt(x*100),cls=x=>x>0?'up':x<0?'down':'';
+const table=(h,t)=>'<table><thead><tr>'+h.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+t.join('')+'</tbody></table>',cell=v=>'<td>'+v+'</td>',change=x=>'<td class="'+cls(x)+'">'+sg(x)+'</td>';
+const names={ufdd:'UFDD',oi:'Open Images',fddb:'FDDB',extra:'Make ML 口罩'},labels={pure:'純權重',adapt:'跨家族學習'};
+const keys=Object.keys(D.info),families=Object.keys(D.data.ufdd.family),splits=Object.keys(names);
+const ci=r=>'['+r.ci95_pp.map(x=>sg(x)).join(', ')+']',dot=(k,v)=>'<div class="chip"><small>'+k+'</small><strong>'+v+'</strong></div>';
+let s='ufdd',a='pure';
+e('model').innerHTML=keys.map(k=>'<option value="'+k+'">'+k+'</option>').join('');
+e('model').value='y7s';
+function draw(){
+ const p=D.data[s],key=e('model').value,m=e('metric').value,strict=m==='ap75',title=strict?'AP75':'AP50',basic=strict?'strict_vs_base':'vs_base',v=p.models[key],q=D.info[key];
+ e('badge').textContent=D.decision[a].passes?'通過全部主條件':'未通過全部主條件';
+ e('explain').textContent=(a==='pure'?'不使用影像、標註或已擬合的來源係數，從卷積權重推導修正。':'用其他架構的舊標註學習，擬合時排除目標的整個家族，部署不需照片校準。')+'　下方為 '+title+' 的八家族平均差值及單項 95% 區間。';
+ e('cards').innerHTML=splits.map(d=>{const r=D.data[d].macro[a][basic];return '<div class="card"><small>'+names[d]+'</small><b class="'+cls(r.pp)+'">'+sg(r.pp)+' pp</b><small>'+ci(r)+'</small></div>'}).join('');
+ e('verdict').textContent='主條件需四組 AP50 經八次比較校正後均高於零，且每組至少五個家族進步，AP75 下降不超過 1 個百分點。達標資料域 '+Object.values(D.decision[a].gates).filter(v=>Object.values(v).every(Boolean)).length+' / 4。';
+ e('title').textContent=names[s]+'　·　'+labels[a]+' 相對原版';
+ const meta=D.splits[s];
+ e('domain').textContent=meta.images+' 張影像，'+meta.faces.toLocaleString()+' 個人臉框，'+meta.empty+' 張沒有標註臉。'+title+' 的正向家族為 '+families.filter(g=>p.family[g][a][m+'_pp']>0).length+' / 8。';
+ let rows=[['八家族平均',p.macro[a][basic]],...families.map(k=>[k,p.family[k][a][basic]])];
+ const limit=1.05*Math.max(.001,...rows.flatMap(([k,r])=>r.ci95_pp.concat(r.pp).map(Math.abs))),pos=x=>50+x*50/limit;
+ e('plot').innerHTML=rows.map(([g,r],i)=>{const [lo,hi]=r.ci95_pp;
+ return '<div class="row '+(i===0?'focus':'')+'"><strong>'+g+'</strong><div class="track '+(lo>0?'up':hi<0?'down':'')+'"><span style="left:'+pos(lo)+'%;width:'+(pos(hi)-pos(lo))+'%"></span><i style="left:'+pos(r.pp)+'%"></i></div><em>'+sg(r.pp)+'　'+ci(r)+'</em></div>'}).join('');
+ e('effects').innerHTML=table(['B 減對照','AP50 Δ','95% 區間','校正下界'],['equal','shuffle','fixed_shift','legacy_projection','no_guard','pure'].map((c,i)=>{const r=p.macro.adapt['vs_'+c];return '<tr>'+cell(D.arms[c])+change(r.pp)+cell(ci(r))+cell(i<2?sg(r.lower8_pp):'—')+'</tr>'}));
+ const rs=D.rotation[s];e('weightnote').textContent='把描述子打亂 12 次後，控制組相對原版的平均差值分布在 '+sg(Math.min(...rs.shuffle_macro_pp))+' 至 '+sg(Math.max(...rs.shuffle_macro_pp))+' 個百分點。B 對兩種主要對照的整體檢驗'+(D.decision.weight_specific?'通過。':'未通過。');
+ const filter=e('filter').value,show=keys.filter(k=>({all:true,main:D.info[k].vote,small:D.info[k].mac<=24,hold:!D.info[k].vote})[filter]);
+ e('results').innerHTML=table(['權重','卷積 G','原版 '+title,'A 純權重','B 跨家族','所選 Δ','原版 p50','所選 p50','所選 p95','提案 Δ'],show.map(k=>{
+ const r=p.models[k],z=D.info[k],t=z.time;
+ return '<tr class="'+(k===key?'active':'')+'">'+cell(k)+cell(fmt(z.mac,4))+cell(pct(r.base[m]))+cell(pct(r.pure[m]))+cell(pct(r.adapt[m]))+change(100*(r[a][m]-r.base[m]))+cell(fmt(t.base.p50_ms,2))+cell(fmt(t[a].p50_ms,2))+cell(fmt(t[a].p95_ms,2))+cell(r[a].proposals-r.base.proposals)+'</tr>'}));
+ e('abtitle').textContent=key+'　·　'+names[s]+'　·　18 組比較';
+ e('ablation').innerHTML=table(['處理方式',title,'Δ pp','誤報框'],Object.entries(D.arms).map(([k,text])=>'<tr class="'+(a===k?'active':k==='base'?'alt':'')+'">'+cell(text)+cell(pct(v[k][m]))+change(100*(v[k][m]-v.base[m]))+cell(v[k].false_at_half)+'</tr>'));
+ e('coef').innerHTML=table(['步幅','水平','垂直','寬','高','ρ'],q.theta[a].map((arr,i)=>'<tr>'+cell(8<<i)+arr.map(x=>cell(fmt(x,5))).join('')+'</tr>'));
+ e('chips').innerHTML=dot('額外卷積 MAC','0')+dot('擬合來源權重',a==='pure'?0:q.sourceCount)+dot('權重張量改動',q.changed[a]);
+ const diag=D.diag[s][key];e('projection').innerHTML=table(['投影方式','邊界 RMSE','絕對偏差 p95'],['old','new'].map((n,i)=>'<tr>'+cell(i?'本輪投影':'原先投影')+cell(fmt(diag[n].edge_rmse_pct,4))+cell(fmt(diag[n].p95_pct,4))+'</tr>'));
+ const fam=e('resolution').value==='family',cols=fam?families:keys,src=fam?families:keys.filter(k=>D.info[k].vote);
+ e('matrix').innerHTML=table(['來源 ↓ 目標 →',...cols],src.map(i=>'<tr>'+cell(i)+cols.map(j=>{
+   const value=fam?rs.family_source_rows[i][j]:rs.destination_rows[j][i],same=fam?i===j:D.info[i].family===D.info[j].family;
+   const rgb=value>0?'0,121,99':'201,81,36',alpha=.04+Math.min(.51,Math.abs(value)*.48);
+   return '<td class="'+(same?'outline':'')+'" style="background:rgba('+rgb+','+alpha+')">'+sg(value,2)+'</td>'}).join('')+'</tr>'));
+ e('rotation').textContent=rs.between_n+' 個跨家族方向有 '+rs.between_positive+' 個正向，平均 '+sg(rs.between_family_mean)+' 個百分點。同家族換權重的 '+rs.within_pairs+' 個方向平均 '+sg(rs.within_family_other)+'。';
+ e('wider').innerHTML=table(['權重','Easy 原版','修正','差值','Medium 原版','修正','差值','Hard 原版','修正','差值'],show.map(k=>{const w=D.public[k];return '<tr class="'+(key===k?'active':'')+'">'+cell(k)+['easy','medium','hard'].map(l=>cell(pct(w.base[l]))+cell(pct(w[a][l]))+change((w[a][l]-w.base[l])*100)).join('')+'</tr>'}));
+ e('baseline').textContent='原版有 '+keys.filter(k=>D.public[k].cached).length+' 組沿用前輪同模型、同後端的驗證成績，其餘與兩個新版本均重新執行。';
+ for(const b of document.querySelectorAll('[data-mode]'))b.setAttribute('aria-pressed',String(b.dataset.mode===a));
+ for(const b of document.querySelectorAll('[data-panel]'))b.setAttribute('aria-pressed',String(b.dataset.panel===s));
+}
+e('panels').onclick=ev=>{if(ev.target.dataset.panel){s=ev.target.dataset.panel;draw()}};
+e('modes').onclick=ev=>{if(ev.target.dataset.mode){a=ev.target.dataset.mode;draw()}};
+for(const k of ['metric','model','filter','resolution'])e(k).onchange=draw;
+draw();
+</script>
+</html>

@@ -1,0 +1,2125 @@
+{
+  "lock": "e3c792981b268c3af2765201c0305d3622ec30e8832a3f8482a0744640c36579",
+  "model_panels": {
+    "ufdd": {
+      "scrfd05": {
+        "pure": {
+          "pairs": 164,
+          "sum_jaccard_distance": 0.6879669771010521,
+          "stable_bound_50": 163,
+          "gain_50": 0,
+          "loss_50": 1,
+          "stable_bound_75": 161,
+          "gain_75": 1,
+          "loss_75": 0,
+          "max_excess": -0.0005132916127178477
+        },
+        "adapt": {
+          "pairs": 164,
+          "sum_jaccard_distance": 5.447622408122979,
+          "stable_bound_50": 158,
+          "gain_50": 0,
+          "loss_50": 1,
+          "stable_bound_75": 122,
+          "gain_75": 9,
+          "loss_75": 1,
+          "max_excess": -0.002783616280837009
+        }
+      },
+      "scrfd05plain": {
+        "pure": {
+          "pairs": 174,
+          "sum_jaccard_distance": 1.450361905359696,
+          "stable_bound_50": 173,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 165,
+          "gain_75": 1,
+          "loss_75": 2,
+          "max_excess": -0.0010595466381841945
+        },
+        "adapt": {
+          "pairs": 174,
+          "sum_jaccard_distance": 4.426815271773304,
+          "stable_bound_50": 169,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 142,
+          "gain_75": 6,
+          "loss_75": 0,
+          "max_excess": -0.0027957068807303864
+        }
+      },
+      "scrfd10": {
+        "pure": {
+          "pairs": 215,
+          "sum_jaccard_distance": 1.234893850099151,
+          "stable_bound_50": 212,
+          "gain_50": 0,
+          "loss_50": 1,
+          "stable_bound_75": 206,
+          "gain_75": 0,
+          "loss_75": 2,
+          "max_excess": -0.0008399616879092298
+        },
+        "adapt": {
+          "pairs": 215,
+          "sum_jaccard_distance": 6.69658846808154,
+          "stable_bound_50": 207,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 162,
+          "gain_75": 13,
+          "loss_75": 3,
+          "max_excess": -0.002373643636759848
+        }
+      },
+      "scrfd1g": {
+        "pure": {
+          "pairs": 191,
+          "sum_jaccard_distance": 1.9382568693852937,
+          "stable_bound_50": 188,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 175,
+          "gain_75": 0,
+          "loss_75": 1,
+          "max_excess": -0.0007130905173853286
+        },
+        "adapt": {
+          "pairs": 191,
+          "sum_jaccard_distance": 4.581643170137801,
+          "stable_bound_50": 185,
+          "gain_50": 1,
+          "loss_50": 0,
+          "stable_bound_75": 152,
+          "gain_75": 4,
+          "loss_75": 0,
+          "max_excess": -0.0016522405256212958
+        }
+      },
+      "scrfd25": {
+        "pure": {
+          "pairs": 185,
+          "sum_jaccard_distance": 0.5767881141623536,
+          "stable_bound_50": 185,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 185,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -0.00017146799744616192
+        },
+        "adapt": {
+          "pairs": 185,
+          "sum_jaccard_distance": 6.078273814021463,
+          "stable_bound_50": 181,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 141,
+          "gain_75": 9,
+          "loss_75": 0,
+          "max_excess": -0.0025273954482288863
+        }
+      },
+      "y5n": {
+        "pure": {
+          "pairs": 233,
+          "sum_jaccard_distance": 2.0877948273424987,
+          "stable_bound_50": 232,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 214,
+          "gain_75": 1,
+          "loss_75": 4,
+          "max_excess": -3.616863745747878e-05
+        },
+        "adapt": {
+          "pairs": 233,
+          "sum_jaccard_distance": 5.797388404022824,
+          "stable_bound_50": 228,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 189,
+          "gain_75": 4,
+          "loss_75": 1,
+          "max_excess": -0.0009059736416215936
+        }
+      },
+      "y5p": {
+        "pure": {
+          "pairs": 267,
+          "sum_jaccard_distance": 2.1896366618870244,
+          "stable_bound_50": 263,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 250,
+          "gain_75": 0,
+          "loss_75": 3,
+          "max_excess": -0.0001798153839012162
+        },
+        "adapt": {
+          "pairs": 267,
+          "sum_jaccard_distance": 7.639911548864424,
+          "stable_bound_50": 258,
+          "gain_50": 1,
+          "loss_50": 0,
+          "stable_bound_75": 218,
+          "gain_75": 11,
+          "loss_75": 3,
+          "max_excess": -0.0022945653274507594
+        }
+      },
+      "y5s": {
+        "pure": {
+          "pairs": 242,
+          "sum_jaccard_distance": 2.208829096226639,
+          "stable_bound_50": 241,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 232,
+          "gain_75": 0,
+          "loss_75": 2,
+          "max_excess": -0.00018366651804568868
+        },
+        "adapt": {
+          "pairs": 242,
+          "sum_jaccard_distance": 6.48230571205138,
+          "stable_bound_50": 238,
+          "gain_50": 1,
+          "loss_50": 0,
+          "stable_bound_75": 200,
+          "gain_75": 5,
+          "loss_75": 1,
+          "max_excess": -0.0021053333141193287
+        }
+      },
+      "y7s": {
+        "pure": {
+          "pairs": 221,
+          "sum_jaccard_distance": 0.38877300362143175,
+          "stable_bound_50": 220,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 215,
+          "gain_75": 1,
+          "loss_75": 1,
+          "max_excess": -0.00011210148288098853
+        },
+        "adapt": {
+          "pairs": 221,
+          "sum_jaccard_distance": 4.204472737653171,
+          "stable_bound_50": 217,
+          "gain_50": 2,
+          "loss_50": 0,
+          "stable_bound_75": 184,
+          "gain_75": 6,
+          "loss_75": 0,
+          "max_excess": -0.001453709163315775
+        }
+      },
+      "yolo11m": {
+        "pure": {
+          "pairs": 243,
+          "sum_jaccard_distance": 0.8236310805320642,
+          "stable_bound_50": 241,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 240,
+          "gain_75": 2,
+          "loss_75": 0,
+          "max_excess": -0.00010368033563523671
+        },
+        "adapt": {
+          "pairs": 243,
+          "sum_jaccard_distance": 6.256788728037414,
+          "stable_bound_50": 234,
+          "gain_50": 2,
+          "loss_50": 1,
+          "stable_bound_75": 196,
+          "gain_75": 12,
+          "loss_75": 1,
+          "max_excess": -0.0011713169354103936
+        }
+      },
+      "yolo11n": {
+        "pure": {
+          "pairs": 203,
+          "sum_jaccard_distance": 1.2426124649786563,
+          "stable_bound_50": 201,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 195,
+          "gain_75": 1,
+          "loss_75": 1,
+          "max_excess": -0.00023649697954997162
+        },
+        "adapt": {
+          "pairs": 203,
+          "sum_jaccard_distance": 5.155918652526369,
+          "stable_bound_50": 198,
+          "gain_50": 1,
+          "loss_50": 0,
+          "stable_bound_75": 171,
+          "gain_75": 11,
+          "loss_75": 0,
+          "max_excess": -0.0007396762696733061
+        }
+      },
+      "yolo11s": {
+        "pure": {
+          "pairs": 228,
+          "sum_jaccard_distance": 1.530314137308636,
+          "stable_bound_50": 228,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 221,
+          "gain_75": 1,
+          "loss_75": 1,
+          "max_excess": -0.0005577974695011312
+        },
+        "adapt": {
+          "pairs": 228,
+          "sum_jaccard_distance": 5.839763881731409,
+          "stable_bound_50": 224,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 190,
+          "gain_75": 11,
+          "loss_75": 1,
+          "max_excess": -0.0014040266658218448
+        }
+      },
+      "yolo12s": {
+        "pure": {
+          "pairs": 227,
+          "sum_jaccard_distance": 0.5866646233579519,
+          "stable_bound_50": 227,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 224,
+          "gain_75": 1,
+          "loss_75": 1,
+          "max_excess": -0.00022874008778750454
+        },
+        "adapt": {
+          "pairs": 227,
+          "sum_jaccard_distance": 5.288864698266923,
+          "stable_bound_50": 222,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 190,
+          "gain_75": 8,
+          "loss_75": 2,
+          "max_excess": -0.001344959397142853
+        }
+      },
+      "yolo5m": {
+        "pure": {
+          "pairs": 267,
+          "sum_jaccard_distance": 2.1896423990329072,
+          "stable_bound_50": 263,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 250,
+          "gain_75": 0,
+          "loss_75": 3,
+          "max_excess": -0.00017990433137082817
+        },
+        "adapt": {
+          "pairs": 267,
+          "sum_jaccard_distance": 7.639909406703497,
+          "stable_bound_50": 258,
+          "gain_50": 1,
+          "loss_50": 0,
+          "stable_bound_75": 218,
+          "gain_75": 11,
+          "loss_75": 3,
+          "max_excess": -0.0022958927279724817
+        }
+      },
+      "yolo8n": {
+        "pure": {
+          "pairs": 181,
+          "sum_jaccard_distance": 1.025814783325964,
+          "stable_bound_50": 180,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 172,
+          "gain_75": 2,
+          "loss_75": 0,
+          "max_excess": -0.0006088700087426568
+        },
+        "adapt": {
+          "pairs": 181,
+          "sum_jaccard_distance": 4.021207586079378,
+          "stable_bound_50": 178,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 148,
+          "gain_75": 7,
+          "loss_75": 1,
+          "max_excess": -0.0013276921103555495
+        }
+      },
+      "yunet": {
+        "pure": {
+          "pairs": 202,
+          "sum_jaccard_distance": 4.943353304049452,
+          "stable_bound_50": 190,
+          "gain_50": 0,
+          "loss_50": 1,
+          "stable_bound_75": 171,
+          "gain_75": 1,
+          "loss_75": 5,
+          "max_excess": -0.0012479852364369881
+        },
+        "adapt": {
+          "pairs": 202,
+          "sum_jaccard_distance": 4.209856820431198,
+          "stable_bound_50": 192,
+          "gain_50": 0,
+          "loss_50": 1,
+          "stable_bound_75": 176,
+          "gain_75": 7,
+          "loss_75": 1,
+          "max_excess": -0.00042221435814193686
+        }
+      },
+      "yolo12m": {
+        "pure": {
+          "pairs": 242,
+          "sum_jaccard_distance": 0.6179096849963818,
+          "stable_bound_50": 240,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 235,
+          "gain_75": 0,
+          "loss_75": 1,
+          "max_excess": -0.00017175858564566493
+        },
+        "adapt": {
+          "pairs": 242,
+          "sum_jaccard_distance": 6.143928149010519,
+          "stable_bound_50": 235,
+          "gain_50": 1,
+          "loss_50": 0,
+          "stable_bound_75": 196,
+          "gain_75": 12,
+          "loss_75": 1,
+          "max_excess": -0.0009068650891626007
+        }
+      },
+      "retina50": {
+        "pure": {
+          "pairs": 218,
+          "sum_jaccard_distance": 0.1439106692881169,
+          "stable_bound_50": 218,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 216,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -0.00010088089981985515
+        },
+        "adapt": {
+          "pairs": 218,
+          "sum_jaccard_distance": 6.447766494275912,
+          "stable_bound_50": 206,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 169,
+          "gain_75": 6,
+          "loss_75": 0,
+          "max_excess": -0.002923356896699314
+        }
+      },
+      "scrfd34plain": {
+        "pure": {
+          "pairs": 235,
+          "sum_jaccard_distance": 1.169296347225877,
+          "stable_bound_50": 235,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 232,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -0.000585271651535435
+        },
+        "adapt": {
+          "pairs": 235,
+          "sum_jaccard_distance": 5.769535907944574,
+          "stable_bound_50": 225,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 196,
+          "gain_75": 11,
+          "loss_75": 0,
+          "max_excess": -0.0017424717589387129
+        }
+      },
+      "scrfd34": {
+        "pure": {
+          "pairs": 230,
+          "sum_jaccard_distance": 0.6470086872107299,
+          "stable_bound_50": 229,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 228,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -0.00033254241967373144
+        },
+        "adapt": {
+          "pairs": 230,
+          "sum_jaccard_distance": 5.198847765622742,
+          "stable_bound_50": 225,
+          "gain_50": 1,
+          "loss_50": 0,
+          "stable_bound_75": 192,
+          "gain_75": 5,
+          "loss_75": 0,
+          "max_excess": -0.0013673053752430997
+        }
+      },
+      "yolo12l": {
+        "pure": {
+          "pairs": 243,
+          "sum_jaccard_distance": 1.3303158227944973,
+          "stable_bound_50": 241,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 232,
+          "gain_75": 0,
+          "loss_75": 1,
+          "max_excess": -9.454441933087754e-05
+        },
+        "adapt": {
+          "pairs": 243,
+          "sum_jaccard_distance": 6.137670146844884,
+          "stable_bound_50": 237,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 197,
+          "gain_75": 8,
+          "loss_75": 2,
+          "max_excess": -0.0006941051974943546
+        }
+      },
+      "y7": {
+        "pure": {
+          "pairs": 256,
+          "sum_jaccard_distance": 0.7099210491224771,
+          "stable_bound_50": 254,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 251,
+          "gain_75": 1,
+          "loss_75": 0,
+          "max_excess": -0.00020474311694351766
+        },
+        "adapt": {
+          "pairs": 256,
+          "sum_jaccard_distance": 4.7671066843771985,
+          "stable_bound_50": 252,
+          "gain_50": 2,
+          "loss_50": 0,
+          "stable_bound_75": 223,
+          "gain_75": 8,
+          "loss_75": 0,
+          "max_excess": -0.0009422251481245869
+        }
+      }
+    },
+    "oi": {
+      "scrfd05": {
+        "pure": {
+          "pairs": 185,
+          "sum_jaccard_distance": 1.0015501595214127,
+          "stable_bound_50": 185,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 182,
+          "gain_75": 0,
+          "loss_75": 1,
+          "max_excess": -0.00040932463721243817
+        },
+        "adapt": {
+          "pairs": 185,
+          "sum_jaccard_distance": 5.370679885052963,
+          "stable_bound_50": 185,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 161,
+          "gain_75": 2,
+          "loss_75": 3,
+          "max_excess": -0.0018361953472866288
+        }
+      },
+      "scrfd05plain": {
+        "pure": {
+          "pairs": 188,
+          "sum_jaccard_distance": 1.6461810365270781,
+          "stable_bound_50": 187,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 182,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -0.0003222145062693471
+        },
+        "adapt": {
+          "pairs": 188,
+          "sum_jaccard_distance": 5.007873639245442,
+          "stable_bound_50": 187,
+          "gain_50": 0,
+          "loss_50": 1,
+          "stable_bound_75": 170,
+          "gain_75": 1,
+          "loss_75": 2,
+          "max_excess": -0.0010393063126663549
+        }
+      },
+      "scrfd10": {
+        "pure": {
+          "pairs": 200,
+          "sum_jaccard_distance": 1.4449712233465744,
+          "stable_bound_50": 200,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 194,
+          "gain_75": 0,
+          "loss_75": 1,
+          "max_excess": -0.00030659847294611797
+        },
+        "adapt": {
+          "pairs": 200,
+          "sum_jaccard_distance": 5.607929345610536,
+          "stable_bound_50": 196,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 175,
+          "gain_75": 1,
+          "loss_75": 2,
+          "max_excess": -0.001248257290090149
+        }
+      },
+      "scrfd1g": {
+        "pure": {
+          "pairs": 196,
+          "sum_jaccard_distance": 2.0968278546017376,
+          "stable_bound_50": 194,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 191,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -0.0002982871607465354
+        },
+        "adapt": {
+          "pairs": 196,
+          "sum_jaccard_distance": 4.939622168617818,
+          "stable_bound_50": 193,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 186,
+          "gain_75": 0,
+          "loss_75": 1,
+          "max_excess": -0.0013903888369070083
+        }
+      },
+      "scrfd25": {
+        "pure": {
+          "pairs": 195,
+          "sum_jaccard_distance": 0.9943651456027024,
+          "stable_bound_50": 195,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 190,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -0.0004071438838629815
+        },
+        "adapt": {
+          "pairs": 195,
+          "sum_jaccard_distance": 5.655544858162505,
+          "stable_bound_50": 193,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 173,
+          "gain_75": 2,
+          "loss_75": 0,
+          "max_excess": -0.0009208656993832109
+        }
+      },
+      "y5n": {
+        "pure": {
+          "pairs": 207,
+          "sum_jaccard_distance": 0.8650413802938546,
+          "stable_bound_50": 206,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 205,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -4.298428646398733e-05
+        },
+        "adapt": {
+          "pairs": 207,
+          "sum_jaccard_distance": 4.040639255272843,
+          "stable_bound_50": 203,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 190,
+          "gain_75": 0,
+          "loss_75": 3,
+          "max_excess": -0.0010418794411600762
+        }
+      },
+      "y5p": {
+        "pure": {
+          "pairs": 212,
+          "sum_jaccard_distance": 0.8308886825417262,
+          "stable_bound_50": 212,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 208,
+          "gain_75": 1,
+          "loss_75": 0,
+          "max_excess": -9.773152234238136e-05
+        },
+        "adapt": {
+          "pairs": 212,
+          "sum_jaccard_distance": 5.107909933458572,
+          "stable_bound_50": 210,
+          "gain_50": 1,
+          "loss_50": 0,
+          "stable_bound_75": 192,
+          "gain_75": 0,
+          "loss_75": 1,
+          "max_excess": -0.0014963968398733485
+        }
+      },
+      "y5s": {
+        "pure": {
+          "pairs": 212,
+          "sum_jaccard_distance": 0.9478728491156908,
+          "stable_bound_50": 211,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 210,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -3.4427149789073574e-05
+        },
+        "adapt": {
+          "pairs": 212,
+          "sum_jaccard_distance": 4.583889236072082,
+          "stable_bound_50": 209,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 199,
+          "gain_75": 1,
+          "loss_75": 0,
+          "max_excess": -0.0005895296055962174
+        }
+      },
+      "y7s": {
+        "pure": {
+          "pairs": 201,
+          "sum_jaccard_distance": 0.25131272072014177,
+          "stable_bound_50": 201,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 200,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -6.97015991735217e-05
+        },
+        "adapt": {
+          "pairs": 201,
+          "sum_jaccard_distance": 2.3999325380750847,
+          "stable_bound_50": 200,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 195,
+          "gain_75": 1,
+          "loss_75": 0,
+          "max_excess": -0.0003290950463908926
+        }
+      },
+      "yolo11m": {
+        "pure": {
+          "pairs": 210,
+          "sum_jaccard_distance": 0.4790912700887173,
+          "stable_bound_50": 210,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 208,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -0.00011524934998297098
+        },
+        "adapt": {
+          "pairs": 210,
+          "sum_jaccard_distance": 3.9362933382735235,
+          "stable_bound_50": 210,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 197,
+          "gain_75": 2,
+          "loss_75": 2,
+          "max_excess": -0.0008452193919369355
+        }
+      },
+      "yolo11n": {
+        "pure": {
+          "pairs": 205,
+          "sum_jaccard_distance": 0.9884485457488031,
+          "stable_bound_50": 204,
+          "gain_50": 0,
+          "loss_50": 1,
+          "stable_bound_75": 200,
+          "gain_75": 0,
+          "loss_75": 2,
+          "max_excess": -7.710885530720635e-05
+        },
+        "adapt": {
+          "pairs": 205,
+          "sum_jaccard_distance": 3.824121496391581,
+          "stable_bound_50": 201,
+          "gain_50": 1,
+          "loss_50": 0,
+          "stable_bound_75": 190,
+          "gain_75": 3,
+          "loss_75": 2,
+          "max_excess": -0.0005766790114212217
+        }
+      },
+      "yolo11s": {
+        "pure": {
+          "pairs": 208,
+          "sum_jaccard_distance": 1.2818357512298801,
+          "stable_bound_50": 208,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 199,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -0.00012073335192996915
+        },
+        "adapt": {
+          "pairs": 208,
+          "sum_jaccard_distance": 3.962389410019326,
+          "stable_bound_50": 208,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 185,
+          "gain_75": 2,
+          "loss_75": 1,
+          "max_excess": -0.0001518235668069856
+        }
+      },
+      "yolo12s": {
+        "pure": {
+          "pairs": 207,
+          "sum_jaccard_distance": 0.5642362264954368,
+          "stable_bound_50": 207,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 206,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -8.10994511797336e-05
+        },
+        "adapt": {
+          "pairs": 207,
+          "sum_jaccard_distance": 3.664058180835508,
+          "stable_bound_50": 206,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 194,
+          "gain_75": 1,
+          "loss_75": 1,
+          "max_excess": -0.0002371194306260982
+        }
+      },
+      "yolo5m": {
+        "pure": {
+          "pairs": 212,
+          "sum_jaccard_distance": 0.8274960281162574,
+          "stable_bound_50": 212,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 208,
+          "gain_75": 1,
+          "loss_75": 0,
+          "max_excess": -9.842134575588357e-05
+        },
+        "adapt": {
+          "pairs": 212,
+          "sum_jaccard_distance": 5.092695235213177,
+          "stable_bound_50": 210,
+          "gain_50": 1,
+          "loss_50": 0,
+          "stable_bound_75": 192,
+          "gain_75": 0,
+          "loss_75": 1,
+          "max_excess": -0.0015024349535323056
+        }
+      },
+      "yolo8n": {
+        "pure": {
+          "pairs": 205,
+          "sum_jaccard_distance": 0.8013404995844093,
+          "stable_bound_50": 204,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 203,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -0.0001302590712214391
+        },
+        "adapt": {
+          "pairs": 205,
+          "sum_jaccard_distance": 3.560614743092705,
+          "stable_bound_50": 202,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 187,
+          "gain_75": 5,
+          "loss_75": 1,
+          "max_excess": -0.0005155245504455674
+        }
+      },
+      "yunet": {
+        "pure": {
+          "pairs": 202,
+          "sum_jaccard_distance": 2.4011450387197253,
+          "stable_bound_50": 200,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 191,
+          "gain_75": 1,
+          "loss_75": 2,
+          "max_excess": -0.0004285029793970052
+        },
+        "adapt": {
+          "pairs": 202,
+          "sum_jaccard_distance": 1.7268773072684866,
+          "stable_bound_50": 201,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 192,
+          "gain_75": 0,
+          "loss_75": 1,
+          "max_excess": -0.00013176665743430682
+        }
+      },
+      "yolo12m": {
+        "pure": {
+          "pairs": 209,
+          "sum_jaccard_distance": 0.6134322262833977,
+          "stable_bound_50": 209,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 206,
+          "gain_75": 0,
+          "loss_75": 1,
+          "max_excess": -8.008794020963883e-05
+        },
+        "adapt": {
+          "pairs": 209,
+          "sum_jaccard_distance": 3.900690096261968,
+          "stable_bound_50": 208,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 194,
+          "gain_75": 3,
+          "loss_75": 1,
+          "max_excess": -0.0001769898443834128
+        }
+      },
+      "retina50": {
+        "pure": {
+          "pairs": 208,
+          "sum_jaccard_distance": 0.14245462816385956,
+          "stable_bound_50": 208,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 206,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -2.2351269932774365e-05
+        },
+        "adapt": {
+          "pairs": 208,
+          "sum_jaccard_distance": 5.418797037578203,
+          "stable_bound_50": 207,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 180,
+          "gain_75": 4,
+          "loss_75": 1,
+          "max_excess": -0.0006847899236598343
+        }
+      },
+      "scrfd34plain": {
+        "pure": {
+          "pairs": 207,
+          "sum_jaccard_distance": 1.0867268066403455,
+          "stable_bound_50": 207,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 202,
+          "gain_75": 2,
+          "loss_75": 1,
+          "max_excess": -0.00018615094621943218
+        },
+        "adapt": {
+          "pairs": 207,
+          "sum_jaccard_distance": 5.356579646778078,
+          "stable_bound_50": 205,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 183,
+          "gain_75": 3,
+          "loss_75": 0,
+          "max_excess": -0.0012985653658130758
+        }
+      },
+      "scrfd34": {
+        "pure": {
+          "pairs": 204,
+          "sum_jaccard_distance": 0.6054393594844071,
+          "stable_bound_50": 204,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 203,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -0.00014176089603745723
+        },
+        "adapt": {
+          "pairs": 204,
+          "sum_jaccard_distance": 4.85705712195174,
+          "stable_bound_50": 203,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 186,
+          "gain_75": 2,
+          "loss_75": 0,
+          "max_excess": -0.0017280765141798327
+        }
+      },
+      "yolo12l": {
+        "pure": {
+          "pairs": 212,
+          "sum_jaccard_distance": 0.9332616304784753,
+          "stable_bound_50": 211,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 210,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -4.953989683054161e-05
+        },
+        "adapt": {
+          "pairs": 212,
+          "sum_jaccard_distance": 4.090513459728126,
+          "stable_bound_50": 209,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 196,
+          "gain_75": 3,
+          "loss_75": 1,
+          "max_excess": -0.0002601196313519738
+        }
+      },
+      "y7": {
+        "pure": {
+          "pairs": 208,
+          "sum_jaccard_distance": 0.4394199336747513,
+          "stable_bound_50": 208,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 207,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -6.967543931735154e-05
+        },
+        "adapt": {
+          "pairs": 208,
+          "sum_jaccard_distance": 2.6600963827464668,
+          "stable_bound_50": 207,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 199,
+          "gain_75": 1,
+          "loss_75": 1,
+          "max_excess": -0.0004495759040197278
+        }
+      }
+    },
+    "fddb": {
+      "scrfd05": {
+        "pure": {
+          "pairs": 403,
+          "sum_jaccard_distance": 2.3592283801328495,
+          "stable_bound_50": 402,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 370,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -0.0009761295630894562
+        },
+        "adapt": {
+          "pairs": 403,
+          "sum_jaccard_distance": 10.623715284802763,
+          "stable_bound_50": 397,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 280,
+          "gain_75": 0,
+          "loss_75": 2,
+          "max_excess": -0.0050809570509323665
+        }
+      },
+      "scrfd05plain": {
+        "pure": {
+          "pairs": 412,
+          "sum_jaccard_distance": 3.5944375129426915,
+          "stable_bound_50": 411,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 375,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -0.0014724440097939606
+        },
+        "adapt": {
+          "pairs": 412,
+          "sum_jaccard_distance": 10.939025434748734,
+          "stable_bound_50": 408,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 292,
+          "gain_75": 0,
+          "loss_75": 5,
+          "max_excess": -0.0065213845402831705
+        }
+      },
+      "scrfd10": {
+        "pure": {
+          "pairs": 414,
+          "sum_jaccard_distance": 3.196016153851181,
+          "stable_bound_50": 413,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 379,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -0.002191885094013246
+        },
+        "adapt": {
+          "pairs": 414,
+          "sum_jaccard_distance": 10.712493247355546,
+          "stable_bound_50": 409,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 286,
+          "gain_75": 0,
+          "loss_75": 5,
+          "max_excess": -0.006788005413721709
+        }
+      },
+      "scrfd1g": {
+        "pure": {
+          "pairs": 409,
+          "sum_jaccard_distance": 4.363365540521827,
+          "stable_bound_50": 407,
+          "gain_50": 1,
+          "loss_50": 0,
+          "stable_bound_75": 361,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -0.0031947880653969696
+        },
+        "adapt": {
+          "pairs": 409,
+          "sum_jaccard_distance": 10.282339388982335,
+          "stable_bound_50": 406,
+          "gain_50": 1,
+          "loss_50": 0,
+          "stable_bound_75": 311,
+          "gain_75": 0,
+          "loss_75": 5,
+          "max_excess": -0.008239351267510409
+        }
+      },
+      "scrfd25": {
+        "pure": {
+          "pairs": 414,
+          "sum_jaccard_distance": 2.477399841766772,
+          "stable_bound_50": 411,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 394,
+          "gain_75": 1,
+          "loss_75": 0,
+          "max_excess": -0.0009557811247763448
+        },
+        "adapt": {
+          "pairs": 414,
+          "sum_jaccard_distance": 10.892547660107997,
+          "stable_bound_50": 406,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 301,
+          "gain_75": 0,
+          "loss_75": 3,
+          "max_excess": -0.003962110939041308
+        }
+      },
+      "y5n": {
+        "pure": {
+          "pairs": 419,
+          "sum_jaccard_distance": 0.9618548214050571,
+          "stable_bound_50": 418,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 409,
+          "gain_75": 2,
+          "loss_75": 0,
+          "max_excess": -5.3287403041446524e-05
+        },
+        "adapt": {
+          "pairs": 419,
+          "sum_jaccard_distance": 6.939319836953833,
+          "stable_bound_50": 416,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 365,
+          "gain_75": 0,
+          "loss_75": 8,
+          "max_excess": -0.0018461154243958333
+        }
+      },
+      "y5p": {
+        "pure": {
+          "pairs": 421,
+          "sum_jaccard_distance": 1.0226220611935315,
+          "stable_bound_50": 421,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 411,
+          "gain_75": 1,
+          "loss_75": 0,
+          "max_excess": -0.00012323070041819761
+        },
+        "adapt": {
+          "pairs": 421,
+          "sum_jaccard_distance": 8.892355277732584,
+          "stable_bound_50": 418,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 343,
+          "gain_75": 1,
+          "loss_75": 5,
+          "max_excess": -0.0018773819662600832
+        }
+      },
+      "y5s": {
+        "pure": {
+          "pairs": 421,
+          "sum_jaccard_distance": 0.9024044071718641,
+          "stable_bound_50": 420,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 413,
+          "gain_75": 0,
+          "loss_75": 1,
+          "max_excess": -0.0001235582247565148
+        },
+        "adapt": {
+          "pairs": 421,
+          "sum_jaccard_distance": 7.586843381992217,
+          "stable_bound_50": 418,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 345,
+          "gain_75": 0,
+          "loss_75": 6,
+          "max_excess": -0.0020787893608822383
+        }
+      },
+      "y7s": {
+        "pure": {
+          "pairs": 402,
+          "sum_jaccard_distance": 0.4313883240127536,
+          "stable_bound_50": 402,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 392,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -0.0004587283018087085
+        },
+        "adapt": {
+          "pairs": 402,
+          "sum_jaccard_distance": 3.8712145786646786,
+          "stable_bound_50": 400,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 345,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -0.003309957727951729
+        }
+      },
+      "yolo11m": {
+        "pure": {
+          "pairs": 421,
+          "sum_jaccard_distance": 0.6403823609322394,
+          "stable_bound_50": 420,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 418,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -0.00017453478648854492
+        },
+        "adapt": {
+          "pairs": 421,
+          "sum_jaccard_distance": 5.560095324855726,
+          "stable_bound_50": 416,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 362,
+          "gain_75": 0,
+          "loss_75": 1,
+          "max_excess": -0.0015177959043797262
+        }
+      },
+      "yolo11n": {
+        "pure": {
+          "pairs": 413,
+          "sum_jaccard_distance": 1.4245461331181037,
+          "stable_bound_50": 413,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 404,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -0.00025336454461977187
+        },
+        "adapt": {
+          "pairs": 413,
+          "sum_jaccard_distance": 5.179791580473363,
+          "stable_bound_50": 409,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 359,
+          "gain_75": 0,
+          "loss_75": 2,
+          "max_excess": -0.002284515048662672
+        }
+      },
+      "yolo11s": {
+        "pure": {
+          "pairs": 418,
+          "sum_jaccard_distance": 2.2472127328271614,
+          "stable_bound_50": 417,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 391,
+          "gain_75": 0,
+          "loss_75": 1,
+          "max_excess": -0.0014486699527332947
+        },
+        "adapt": {
+          "pairs": 418,
+          "sum_jaccard_distance": 5.254082606479921,
+          "stable_bound_50": 416,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 355,
+          "gain_75": 2,
+          "loss_75": 3,
+          "max_excess": -0.0019377797163325772
+        }
+      },
+      "yolo12s": {
+        "pure": {
+          "pairs": 416,
+          "sum_jaccard_distance": 1.1851377971996508,
+          "stable_bound_50": 415,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 400,
+          "gain_75": 0,
+          "loss_75": 1,
+          "max_excess": -0.00037314511369168635
+        },
+        "adapt": {
+          "pairs": 416,
+          "sum_jaccard_distance": 5.864827053621226,
+          "stable_bound_50": 411,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 352,
+          "gain_75": 1,
+          "loss_75": 5,
+          "max_excess": -0.000532912161626542
+        }
+      },
+      "yolo5m": {
+        "pure": {
+          "pairs": 421,
+          "sum_jaccard_distance": 1.025233764948561,
+          "stable_bound_50": 421,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 411,
+          "gain_75": 1,
+          "loss_75": 0,
+          "max_excess": -0.0001233132277305149
+        },
+        "adapt": {
+          "pairs": 421,
+          "sum_jaccard_distance": 8.895813760903899,
+          "stable_bound_50": 418,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 343,
+          "gain_75": 1,
+          "loss_75": 5,
+          "max_excess": -0.0018793494090235674
+        }
+      },
+      "yolo8n": {
+        "pure": {
+          "pairs": 409,
+          "sum_jaccard_distance": 1.1031916165973334,
+          "stable_bound_50": 409,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 394,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -0.00031721780317905957
+        },
+        "adapt": {
+          "pairs": 409,
+          "sum_jaccard_distance": 5.202806017313469,
+          "stable_bound_50": 406,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 351,
+          "gain_75": 0,
+          "loss_75": 2,
+          "max_excess": -0.0011816587883338725
+        }
+      },
+      "yunet": {
+        "pure": {
+          "pairs": 420,
+          "sum_jaccard_distance": 4.116975746437826,
+          "stable_bound_50": 416,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 376,
+          "gain_75": 0,
+          "loss_75": 3,
+          "max_excess": -0.0023604954482250307
+        },
+        "adapt": {
+          "pairs": 420,
+          "sum_jaccard_distance": 1.8513889296308617,
+          "stable_bound_50": 418,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 406,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -0.0004045322315494593
+        }
+      },
+      "yolo12m": {
+        "pure": {
+          "pairs": 419,
+          "sum_jaccard_distance": 1.470935682650692,
+          "stable_bound_50": 419,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 401,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -0.0006862627427238754
+        },
+        "adapt": {
+          "pairs": 419,
+          "sum_jaccard_distance": 5.9167531183686535,
+          "stable_bound_50": 414,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 357,
+          "gain_75": 3,
+          "loss_75": 1,
+          "max_excess": -0.0006285403535304379
+        }
+      },
+      "retina50": {
+        "pure": {
+          "pairs": 435,
+          "sum_jaccard_distance": 0.2974943519234555,
+          "stable_bound_50": 435,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 433,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -6.162547480281777e-05
+        },
+        "adapt": {
+          "pairs": 435,
+          "sum_jaccard_distance": 10.517693309514964,
+          "stable_bound_50": 427,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 320,
+          "gain_75": 2,
+          "loss_75": 4,
+          "max_excess": -0.0010358286462123223
+        }
+      },
+      "scrfd34plain": {
+        "pure": {
+          "pairs": 423,
+          "sum_jaccard_distance": 2.2149583861110145,
+          "stable_bound_50": 423,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 404,
+          "gain_75": 1,
+          "loss_75": 0,
+          "max_excess": -0.0019603638706682247
+        },
+        "adapt": {
+          "pairs": 423,
+          "sum_jaccard_distance": 10.918525744947646,
+          "stable_bound_50": 417,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 305,
+          "gain_75": 0,
+          "loss_75": 3,
+          "max_excess": -0.0042674207605816195
+        }
+      },
+      "scrfd34": {
+        "pure": {
+          "pairs": 419,
+          "sum_jaccard_distance": 1.2408747028259586,
+          "stable_bound_50": 418,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 407,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -0.0005028990625274288
+        },
+        "adapt": {
+          "pairs": 419,
+          "sum_jaccard_distance": 9.955931404853551,
+          "stable_bound_50": 415,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 300,
+          "gain_75": 0,
+          "loss_75": 5,
+          "max_excess": -0.003749271336188409
+        }
+      },
+      "yolo12l": {
+        "pure": {
+          "pairs": 417,
+          "sum_jaccard_distance": 1.5623143390096224,
+          "stable_bound_50": 417,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 396,
+          "gain_75": 1,
+          "loss_75": 1,
+          "max_excess": -0.0002003948227948804
+        },
+        "adapt": {
+          "pairs": 417,
+          "sum_jaccard_distance": 6.0941402752148,
+          "stable_bound_50": 413,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 336,
+          "gain_75": 2,
+          "loss_75": 5,
+          "max_excess": -0.0008063008807235317
+        }
+      },
+      "y7": {
+        "pure": {
+          "pairs": 409,
+          "sum_jaccard_distance": 0.7937239708244981,
+          "stable_bound_50": 409,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 403,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -0.0009395071519494591
+        },
+        "adapt": {
+          "pairs": 409,
+          "sum_jaccard_distance": 4.10763443372498,
+          "stable_bound_50": 408,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 368,
+          "gain_75": 0,
+          "loss_75": 0,
+          "max_excess": -0.003079540094639066
+        }
+      }
+    },
+    "extra": {
+      "scrfd05": {
+        "pure": {
+          "pairs": 1013,
+          "sum_jaccard_distance": 4.623513302628005,
+          "stable_bound_50": 1012,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 966,
+          "gain_75": 0,
+          "loss_75": 5,
+          "max_excess": -0.00035207821614824386
+        },
+        "adapt": {
+          "pairs": 1013,
+          "sum_jaccard_distance": 32.420777051761156,
+          "stable_bound_50": 996,
+          "gain_50": 1,
+          "loss_50": 1,
+          "stable_bound_75": 630,
+          "gain_75": 85,
+          "loss_75": 1,
+          "max_excess": -0.0032767962610212864
+        }
+      },
+      "scrfd05plain": {
+        "pure": {
+          "pairs": 1019,
+          "sum_jaccard_distance": 8.658934482072883,
+          "stable_bound_50": 1012,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 902,
+          "gain_75": 2,
+          "loss_75": 19,
+          "max_excess": -0.0007239170483198665
+        },
+        "adapt": {
+          "pairs": 1019,
+          "sum_jaccard_distance": 26.39799614161015,
+          "stable_bound_50": 1000,
+          "gain_50": 3,
+          "loss_50": 1,
+          "stable_bound_75": 712,
+          "gain_75": 68,
+          "loss_75": 5,
+          "max_excess": -0.003061310107865589
+        }
+      },
+      "scrfd10": {
+        "pure": {
+          "pairs": 1146,
+          "sum_jaccard_distance": 7.165689428401598,
+          "stable_bound_50": 1141,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 1054,
+          "gain_75": 2,
+          "loss_75": 16,
+          "max_excess": -0.0005279028369874483
+        },
+        "adapt": {
+          "pairs": 1146,
+          "sum_jaccard_distance": 34.74046535554897,
+          "stable_bound_50": 1129,
+          "gain_50": 4,
+          "loss_50": 0,
+          "stable_bound_75": 779,
+          "gain_75": 97,
+          "loss_75": 12,
+          "max_excess": -0.0020195344054445563
+        }
+      },
+      "scrfd1g": {
+        "pure": {
+          "pairs": 1086,
+          "sum_jaccard_distance": 11.254056077380799,
+          "stable_bound_50": 1080,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 955,
+          "gain_75": 2,
+          "loss_75": 25,
+          "max_excess": -0.0009706212859840191
+        },
+        "adapt": {
+          "pairs": 1086,
+          "sum_jaccard_distance": 26.570924280684537,
+          "stable_bound_50": 1071,
+          "gain_50": 3,
+          "loss_50": 1,
+          "stable_bound_75": 772,
+          "gain_75": 85,
+          "loss_75": 3,
+          "max_excess": -0.0026755357528625012
+        }
+      },
+      "scrfd25": {
+        "pure": {
+          "pairs": 1090,
+          "sum_jaccard_distance": 4.199018259859732,
+          "stable_bound_50": 1089,
+          "gain_50": 0,
+          "loss_50": 1,
+          "stable_bound_75": 1033,
+          "gain_75": 1,
+          "loss_75": 16,
+          "max_excess": -0.0001493314135493362
+        },
+        "adapt": {
+          "pairs": 1090,
+          "sum_jaccard_distance": 34.40498757943549,
+          "stable_bound_50": 1080,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 694,
+          "gain_75": 81,
+          "loss_75": 6,
+          "max_excess": -0.0018910407791546957
+        }
+      },
+      "y5n": {
+        "pure": {
+          "pairs": 1157,
+          "sum_jaccard_distance": 6.814066690883707,
+          "stable_bound_50": 1151,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 1095,
+          "gain_75": 4,
+          "loss_75": 8,
+          "max_excess": -9.591488183624541e-05
+        },
+        "adapt": {
+          "pairs": 1157,
+          "sum_jaccard_distance": 25.68595782278199,
+          "stable_bound_50": 1137,
+          "gain_50": 2,
+          "loss_50": 0,
+          "stable_bound_75": 888,
+          "gain_75": 48,
+          "loss_75": 4,
+          "max_excess": -0.001531401257616083
+        }
+      },
+      "y5p": {
+        "pure": {
+          "pairs": 1219,
+          "sum_jaccard_distance": 7.7095567934686535,
+          "stable_bound_50": 1212,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 1150,
+          "gain_75": 5,
+          "loss_75": 6,
+          "max_excess": -0.00015011201990355882
+        },
+        "adapt": {
+          "pairs": 1219,
+          "sum_jaccard_distance": 32.56928376626391,
+          "stable_bound_50": 1202,
+          "gain_50": 4,
+          "loss_50": 1,
+          "stable_bound_75": 869,
+          "gain_75": 66,
+          "loss_75": 4,
+          "max_excess": -0.001547456560978988
+        }
+      },
+      "y5s": {
+        "pure": {
+          "pairs": 1196,
+          "sum_jaccard_distance": 7.9679169306634465,
+          "stable_bound_50": 1191,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 1117,
+          "gain_75": 5,
+          "loss_75": 6,
+          "max_excess": -0.00012496169915943156
+        },
+        "adapt": {
+          "pairs": 1196,
+          "sum_jaccard_distance": 29.74511816230257,
+          "stable_bound_50": 1173,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 869,
+          "gain_75": 55,
+          "loss_75": 7,
+          "max_excess": -0.0015627062458852814
+        }
+      },
+      "y7s": {
+        "pure": {
+          "pairs": 1167,
+          "sum_jaccard_distance": 1.7694266044174651,
+          "stable_bound_50": 1167,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 1149,
+          "gain_75": 2,
+          "loss_75": 2,
+          "max_excess": -0.00011244512640096183
+        },
+        "adapt": {
+          "pairs": 1167,
+          "sum_jaccard_distance": 18.89980933455246,
+          "stable_bound_50": 1159,
+          "gain_50": 1,
+          "loss_50": 0,
+          "stable_bound_75": 952,
+          "gain_75": 53,
+          "loss_75": 2,
+          "max_excess": -0.0008389716245197354
+        }
+      },
+      "yolo11n": {
+        "pure": {
+          "pairs": 1123,
+          "sum_jaccard_distance": 6.386763825251291,
+          "stable_bound_50": 1121,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 1034,
+          "gain_75": 2,
+          "loss_75": 12,
+          "max_excess": -0.00020277836256388238
+        },
+        "adapt": {
+          "pairs": 1123,
+          "sum_jaccard_distance": 25.554172532975713,
+          "stable_bound_50": 1111,
+          "gain_50": 3,
+          "loss_50": 0,
+          "stable_bound_75": 847,
+          "gain_75": 77,
+          "loss_75": 10,
+          "max_excess": -0.0009248534241649287
+        }
+      },
+      "yolo11s": {
+        "pure": {
+          "pairs": 1171,
+          "sum_jaccard_distance": 7.943455141023055,
+          "stable_bound_50": 1166,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 1089,
+          "gain_75": 9,
+          "loss_75": 5,
+          "max_excess": -0.0003468254874238186
+        },
+        "adapt": {
+          "pairs": 1171,
+          "sum_jaccard_distance": 27.38755306967146,
+          "stable_bound_50": 1159,
+          "gain_50": 1,
+          "loss_50": 0,
+          "stable_bound_75": 916,
+          "gain_75": 62,
+          "loss_75": 5,
+          "max_excess": -0.0008238365971876549
+        }
+      },
+      "yolo12s": {
+        "pure": {
+          "pairs": 1164,
+          "sum_jaccard_distance": 3.03399229627438,
+          "stable_bound_50": 1163,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 1126,
+          "gain_75": 7,
+          "loss_75": 0,
+          "max_excess": -0.00014333502852292845
+        },
+        "adapt": {
+          "pairs": 1164,
+          "sum_jaccard_distance": 24.754871942966357,
+          "stable_bound_50": 1155,
+          "gain_50": 2,
+          "loss_50": 0,
+          "stable_bound_75": 892,
+          "gain_75": 51,
+          "loss_75": 6,
+          "max_excess": -0.0007127808977758221
+        }
+      },
+      "yolo5m": {
+        "pure": {
+          "pairs": 1219,
+          "sum_jaccard_distance": 7.7092933439605495,
+          "stable_bound_50": 1212,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 1151,
+          "gain_75": 5,
+          "loss_75": 6,
+          "max_excess": -0.0001504441376254384
+        },
+        "adapt": {
+          "pairs": 1219,
+          "sum_jaccard_distance": 32.565377580249915,
+          "stable_bound_50": 1202,
+          "gain_50": 4,
+          "loss_50": 1,
+          "stable_bound_75": 868,
+          "gain_75": 66,
+          "loss_75": 4,
+          "max_excess": -0.001547456560978988
+        }
+      },
+      "yolo8n": {
+        "pure": {
+          "pairs": 1091,
+          "sum_jaccard_distance": 5.498929766810376,
+          "stable_bound_50": 1089,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 1028,
+          "gain_75": 15,
+          "loss_75": 1,
+          "max_excess": -0.0002684865876312337
+        },
+        "adapt": {
+          "pairs": 1091,
+          "sum_jaccard_distance": 22.373268897890657,
+          "stable_bound_50": 1083,
+          "gain_50": 2,
+          "loss_50": 0,
+          "stable_bound_75": 831,
+          "gain_75": 74,
+          "loss_75": 2,
+          "max_excess": -0.001215509873855436
+        }
+      },
+      "yunet": {
+        "pure": {
+          "pairs": 1115,
+          "sum_jaccard_distance": 18.75820051967521,
+          "stable_bound_50": 1072,
+          "gain_50": 0,
+          "loss_50": 3,
+          "stable_bound_75": 981,
+          "gain_75": 5,
+          "loss_75": 16,
+          "max_excess": -0.0013305306702454667
+        },
+        "adapt": {
+          "pairs": 1115,
+          "sum_jaccard_distance": 15.43900114113332,
+          "stable_bound_50": 1085,
+          "gain_50": 3,
+          "loss_50": 4,
+          "stable_bound_75": 997,
+          "gain_75": 28,
+          "loss_75": 2,
+          "max_excess": -0.0004375365178451718
+        }
+      },
+      "yolo11m": {
+        "pure": {
+          "pairs": 1198,
+          "sum_jaccard_distance": 3.514410718214097,
+          "stable_bound_50": 1197,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 1152,
+          "gain_75": 5,
+          "loss_75": 6,
+          "max_excess": -0.00020493355645623268
+        },
+        "adapt": {
+          "pairs": 1198,
+          "sum_jaccard_distance": 27.551336714505755,
+          "stable_bound_50": 1185,
+          "gain_50": 3,
+          "loss_50": 0,
+          "stable_bound_75": 901,
+          "gain_75": 64,
+          "loss_75": 10,
+          "max_excess": -0.0006586414968924315
+        }
+      },
+      "yolo12m": {
+        "pure": {
+          "pairs": 1191,
+          "sum_jaccard_distance": 3.058707892398635,
+          "stable_bound_50": 1191,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 1153,
+          "gain_75": 2,
+          "loss_75": 4,
+          "max_excess": -6.255920801001569e-05
+        },
+        "adapt": {
+          "pairs": 1191,
+          "sum_jaccard_distance": 27.376133319051768,
+          "stable_bound_50": 1181,
+          "gain_50": 1,
+          "loss_50": 0,
+          "stable_bound_75": 929,
+          "gain_75": 75,
+          "loss_75": 3,
+          "max_excess": -0.000631715280219991
+        }
+      },
+      "retina50": {
+        "pure": {
+          "pairs": 1139,
+          "sum_jaccard_distance": 0.784264474763389,
+          "stable_bound_50": 1137,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 1130,
+          "gain_75": 4,
+          "loss_75": 0,
+          "max_excess": -4.681850510968033e-05
+        },
+        "adapt": {
+          "pairs": 1139,
+          "sum_jaccard_distance": 33.32628803915852,
+          "stable_bound_50": 1117,
+          "gain_50": 6,
+          "loss_50": 0,
+          "stable_bound_75": 795,
+          "gain_75": 87,
+          "loss_75": 3,
+          "max_excess": -0.001525353720201461
+        }
+      },
+      "scrfd34plain": {
+        "pure": {
+          "pairs": 1175,
+          "sum_jaccard_distance": 5.975951248548094,
+          "stable_bound_50": 1173,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 1098,
+          "gain_75": 0,
+          "loss_75": 17,
+          "max_excess": -0.0004566095622245969
+        },
+        "adapt": {
+          "pairs": 1175,
+          "sum_jaccard_distance": 29.474393850599174,
+          "stable_bound_50": 1161,
+          "gain_50": 1,
+          "loss_50": 0,
+          "stable_bound_75": 826,
+          "gain_75": 87,
+          "loss_75": 5,
+          "max_excess": -0.0025651515085578502
+        }
+      },
+      "scrfd34": {
+        "pure": {
+          "pairs": 1168,
+          "sum_jaccard_distance": 3.357133060606975,
+          "stable_bound_50": 1165,
+          "gain_50": 0,
+          "loss_50": 1,
+          "stable_bound_75": 1130,
+          "gain_75": 0,
+          "loss_75": 12,
+          "max_excess": -0.00021614334163000404
+        },
+        "adapt": {
+          "pairs": 1168,
+          "sum_jaccard_distance": 26.958854683944107,
+          "stable_bound_50": 1155,
+          "gain_50": 2,
+          "loss_50": 0,
+          "stable_bound_75": 853,
+          "gain_75": 65,
+          "loss_75": 4,
+          "max_excess": -0.0016370189473983165
+        }
+      },
+      "yolo12l": {
+        "pure": {
+          "pairs": 1202,
+          "sum_jaccard_distance": 6.058745279470202,
+          "stable_bound_50": 1198,
+          "gain_50": 0,
+          "loss_50": 1,
+          "stable_bound_75": 1136,
+          "gain_75": 3,
+          "loss_75": 6,
+          "max_excess": -0.00030974862063914976
+        },
+        "adapt": {
+          "pairs": 1202,
+          "sum_jaccard_distance": 27.530968930125287,
+          "stable_bound_50": 1192,
+          "gain_50": 1,
+          "loss_50": 0,
+          "stable_bound_75": 913,
+          "gain_75": 76,
+          "loss_75": 5,
+          "max_excess": -0.0008286358762459312
+        }
+      },
+      "y7": {
+        "pure": {
+          "pairs": 1222,
+          "sum_jaccard_distance": 2.824015351794658,
+          "stable_bound_50": 1219,
+          "gain_50": 0,
+          "loss_50": 0,
+          "stable_bound_75": 1192,
+          "gain_75": 2,
+          "loss_75": 1,
+          "max_excess": -0.00018025133130838977
+        },
+        "adapt": {
+          "pairs": 1222,
+          "sum_jaccard_distance": 20.137420605874485,
+          "stable_bound_50": 1211,
+          "gain_50": 2,
+          "loss_50": 1,
+          "stable_bound_75": 999,
+          "gain_75": 53,
+          "loss_75": 3,
+          "max_excess": -0.0009518146690641327
+        }
+      }
+    }
+  }
+}
