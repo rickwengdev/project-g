@@ -1,0 +1,164 @@
+{
+  "seed": 1729,
+  "splits": {
+    "train": {
+      "subjects": 341,
+      "images": 9829,
+      "detected": 9764
+    },
+    "tune": {
+      "subjects": 56,
+      "images": 1628,
+      "detected": 1619
+    },
+    "cal": {
+      "subjects": 57,
+      "images": 1587,
+      "detected": 1578
+    },
+    "test": {
+      "subjects": 113,
+      "images": 3287,
+      "detected": 3270
+    }
+  },
+  "identity": {
+    "positive_pairs": 150841,
+    "negative_pairs": 150000,
+    "candidates": [
+      {
+        "penalty": 0.25,
+        "tune_tar": [
+          0.9569655057490418,
+          0.8928511914680887,
+          0.8012414597567072
+        ]
+      },
+      {
+        "penalty": 1.0,
+        "tune_tar": [
+          0.9623812697883686,
+          0.910431594734211,
+          0.8322779536743876
+        ]
+      },
+      {
+        "penalty": 4.0,
+        "tune_tar": [
+          0.9641726378936843,
+          0.9194300949841693,
+          0.8463589401766373
+        ]
+      },
+      {
+        "penalty": 16.0,
+        "tune_tar": [
+          0.9645059156807199,
+          0.9213881019830028,
+          0.850733211131478
+        ]
+      },
+      {
+        "penalty": 128.0,
+        "tune_tar": [
+          0.9641726378936843,
+          0.9220546575570738,
+          0.850149975004166
+        ]
+      }
+    ],
+    "chosen": 16.0
+  },
+  "age": {
+    "candidates": [
+      {
+        "mbf_scale": 0.0,
+        "alpha": 100,
+        "tune_mae": 8.87005701282409
+      },
+      {
+        "mbf_scale": 0.0,
+        "alpha": 1000,
+        "tune_mae": 8.910413004051579
+      },
+      {
+        "mbf_scale": 0.0,
+        "alpha": 5000,
+        "tune_mae": 8.985863119141692
+      },
+      {
+        "mbf_scale": 0.0,
+        "alpha": 20000,
+        "tune_mae": 9.137530174465144
+      },
+      {
+        "mbf_scale": 0.15,
+        "alpha": 100,
+        "tune_mae": 7.572632740304966
+      },
+      {
+        "mbf_scale": 0.15,
+        "alpha": 1000,
+        "tune_mae": 8.234270411470472
+      },
+      {
+        "mbf_scale": 0.15,
+        "alpha": 5000,
+        "tune_mae": 8.754642907343667
+      },
+      {
+        "mbf_scale": 0.15,
+        "alpha": 20000,
+        "tune_mae": 9.066195216427907
+      },
+      {
+        "mbf_scale": 0.5,
+        "alpha": 100,
+        "tune_mae": 7.457762595131056
+      },
+      {
+        "mbf_scale": 0.5,
+        "alpha": 1000,
+        "tune_mae": 7.557223500876576
+      },
+      {
+        "mbf_scale": 0.5,
+        "alpha": 5000,
+        "tune_mae": 7.979479719070245
+      },
+      {
+        "mbf_scale": 0.5,
+        "alpha": 20000,
+        "tune_mae": 8.611874785780062
+      },
+      {
+        "mbf_scale": 1.0,
+        "alpha": 100,
+        "tune_mae": 7.382274776163705
+      },
+      {
+        "mbf_scale": 1.0,
+        "alpha": 1000,
+        "tune_mae": 7.4858880702860775
+      },
+      {
+        "mbf_scale": 1.0,
+        "alpha": 5000,
+        "tune_mae": 7.615023112399161
+      },
+      {
+        "mbf_scale": 1.0,
+        "alpha": 20000,
+        "tune_mae": 8.078606137407792
+      }
+    ],
+    "chosen": {
+      "mbf_scale": 1.0,
+      "alpha": 100,
+      "tune_mae": 7.382274776163705
+    },
+    "radius": 15.535633557485014
+  },
+  "open_threshold": 0.29527992010116577,
+  "cal_unknown_probes": 207
+}

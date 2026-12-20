@@ -1,0 +1,244 @@
+"""Local only. Camera is opened exclusively by the 'live' command."""
+
+import argparse
+import json
+import os
+import tempfile
+from pathlib import Path
+
+from engine import MODELS, ROOT, Crowd, Detector, Encoder, cv2, np
+from model import Heads, centroid
+
+PRIVATE = ROOT / "private"
+DEFAULT_DB = PRIVATE / "gallery.npz"
+
+
+def load_db(path, version):
+    if not path.exists():
+        return {}
+    with np.load(path, allow_pickle=False) as f:
+        if f["version"].item() != version:
+            raise ValueError("這份名單使用不同版本的模型，請改用原版模型或另建名單。")
+        return dict(zip(f["names"].tolist(), f["vectors"], strict=True))
+
+
+def save_db(path, version, db):
+    path.parent.mkdir(mode=0o700, parents=True, exist_ok=True)
+    with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as temp:
+        np.savez(
+            temp,
+            version=version,
+            names=np.array(list(db), dtype=str),
+            vectors=np.asarray(list(db.values()), np.float32).reshape(-1, 513),
+        )
+    os.replace(temp.name, path)
+
+
+def read_image(file):
+    img = cv2.imread(str(file))
+    if img is None:
+        raise ValueError(f"無法讀取圖片 {file}")
+    return img
+
+
+def usable(face):
+    # Very small faces do not support meaningful identity or age estimates.
+    w, h = face[2:4]
+    return min(w, h) >= 48 and np.linalg.norm(face[6:8] - face[4:6]) >= 15
+
+
+class Pipeline:
+    def __init__(self, db_file=DEFAULT_DB, crowd=False, fp32=False):
+        if crowd and fp32:
+            raise ValueError("人群模式使用量化的偵測器，請單獨使用 --crowd。")
+        self.det = Crowd() if crowd else Detector("scrfd" if fp32 else "int8")
+        self.encoder = Encoder()
+        self.heads = Heads(MODELS / "project_g_fp32.npz") if fp32 else Heads()
+        self.path = db_file
+        self.db = load_db(db_file, self.heads.version)
+
+    def encode_one(self, img):
+        rows = self.det(img)
+        if len(rows) != 1 or not usable(rows[0]):
+            raise ValueError("每張登錄照片都需要一張清楚、夠大且單獨的人臉。")
+        raw = self.encoder(img, rows[0])[0]
+        return self.heads.descriptor(raw)
+
+    def enroll(self, name, files):
+        if name in self.db or not name.strip() or len(name) > 48 or not name.isprintable():
+            raise ValueError("名稱已存在或無效。若要重新登錄，請先用 forget 移除舊資料。")
+        vectors = np.stack([self.encode_one(read_image(file)) for file in files])
+        similarities = self.heads.compare(vectors, vectors)
+        if np.any(similarities[np.triu_indices(len(files), 1)] < self.heads.threshold):
+            raise ValueError("登錄照片之間的相似度不足，請確認是否為同一人。")
+        self.db[name] = centroid(vectors)
+        save_db(self.path, self.heads.version, self.db)
+
+    def analyze(self, img):
+        results = []
+        for row in self.det(img):
+            x, y, w, h = row[:4]
+            left, top = max(0, round(float(x))), max(0, round(float(y)))
+            right, bottom = (
+                min(img.shape[1], round(float(x + w))),
+                min(img.shape[0], round(float(y + h))),
+            )
+            if left >= right or top >= bottom:
+                continue
+            result = {
+                "box_xyxy": [left, top, right, bottom],
+                "detection": round(float(row[14]), 4),
+                "name": None,
+                "status": "insufficient_detail",
+                "estimated_age": None,
+                "age_interval": None,
+            }
+            results.append(result)
+            if not usable(row):
+                continue
+            v, z, original = self.encoder(img, row)
+            age = float(self.heads.estimate(v, z, original))
+            r = self.heads.radius
+            result.update(
+                estimated_age=round(age, 1),
+                age_interval=[max(0, int(np.floor(age - r))), min(110, int(np.ceil(age + r)))],
+                eye_distance_px=round(float(np.linalg.norm(row[6:8] - row[4:6])), 1),
+                status="no_gallery",
+            )
+            if self.db:
+                probe = self.heads.descriptor(v)
+                sims = self.heads.compare(probe, np.stack(list(self.db.values())))[0]
+                best = int(sims.argmax())
+                if sims[best] >= self.heads.threshold:
+                    result.update(name=list(self.db)[best], status="matched")
+                else:
+                    result["status"] = "unknown"
+        return results
+
+
+def draw(img, results):
+    from PIL import Image, ImageDraw, ImageFont
+
+    canvas = Image.fromarray(cv2.cvtColor(img, cv2.COLOR_BGR2RGB))
+    brush = ImageDraw.Draw(canvas)
+    size = max(14, min(26, img.shape[1] // 42))
+    try:
+        font = ImageFont.truetype("/System/Library/Fonts/STHeiti Medium.ttc", size)
+    except OSError:
+        font = ImageFont.load_default(size=size)
+    for r in results:
+        left, top, right, bottom = r["box_xyxy"]
+        color = "#65e1b6" if r["name"] else "#ffcf76"
+        brush.rectangle((left, top, right - 1, bottom - 1), outline=color, width=2)
+        if r["estimated_age"] is None:
+            continue
+        lo, hi = r["age_interval"]
+        label = (
+            r["name"] or ("Unknown" if r["status"] == "unknown" else "Face")
+        ) + f"   ~{r['estimated_age']:.0f}  [{lo}-{hi}]"
+        width = int(brush.textlength(label, font=font)) + 12
+        ty = max(0, top - size - 12)
+        tx = max(0, min(left, img.shape[1] - width))
+        brush.rectangle((tx, ty, tx + width, ty + size + 10), fill=color)
+        brush.text((tx + 5, ty + 2), label, font=font, fill="#102531")
+    return cv2.cvtColor(np.asarray(canvas), cv2.COLOR_RGB2BGR)
+
+
+def live(pipe, index):
+    cap = cv2.VideoCapture(index)
+    try:
+        if not cap.isOpened():
+            raise ValueError("無法開啟相機，請檢查裝置編號和相機權限。")
+        while True:
+            ok, frame = cap.read()
+            if not ok:
+                raise ValueError("無法取得影像。")
+            result = pipe.analyze(frame)
+            cv2.imshow("Project G | Esc to exit", draw(frame, result))
+            if cv2.waitKey(1) & 255 in (27, ord("q")):
+                break
+            if cv2.getWindowProperty("Project G | Esc to exit", cv2.WND_PROP_VISIBLE) < 1:
+                break
+    finally:
+        cap.release()
+        cv2.destroyAllWindows()
+
+
+def demo(pipe):
+    from dataset import decode, images
+    from engine import DATA
+    from protocol import trials
+
+    # Temporary one-person gallery using the first enrolled subject of the first test fold.
+    with np.load(DATA / "features_int8.npz") as data:
+        ids = data["ids"]
+    e, q, labels = list(trials(ids))[1]
+    known = q[labels == 0][0]
+    unknown = q[labels < 0][0]
+    ix = {*e[0], known, unknown}
+    frames = {}
+    for i, (_, _, raw) in enumerate(images()):
+        if i in ix:
+            frames[i] = decode(raw)
+        if len(frames) == len(ix):
+            break
+    pipe.db = {"Demo": centroid(np.stack([pipe.encode_one(frames[j]) for j in e[0]]))}
+    return {
+        "enrolled_probe": pipe.analyze(frames[known]),
+        "unregistered_probe": pipe.analyze(frames[unknown]),
+    }
+
+
+def main():
+    p = argparse.ArgumentParser(description="Project G • 本機人臉辨識與外觀年齡估計")
+    p.add_argument("--db", type=Path, help="本機名單路徑")
+    p.add_argument("--fp32", action="store_true", help="使用全精度偵測與對應的名單")
+    sub = p.add_subparsers(dest="command", required=True)
+    register = sub.add_parser("enroll", help="登錄已同意的對象，建議三張不同照片")
+    register.add_argument("name")
+    register.add_argument("photos", nargs="+", type=Path)
+    forget = sub.add_parser("forget", help="移除一個登錄名稱")
+    forget.add_argument("name")
+    scan = sub.add_parser("scan", help="分析單張或多人照片")
+    scan.add_argument("photo", type=Path)
+    scan.add_argument("--out", type=Path, help="另存標註照片")
+    scan.add_argument("--crowd", action="store_true", help="雙尺寸人群偵測")
+    cam = sub.add_parser("live", help="開啟本機鏡頭，按 Esc 離開")
+    cam.add_argument("--camera", type=int, default=0)
+    sub.add_parser("demo", help="用本機測試集展示已登錄者和陌生人")
+    args = p.parse_args()
+    try:
+        if args.command == "demo":
+            with tempfile.TemporaryDirectory() as tmp:
+                result = demo(Pipeline(Path(tmp) / "temporary.npz", fp32=args.fp32))
+        else:
+            db_file = args.db or (PRIVATE / "gallery_fp32.npz" if args.fp32 else DEFAULT_DB)
+            pipe = Pipeline(db_file, getattr(args, "crowd", False), args.fp32)
+            if args.command == "enroll":
+                pipe.enroll(args.name, args.photos)
+                result = {"enrolled": args.name, "samples": len(args.photos)}
+            elif args.command == "forget":
+                if args.name not in pipe.db:
+                    raise ValueError("找不到此名稱。")
+                del pipe.db[args.name]
+                save_db(pipe.path, pipe.heads.version, pipe.db)
+                result = {"removed": args.name}
+            elif args.command == "live":
+                return live(pipe, args.camera)
+            else:
+                img = read_image(args.photo)
+                result = pipe.analyze(img)
+                if args.out:
+                    rendered = draw(img, result)
+                    ok, data = cv2.imencode(args.out.suffix, rendered)
+                    if not ok:
+                        raise ValueError("無法編碼輸出圖片。")
+                    with args.out.open("xb") as out:
+                        out.write(data.tobytes())
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+    except (ValueError, OSError, cv2.error) as error:
+        p.error(str(error))
+
+
+if __name__ == "__main__":
+    main()

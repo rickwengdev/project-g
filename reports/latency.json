@@ -1,0 +1,58 @@
+{
+  "device": "arm64",
+  "python": "3.12.15",
+  "cv2": "4.14.0",
+  "onnxruntime": "1.32.0",
+  "threads": 1,
+  "n": 160,
+  "warmup": 10,
+  "common_detections": 157,
+  "project_g": {
+    "median_ms": 17.927854,
+    "median_common_ms": 17.930292,
+    "p95_ms": 19.098385399999998,
+    "mean_ms": 17.9409396,
+    "throughput_per_sec": 55.73844081165069,
+    "detected": 157
+  },
+  "project_g_age": {
+    "median_ms": 18.5896875,
+    "median_common_ms": 18.59875,
+    "p95_ms": 19.97768575,
+    "mean_ms": 18.5582557625,
+    "throughput_per_sec": 53.884374307453186,
+    "detected": 157
+  },
+  "project_g_fp32": {
+    "median_ms": 21.351999499999998,
+    "median_common_ms": 21.350041,
+    "p95_ms": 22.92227915,
+    "mean_ms": 21.616564025000002,
+    "throughput_per_sec": 46.260821046466006,
+    "detected": 160
+  },
+  "project_g_fp32_age": {
+    "median_ms": 21.9587705,
+    "median_common_ms": 21.955625,
+    "p95_ms": 23.4060854,
+    "mean_ms": 22.2524854125,
+    "throughput_per_sec": 44.93880038399059,
+    "detected": 160
+  },
+  "yunet": {
+    "median_ms": 21.87675,
+    "median_common_ms": 21.874833,
+    "p95_ms": 23.39035065,
+    "mean_ms": 22.15233226875,
+    "throughput_per_sec": 45.14197366977411,
+    "detected": 160
+  },
+  "yolo": {
+    "median_ms": 137.842625,
+    "median_common_ms": 137.858875,
+    "p95_ms": 151.9453827,
+    "mean_ms": 140.68705936249998,
+    "throughput_per_sec": 7.107974283714037,
+    "detected": 159
+  }
+}

@@ -1,0 +1,78 @@
+# Project G｜本機人臉辨識與外觀年齡估計
+
+倉庫包含程式、重建腳本及彙總評測。照片、私人名單、特徵快取和權重均留在本機。首次取得原始碼時，請先依下方步驟建立環境和重建權重。環境就緒後可在專案根目錄執行不需要相機的示範。
+
+```sh
+./face demo
+```
+
+示範會從測試集取三張照片暫時登錄為 Demo，再用另一張本人照片和一張陌生人的照片查詢。示範結束就釋放臨時名單。平常只辨識自行登錄的人，研究資料集不會成為預設名單。
+
+## 自己的照片與相機
+
+請使用已取得同意的照片。每張登錄照只放一張清楚的臉，三張照可用不同角度及光線。把下列路徑換成實際照片路徑。
+
+```sh
+./face enroll "小林" ~/Pictures/a.jpg ~/Pictures/b.jpg ~/Pictures/c.jpg
+./face scan ~/Pictures/test.jpg --out ~/Pictures/result.jpg
+./face scan ~/Pictures/group.jpg --crowd
+./face live
+./face forget "小林"
+```
+
+- 只有 `live` 會開啟相機。按 Esc 或 Q 離開。程式不錄影。預設相機編號為 0，可用 `--camera 1` 更換。
+- `scan` 不需要先登錄。它輸出 JSON，`--out` 另存標註圖，拒絕覆蓋既有檔案。人群模式會多做一次高解析度偵測。
+- `matched` 表示最高分達門檻，`unknown` 表示未通過，`no_gallery` 表示沒有名單。小於 48 像素或雙眼間距小於 15 像素的臉只回傳位置和 `insufficient_detail`。
+- `detection` 是偵測分數，不能解讀為身分正確機率。`estimated_age` 估計照片當時的年齡，`age_interval` 用校準資料的絕對誤差第 90 百分位給出範圍，不能保證個人的真實年齡。`eye_distance_px` 以圖片像素表示兩眼定位點的距離，沒有換算實際長度。
+- 名單在 `private/gallery.npz`，只存名稱、彙整特徵與模型版本，檔案權限為 0600，未加密。可用 `./face --db 路徑 scan 照片` 指定其他名單。模型更新後需要另建相容名單。模型特徵也屬敏感資料，請勿分享名單及 `data/`。應用本機推論，不上傳照片。
+- 適用於非商業研究。無活體檢測。請勿單獨用於門禁、身分核實、年齡限制、健康或醫療判斷。
+
+## 模型內容
+
+| 檔案 | 任務 |
+| --- | --- |
+| `models/det_int8.onnx` | 用 64 張 WIDER 校準照量化 SCRFD-500M 卷積，輸出框與五個定位點 |
+| `models/w600k_mbf.onnx` | 凍結的 MobileFaceNet，將對齊的 112×112 人臉轉為 512 維特徵 |
+| `models/age_features.onnx` | 從預訓練模型取出年齡分支，輸出 256 維特徵和初估值，移除性別分支 |
+| `models/project_g.npz` | 本機學得的身分投影、配對權重、年齡迴歸係數、拒認門檻和誤差範圍 |
+
+單次推論需要這四個檔案。訓練以同一個人不同照片的特徵殘差估計共變異數，透過正則化白化降低這些變化在比對中的影響。再用同人與異人配對訓練邏輯迴歸，學習如何根據兩張照片的特徵範數修正餘弦分數。年齡模型結合已有的身分特徵、年齡分支的中間特徵和初估值，以嶺迴歸學習連續歲數。這次訓練沒有加大骨幹或從零開始預訓練。
+
+若要優先降低漏檢，使用 `./face --fp32 demo` 試全精度版。這個版本將偵測器和本機訓練權重換成 `det_500m.onnx`、`project_g_fp32.npz`。登錄、查詢、即時畫面和刪除都在指令前加上 `--fp32`，預設名單為 `private/gallery_fp32.npz`，與快速版分開。雙尺寸人群偵測使用快速版的名單。
+
+## 如何看成績
+
+詳見 [實測報告](reports/RESULTS.md)。完整資料包含 [訓練紀錄](reports/training.json)、[全精度訓練紀錄](reports/training_fp32.json)、[辨識與年齡](reports/heldout.json)、[單人延遲](reports/latency.json)、[多人偵測](reports/detection.json) 和 [偵測延遲](reports/detector_latency.json)。
+
+- AgeDB 每個人只出現在一個分割，檔案內容完全相同的照片只保留一次。採用 341 人訓練、56 人選參數、57 人校準、113 人驗收。種子為 1729。這無法排除預訓練模型曾見過相同人物或近似照片。測試照多為名人近照，實際鏡頭、側臉、遮擋及不同人群的表現可能不同。
+- 每輪 36 人，每人 3 張登錄照，另取每人最多 10 張查詢照。校準一輪，測試兩輪，各輪名單及陌生人獨立。所有方法拿到相同的照片。校準集用 207 次陌生人查詢，選擇誤認不超過 1% 的最低可用門檻。這個門檻只適用於相近的名單規模及取樣方式。
+- 身分測試在每張圖選主要人臉，漏檢算失敗。模型基準直接用可偵測的臉，實際 App 另有最小臉部尺寸與登錄一致性檢查。多人照片只單獨驗證偵測指標。
+- YuNet 及 SCRFD 的近照輸入為 320，YOLOv8n-face 的 ONNX 固定為 640。YOLO 只有偵測和定位功能，接上與 OpenCV 組相同的 SFace 作身分對照。LBPH 另用 YuNet 對齊的灰階臉訓練。
+- WIDER FACE 驗證集打散後切出 645 張作校準，剩餘 2,581 張計分，以 IoU ≥ 0.5 一對一配對。忽略只有無效框對應的預測。模型預篩分數為 0.05，NMS 門檻 0.4，F1 門檻各自在校準集決定。採用全體有效框的 AP50，與官方 Easy、Medium、Hard 排行榜規則不同。
+- 延遲在 M1 Pro、16 GB、CPU 單執行緒、batch 1 下量測。每個方法暖機 10 張，輪流依隨機順序跑 160 張，計入前處理、推論、比對與後處理，排除檔案解碼、鏡頭讀取與繪圖。偵測延遲採獨立重測的 `detector_latency.json`，原始 `detection.json` 的時間來自同時進行其他工作時的整批抽取。
+
+## 重新訓練與驗證
+
+使用 Python 3.12，確保可用 curl，並先確認資料與模型使用條款。完整重跑會更新權重和快取，舊名單可能無法沿用。
+
+```sh
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements.lock
+./reproduce.sh
+```
+
+使用本機快取可直接執行下列測試。每次訓練及驗證均讀取同一組已切分的快取。
+
+```sh
+.venv/bin/python -m unittest -v
+.venv/bin/python evaluate.py
+.venv/bin/python wider.py --cached
+```
+
+## 來源與使用限制
+
+參考 [shsarv 的八段年齡分類](https://github.com/shsarv/Machine-Learning-Projects/blob/main/Gender%20and%20age%20detection%20using%20deep%20learning/gad.py)、[medsriha 的 LBPH 登錄流程](https://github.com/medsriha/realtime-face-recognition/blob/master/src/face_trainer.py)、[s90210jacklen 的特徵庫比對](https://github.com/s90210jacklen/Real-time-Face-recognition)。本機程式重新實作，保留第一個專案的 Caffe 年齡網路作比較。
+
+- [InsightFace 預訓練模型條款](https://github.com/deepinsight/insightface/tree/master/python-package) 限非商業研究。使用 [buffalo_sc](https://github.com/deepinsight/insightface/releases/tag/v0.7) 和 [年齡權重鏡像](https://huggingface.co/maze/faceX/tree/main)。
+- [AgeDB 224](https://huggingface.co/datasets/lhx05/agedb-224-by-identity) 和 [WIDER FACE](https://huggingface.co/datasets/CUHK-CSE/wider_face) 作本機研究，請依原始規範使用。不要再散布照片或特徵資料。
+- [OpenCV Zoo](https://github.com/opencv/opencv_zoo) 提供 YuNet 2023mar 和 SFace 2021dec。[YOLOFace 8n](https://huggingface.co/facefusion/models-3.0.0/blob/main/yoloface_8n.onnx) 檔案內標示為在 WIDER FACE 訓練的 YOLOv8n-pose，授權標為 AGPL-3.0。來源和校驗碼在 `fetch.py`。
