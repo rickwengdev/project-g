@@ -1,0 +1,16 @@
+{
+  "id": "budget24-v1",
+  "task": "face detection",
+  "input": [1, 3, 640, 640],
+  "backbones": 1,
+  "passes": 1,
+  "max_conv_mac": 24000000000,
+  "budget_note": "Per inferred image, all convolution outputs including branches and heads. Report non-convolution compute and measured latency separately.",
+  "forbidden": ["TTA", "tiles", "ensembles", "second detector", "extra neural rescoring", "external panel selection"],
+  "candidates": {"yolo":"compress YOLOv5m-face", "light":"SCRFD-10G folded head", "other":"lightweight YOLO", "compact":"structured SCRFD-34G reduction and teacher reconstruction"},
+  "public": {"name":"WIDER FACE validation", "count":3226, "metric":"WIDER 1000-threshold AP", "targets":{"easy":0.965, "medium":0.955, "hard":0.87}, "development_only":true},
+  "references": ["yolo5m", "yolo11m", "motion"],
+  "external": {"ufdd":512, "oi_verified_face":256, "oi_verified_absent":256, "exclude":"all prior panels and fit/dev by ID, known duplicates by file hash", "metric":"AP50, all valid rectangles, same 1000-threshold evaluator, per panel", "draws":4000, "freeze":"One candidate per path and fixed controls before any panel score. Failures stay failures. No external data or scores in selection."},
+  "success":"Budget, all three WIDER thresholds, and positive paired lower bounds on both external panels against both YOLO references. Use one-sided Bonferroni alpha 0.05/16 across four candidates, two panels and two references. No claim of official test SOTA.",
+  "seed":240595
+}
