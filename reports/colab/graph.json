@@ -1,0 +1,21 @@
+{
+  "budget": {
+    "nodes": 398,
+    "conv_layers": 158,
+    "conv_mac": 44875673600,
+    "initializer_elements": 9779310,
+    "file_bytes": 39169161
+  },
+  "dilation": [
+    1,
+    2,
+    1
+  ],
+  "changed_initializers": 305,
+  "classification_changed": true,
+  "regression_changed": true,
+  "backbone_changed": true,
+  "source_sha256": "f5acd23f41057bdd33a85335a93db04e7214e81a5b6ba5d00a5c4ecef4905061",
+  "candidate_sha256": "2083f4a0ee70a238d2d7260acd534cc4d01f1bb4e4e34f3685e17a79a0600a75",
+  "bundle_sha256": "5ce1eda88caeb2894be8f2785874de1c11a6563841e9eba386a800918d166cc9"
+}
