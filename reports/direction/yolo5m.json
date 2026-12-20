@@ -1,0 +1,6 @@
+{
+  "conv_mac": 24101568000,
+  "conv_layers": 91,
+  "sha256": "034013964231fc6d9f14b1a03bab9986747ec8cc1c9c22ea8f50cdbf3455baa2",
+  "excludes": "Nonconvolution work including attention, decoding, resize and NMS"
+}

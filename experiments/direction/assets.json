@@ -1,0 +1,4 @@
+{
+  "yolo11m": ["https://huggingface.co/astaileyyoung/yolov11m-face-onnx/resolve/9bf9b191dda00653b40085b3fb7649bd6225e786/yolov11m-face-dynamic.onnx","0c8d44c97d890fb3f199a818abf510c48fc0a937f0c3daec26c221ec802123f5"],
+  "yolo5m": ["https://huggingface.co/mobilint/YOLOv5m-face/resolve/8597d3360f935fb06c6a8b9cf19a5a14d3294396/yolov5m-face.onnx","034013964231fc6d9f14b1a03bab9986747ec8cc1c9c22ea8f50cdbf3455baa2"]
+}

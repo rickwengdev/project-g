@@ -1,0 +1,20 @@
+{
+  "sha256": "327822c4e41d8d3daa5676bb6733bf5046ed104f34b9d97c20ed79066592fea3",
+  "changed": [
+    "bbox_head.stride_reg.0.weight",
+    "bbox_head.stride_reg.0.bias"
+  ],
+  "budget": {
+    "nodes": 398,
+    "conv_layers": 158,
+    "conv_mac": 44875673600,
+    "initializer_elements": 9779310,
+    "file_bytes": 39169161
+  },
+  "ap": {
+    "easy": 0.9603915223292713,
+    "medium": 0.9479939225240903,
+    "hard": 0.8557602498302956
+  },
+  "images": 3226
+}
