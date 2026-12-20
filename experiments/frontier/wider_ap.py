@@ -36,7 +36,7 @@ def annotations():
     return result
 
 
-def flags(boxes, gt, mask):
+def flags(boxes, gt, mask, *, min_iou=0.5):
     # WIDER uses an inclusive-pixel convention, a single maximum match, and
     # ignores detections assigned to faces excluded from a given difficulty.
     lo = boxes[:, :2].astype("d")
@@ -46,7 +46,7 @@ def flags(boxes, gt, mask):
     inter = np.maximum(0, np.minimum(hi[:, None], br) - np.maximum(lo[:, None], tl)).prod(2)
     iou = inter / np.maximum((hi - lo).prod(1)[:, None] + (br - tl).prod(1) - inter, 1e-12)
     closest = iou.argmax(1)
-    ok = iou[np.arange(len(lo)), closest] >= 0.5
+    ok = iou[np.arange(len(lo)), closest] >= min_iou
     counted = ~ok[:, None] | mask[closest]
     tp = np.zeros_like(counted)
     hits = np.flatnonzero(ok)
@@ -61,7 +61,7 @@ def precision_integral(precision, recall):
     return float(np.diff(np.r_[0.0, recall]) @ envelope)
 
 
-def evaluate(preds):
+def evaluate(preds, *, min_iou=0.5):
     gt = annotations()
     if set(preds) != set(gt):
         raise ValueError("All validation images are mandatory")
@@ -78,7 +78,7 @@ def evaluate(preds):
             continue
         if r.shape[1] != 5 or not np.isfinite(r).all() or (np.diff(r[:, 4]) > 0).any():
             raise ValueError(key)
-        counted, tp = flags(r, boxes, mask)
+        counted, tp = flags(r, boxes, mask, min_iou=min_iou)
         # Count once in the first eligible bucket, then prefix-sum to recover all thresholds.
         confidence = (r[:, 4].astype("d") - lo) / (hi - lo) if hi > lo else np.ones(len(r))
         indices = np.searchsorted(-GRID, -confidence, side="left")

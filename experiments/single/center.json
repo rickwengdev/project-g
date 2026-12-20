@@ -1,0 +1,7 @@
+{
+  "status": "Exploratory after observing the symmetry and scoring ablations. WIDER validation is no longer blind. Do not substitute for the registered Hard endpoint.",
+  "hypothesis": "The grid-to-label center residual includes a systematic horizontal component that mirror-equivariant regression cannot express. Predict a translation from reflection-invariant evidence while keeping the score and width/height of every hypothesis fixed.",
+  "training": "Original fit only. Three iterations of relative Huber regression, training positives with IoU >=0.4 and original height >=10. No new neural operations at deployment.",
+  "selection": "Dev only. Choose horizontal and vertical gains in 0, 0.5, 1, 1.5 to maximize AP for height >=10 minus losses on >=25 and >=50. No score adjustments, no new threshold or NMS settings. Ties prefer the first configuration.",
+  "audit": "Same comparisons on all WIDER validation images. Additional check on a disjoint 2048 image slice from the remaining WIDER train pool with height proxies. This slice may be seen by the source backbone. It has not been used for fitting the projections or their selection."
+}

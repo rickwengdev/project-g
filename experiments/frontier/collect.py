@@ -30,11 +30,11 @@ def priors(size):
 
 
 class Detector:
-    def __init__(self, model, size=640, accelerate=True):
+    def __init__(self, model, size=640, accelerate=True, *, file=None):
         self.name, self.size = model, size
         if model == "retina50":
             self.anchors = priors(size)
-        self.net = Session(model, size, accelerate)
+        self.net = Session(model, size, accelerate, file=file)
 
     def __call__(self, image):
         canvas, r, x, y = letterbox(image, self.size)
@@ -51,6 +51,12 @@ class Detector:
             rows = np.column_stack((center - wh * 0.5, wh, pts.reshape(-1, 10), scores[0, ids, 1]))
         else:
             out = self.net.run(cv2.dnn.blobFromImage(canvas, 1 / 128, mean=(127.5,) * 3, swapRB=True))
+            if self.name == "scrfd34plain":
+                # The six-output checkpoint has no landmark head. Only boxes
+                # and scores enter this benchmark. Never use it for alignment.
+                if len(out) != 6:
+                    raise ValueError("Expected three score and three box tensors")
+                out.extend(np.zeros((p.size, 10), "f") for p in out[:3])
             levels = [
                 decode_level(
                     out[i].reshape(-1, 1),
@@ -69,6 +75,8 @@ class Detector:
         rows[:, [0, 4, 6, 8, 10, 12]] -= x
         rows[:, [1, 5, 7, 9, 11, 13]] -= y
         rows[:, :14] /= r
+        if self.name == "scrfd34plain":
+            rows[:, 4:14] = 0
         return rows
 
 

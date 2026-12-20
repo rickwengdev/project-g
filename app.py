@@ -1,4 +1,4 @@
-"""Local only. Camera is opened exclusively by the 'live' command."""
+"""Local only. Camera requires 'live' or explicit 'detect --camera'."""
 
 import argparse
 import json
@@ -46,6 +46,43 @@ def usable(face):
     # Very small faces do not support meaningful identity or age estimates.
     w, h = face[2:4]
     return min(w, h) >= 48 and np.linalg.norm(face[6:8] - face[4:6]) >= 15
+
+
+def clipped_box(row, shape):
+    x, y, w, h = row[:4]
+    left, top = max(0, round(float(x))), max(0, round(float(y)))
+    right, bottom = min(shape[1], round(float(x + w))), min(shape[0], round(float(y + h)))
+    return [left, top, right, bottom] if left < right and top < bottom else None
+
+
+class DetectionOnly:
+    """No enrollment, alignment, recognition or age network is created here."""
+
+    def __init__(self, backbone, variant, threshold, coreml):
+        from experiments.frontier.collect import LOW
+        from experiments.frontier.collect import Detector as FaceDetector
+        from experiments.frontier.runtime import model_file
+        from experiments.single.deploy import artifact
+
+        if backbone == "scrfd34plain" and variant not in ("original", "center"):
+            raise ValueError("無關鍵點版本只支援 original 或 center。")
+        if not LOW <= threshold <= 1:
+            raise ValueError("偵測分數門檻需在 0.05 到 1 之間。")
+        path = model_file(backbone) if variant == "original" else artifact(backbone, variant)
+        if not path.is_file():
+            raise ValueError(f"找不到 {path.name}，請先依 experiments/single/README.md 建立模型。")
+        self.det = FaceDetector(backbone, 640, coreml, file=path)
+        self.threshold = threshold
+
+    def analyze(self, img):
+        results = []
+        for row in self.det(img):
+            if row[-1] < self.threshold:
+                continue
+            box = clipped_box(row, img.shape)
+            if box is not None:
+                results.append({"box_xyxy": box, "detection": round(float(row[-1]), 4)})
+        return results
 
 
 class Pipeline:
@@ -128,16 +165,11 @@ class Pipeline:
     def analyze(self, img):
         results = []
         for row in self.det(img):
-            x, y, w, h = row[:4]
-            left, top = max(0, round(float(x))), max(0, round(float(y)))
-            right, bottom = (
-                min(img.shape[1], round(float(x + w))),
-                min(img.shape[0], round(float(y + h))),
-            )
-            if left >= right or top >= bottom:
+            box = clipped_box(row, img.shape)
+            if box is None:
                 continue
             result = {
-                "box_xyxy": [left, top, right, bottom],
+                "box_xyxy": box,
                 "detection": round(float(row[14]), 4),
                 "name": None,
                 "status": "insufficient_detail",
@@ -189,9 +221,9 @@ def draw(img, results):
         font = ImageFont.load_default(size=size)
     for r in results:
         left, top, right, bottom = r["box_xyxy"]
-        color = "#65e1b6" if r["name"] else "#ffcf76"
+        color = "#65e1b6" if r.get("name") else "#ffcf76"
         brush.rectangle((left, top, right - 1, bottom - 1), outline=color, width=2)
-        if r["estimated_age"] is None:
+        if r.get("estimated_age") is None:
             continue
         lo, hi = r["age_interval"]
         label = (
@@ -251,13 +283,26 @@ def demo(pipe):
     }
 
 
+def scan_photo(pipe, args):
+    img = read_image(args.photo)
+    result = pipe.analyze(img)
+    if args.out:
+        rendered = draw(img, result)
+        ok, data = cv2.imencode(args.out.suffix, rendered)
+        if not ok:
+            raise ValueError("無法編碼輸出圖片。")
+        with args.out.open("xb") as out:
+            out.write(data.tobytes())
+    return result
+
+
 def main():
     p = argparse.ArgumentParser(description="Project G • 本機人臉辨識與外觀年齡估計")
     p.add_argument("--db", type=Path, help="本機名單路徑")
     modes = p.add_mutually_exclusive_group()
     modes.add_argument("--frontier", action="store_true", help="實驗模式，必要時用 R100 重新比對")
     p.add_argument("--precise-age", action="store_true", help="選用原生估齡與 MiVOLO v2 雙模型融合")
-    p.add_argument("--coreml", action="store_true", help="用 Core ML 加速 --frontier 的外部模型")
+    p.add_argument("--coreml", action="store_true", help="用 Core ML 加速 --frontier 或 detect")
     modes.add_argument("--native", action="store_true", help="Apple Silicon 原生辨識與估齡")
     modes.add_argument("--portrait", action="store_true", help="近距離人像，辨識與估齡共用網路")
     modes.add_argument("--fp32", action="store_true", help="使用全精度偵測與對應的名單")
@@ -277,9 +322,28 @@ def main():
     cam.add_argument("--crowd", action="store_true", help="使用人群偵測器")
     cam.add_argument("--camera", type=int, default=0)
     sub.add_parser("demo", help="用本機測試集展示已登錄者和陌生人")
+    detect = sub.add_parser("detect", help="單次 640×640 多人偵測，不讀取名單，也不執行辨識和估齡")
+    source = detect.add_mutually_exclusive_group(required=True)
+    source.add_argument("photo", nargs="?", type=Path)
+    source.add_argument("--camera", type=int, help="開啟指定的相機，按 Esc 離開")
+    detect.add_argument("--out", type=Path, help="另存標註照片")
+    detect.add_argument("--backbone", choices=("scrfd34", "scrfd10", "scrfd34plain"), default="scrfd34")
+    detect.add_argument(
+        "--variant", choices=("center", "original", "folded", "margin"), default="center"
+    )
+    detect.add_argument("--threshold", type=float, default=0.5, help="顯示門檻，預設 0.5")
     args = p.parse_args()
     try:
-        if args.command == "demo":
+        if args.command == "detect":
+            if any((args.frontier, args.portrait, args.native, args.fp32, args.precise_age, args.db)):
+                p.error("detect 只支援 --coreml 及其子命令選項。")
+            if args.camera is not None and args.out:
+                p.error("--out 只適用於照片。")
+            detection = DetectionOnly(args.backbone, args.variant, args.threshold, args.coreml)
+            if args.camera is not None:
+                return live(detection, args.camera)
+            result = scan_photo(detection, args)
+        elif args.command == "demo":
             with tempfile.TemporaryDirectory() as tmp:
                 result = demo(
                     Pipeline(
@@ -325,15 +389,7 @@ def main():
             elif args.command == "live":
                 return live(pipe, args.camera)
             else:
-                img = read_image(args.photo)
-                result = pipe.analyze(img)
-                if args.out:
-                    rendered = draw(img, result)
-                    ok, data = cv2.imencode(args.out.suffix, rendered)
-                    if not ok:
-                        raise ValueError("無法編碼輸出圖片。")
-                    with args.out.open("xb") as out:
-                        out.write(data.tobytes())
+                result = scan_photo(pipe, args)
         print(json.dumps(result, ensure_ascii=False, indent=2))
     except (ValueError, OSError, RuntimeError, cv2.error) as error:
         p.error(str(error))

@@ -1,0 +1,6 @@
+{
+  "status":"Further exploration after the center-only ablations. Same train and dev partitions. No reserve data used for fitting or choosing strengths. Validation has been seen.",
+  "hypothesis":"Use the signed evidence previously removed by the reflection projection, while keeping the score and box dimensions fixed. Separate a per-anchor offset from local displacement on IoU-boundary examples.",
+  "objective":"Training NMS survivors. Smooth hit probability at IoU 0.5 with a regularizer on relative translation and a ridge penalty. Tune horizontal and vertical gain on dev using the same 16 options and score as center.json. If it selects identity, report that.",
+  "controls":"Full, intercept-only refitted under the same loss, training-intercept only, centered local term only, classification-only features, own-anchor only, no landmarks, ordinary weighted ridge, horizontal only, vertical only, and original. All gains fixed within each backbone. Also report a constant-only fit with its own dev tuning and the unconstrained ridge ablation from center."
+}

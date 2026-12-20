@@ -63,5 +63,10 @@
     "url": "https://ndownloader.figshare.com/files/5976006",
     "sha256": "ea42330c62c92989f9d7c03237ed5d591365e89b3e649747777b70e692dc1592",
     "bytes": 155335
+  },
+  "scrfd34plain": {
+    "url": "https://huggingface.co/RuteNL/SCRFD-face-detection-ONNX/resolve/3d9a1b3bc9f8a50635817929118fb9184f5bc30b/34g.onnx",
+    "sha256": "5fb6dce6dbdb3a2866ec401297fca008fbd48ea768ed2edb33546a8d7c3ae39d",
+    "bytes": 39169161
   }
 }

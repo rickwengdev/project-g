@@ -1,0 +1,7 @@
+{
+  "status": "Follow-up after seeing the 10G regression on Easy and Medium. Keep the original selections and primary endpoint. All follow-up results on WIDER validation are exploratory.",
+  "idea": "Fit a smooth IoU crossing objective near 0.5 with relative movement regularization. Calibrate the confidence residual using only within-anchor evidence conditional on the original score, with a background operating-point anchor. Fold into the same filters.",
+  "selection": "Same training and dev partition. On dev only, use nested valid face height proxies >=50, >=25, >=10 original pixels. These are scale robustness checks, not official difficulty labels. Select a single map maximizing the smallest gain among three proxies plus 0.25 times their average gain. Include unchanged weights with score 0.",
+  "ablations": "Compare the selected map with original, scores only, boxes only, per-anchor only, no landmarks, a simple constant shift and size correction, and the same geometry using the squared-error objective. Score/box ablations at unit strength included if a gain is zero.",
+  "evaluation": "Equal graph, one 640 forward, identical decoding. Report validation AP and paired intervals separately. No promotion based on validation."
+}

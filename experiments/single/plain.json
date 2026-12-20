@@ -1,0 +1,7 @@
+{
+  "purpose": "Exploratory equal-MAC extension to the strongest local 640 detector. Its original WIDER AP is known. No changes to the registered GNKPS endpoint.",
+  "fit": "First 1024 images of the same de-duplicated fit partition, all 1024 dev images. No keypoint features. No change in classifier, resolution, output shapes or thresholds.",
+  "selection": "Compare signed and reflection-even center regression by the fixed objective in center.json. Each gets the same 16 gains. Fit and tune a separate constant-only baseline. Do not replace any selection using the validation results.",
+  "ablation": "At the selected gain, hold the intercept fixed as a constant-only fit, omit the other anchor, and remove horizontal and vertical components. Also report the separately tuned constant baseline. Use real original and deployed ONNX runs for endpoints. Diagnostic replays may recover the original responses by inverting the affine map before decoding. Verify against the original AP.",
+  "speed": "Run the same matched 160 frames, four rotations, ten warm-up frames."
+}

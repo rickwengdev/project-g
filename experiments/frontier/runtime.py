@@ -16,11 +16,11 @@ def model_file(name):
 
 
 class Session:
-    def __init__(self, name, size, coreml=False):
+    def __init__(self, name, size, coreml=False, *, file=None):
         cfg = rt.SessionOptions()
         cfg.log_severity_level = 3
         cfg.inter_op_num_threads = cfg.intra_op_num_threads = 1
-        file = model_file(name)
+        file = model_file(name) if file is None else file
         providers = ["CPUExecutionProvider"]
         model = str(file)
         if coreml:
