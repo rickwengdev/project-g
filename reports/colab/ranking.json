@@ -1,0 +1,191 @@
+{
+  "easy": {
+    "goal": 6781,
+    "motion": {
+      "at_half": {
+        "tp": 6781,
+        "fp": 676,
+        "precision": 0.9093469223548344
+      },
+      "matched": {
+        "tp": 6781,
+        "fp": 673,
+        "precision": 0.9097129058223773
+      }
+    },
+    "joint": {
+      "at_half": {
+        "tp": 6784,
+        "fp": 1242,
+        "precision": 0.8452529279840518
+      },
+      "matched": {
+        "tp": 6781,
+        "fp": 1201,
+        "precision": 0.8495364570283137
+      }
+    },
+    "fixed": {
+      "at_half": {
+        "tp": 6822,
+        "fp": 1100,
+        "precision": 0.8611461752082807
+      },
+      "matched": {
+        "tp": 6781,
+        "fp": 813,
+        "precision": 0.8929417961548591
+      }
+    },
+    "nodistill": {
+      "at_half": {
+        "tp": 6824,
+        "fp": 1030,
+        "precision": 0.868856633562516
+      },
+      "matched": {
+        "tp": 6781,
+        "fp": 711,
+        "precision": 0.9050987720234918
+      }
+    },
+    "guard": {
+      "at_half": {
+        "tp": 6785,
+        "fp": 738,
+        "precision": 0.9019008374318755
+      },
+      "matched": {
+        "tp": 6781,
+        "fp": 679,
+        "precision": 0.9089812332439678
+      }
+    }
+  },
+  "medium": {
+    "goal": 12082,
+    "motion": {
+      "at_half": {
+        "tp": 12082,
+        "fp": 676,
+        "precision": 0.9470136385013325
+      },
+      "matched": {
+        "tp": 12082,
+        "fp": 673,
+        "precision": 0.9472363778910231
+      }
+    },
+    "joint": {
+      "at_half": {
+        "tp": 12187,
+        "fp": 1243,
+        "precision": 0.907446016381236
+      },
+      "matched": {
+        "tp": 12082,
+        "fp": 911,
+        "precision": 0.9298853228661587
+      }
+    },
+    "fixed": {
+      "at_half": {
+        "tp": 12200,
+        "fp": 1100,
+        "precision": 0.9172932330827067
+      },
+      "matched": {
+        "tp": 12082,
+        "fp": 758,
+        "precision": 0.9409657320872274
+      }
+    },
+    "nodistill": {
+      "at_half": {
+        "tp": 12211,
+        "fp": 1031,
+        "precision": 0.9221416704425314
+      },
+      "matched": {
+        "tp": 12082,
+        "fp": 681,
+        "precision": 0.9466426388780067
+      }
+    },
+    "guard": {
+      "at_half": {
+        "tp": 12108,
+        "fp": 738,
+        "precision": 0.9425502101821579
+      },
+      "matched": {
+        "tp": 12082,
+        "fp": 672,
+        "precision": 0.9473106476399561
+      }
+    }
+  },
+  "hard": {
+    "goal": 21146,
+    "motion": {
+      "at_half": {
+        "tp": 21146,
+        "fp": 676,
+        "precision": 0.9690220878013014
+      },
+      "matched": {
+        "tp": 21146,
+        "fp": 676,
+        "precision": 0.9690220878013014
+      }
+    },
+    "joint": {
+      "at_half": {
+        "tp": 22616,
+        "fp": 1243,
+        "precision": 0.9479022591055786
+      },
+      "matched": {
+        "tp": 21146,
+        "fp": 752,
+        "precision": 0.9656589642889761
+      }
+    },
+    "fixed": {
+      "at_half": {
+        "tp": 22558,
+        "fp": 1100,
+        "precision": 0.9535041000929918
+      },
+      "matched": {
+        "tp": 21146,
+        "fp": 679,
+        "precision": 0.9688888888888889
+      }
+    },
+    "nodistill": {
+      "at_half": {
+        "tp": 21975,
+        "fp": 1031,
+        "precision": 0.9551856037555421
+      },
+      "matched": {
+        "tp": 21146,
+        "fp": 798,
+        "precision": 0.9636347065257018
+      }
+    },
+    "guard": {
+      "at_half": {
+        "tp": 21463,
+        "fp": 738,
+        "precision": 0.9667582541326967
+      },
+      "matched": {
+        "tp": 21146,
+        "fp": 655,
+        "precision": 0.9699555066281363
+      }
+    }
+  }
+}

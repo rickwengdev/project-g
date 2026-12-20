@@ -1,5 +1,16 @@
 # Project G｜本機人臉辨識與外觀年齡估計
 
+## Colab 聯合訓練與感受野診斷
+
+[實驗結果](reports/colab/README.md)　[完整消融](reports/colab/diagnosis.md)　[互動圖表](reports/colab/comparison.html)　[實作與重建](experiments/colab/README.md)
+
+固定 640×640、單次推論與相同的卷積乘加次數，原始感受野重新微調使 WIDER Hard 由首輪的 84.723% 回升至 85.317%。純定位版仍為 85.595%。外部兩組額外驗收中，固定原始感受野的全量微調均高於純定位版。分層更新未通過開發確認，未切換原有預設。以下指令僅讀取本機模型，不會開啟 Colab 工作階段。
+
+```sh
+./face --coreml detect ~/Pictures/group.jpg --backbone scrfd34plain --variant motion
+./face --coreml detect ~/Pictures/group.jpg --backbone scrfd34plain --variant fixed
+```
+
 ## 固定定位權重與跨域排序
 
 [實驗結果](reports/robust/README.md)　[互動消融](reports/robust/comparison.html)　[中文論文草稿](research_notes/robust_ranking_zh.md)　[執行與重建](experiments/robust/README.md)

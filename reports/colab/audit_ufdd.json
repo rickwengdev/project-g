@@ -1,0 +1,158 @@
+{
+  "reps": 4000,
+  "seed": 482817,
+  "family": [
+    "motion",
+    "fixed"
+  ],
+  "comparisons": 8,
+  "all_positive": false,
+  "all_simultaneous_lower_positive": false,
+  "results": {
+    "motion": {
+      "overall": {
+        "ap": 0.791161941198452,
+        "selected_minus_pp": 0.4096630699400694,
+        "ci95_pp": [
+          0.1853351193715741,
+          0.7396030972191565
+        ],
+        "simultaneous_lower_pp": 0.15724441887501772
+      },
+      "height50": {
+        "ap": 0.8047431754870105,
+        "selected_minus_pp": 0.32643684009722174,
+        "ci95_pp": [
+          -0.26587410546434653,
+          1.0889679300102957
+        ],
+        "simultaneous_lower_pp": -0.41782832048375773
+      },
+      "height25": {
+        "ap": 0.9209182120353379,
+        "selected_minus_pp": 0.07690225479941581,
+        "ci95_pp": [
+          -0.0761754312769819,
+          0.24447503724671196
+        ],
+        "simultaneous_lower_pp": -0.12295624480381177
+      },
+      "height10": {
+        "ap": 0.8908180197664158,
+        "selected_minus_pp": 0.2687471651869888,
+        "ci95_pp": [
+          0.0474265381631489,
+          0.6705456266475046
+        ],
+        "simultaneous_lower_pp": 0.024668896153407435
+      }
+    },
+    "fixed": {
+      "overall": {
+        "ap": 0.8040756902136807,
+        "selected_minus_pp": -0.8817118315828099,
+        "ci95_pp": [
+          -1.7247529932641283,
+          -0.16929225873455828
+        ],
+        "simultaneous_lower_pp": -1.9691043136404895
+      },
+      "height50": {
+        "ap": 0.8237299846753134,
+        "selected_minus_pp": -1.572244078733076,
+        "ci95_pp": [
+          -3.9570996278805532,
+          0.07377488775222911
+        ],
+        "simultaneous_lower_pp": -4.913464055249925
+      },
+      "height25": {
+        "ap": 0.9243436855918198,
+        "selected_minus_pp": -0.265645100848777,
+        "ci95_pp": [
+          -0.8302094439504223,
+          0.20989847900609487
+        ],
+        "simultaneous_lower_pp": -1.0079027154556985
+      },
+      "height10": {
+        "ap": 0.8976223909567098,
+        "selected_minus_pp": -0.41168995384240903,
+        "ci95_pp": [
+          -1.1811332027204247,
+          0.27791425286873006
+        ],
+        "simultaneous_lower_pp": -1.456691905668577
+      }
+    },
+    "selected": {
+      "overall": {
+        "ap": 0.7952585718978527,
+        "selected_minus_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "simultaneous_lower_pp": null
+      },
+      "height50": {
+        "ap": 0.8080075438879827,
+        "selected_minus_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "simultaneous_lower_pp": null
+      },
+      "height25": {
+        "ap": 0.921687234583332,
+        "selected_minus_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "simultaneous_lower_pp": null
+      },
+      "height10": {
+        "ap": 0.8935054914182857,
+        "selected_minus_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "simultaneous_lower_pp": null
+      }
+    }
+  },
+  "at_half": {
+    "motion": {
+      "ap50": 0.791161941198452,
+      "target_count": 827,
+      "correct_at_half": 571,
+      "false_at_half": 72,
+      "fp_in_empty_at_half": 30,
+      "empty_images_with_fp_at_half": 30
+    },
+    "fixed": {
+      "ap50": 0.8040756902136807,
+      "target_count": 827,
+      "correct_at_half": 585,
+      "false_at_half": 74,
+      "fp_in_empty_at_half": 25,
+      "empty_images_with_fp_at_half": 25
+    },
+    "guard": {
+      "ap50": 0.7952585718978527,
+      "target_count": 827,
+      "correct_at_half": 573,
+      "false_at_half": 69,
+      "fp_in_empty_at_half": 28,
+      "empty_images_with_fp_at_half": 28
+    }
+  },
+  "images": 512,
+  "selected": "guard",
+  "empty": 281,
+  "freeze": "10a178d5bc02cf7687c7d0b630e2680a32c7343c0502c39578b6c491f080dc93",
+  "retained_on_dev": "motion"
+}

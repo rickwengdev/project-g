@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-Hant"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project G　感受野、權重與蒸餾對照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f7;color:#162c42;font:15px/1.65 system-ui,"PingFang TC",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1070px;margin:auto;padding:36px 22px}header{font-size:13px;color:#4c6073;letter-spacing:.05em}header b{display:inline-block;padding:4px 10px;background:#18344b;color:white;border-radius:5px;margin-right:13px}h1{font-size:clamp(24px,4vw,36px);margin:18px 0 0}h2{font-size:21px;margin:28px 0 6px}p{margin:5px 0 13px;color:#496074}.card,figure,.stats div{border:1px solid #d6dfe6;border-radius:12px;background:#fff;overflow:auto}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:21px 0}.stats div{padding:12px 16px;color:#4c6073;font-size:13px}.stats strong{display:block;font-size:23px;color:#13334b}nav{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}button,select{border:1px solid #afc0cb;color:#24455e;border-radius:7px;padding:9px 13px;background:white;font-size:14px;cursor:pointer}button[aria-pressed=true]{background:#173e57;color:white;border-color:#173e57}table{width:100%;border-collapse:collapse;min-width:660px;font-size:14px}td,th{text-align:right;padding:9px 13px;border-bottom:1px solid #e2e8ee;white-space:nowrap}th{font-size:13px;background:#e7edf2}td:first-child,th:first-child{text-align:left}tr.best{background:#e8f1ff;font-weight:600}figure{padding:16px;margin:0}figcaption{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}#plot{display:block;width:100%;min-width:540px}#cursor{display:block;width:100%;accent-color:#126d67}#readout{font-size:14px}#readout b{color:#057067}small{display:block;color:#586c7b;font-size:13px;margin:10px 0}.up{color:#007365}.down{color:#ae402d}footer{margin:24px 0;color:#4d6374}a{color:#255c92}@media(max-width:670px){.stats{grid-template-columns:1fr 1fr}main{padding:20px 14px}}
+</style>
+<main>
+<header><b>PROJECT G</b> COLAB GPU　/　APPLE SILICON</header>
+<h1>感受野、權重與蒸餾對照</h1>
+<p>同一個初始模型，三次獨立訓練。部署時固定單骨幹、640 × 640、每張影像一次前向推論。</p>
+<section id="stats" class="stats"></section>
+<h2>同資料配對比較</h2>
+<nav id="tabs"><button data-source="wider">WIDER FACE 公開驗證</button><button data-source="oi">Open Images 留出集</button><button data-source="ufdd">UFDD 留出集</button></nav>
+<div class="card"><table id="results"></table></div>
+<small id="context"></small>
+<div class="card"><table id="paired"></table></div>
+<small>配對差值的單位為百分點，附 4,000 次重抽的 95% 區間。綠色為區間全正，橘色為全負。留出集是首輪獨立驗收、後續共用診斷。</small>
+<h2>首輪 AP 變化拆解</h2>
+<p>從純定位版起算，先加入無蒸餾的權重更新，再加回教師損失，最後改用首輪感受野重訓。數值是百分點，反映此順序下的差異。</p>
+<div class="card"><table id="effects"></table></div>
+<h2>感受野與權重的交叉對照</h2>
+<p>固定權重改變感受野，再固定感受野比較權重。還原版沿用同一次訓練的權重，沒有另訓一份原始架構。</p>
+<div class="card"><table id="ablation"></table></div>
+<h2>分類分數與框定位</h2>
+<p>只切換中間尺度的膨脹率，離線交叉交換分數和位置。平均兩種交換順序後，兩項差值相加等於總差。</p>
+<div class="card"><table id="mechanism"></table></div>
+<h2>分層修正的額外驗收</h2>
+<p id="decision"></p>
+<div class="card"><table id="recovery"></table></div>
+<small>兩組各 512 張額外留出圖與上面 768 張組不重疊。只在同一欄內比較。</small>
+<h2>訓練過程</h2><nav id="training"><button data-run="training">首輪搜尋</button><button data-run="fixed_training">原始感受野</button><button data-run="nodistill_training">無蒸餾</button></nav>
+<figure>
+<figcaption><select id="series" aria-label="指標"><option value="cosine">兩個資料來源的梯度餘弦</option><option value="loss">每批訓練損失</option><option value="norm">裁剪前梯度範數</option></select><span id="readout"></span></figcaption>
+<svg viewBox="0 0 900 208" id="plot" role="img" aria-label="每步訓練指標"></svg>
+<input type="range" id="cursor" min="1" value="1" aria-label="第幾步">
+<small>拖曳滑桿檢視每一步。餘弦小於零時啟用衝突投影。每批的影像難度和人臉數不同，損失曲線不等於 AP。</small>
+</figure>
+<h2>本機配對延遲</h2>
+<div class="card"><table id="timing"></table></div>
+<small>各模型在同樣 160 張圖片輪替三次。包含前處理、網路推論、解碼及去重，排除載入及影像解碼。YOLO 的卷積算量不同。</small>
+<footer><a href="README.md">研究說明</a>　<a href="tables.md">首輪測量</a>　<a href="diagnosis.md">完整消融</a></footer>
+</main>
+<script>
+const d=__RESULTS__, el=id=>document.getElementById(id),sign=v=>(v>0?"+":"")+v.toFixed(3);
+let t=d.training;
+const header=a=>"<tr>"+a.map(v=>"<th>"+v+"</th>").join("")+"</tr>";
+const row=(a,main=false)=>'<tr class="'+(main?'best':'')+'">'+a.map(v=>"<td>"+v+"</td>").join("")+"</tr>";
+const pct=v=>(100*v).toFixed(3)+"%";
+el("stats").innerHTML=[["GPU",t.gpu],["訓練影像",t.examples.toLocaleString()],["衝突步數",t.conflicts+" / "+t.steps],["每張卷積 MAC",(d.graph.budget.conv_mac/1e9).toFixed(3)+" G"]].map(([a,b])=>"<div>"+a+"<strong>"+b+"</strong></div>").join("");
+function select(source){
+ document.querySelectorAll('[data-source]').forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.source===source)));
+ const r=d[source],pub=source==="wider",cols=pub?["easy","medium","hard"]:["overall","height50","height25","height10"],m=pub?"hard":"overall";
+ const titles=pub?["Easy","Medium","Hard"]:["整體","≥50 px","≥25 px","≥10 px"];
+ const rows=d.contrasts.panels[source], pairs=d.contrasts.contrasts[source];
+ el("results").innerHTML=header(["版本",...titles])+Object.entries(rows).map(([k,v])=>row([d.labels[k],...v.map(pct)],k==="fixed")).join("");
+ const show=q=>{const a=q.ci95_pp,c=a[0]>0?"up":a[1]<0?"down":"";return '<span class="'+c+'">'+sign(q.selected_minus_pp)+' ['+sign(a[0])+', '+sign(a[1])+']</span>'};
+ el("paired").innerHTML=header(["差值方向",...titles])+Object.entries(pairs).map(([k,v])=>row([k.split("−").map(x=>d.labels[x]).join(" 減 "),...cols.map(c=>show(v[c]))])).join("");
+ el("effects").innerHTML=header(["分組","其他訓練更新","蒸餾損失","感受野及重訓","合計"])+cols.map((k,i)=>row([titles[i],...["remaining","distillation","field","total"].map(term=>sign(d.contrasts.decomposition[source][k][term].pp))])).join("");
+ el("context").textContent=r.images.toLocaleString()+" 張影像。藍底為原始感受野獨立重訓。"+(pub?"完整驗證集，沿用官方難度索引。":"無臉圖共 "+r.empty+" 張，臉高組別可重疊，與官方 WIDER 難度不同。");
+}
+el("tabs").onclick=e=>{if(e.target.dataset.source)select(e.target.dataset.source)};
+el("ablation").innerHTML=header(["組合","膨脹率","Easy","Medium","Hard"])+Object.entries(d.ablation.ap).map(([k,v])=>row([d.labels[k],(["motion","restored"].includes(k)?[1,1,1]:t.dilation).join(", "),...Object.values(v).map(pct)],k==="joint")).join("");
+el("timing").innerHTML=header(["版本","中位 ms","p95 ms","相對純定位版 %","95% 區間"])+["motion","balanced","selected","fixed","nodistill","guard"].map(k=>{const q=d.timing[k];return row([d.labels[k],q.p50_ms.toFixed(3),q.p95_ms.toFixed(3),sign(q.change_pct),q.ci95_pct.map(sign).join(" 至 ")],k==="selected")}).join("");
+el("mechanism").innerHTML=header(["固定權重","變動來源","ΔEasy","ΔMedium","ΔHard"])+["initial","trained"].map(k=>Object.entries(d[k+"_mechanism"].effects).map(([key,v])=>row([k==="initial"?"初始":"首輪學得",({score:"分類分數",box:"框位置",total:"總差",interaction:"交互作用"})[key],...Object.values(v).map(m=>sign(m.pp))],key==="total")).join("")).join("");
+el("decision").textContent="特徵、分類、回歸三組更新倍率分別為 "+d.guard.spec.join("、")+"。"+(d.guard.confirmed?"開發確認通過。":"開發確認未通過，候選只用於診斷。");
+el("recovery").innerHTML=header(["模型","WIDER Easy","Medium","Hard","新 Open Images","新 UFDD"])+["motion","fixed","selected"].map(k=>row([d.labels[k==="selected"?"guard":k],...Object.values(d.audit_wider.results[k]).map(v=>pct(v.ap)),pct(d.audit_oi.results[k].overall.ap),pct(d.audit_ufdd.results[k].overall.ap)],k==="selected")).join("");
+el("training").onclick=e=>{if(e.target.dataset.run){t=d[e.target.dataset.run];el("cursor").value=t.steps;el("stats").children[2].querySelector("strong").textContent=t.conflicts+" / "+t.steps;chart()}};
+el("cursor").max=t.steps;el("cursor").value=t.steps;
+function chart(){
+ const prop=el("series").value,i=Number(el("cursor").value)-1,h=t.history;
+ const sets=prop==="loss"?[0,1].map(j=>h.map(r=>r.loss[j])):[h.map(r=>r[prop])];
+ const lo=Math.min(0,...sets.flat()),hi=Math.max(.001,...sets.flat()),x=j=>54+j*832/(h.length-1),y=v=>181-164*(v-lo)/(hi-lo);
+ let graph="";
+ for(let j=0;j<=4;j++){const v=lo+(hi-lo)*j/4;graph+='<path stroke="#e3eaee" d="M54 '+y(v)+' H886"/><text fill="#43586c" font-size="12" x="2" y="'+(y(v)+4)+'">'+v.toFixed(2)+'</text>'}
+ graph+='<path stroke="#8197a6" d="M54 '+y(0)+' H886"/><path stroke="#526d80" stroke-dasharray="3 3" d="M'+x(i)+' 12 V182"/>';
+ sets.forEach((s,j)=>{const c=j?"#c15b33":"#00756f";graph+='<polyline fill="none" stroke="'+c+'" stroke-width="1.55" points="'+s.map((v,k)=>x(k)+','+y(v)).join(" ")+'"/><circle fill="'+c+'" cx="'+x(i)+'" cy="'+y(s[i])+'" r="4"/>'});
+ el("plot").innerHTML=graph;
+ el("readout").innerHTML='第 '+(i+1)+' 步　<b>'+(prop==="loss"?'WIDER ':'')+sets[0][i].toFixed(4)+'</b>'+(sets[1]?'　<span style="color:#ae402d">UFDD '+sets[1][i].toFixed(4)+'</span>':'');
+}
+el("series").onchange=el("cursor").oninput=chart;select("wider");chart();
+</script>
+</html>

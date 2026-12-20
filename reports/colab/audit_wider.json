@@ -1,0 +1,119 @@
+{
+  "reps": 4000,
+  "seed": 482817,
+  "family": [
+    "motion",
+    "fixed"
+  ],
+  "comparisons": 6,
+  "all_positive": false,
+  "all_simultaneous_lower_positive": false,
+  "results": {
+    "motion": {
+      "easy": {
+        "ap": 0.960140095090612,
+        "selected_minus_pp": -0.054847976456773306,
+        "ci95_pp": [
+          -0.14917611506467698,
+          0.04079309204673006
+        ],
+        "simultaneous_lower_pp": -0.1672341542099473
+      },
+      "medium": {
+        "ap": 0.9480920956029535,
+        "selected_minus_pp": -0.049394351567877415,
+        "ci95_pp": [
+          -0.1346515651616731,
+          0.035264866898049314
+        ],
+        "simultaneous_lower_pp": -0.15098151943957194
+      },
+      "hard": {
+        "ap": 0.8559469421441438,
+        "selected_minus_pp": -0.04195495743910538,
+        "ci95_pp": [
+          -0.166188430945719,
+          0.10704008301802181
+        ],
+        "simultaneous_lower_pp": -0.18866358610749256
+      }
+    },
+    "fixed": {
+      "easy": {
+        "ap": 0.9587635731060941,
+        "selected_minus_pp": 0.08280422199502535,
+        "ci95_pp": [
+          -0.029451011573439767,
+          0.21000212410068692
+        ],
+        "simultaneous_lower_pp": -0.053439105925314756
+      },
+      "medium": {
+        "ap": 0.9460673808300383,
+        "selected_minus_pp": 0.15307712572364407,
+        "ci95_pp": [
+          0.0607719458751077,
+          0.25385509280771296
+        ],
+        "simultaneous_lower_pp": 0.040988896130673975
+      },
+      "hard": {
+        "ap": 0.8531660858393963,
+        "selected_minus_pp": 0.2361306730356394,
+        "ci95_pp": [
+          0.12358241019275212,
+          0.3387423360417341
+        ],
+        "simultaneous_lower_pp": 0.08940543252807714
+      }
+    },
+    "selected": {
+      "easy": {
+        "ap": 0.9595916153260443,
+        "selected_minus_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "simultaneous_lower_pp": null
+      },
+      "medium": {
+        "ap": 0.9475981520872747,
+        "selected_minus_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "simultaneous_lower_pp": null
+      },
+      "hard": {
+        "ap": 0.8555273925697527,
+        "selected_minus_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "simultaneous_lower_pp": null
+      }
+    }
+  },
+  "at_half": {
+    "motion": {
+      "correct_at_half": 21146,
+      "false_at_half": 676
+    },
+    "fixed": {
+      "correct_at_half": 22558,
+      "false_at_half": 1100
+    },
+    "guard": {
+      "correct_at_half": 21463,
+      "false_at_half": 738
+    }
+  },
+  "images": 3226,
+  "selected": "guard",
+  "empty": 0,
+  "freeze": "10a178d5bc02cf7687c7d0b630e2680a32c7343c0502c39578b6c491f080dc93",
+  "retained_on_dev": "motion"
+}
