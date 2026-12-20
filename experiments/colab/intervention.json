@@ -1,0 +1,9 @@
+{
+  "status": "Mechanism-focused extension after observing the public and first follow-up panels. No reuse of either for selecting coefficients. No activation of a default model.",
+  "reason": "The pre-NMS search proxy chose 121 despite losing AP on all three WIDER development size groups. Constrain topology by post-NMS AP and isolate the effect of adapting the feature extractor, score filters and localization filters.",
+  "source": "Blend original motion and original-field fine-tune, at 111. Use the same signs and gain of the frozen motion baseline. Each filter is interpolated offline, with one backbone and no new deployable operations.",
+  "grid": "Per block zero, quarter and full update. Three blocks: upstream including shared tower, terminal classification, terminal regression including scales. Compare all 27 combinations on development only. Use dev 192:352 per domain (same seeded order) and 352:512 confirmation. No domain is part of the new holdout.",
+  "decision": "Maximize worst of WIDER height >=50,25,10 and UFDD overall AP differences versus motion plus 0.25 times average. Require worst >= -0.05pp and no more empty alarms at .5. Include unchanged weights. On confirmation require same eligibility and strictly positive objective. If confirmation fails retain motion and report the rejected candidate separately.",
+  "audit": "Draw next 512 UFDD and 512 Open Images (256 verified positive, 256 verified negative) in pre-existing hashed order excluding earlier panels and exact duplicates. Compare fixed, motion, and the dev candidate. No search after unblinding.",
+  "size":512
+}
