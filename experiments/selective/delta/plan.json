@@ -1,0 +1,9 @@
+{
+  "stage": "Exploratory development, not a fresh benchmark. Designed after the earlier localization work. Do not use sealed four-domain panels.",
+  "models":"All 26 non-derived checkpoints, equal weight within each family and equal across the nine families. No target-family peers.",
+  "data":"First 160 WIDER fit frames calibrate reference detectors using source annotations. Second 160 provide unlabelled correspondences, fixed mutual IoU >=.45 and >=4 peers at score >=.4. First pool all, then remove one reference family at a time on identical correspondences. Existing forecast and AP controls use disjoint 512 WIDER train-dev photos. No optimizer uses their labels.",
+  "parameters":"Center x,y in original pixels, log width and height. One robust solve per coordinate in its own units. No head-specific hyperparameters. Constant shift or affine function of four log-size groups <16,16-32,32-64,>=64 pixels by geometric mean side length, using coordinates -1.5,-0.5,0.5,1.5. Minimum 24 pairs across 8 frames per supported group. Weighted by pair count. Unsupported groups use the global constant. No damping on identified designs.",
+  "uncertainty":"Maximum distance of deletion-scenario gradients from pooled gradient in the inverse curvature metric. A deterministic stress set. It cannot cover unknown common bias without more assumptions.",
+  "primary":"Robust affine 4D vs unchanged and vs old calibrated constant translation. Co-primary diagnostic: difference from the identical unshrunk 4D operator, to isolate the solver. AP75 primary, AP50 safeguard, per-model gains and macro-average. Same 512 frames and fixed scores/order, no repeat NMS. Local all-valid AP, not official WIDER val.",
+  "controls":["zero","half","relative","corrected","direct160","by_size","constant2","constant4_plain","constant4","affine2","affine4_plain","affine4"]
+}

@@ -1,0 +1,60 @@
+{
+  "scope": "Public WIDER validation development. Not a blind assessment.",
+  "views": [
+    "y7",
+    "high",
+    "wide",
+    "tiny"
+  ],
+  "images": 3226,
+  "proposals": 994651,
+  "source_sha256": "1138540852d5587d81d0163dc20ff32d5004661afe72e4613d72a1f3c328a207",
+  "v1_sha256": "fc4a988abcd67529fe05f5c13573a4309587702bed887a777c3a36b1bce07ecd",
+  "reference": {
+    "ap50": {
+      "easy": 0.9717108832730555,
+      "medium": 0.9629758547798635,
+      "hard": 0.9171612593536567
+    },
+    "ap75": {
+      "easy": 0.8011804995171754,
+      "medium": 0.7671750681543725,
+      "hard": 0.5796716808208577
+    },
+    "views": [
+      "y7",
+      "high",
+      "wide",
+      "tiny"
+    ],
+    "fusion_seconds": 3.5813272919040173,
+    "n": 552450
+  },
+  "metrics": {
+    "ap50": {
+      "easy": 0.9717108832730555,
+      "medium": 0.9629758547798635,
+      "hard": 0.9171612593536567
+    },
+    "ap75": {
+      "easy": 0.8011804995171754,
+      "medium": 0.7671750681543725,
+      "hard": 0.5796716808208577
+    },
+    "fusion_seconds": 3.884996083099395,
+    "n": 552450,
+    "n_above_cap": 0
+  },
+  "delta_pp": {
+    "ap50": {
+      "easy": 0.0,
+      "medium": 0.0,
+      "hard": 0.0
+    },
+    "ap75": {
+      "easy": 0.0,
+      "medium": 0.0,
+      "hard": 0.0
+    }
+  }
+}

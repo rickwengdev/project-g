@@ -1,0 +1,137 @@
+{
+  "scope": "Decoded boxes only. Does not test moving a transform through raw heads or NMS.",
+  "code": "b9a39091a5f224935c78c12b3eb948a05c8484cac440145d7bb99ff57fec4e08",
+  "coefficients": "991bcdc97a5b61fd6ddf2e3d5abc69e5c33dfd97c3de1f2c1cf6b4ec414f0f7f",
+  "models": {
+    "m6n": {
+      "count": 46686,
+      "max_px_difference": 0.0,
+      "identical_ranking": true
+    },
+    "m6s": {
+      "count": 33415,
+      "max_px_difference": 0.0,
+      "identical_ranking": true
+    },
+    "retina50": {
+      "count": 6815,
+      "max_px_difference": 0.0,
+      "identical_ranking": true
+    },
+    "scrfd05": {
+      "count": 62833,
+      "max_px_difference": 0.0,
+      "identical_ranking": true
+    },
+    "scrfd05plain": {
+      "count": 63687,
+      "max_px_difference": 0.0,
+      "identical_ranking": true
+    },
+    "scrfd10": {
+      "count": 33262,
+      "max_px_difference": 0.0,
+      "identical_ranking": true
+    },
+    "scrfd1g": {
+      "count": 54246,
+      "max_px_difference": 0.0,
+      "identical_ranking": true
+    },
+    "scrfd25": {
+      "count": 48826,
+      "max_px_difference": 0.0,
+      "identical_ranking": true
+    },
+    "scrfd34": {
+      "count": 35490,
+      "max_px_difference": 0.0,
+      "identical_ranking": true
+    },
+    "scrfd34plain": {
+      "count": 30357,
+      "max_px_difference": 0.0,
+      "identical_ranking": true
+    },
+    "y5n": {
+      "count": 9245,
+      "max_px_difference": 0.0,
+      "identical_ranking": true
+    },
+    "y5s": {
+      "count": 9503,
+      "max_px_difference": 0.0,
+      "identical_ranking": true
+    },
+    "y7": {
+      "count": 8410,
+      "max_px_difference": 0.0,
+      "identical_ranking": true
+    },
+    "y7s": {
+      "count": 8286,
+      "max_px_difference": 0.0,
+      "identical_ranking": true
+    },
+    "yolo11m": {
+      "count": 7601,
+      "max_px_difference": 0.0,
+      "identical_ranking": true
+    },
+    "yolo11n": {
+      "count": 8211,
+      "max_px_difference": 0.0,
+      "identical_ranking": true
+    },
+    "yolo11s": {
+      "count": 7628,
+      "max_px_difference": 0.0,
+      "identical_ranking": true
+    },
+    "yolo12l": {
+      "count": 7610,
+      "max_px_difference": 0.0,
+      "identical_ranking": true
+    },
+    "yolo12m": {
+      "count": 7693,
+      "max_px_difference": 0.0,
+      "identical_ranking": true
+    },
+    "yolo12s": {
+      "count": 7759,
+      "max_px_difference": 0.0,
+      "identical_ranking": true
+    },
+    "yolo5m": {
+      "count": 9091,
+      "max_px_difference": 0.0,
+      "identical_ranking": true
+    },
+    "yolo8n": {
+      "count": 7422,
+      "max_px_difference": 0.0,
+      "identical_ranking": true
+    },
+    "ys05": {
+      "count": 63292,
+      "max_px_difference": 0.0,
+      "identical_ranking": true
+    },
+    "ys10": {
+      "count": 35097,
+      "max_px_difference": 0.0,
+      "identical_ranking": true
+    },
+    "ys25": {
+      "count": 49225,
+      "max_px_difference": 0.0,
+      "identical_ranking": true
+    },
+    "yunet": {
+      "count": 43335,
+      "max_px_difference": 0.0,
+      "identical_ranking": true
+    }
+  }
+}

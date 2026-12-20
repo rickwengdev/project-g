@@ -1,0 +1,24 @@
+{
+  "scope": "Public WIDER validation only",
+  "filename": "quartet_consensus_v2.npz",
+  "sha256": "bfd35646fd08b6f3ed2ae436697800c755e283d60745d35b6802368cb185107b",
+  "bytes": 11009445,
+  "images": 3226,
+  "predictions": 592139,
+  "frozen_sha256": "3c68cf2d0cfa3e55bb872ca71af703247367050c09ab5f7a9bc7bb818476a07c",
+  "metrics": {
+    "ap50": {
+      "easy": 0.9753749515344191,
+      "medium": 0.9661924140377475,
+      "hard": 0.9198847128341164
+    },
+    "ap75": {
+      "easy": 0.8147259664291793,
+      "medium": 0.7842313535724427,
+      "hard": 0.6124906210817933
+    },
+    "fusion_seconds": 0.7115299159195274,
+    "n": 592139,
+    "n_above_cap": 0
+  }
+}

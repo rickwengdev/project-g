@@ -1,0 +1,68 @@
+{
+  "finalset": "483b5d55c06411ccca78484f647db5bd8ac2034ff2233f9345a1eea33181b04f",
+  "stage": "confirm",
+  "heads": "ec7820bc5fb795f3b50cff4bb5cff1fd5b2c7e1873d69743656882c6962f0f68",
+  "code": {
+    "experiments/universal_delta/face/external.py": "55c316f27f0c338c993c72776256da50dccee3a3d15da83f0b18560e70133585",
+    "experiments/universal_delta/face/calibrate.py": "d1c09ca4b8d56d1915cdffd75a9fef97b13b71ad7c630b9eb785ad31888fdf1f",
+    "experiments/universal_delta/face/build.py": "e407c2f3929fe4d2a55ca9c4aaba1b71609391a33376f3d630062cc25143b4a1",
+    "experiments/universal_delta/face/external.json": "4becf8dd6486aed38becc47abeeefc0a84a1d6ae386e0d191e614ea2fc34f44a",
+    "experiments/universal_delta/face/score.py": "972a109c0fe36781ec740155cd836a9a5ae66f378f0f63cb5a20fa73942e3e6b",
+    "experiments/universal_delta/face/fewshot.py": "12e2d676e8ceca1f6138ce0cb5562f1cd619b6d3acd88eefe8bfdfd9915b9c9c",
+    "experiments/selective/reserve/statistics.py": "e790c75d61deab64821c3768dba7238627428071d4affdf7c7cb85acf83e0fb6",
+    "experiments/selective/finalset/panels.py": "78ba34b1dcdea311ed8164e0131ace1d8ac3ac9871700b4e20c5cd0aa9f59b06",
+    "experiments/selective/explore/pool.py": "1138540852d5587d81d0163dc20ff32d5004661afe72e4613d72a1f3c328a207",
+    "experiments/selective/explore/warm.py": "4c4afc3c7e0d14c20fafc553b8142ffe80b9ffb59209adb455e6179dd2d1dee1",
+    "experiments/selective/explore/local.py": "c557e88c59989cb8b1b22e71b8d268ba44c50f38c809ee6a4f253adabf860dff",
+    "experiments/selective/consensus/improved.py": "0b1f1e82d970ba49dadbb1620821cfb3e2b8003e16b3b7185fd96eef10033393",
+    "experiments/selective/consensus/improved.cpp": "2e4b588572de8bcf48f55222f86026d1659ca79d72d384df26a47d09cd3de30a",
+    "experiments/selective/consensus/context.hpp": "6e56dba1e1ef62f7d206f48a54701d6b965e5854669d132c058b4a83b49296ff",
+    "experiments/selective/explore/compare.py": "41b63ac6dca13c7b02dea602acdc8f82f6d23fcde99b615ddf7f1c0bdd98eee9",
+    "experiments/frontier/collect.py": "90b06a0a6b8d77fb089105bd04b523c1b03d62797d05fd3ce7803438818a6c16",
+    "experiments/frontier/runtime.py": "5890d3353e0cbe33350e268e4092b0b4c601b24f91d9a279dc17897169f42a9c",
+    "experiments/frontier/pyramid.py": "019c3ad1eec3b053e7cb83efb3b1d5788a9e759bb7cda8346bb0e518b9bf39b8",
+    "experiments/l4/common.py": "6bbbbdc01f2841660d463c5d7a505e07ae37d400b227f7ed1439211ea3d48f72",
+    "silicon.py": "76c0072840cde9a8bc7672e6bc2b95abaf27b45a3a49518f4916a5e2f4a61935",
+    "kernels.cpp": "ce654818b8c0be0a43f4d6b04e857635f0e4d85a7759f19d3d86d7f5f74cc0d0"
+  },
+  "design": {
+    "id": "delta_external_02",
+    "purpose": "Two externally held-out image panels for zero target-domain annotation adaptation. Both policies fixed before either is opened. A second explicitly supervised sub-study on the confirmation panel may use 16 or 64 primary annotations chosen by a fixed hash. No tuning on either panel.",
+    "metric": "Primary AP75, AP50 safeguard. Local WIDER-style endpoint-inclusive matching with fixed full-set 1000 normalized score bins. No official cross-dataset leaderboard claim. Re-estimate on the MMD strict subset as a sensitivity only. AFW, PASCAL-Faces, Medical Mask and OI-validation reported separately and domain-equal. Domain-wide calibration labels never enter zero-shot endpoints.",
+    "primary": [
+      "worst4-base",
+      "worst4-constant4",
+      "folded-base",
+      "worst_affine-affine4"
+    ],
+    "analysis": "For each panel: compare AP75 family-balanced and domain-balanced, all 26 non-derived weights, per-scene paired draws shared by all arms within domain, independent draws per domain, 4000 replicates. Eight primary contrasts over the two panels, one-sided lower tail .05/8. Also report pointwise intervals and observed wins. Each arm must have all four domain directions positive vs its comparator, positive corrected aggregate bound and no worse than -0.1pp average AP50 for an across-domain win. The two stages reuse sources and detectors; no model- or dataset-population CI. No adjustment claimed for secondary endpoints.",
+    "few_shot": "Secondary exploratory comparison. Hash rank the primary images of each dataset without reference to annotations or results. For each budget (16,64) share all IDs across variants. For each detector use post-NMS confidence >=.4 and mutual IoU >=.45 to estimate median shifts in center normalized by predicted sides and log sizes on the labelled primary subpopulation. A direct calibration on the target detector and a median transfer from the frozen reference pool excluding the target family are compared. Apply these after the same WIDER worst4 correction and also evaluate a direct target shift from raw boxes. Require 4 pairs minimum per estimator, 3 source detectors minimum for transfer. No confirmation labels are used for fitting.",
+    "engineering": "Separate vote, untrained dynamic and locked consensus V2 fusion on identical four candidate sources. Also compare applying worst4 before the same dynamic fusion, without combining with any new labelled training or selection. No extra photos uploaded to cloud; all external data stay local. Early model weights may have unknown pretraining overlap.",
+    "seed": 9713492
+  },
+  "methods": [
+    "base",
+    "half",
+    "relative",
+    "corrected",
+    "direct160four",
+    "constant4",
+    "affine4",
+    "mean4",
+    "worst4",
+    "worst_affine",
+    "worst_size",
+    "canvas4",
+    "folded"
+  ],
+  "fusion": [
+    "vote",
+    "dynamic",
+    "consensus",
+    "dynamic_worst"
+  ],
+  "inventory": {
+    "primary": "275a73343e65bde4672db4e8f3b0029e3d6815e08c5c946a6433bfc631eb58fc",
+    "confirm": "483b5d55c06411ccca78484f647db5bd8ac2034ff2233f9345a1eea33181b04f"
+  }
+}
