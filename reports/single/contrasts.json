@@ -1,0 +1,106 @@
+{
+  "plain_budget": {
+    "nodes": 398,
+    "conv_layers": 158,
+    "conv_mac": 44875673600,
+    "initializer_elements": 9779310,
+    "file_bytes": 39169161
+  },
+  "diagnostic_graphs": {
+    "scrfd10": {
+      "arms": [
+        "original",
+        "selected",
+        "bias",
+        "tuned_bias",
+        "mean_only",
+        "local_only",
+        "horizontal",
+        "vertical",
+        "unit",
+        "ridge",
+        "own",
+        "without_landmarks",
+        "logits",
+        "prior_free",
+        "prior_bias"
+      ],
+      "cpu_first_2": {
+        "score": {
+          "mae": 0.0,
+          "max": 0.0
+        },
+        "distance_stride_units": {
+          "mae": 1.7966119969514693e-07,
+          "max": 2.1457672119140625e-06
+        },
+        "landmarks": {
+          "mae": 0.0,
+          "max": 0.0
+        }
+      }
+    },
+    "scrfd34": {
+      "arms": [
+        "original",
+        "selected",
+        "bias",
+        "tuned_bias",
+        "mean_only",
+        "local_only",
+        "horizontal",
+        "vertical",
+        "unit",
+        "ridge",
+        "own",
+        "without_landmarks",
+        "logits",
+        "prior_free",
+        "prior_bias"
+      ],
+      "cpu_first_2": {
+        "score": {
+          "mae": 0.0,
+          "max": 0.0
+        },
+        "distance_stride_units": {
+          "mae": 1.025915068453287e-07,
+          "max": 4.291534423828125e-06
+        },
+        "landmarks": {
+          "mae": 0.0,
+          "max": 0.0
+        }
+      }
+    }
+  },
+  "center_minus_plain": {
+    "easy": {
+      "control": 0.9604488860127479,
+      "deployed": 0.9582678244690664,
+      "pp": -0.2181061543681473,
+      "ci95_pp": [
+        -0.7672877091516691,
+        0.30909041961077977
+      ]
+    },
+    "medium": {
+      "control": 0.9479495358119474,
+      "deployed": 0.9479417269950046,
+      "pp": -0.0007808816942844743,
+      "ci95_pp": [
+        -0.2954029567453245,
+        0.36045181387687963
+      ]
+    },
+    "hard": {
+      "control": 0.8516605710865133,
+      "deployed": 0.8472331523386817,
+      "pp": -0.4427418747831591,
+      "ci95_pp": [
+        -0.7526870212093719,
+        0.005054052627584686
+      ]
+    }
+  }
+}

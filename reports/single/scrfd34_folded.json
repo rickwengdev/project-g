@@ -1,0 +1,106 @@
+{
+  "sha256": "59290d745dba5d98b693da26692ff3f79c3046e7ca703bc2fe4fb5f8adaa5c0a",
+  "original_budget": {
+    "nodes": 407,
+    "conv_layers": 161,
+    "conv_mac": 45262745600,
+    "initializer_elements": 9825410,
+    "file_bytes": 39424525
+  },
+  "deployed_budget": {
+    "nodes": 407,
+    "conv_layers": 161,
+    "conv_mac": 45262745600,
+    "initializer_elements": 9825410,
+    "file_bytes": 39424525
+  },
+  "changed_only": [
+    "bbox_head.stride_cls.0.weight",
+    "bbox_head.stride_cls.0.bias",
+    "bbox_head.stride_reg.0.weight",
+    "bbox_head.stride_reg.0.bias"
+  ],
+  "verified_arms": [
+    "original",
+    "selected",
+    "box_only",
+    "score_only",
+    "unshrunk",
+    "own",
+    "without_landmarks",
+    "without_neighbor_logit",
+    "without_neighbor_geometry",
+    "without_symmetry",
+    "without_robust",
+    "diagonal"
+  ],
+  "images": 3226,
+  "total_detections": [
+    216625,
+    165466
+  ],
+  "metrics": {
+    "easy": {
+      "control": 0.9578052492652337,
+      "deployed": 0.955607880059472,
+      "pp": -0.21973692057617455,
+      "ci95_pp": [
+        -0.3021615976000322,
+        -0.12967050230785657
+      ],
+      "deployed_minus_replay_pp": 1.264159665836928e-07
+    },
+    "medium": {
+      "control": 0.9475028093858269,
+      "deployed": 0.9430425093106565,
+      "pp": -0.4460300075170398,
+      "ci95_pp": [
+        -0.6132291497416295,
+        -0.25924251435148266
+      ],
+      "deployed_minus_replay_pp": 5.427359450749236e-07
+    },
+    "hard": {
+      "control": 0.843660332054633,
+      "deployed": 0.8445034622821554,
+      "pp": 0.08431302275224706,
+      "ci95_pp": [
+        -0.055938770547032945,
+        0.23944763075287406
+      ],
+      "deployed_minus_replay_pp": 4.528929897773537e-07
+    }
+  },
+  "hard_lower_bound_positive": false,
+  "all_point_estimates_improved": false,
+  "first_8_images": {
+    "cpu": {
+      "score": {
+        "mae": 2.8955026820653984e-08,
+        "max": 2.384185791015625e-07
+      },
+      "distance_stride_units": {
+        "mae": 2.2747704520043044e-07,
+        "max": 5.7220458984375e-06
+      },
+      "landmarks": {
+        "mae": 0.0,
+        "max": 0.0
+      }
+    },
+    "coreml": {
+      "score": {
+        "mae": 5.3222848350742424e-09,
+        "max": 5.960464477539062e-07
+      },
+      "distance_stride_units": {
+        "mae": 2.858132006622327e-07,
+        "max": 8.58306884765625e-06
+      },
+      "landmarks": {
+        "mae": 0.0,
+        "max": 0.0
+      }
+    }
+  }
+}

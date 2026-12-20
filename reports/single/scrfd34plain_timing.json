@@ -1,0 +1,33 @@
+{
+  "seed": 54972,
+  "frames": 160,
+  "rounds": 4,
+  "warmup": 10,
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "ort": "1.32.0",
+  "backend": "CoreML MLProgram ALL with CPU fallback, ORT 1 thread",
+  "original": {
+    "mean_ms": 53.280437890625,
+    "p50_ms": 53.259541999999996,
+    "p95_ms": 53.5731271,
+    "mean_kept": 53.3,
+    "delta_p50_pct": 0.0,
+    "ci95_pct": [
+      0.0,
+      0.0
+    ],
+    "regression_over_3pct": false
+  },
+  "center": {
+    "mean_ms": 53.16412362656249,
+    "p50_ms": 53.145270499999995,
+    "p95_ms": 53.445422300000004,
+    "mean_kept": 52.3875,
+    "delta_p50_pct": -0.21455591938811525,
+    "ci95_pct": [
+      -0.2430456012362786,
+      -0.18469901200307004
+    ],
+    "regression_over_3pct": false
+  }
+}

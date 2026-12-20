@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project G · 人臉偵測消融</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f7;color:#122946;font:15px/1.65 system-ui,"PingFang TC",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1130px;padding:36px 24px;margin:auto}header{display:flex;align-items:center;gap:12px;font-weight:650;font-size:13px;letter-spacing:.08em}header b{padding:3px 10px;background:#18304e;color:white;border-radius:6px}h1{font-size:clamp(25px,4vw,36px);margin:20px 0 6px;line-height:1.3}p{color:#475c71;margin:6px 0 18px}label{display:grid;gap:5px;font-size:13px;font-weight:600}select{appearance:auto;border:1px solid #b9c6d0;background:white;color:inherit;padding:8px 10px;border-radius:7px;font-size:15px;width:100%}form,.stats{display:grid;gap:12px;grid-template-columns:1.5fr 1.7fr 1fr 1fr}.stats{grid-template-columns:repeat(4,1fr);margin:24px 0 18px}.stats div{padding:13px 15px;background:white;border-radius:10px;border:1px solid #dbe2e6;font-size:13px}.stats strong{display:block;font-size:24px;letter-spacing:-.02em}.panel{overflow:auto;border:1px solid #dbe2e6;background:white;border-radius:12px}table{width:100%;min-width:810px;border-collapse:collapse}th,td{padding:11px 15px;text-align:right;vertical-align:middle;white-space:nowrap}thead{font-size:13px;color:#42596c;background:#e9eef1}td{border-top:1px solid #e5ebef}th:first-child,td:first-child{text-align:left}th:nth-child(3){text-align:center;width:38%}tr.chosen{background:#eaf1ff}small{display:block;color:#52687b;font-size:12px}.track{height:24px;position:relative;background:linear-gradient(to right,transparent 49.8%,#98aaba 49.8%,#98aaba 50.2%,transparent 50.2%)}.track i,.track b{position:absolute;background:currentColor;top:10px;height:4px;border-radius:6px}.track b{top:6px;height:12px;width:12px;transform:translateX(-50%);border:1.5px solid white}.pos{color:#006c64}.neg{color:#ac4224}.flat{color:#536880}footer{font-size:13px;color:#456077;margin-top:15px}#hint{padding:10px 0;margin:0;font-size:14px}a{color:#15489c}@media(max-width:790px){main{padding:22px 14px}form,.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats strong{font-size:19px}.stats div{padding:10px}}
+</style>
+<main>
+<header><b>PROJECT G</b> WIDER FACE　/　VALIDATION</header>
+<h1>單次推論的人臉偵測消融</h1>
+<p>3,226 張驗證圖 · 640 × 640 · 每張圖一個骨幹 · 比較各設定與同骨幹原版的 AP 差值</p>
+<form>
+<label>骨幹<select id="model"><option value="scrfd34plain">34G 無關鍵點</option><option value="scrfd34">34G 有關鍵點</option><option value="scrfd10">10G 有關鍵點</option></select></label>
+<label>實驗<select id="experiment"></select></label>
+<label>難度<select id="level"><option value="hard">Hard</option><option value="medium">Medium</option><option value="easy">Easy</option></select></label>
+<label>排序<select id="order"><option value="listed">實驗順序</option><option value="best">AP 由高到低</option></select></label>
+</form>
+<section class="stats" id="stats"></section>
+<p id="hint"></p>
+<section class="panel"><table>
+<thead><tr><th>設定</th><th>AP</th><th id="axis">差值</th><th>差值與 95% 區間（百分點）</th></tr></thead>
+<tbody id="rows"></tbody>
+</table></section>
+<footer>藍底是依開發集選定的設定。垂直線為原版，圓點為差值，橫線為按事件配對重抽 2,000 次的 95% 區間。綠色表示區間完全高於零，橙色表示完全低於零，灰色表示區間包含零。未校正多重檢定。<br>表中採用消融重算值，匯出圖計時含前後處理。原始主假設是 A 組 34G 有關鍵點版的 Hard 差值，其區間含零。後續實驗均為探索性分析。<br><a href="README.md">研究說明</a> · <a href="tables.md">所有表格</a></footer>
+</main>
+<script>
+const data=__AGGREGATES__;
+const el=id=>document.getElementById(id);
+const groups={center:"C · 中心修正",folded:"A · 聯合修正",margin:"B · 邊界與分數",directional:"D · 方向與邊界",plain:"E · 六輸出中心修正"};
+const labels={original:"原版",selected:"開發集選定",bias:"固定平移",tuned_bias:"獨立調參的固定平移",horizontal:"只修正水平",vertical:"只修正垂直",unit:"兩軸單位增益",unit_horizontal:"水平單位增益",unit_vertical:"垂直單位增益",own:"只看自己",without_neighbor_logit:"移除另一框的分數",without_neighbor_geometry:"移除另一框的幾何資訊",without_landmarks:"移除定位點",unrestricted:"保留左右方向資訊",equivariant:"鏡像等變",score_only:"只改分數",box_only:"只改框",without_symmetry:"移除鏡像約束",without_robust:"移除穩健加權",diagonal:"對角對照",unshrunk:"無收縮",full_score:"全強度分數",full_box:"全強度框",shift_only:"固定分數偏移",without_shift:"無固定分數偏移",squared:"平方誤差",logits:"只看分類訊號",local_only:"只看局部偏移",mean_only:"只看平均偏移",prior_free:"C 組方向修正",prior_bias:"C 組固定平移",ridge:"脊迴歸",full_own:"全強度只看自己",full_without_landmarks:"全強度無定位點"};
+const sign=n=>(n>0?"+":"")+n.toFixed(3);
+function selectGroup(){
+ const model=data[el("model").value];
+ el("experiment").innerHTML=Object.keys(model.runs).map(k=>'<option value="'+k+'">'+groups[k]+'</option>').join("");
+ render();
+}
+function render(){
+ const model=data[el("model").value],group=el("experiment").value,level=el("level").value;
+ const entries=Object.entries(model.runs[group]).map(([name,r])=>[name,...r[level]]);
+ const ceiling=Math.max(.1,Math.ceil(10*Math.max(...entries.flatMap(r=>r.slice(3).map(Math.abs))))/10);
+ const pos=x=>50+50*x/ceiling;
+ const original=entries.find(r=>r[0]==="original"),pick=entries.find(r=>r[0]==="selected");
+ const timing=model.time[group==="plain"?"center":group];
+ el("stats").innerHTML=[["原版 AP",original[1].toFixed(3)+"%"],["選定版 AP",pick[1].toFixed(3)+"%"],["差值（百分點）",sign(pick[2])],["選定版中位延遲",timing?timing.toFixed(3)+" ms":"未測"]].map(r=>"<div>"+r[0]+"<strong>"+r[1]+"</strong></div>").join("");
+ el("axis").textContent="−"+ceiling.toFixed(1)+"　 ←　 0　 →　 +"+ceiling.toFixed(1);
+ el("hint").textContent=(group==="folded"?"A 組原先指定 34G Hard 為主指標。":"探索實驗，已參考較早的驗證結果。")+"同一組內神經網路的乘加次數相同，部分設定可能共用相同權重。";
+ if(el("order").value==="best")entries.sort((a,b)=>b[1]-a[1]);
+ el("rows").innerHTML=entries.map(([k,ap,d,lo,hi])=>{
+ const color=lo>0?"pos":hi<0?"neg":"flat";
+ const text=k==="full"?(group==="plain"?"鏡像不變":"全強度修正"):labels[k]||k;
+ return '<tr class="'+(k==="selected"?"chosen":"")+'"><td>'+text+'<small>'+k+'</small></td><td>'+ap.toFixed(3)+'%</td><td><div class="track '+color+'"><i style="left:'+pos(lo)+'%;width:'+(pos(hi)-pos(lo))+'%"></i><b style="left:'+pos(d)+'%"></b></div></td><td class="'+color+'">'+sign(d)+' ['+sign(lo)+', '+sign(hi)+']</td></tr>';
+ }).join("");
+}
+el("model").onchange=selectGroup;for(const key of ["experiment","level","order"])el(key).onchange=render;selectGroup();
+</script>
+</html>

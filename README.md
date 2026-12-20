@@ -1,5 +1,17 @@
 # Project G｜本機人臉辨識與外觀年齡估計
 
+## 單骨幹 640×640 偵測
+
+[實測結果與限制](reports/single/README.md) · [互動圖表](reports/single/ablation.html) · [逐項消融和信賴區間](reports/single/tables.md) · [算子設計與重建](experiments/single/README.md)
+
+新增只做多人臉框偵測的 `detect`。訓練時估計中心偏移，匯出時寫回原有卷積權重。比較時各版本都只跑一次所選的骨幹。支援 `scrfd10`、`scrfd34` 及無關鍵點的 `scrfd34plain`。既有辨識、名單及年齡模式保持原樣。以下指令假設本機已依說明取得模型。
+
+```sh
+./face --coreml detect ~/Pictures/group.jpg --backbone scrfd34 --out ~/Pictures/boxes.jpg
+./face --coreml detect ~/Pictures/group.jpg --backbone scrfd34 --variant original
+./face --coreml detect --camera 0 --backbone scrfd10
+```
+
 ## 強模型對照與精度模式
 
 [最新評估與成本](reports/frontier/README.md) · [完整來源與重建方式](experiments/frontier/README.md)

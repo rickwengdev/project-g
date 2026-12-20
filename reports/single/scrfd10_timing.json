@@ -1,0 +1,57 @@
+{
+  "seed": 54972,
+  "frames": 160,
+  "rounds": 4,
+  "warmup": 10,
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "ort": "1.32.0",
+  "backend": "CoreML MLProgram ALL with CPU fallback, ORT 1 thread",
+  "original": {
+    "mean_ms": 12.659299928125,
+    "p50_ms": 12.605854,
+    "p95_ms": 13.1292455,
+    "mean_kept": 61.38125,
+    "delta_p50_pct": 0.0,
+    "ci95_pct": [
+      0.0,
+      0.0
+    ],
+    "regression_over_3pct": false
+  },
+  "folded": {
+    "mean_ms": 12.6591910296875,
+    "p50_ms": 12.612979,
+    "p95_ms": 13.1292473,
+    "mean_kept": 51.50625,
+    "delta_p50_pct": 0.05652135904476996,
+    "ci95_pct": [
+      -0.02987055091270563,
+      0.1540407669052024
+    ],
+    "regression_over_3pct": false
+  },
+  "margin": {
+    "mean_ms": 12.706809001562501,
+    "p50_ms": 12.647,
+    "p95_ms": 13.20004585,
+    "mean_kept": 91.425,
+    "delta_p50_pct": 0.326403907264039,
+    "ci95_pct": [
+      0.2299154439496809,
+      0.41721483770776613
+    ],
+    "regression_over_3pct": false
+  },
+  "center": {
+    "mean_ms": 12.6983243609375,
+    "p50_ms": 12.609875,
+    "p95_ms": 13.12759855,
+    "mean_kept": 60.7625,
+    "delta_p50_pct": 0.031897878557063386,
+    "ci95_pct": [
+      -0.045604665681406586,
+      0.1254860550278086
+    ],
+    "regression_over_3pct": false
+  }
+}

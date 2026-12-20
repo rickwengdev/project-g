@@ -2,7 +2,7 @@
 
 import json
 
-from .dataset import OUT
+from .dataset import HERE, OUT
 
 
 def read(name):
@@ -11,6 +11,31 @@ def read(name):
 
 def fmt(diff, interval):
     return f"{diff:+.3f} [{interval[0]:+.3f}, {interval[1]:+.3f}]"
+
+
+def viewer():
+    data = {}
+    for key in ("scrfd34plain", "scrfd34", "scrfd10"):
+        runs = {}
+        timing = read(f"{key}_timing")
+        times = {name: v["p50_ms"] for name, v in timing.items() if isinstance(v, dict)}
+        for name in (
+            ["plain"] if key == "scrfd34plain" else ["center", "folded", "margin", "directional"]
+        ):
+            suffix = {"plain": "_center", "folded": ""}.get(name, "_" + name)
+            items = read(f"{key}{suffix}_ablation")
+            runs[name] = {
+                k: {
+                    level: [row["ap"][level] * 100, d["pp"], *d["ci95"]]
+                    for level, d in row["minus_original"].items()
+                }
+                for k, row in items.items()
+            }
+        data[key] = {"time": times, "runs": runs}
+    template = (HERE / "viewer.html").read_text()
+    (OUT / "ablation.html").write_text(
+        template.replace("__AGGREGATES__", json.dumps(data, allow_nan=False).replace("<", r"\u003c"))
+    )
 
 
 def main():
@@ -115,6 +140,7 @@ def main():
         ]
     )
     (OUT / "tables.md").write_text("\n".join(lines))
+    viewer()
 
 
 if __name__ == "__main__":

@@ -1,0 +1,114 @@
+{
+  "sha256": "d7c14a1c30a74ac5dc25d328afe140349d8e59c4e02bf6ef6c70241c3b2878b0",
+  "original_budget": {
+    "nodes": 158,
+    "conv_layers": 58,
+    "conv_mac": 13340684800,
+    "initializer_elements": 4225835,
+    "file_bytes": 16923827
+  },
+  "deployed_budget": {
+    "nodes": 158,
+    "conv_layers": 58,
+    "conv_mac": 13340684800,
+    "initializer_elements": 4225835,
+    "file_bytes": 16923827
+  },
+  "changed_only": [
+    "bbox_head.stride_cls.(16, 16).bias",
+    "bbox_head.stride_cls.(16, 16).weight",
+    "bbox_head.stride_cls.(32, 32).bias",
+    "bbox_head.stride_cls.(32, 32).weight",
+    "bbox_head.stride_cls.(8, 8).bias",
+    "bbox_head.stride_cls.(8, 8).weight",
+    "bbox_head.stride_reg.(16, 16).bias",
+    "bbox_head.stride_reg.(16, 16).weight",
+    "bbox_head.stride_reg.(32, 32).bias",
+    "bbox_head.stride_reg.(32, 32).weight",
+    "bbox_head.stride_reg.(8, 8).bias",
+    "bbox_head.stride_reg.(8, 8).weight"
+  ],
+  "verified_arms": [
+    "original",
+    "selected",
+    "box_only",
+    "score_only",
+    "unshrunk",
+    "own",
+    "without_landmarks",
+    "without_neighbor_logit",
+    "without_neighbor_geometry",
+    "without_symmetry",
+    "without_robust",
+    "diagonal"
+  ],
+  "images": 3226,
+  "total_detections": [
+    200089,
+    168053
+  ],
+  "metrics": {
+    "easy": {
+      "control": 0.9505981714446583,
+      "deployed": 0.9466264312444342,
+      "pp": -0.3971740200224061,
+      "ci95_pp": [
+        -0.6207195044974364,
+        -0.1742866111380452
+      ],
+      "deployed_minus_replay_pp": 2.279846278430142e-06
+    },
+    "medium": {
+      "control": 0.9360822424600326,
+      "deployed": 0.9307023259519186,
+      "pp": -0.537991650811398,
+      "ci95_pp": [
+        -0.7385890923052874,
+        -0.3313512741764183
+      ],
+      "deployed_minus_replay_pp": 7.102812116244195e-07
+    },
+    "hard": {
+      "control": 0.8234817143053299,
+      "deployed": 0.8243510183739794,
+      "pp": 0.08693040686494902,
+      "ci95_pp": [
+        -0.04062805405669223,
+        0.1980785818038949
+      ],
+      "deployed_minus_replay_pp": -3.2752498269061903e-06
+    }
+  },
+  "hard_lower_bound_positive": false,
+  "all_point_estimates_improved": false,
+  "first_8_images": {
+    "cpu": {
+      "score": {
+        "mae": 2.854844183275418e-08,
+        "max": 1.7904676496982574e-07
+      },
+      "distance_stride_units": {
+        "mae": 1.948030785570154e-07,
+        "max": 2.86102294921875e-06
+      },
+      "landmarks": {
+        "mae": 0.0,
+        "max": 0.0
+      }
+    },
+    "coreml": {
+      "score": {
+        "mae": 5.057998020419063e-09,
+        "max": 3.2782554626464844e-07
+      },
+      "distance_stride_units": {
+        "mae": 2.2248570985539118e-07,
+        "max": 3.337860107421875e-06
+      },
+      "landmarks": {
+        "mae": 0.0,
+        "max": 0.0
+      }
+    }
+  }
+}
