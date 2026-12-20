@@ -1,0 +1,336 @@
+{
+  "test_rule": [
+    [
+      -0.024,
+      0.019,
+      -0.054,
+      0.037,
+      -0.05
+    ],
+    [
+      0.028,
+      -0.021,
+      0.046,
+      -0.078,
+      -0.015
+    ],
+    [
+      0.008,
+      0.032,
+      0.019,
+      0.071,
+      -0.083
+    ]
+  ],
+  "status": {
+    "scrfd05": {
+      "joint": {
+        "changed": 12,
+        "nodes": 146,
+        "structural_equality": true
+      },
+      "shift_only": {
+        "changed": 6,
+        "nodes": 146,
+        "structural_equality": true
+      }
+    },
+    "scrfd25": {
+      "joint": {
+        "changed": 12,
+        "nodes": 139,
+        "structural_equality": true
+      },
+      "shift_only": {
+        "changed": 6,
+        "nodes": 139,
+        "structural_equality": true
+      }
+    },
+    "scrfd10": {
+      "joint": {
+        "changed": 12,
+        "nodes": 158,
+        "structural_equality": true
+      },
+      "shift_only": {
+        "changed": 6,
+        "nodes": 158,
+        "structural_equality": true
+      }
+    },
+    "scrfd34": {
+      "joint": {
+        "changed": 4,
+        "nodes": 407,
+        "structural_equality": true
+      },
+      "shift_only": {
+        "changed": 2,
+        "nodes": 407,
+        "structural_equality": true
+      }
+    },
+    "scrfd34plain": {
+      "joint": {
+        "changed": 4,
+        "nodes": 398,
+        "structural_equality": true
+      },
+      "shift_only": {
+        "changed": 2,
+        "nodes": 398,
+        "structural_equality": true
+      }
+    },
+    "scrfd1g": {
+      "joint": {
+        "changed": 4,
+        "nodes": 174,
+        "structural_equality": true
+      },
+      "shift_only": {
+        "changed": 2,
+        "nodes": 174,
+        "structural_equality": true
+      }
+    },
+    "scrfd05plain": {
+      "joint": {
+        "changed": 4,
+        "nodes": 182,
+        "structural_equality": true
+      },
+      "shift_only": {
+        "changed": 2,
+        "nodes": 182,
+        "structural_equality": true
+      }
+    },
+    "yolo8n": {
+      "joint": {
+        "changed": 12,
+        "nodes": 350,
+        "structural_equality": true,
+        "matches": 150,
+        "max_abs": 7.62939453125e-06
+      },
+      "shift_only": {
+        "changed": 6,
+        "nodes": 350,
+        "structural_equality": true,
+        "matches": 150,
+        "max_abs": 7.62939453125e-06
+      }
+    },
+    "yolo11n": {
+      "joint": {
+        "changed": 12,
+        "nodes": 439,
+        "structural_equality": true,
+        "matches": 150,
+        "max_abs": 7.62939453125e-06
+      },
+      "shift_only": {
+        "changed": 6,
+        "nodes": 439,
+        "structural_equality": true,
+        "matches": 150,
+        "max_abs": 7.62939453125e-06
+      }
+    },
+    "yolo11s": {
+      "joint": {
+        "changed": 12,
+        "nodes": 439,
+        "structural_equality": true,
+        "matches": 150,
+        "max_abs": 7.62939453125e-06
+      },
+      "shift_only": {
+        "changed": 6,
+        "nodes": 439,
+        "structural_equality": true,
+        "matches": 150,
+        "max_abs": 7.62939453125e-06
+      }
+    },
+    "yolo11m": {
+      "joint": {
+        "changed": 12,
+        "nodes": 506,
+        "structural_equality": true,
+        "matches": 150,
+        "max_abs": 7.62939453125e-06
+      },
+      "shift_only": {
+        "changed": 6,
+        "nodes": 506,
+        "structural_equality": true,
+        "matches": 150,
+        "max_abs": 7.62939453125e-06
+      }
+    },
+    "yolo12s": {
+      "joint": {
+        "changed": 12,
+        "nodes": 1071,
+        "structural_equality": true,
+        "matches": 150,
+        "max_abs": 7.62939453125e-06
+      },
+      "shift_only": {
+        "changed": 6,
+        "nodes": 1071,
+        "structural_equality": true,
+        "matches": 150,
+        "max_abs": 7.62939453125e-06
+      }
+    },
+    "yolo12m": {
+      "joint": {
+        "changed": 12,
+        "nodes": 1105,
+        "structural_equality": true,
+        "matches": 150,
+        "max_abs": 7.62939453125e-06
+      },
+      "shift_only": {
+        "changed": 6,
+        "nodes": 1105,
+        "structural_equality": true,
+        "matches": 150,
+        "max_abs": 7.62939453125e-06
+      }
+    },
+    "y7s": {
+      "joint": {
+        "changed": 12,
+        "nodes": 357,
+        "structural_equality": true,
+        "matches": 150,
+        "max_abs": 0.0
+      },
+      "shift_only": {
+        "changed": 12,
+        "nodes": 357,
+        "structural_equality": true,
+        "matches": 150,
+        "max_abs": 0.0
+      }
+    },
+    "y7": {
+      "joint": {
+        "changed": 12,
+        "nodes": 376,
+        "structural_equality": true,
+        "matches": 150,
+        "max_abs": 0.0
+      },
+      "shift_only": {
+        "changed": 12,
+        "nodes": 376,
+        "structural_equality": true,
+        "matches": 150,
+        "max_abs": 0.0
+      }
+    },
+    "y5p": {
+      "joint": {
+        "changed": 6,
+        "nodes": 342,
+        "structural_equality": true,
+        "matches": 150,
+        "max_abs": 0.0
+      },
+      "shift_only": {
+        "changed": 6,
+        "nodes": 342,
+        "structural_equality": true,
+        "matches": 150,
+        "max_abs": 0.0
+      }
+    },
+    "yolo5m": {
+      "joint": {
+        "changed": 6,
+        "nodes": 347,
+        "structural_equality": true,
+        "matches": 150,
+        "max_abs": 0.0
+      },
+      "shift_only": {
+        "changed": 6,
+        "nodes": 347,
+        "structural_equality": true,
+        "matches": 150,
+        "max_abs": 0.0
+      }
+    },
+    "y5n": {
+      "joint": {
+        "changed": 6,
+        "nodes": 556,
+        "structural_equality": true,
+        "matches": 150,
+        "max_abs": 0.0
+      },
+      "shift_only": {
+        "changed": 6,
+        "nodes": 556,
+        "structural_equality": true,
+        "matches": 150,
+        "max_abs": 0.0
+      }
+    },
+    "y5s": {
+      "joint": {
+        "changed": 6,
+        "nodes": 268,
+        "structural_equality": true,
+        "matches": 150,
+        "max_abs": 0.0
+      },
+      "shift_only": {
+        "changed": 6,
+        "nodes": 268,
+        "structural_equality": true,
+        "matches": 150,
+        "max_abs": 0.0
+      }
+    },
+    "yunet": {
+      "joint": {
+        "changed": 9,
+        "nodes": 106,
+        "structural_equality": true,
+        "matches": 150,
+        "max_abs": 0.0
+      },
+      "shift_only": {
+        "changed": 3,
+        "nodes": 106,
+        "structural_equality": true,
+        "matches": 150,
+        "max_abs": 0.0
+      }
+    },
+    "retina50": {
+      "joint": {
+        "changed": 12,
+        "nodes": 290,
+        "structural_equality": true,
+        "matches": 150,
+        "max_abs": 0.0
+      },
+      "shift_only": {
+        "changed": 6,
+        "nodes": 290,
+        "structural_equality": true,
+        "matches": 150,
+        "max_abs": 0.0
+      }
+    }
+  },
+  "project_sha256": "61a78e31984ede2cca49e3900e4b9758648c3fb0f9b95e082242a83d9a86449d"
+}

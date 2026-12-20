@@ -1,0 +1,80 @@
+{
+  "seed": 813410,
+  "prior_counts": {
+    "WIDER_train_val": 16103,
+    "direction/WIDER_test.zip": 16092,
+    "cross/195.zip": 1,
+    "agedb.tar.gz": 16331,
+    "frontier/lfw.tgz": 13231,
+    "oi": 4784,
+    "fddb": 512,
+    "ufdd": 5236
+  },
+  "prior_unique_sha256": 72286,
+  "exact_file_overlap": 0,
+  "unique_images": 1024,
+  "panels": {
+    "ufdd": {
+      "images": 256,
+      "faces": 380,
+      "empty": 145,
+      "sha256": "cc501526e48ec7a6ab13e5d434afad122f8d8c0a7b883e4fda0e5661afbe0ae4"
+    },
+    "fddb": {
+      "images": 256,
+      "faces": 446,
+      "empty": 0,
+      "sha256": "97b0d36692c5531aae1902007cbc3da8d02a946c7246a25ec0e612dc9da0971e"
+    },
+    "oi": {
+      "images": 256,
+      "faces": 232,
+      "empty": 128,
+      "sha256": "9b863b5da5a33187cf6d6a48791a1e6e292a61479a7914c82540fd10aef27cda"
+    },
+    "extra": {
+      "images": 256,
+      "faces": 1315,
+      "empty": 0,
+      "sha256": "d4202050dac8c28f0b21eab87f0835ff4b16baefffaac8ac7ff4f95e9933a15f"
+    }
+  },
+  "oi_remaining_before_download_negative_positive": [
+    233,
+    224
+  ],
+  "mask": {
+    "url": "https://www.kaggle.com/api/v1/datasets/download/andrewmvd/face-mask-detection",
+    "sha256": "cabae358a60492a1b96da0510c31475414b64100480ae52cadbe00753bbef904",
+    "all_labels": {
+      "with_mask": 3232,
+      "without_mask": 717,
+      "mask_weared_incorrect": 123
+    },
+    "selected_and_audit": {
+      "full_clip_count": 12,
+      "with_mask": 1053,
+      "selected_clip_count": 5,
+      "without_mask": 229,
+      "mask_weared_incorrect": 33,
+      "duplicate_or_prior": 5
+    }
+  },
+  "previous_manifest_sha256": {
+    "robust/oi.json": "8a9087d2b87f4ebfc818fbc61ec27fe0c2a56efd0ec57602b3e584858a1adf27",
+    "robust/extra.json": "ca1dc78e046de9692113f1a54941916a8ab1c3d1b5ce91aa7acb1bee6c64cc7a",
+    "colab/oi.json": "5aa271410147be0bfda4f9f8d18482e64c523f91f089751c1b533a611da8e9f4",
+    "colab/audit_oi.json": "86ac477fe7624c178e9795f1c863a11a1668ff9f04646fc5da79f3a19195e83d",
+    "budget/audit_oi.json": "0b4d17f915ba84d7007dc7954f0900498d7f901b228e91372705162333400d6f",
+    "l4/audit_oi.json": "1f7f9abe38f8ec39c63e95a47b8b763ab79a1319f52af7719ea91de5d9590ee1",
+    "l4/confirm/oi.json": "1b81d4e4b06a6dc02753dd6e8f75b8b8504a5cc4f556171f8bc1d4fa1efeacdf",
+    "l4/novel/panel.json": "293b2c3de173a92967f6399bb21ce7fde3430f4920d636387e94fe475ad52991",
+    "l4/confirm/fddb.json": "4e24942e2ec66aed5342f2438ca89a4b65e10cae459ef7102f321e987590a7fb",
+    "robust/new.json": "37076eb4f9eb1fcb9469a0d883f84ba14848742a7c7e31ae1b23ccb14eda6ac6",
+    "colab/ufdd.json": "7d1f0f92c795e0a2d20ec38ec3d8a24bedc9ad723eb564f87740fe95153c5083",
+    "colab/audit_ufdd.json": "050b31a70143e27bd41a91183672479ae7ee96a28d7342b7d575f74b71d5494d",
+    "budget/audit_ufdd.json": "e49ee011aad8fa2be834f9dcce21addb32ed03cde90816b1d66de1207d25bb56",
+    "l4/audit_ufdd.json": "20780424840666226e96fa7286854fa3e4547eeb83e48d6f99db493b3b39d480",
+    "l4/confirm/ufdd.json": "6219a355b13fe48712a5dc8026544615c35bb399b21629b49c9458d0efcfffab"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "sha256": [
+    "0c8d44c97d890fb3f199a818abf510c48fc0a937f0c3daec26c221ec802123f5",
+    "d4c98aff756fba6077a29b639fcc8f6f5e9caff5e565a1606a68dfcbd32de1b2"
+  ],
+  "comparison": "Compare Conv tensors by normalized layer name, using np.array_equal on the values.",
+  "kernel_total": 113,
+  "kernel_equal": 113,
+  "bias_total": 112,
+  "bias_equal": 112,
+  "max_abs_descriptor_delta": 0.0
+}

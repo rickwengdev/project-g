@@ -1,0 +1,16 @@
+{
+  "scope": "Geometry-only numerical benchmark. No images, target logits, labels or detection metrics.",
+  "fit": {
+    "anchor": "12x12 Gauss-Legendre quadrature, independent center logit uniform [-1.4,1.4] and width logit uniform [-1.1,1.1]. Relative displacement per initial side, denominator floored at 0.25 anchors. Log-size loss for sizes.",
+    "retina": "Relative displacement projection, log-size uniform [-0.7,0.7]",
+    "yunet": "Relative displacement projection, side log-uniform [1,8] strides",
+    "dfl": "8192 synthetic opposite-edge pairs, seed 730301. Mixed discrete Gaussian and Laplace softmax with additive logit noise. Fit M on normalized derivative of expected edge length. Ridge regularization. Independent of all target weights."
+  },
+  "evaluation": {
+    "seed": 730302,
+    "n_per_axis": 16384,
+    "metric": "Root mean square signed difference between ideal and achieved left/right edges, normalized by original width, and center and full-side errors separately. No clipping at the last bin.",
+    "theta": "per sample axis dx uniform [-0.035,0.035], u uniform [-0.08,0.08], 128 equal-sized blocks; analytical synthetic intervals.",
+    "stress": "Also report off-prior cases: wide/saturated logits for anchor, narrow/flat distributions and nearly deterministic activation limits for DFL, prior shifts for exponential. No arm reselection."
+  }
+}
