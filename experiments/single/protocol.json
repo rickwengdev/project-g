@@ -1,0 +1,16 @@
+{
+  "purpose":"Matched single-pass 640 face detection. Local protocol fixed before fitting the new operator. Earlier WIDER validation results for reference models were known.",
+  "primary":"SCRFD-34G-GNKPS, comparing the selected folded head with its unmodified checkpoint. Hard AP is primary. Also report Easy, Medium, latency and changes for every ablation. Seek gains on all three splits, not a composite leaderboard claim.",
+  "replication":"SCRFD-10G-BNKPS, same recipe with weights refit. Every arm uses exactly one backbone and one image at inference.",
+  "seed":381927,
+  "fit_images":4096,
+  "dev_images":1024,
+  "dataset":"WIDER official train split shuffled after byte-hash de-duplication within train and vs validation. Fit and model selection use disjoint train subsets only. Validate on all 3226 WIDER validation images with official difficulty masks, 1000 threshold AP, event-cluster paired bootstrap.",
+  "train_sha256":"e23b76129c825cafae8be944f65310b2e1ba1c76885afe732f179c41e5ed6d59",
+  "train_url":"https://huggingface.co/datasets/CUHK-CSE/wider_face/resolve/db171f1b7fedf4d3453e81297ff02f9915356d19/data/WIDER_train.zip",
+  "inputs":"Same centered black 640x640 letterbox, BGR to RGB and (x-127.5)/128. No TTA, ensemble, crop, rescaling policy search or second forward.",
+  "deployment":"No extra parameter, layer, feature channel or neural MAC relative to each original ONNX. Same prefilter 0.05, at most 5000 candidates, NMS 0.4, top 750. Compare paired wall-clock p50 and p95 after warmup, including actual postprocessing. Report the delta, flag median regression above 3%.",
+  "ablations":["original","score only","geometry only","both","own-anchor only","without landmarks","without sibling-anchor channels","without cross-fitting or shrinkage where applicable","exact folded deployment vs explicit high-precision transform"],
+  "selection":"Choose shrinkage on dev images using general AP with 0.5 IoU (train boxes only, no official difficulty masks). Do not change the chosen arm using validation. All extra experiments must be identified as exploratory.",
+  "uncertainty":"2000 paired WIDER event bootstrap replicates, fixed global normalization. Primary success requires a positive 95% lower limit for Hard AP difference. Report secondary APs separately."
+}

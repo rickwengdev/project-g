@@ -1,0 +1,17 @@
+{
+  "train_count": 12880,
+  "duplicates_vs_validation": 1,
+  "eligible_train": 12877,
+  "fit": {
+    "count": 4096,
+    "sha256": "11a4492775adb83da6be8a206c75ed29cc451f4945bd058c5dc27bc0d0891f8e"
+  },
+  "dev": {
+    "count": 1024,
+    "sha256": "bf493e46098937ca5b052b7e8c0efdd9dd99aa66f632dba8448dc2f8a3985286"
+  },
+  "val": {
+    "count": 3226,
+    "sha256": "96c7c726c21f3b274a84ee947ff88d135ceac30f5cccb18154f0a0a2e2dea854"
+  }
+}
