@@ -1,0 +1,9 @@
+{
+  "amendment": "UFDD coordinate units only. WIDER labels unchanged. Both UFDD partitions have 384x384 annotations, all x+w,y+h <= 1.00001. Boxes are normalized top-left xywh. Multiply by 384 before computing absolute-pixel IoU or assigning height groups.",
+  "initial_error": "Insufficient labels per group. Zero boxes reached any predeclared height cut before conversion. No valid holdout metrics were obtained.",
+  "unchanged": "All checkpoints, inputs, cohort selection, included negatives, score and height cutoffs, metrics, bootstrap, and prediction receipts unchanged. This is a post-freeze data-loader correction.",
+  "sha256": {
+    "rescore.py": "6ea4ab55e95155328faf777492808cae1db9747842dac719314e669665d5ac6a",
+    "units.py": "e901322bcbeea555f6d27201919e87bf3c6033a0dd6ecc41e26ee72652b29df3"
+  }
+}
