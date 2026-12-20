@@ -1,0 +1,16 @@
+{
+  "name": "CVRM transfer panel, round 2",
+  "prior_commit": "56f179636e6b6d35f97764611b4a18173adcec9c",
+  "external_tasks": ["ArrowHead", "Beef", "CBF", "Chinatown", "Coffee", "ECG200", "GunPoint", "ItalyPowerDemand", "Lightning7", "MoteStrain", "Plane", "SonyAIBORobotSurface1", "SyntheticControl", "Trace", "TwoLeadECG"],
+  "seeds": [137, 281, 523, 733, 947],
+  "primary_comparison": "paired dataset-level mean test accuracy of anchored minus equal",
+  "controls": ["equal","cross","conv","attention","linear","near","far","mean","none"],
+  "external_baseline": "MiniRocket + ridge, default kernel budget, independent raw series inputs",
+  "adaptive_rule": "Add beta times the difference of cross-fitted and uniform mixtures to the uniform mixture; beta per head learned only by the downstream training loss, initialized to 0 with tanh constraint.",
+  "width": 24, "heads": 3, "epochs": 40, "batch_size": 64,
+  "optimization": "AdamW lr .003 weight_decay .01 cosine to .0003, no test-time tuning or early stop",
+  "data": "Fixed archive train/test splits. Fit normalization on training rows only. For neural runs, resample length to nearest multiple of 8 (minimum 32), same for all neural models. Reject nonfinite values.",
+  "analysis": "Average seeds within dataset, equal task weighting; paired bootstrap resampling datasets, 95% interval; exact two-sided sign test excluding ties. Time items and labels are not independent replicates. All secondary analyses exploratory.",
+  "scale_check": {"tasks":["GunPoint","ECG200","SyntheticControl"], "modes":["anchored","equal","attention"], "widths":[12,48]},
+  "disclosure": "Local, prospective evaluation protocol. Not independently preregistered. Legacy tasks already inspected are excluded from this panel."
+}
