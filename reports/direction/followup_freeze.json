@@ -1,0 +1,48 @@
+{
+  "primary_freeze": "b8348d160bcce1c9cba88c3a5c02a9e9ffdcf3ab0bcd70731491a64838781ea5",
+  "script": "42bddf40da5d073d1e82f2e050a0f3bf709c90da9d66f0994e5618fae5f0fa50",
+  "module": "experiments/direction/followup.py",
+  "arm_hash": "cce0bc13dd72ef151b3a48301fd4678648f985ebaa1a3e4b219496e72bc84803",
+  "export": {
+    "sha256": "394e5da83e70f2f316320a20618c3bd3192976b38e2b18bdac261afe6eab3639",
+    "changed": [
+      "bbox_head.stride_cls.0.weight",
+      "bbox_head.stride_cls.0.bias",
+      "bbox_head.stride_reg.0.weight",
+      "bbox_head.stride_reg.0.bias"
+    ],
+    "budget": {
+      "nodes": 398,
+      "conv_layers": 158,
+      "conv_mac": 44875673600,
+      "initializer_elements": 9779310,
+      "file_bytes": 39169161
+    }
+  },
+  "basis": "Exploratory, after WIDER public evaluation. No gain search in this follow-up. Drop the confidence guard and size expansion, halve the extent-conditioned logit adjustment. Preserve the two axis gains and drift. Fixed before any UFDD or unused WIDER scores. Do not pick a replacement based on these results.",
+  "fresh": "UFDD-384 train mirror, shuffled with seed 61429 after excluding byte duplicates with WIDER and the first UFDD holdout. Take first 1024 unique images. Same independent evaluator. No label-based subset selection.",
+  "models": [
+    "stock",
+    "start",
+    "selected",
+    "balanced",
+    "yolo5m",
+    "yolo11m"
+  ],
+  "arms": [
+    "balanced",
+    "motion_only",
+    "rank_only",
+    "restore_guard",
+    "full_gain",
+    "no_direction",
+    "isotropic",
+    "x_only",
+    "y_only",
+    "no_drift",
+    "no_sibling",
+    "unit",
+    "start_with_rank",
+    "restore_width"
+  ]
+}
