@@ -1,5 +1,11 @@
 # Project G｜本機人臉辨識與外觀年齡估計
 
+## CVRM 第二輪｜30 組資料與原生加速
+
+[研究摘要](reports/phase2/README.md) · [七頁英文初稿](output/pdf/cvrm-transfer-study.pdf) · [重跑實驗](experiments/phase2/README.md)
+
+在新選的 15 組時間序列上，加入可學習係數未呈現穩定精度增益。固定混合核心在 M1 Pro 的單執行緒長序列測試中將延遲由 504.3 降至 202.6 微秒。另有 10 組後續測試和 5 組舊任務回測，三個面板分開報告。正式版仍使用 v1.2。
+
 ## 研究分支｜跨領域辨識算子
 
 [80 篇文獻與算子設計](reports/跨領域%20辨識%20算子設計.md) · [五個任務的 90 次訓練](reports/CVRM.md) · [PyTorch 與 C++ 使用方式](experiments/cvrm/README.md) · [互動示範原始檔](experiments/cvrm/demo.html)

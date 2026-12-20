@@ -1,0 +1,9 @@
+{
+ "status":"Exploratory transfer follow-up specified after the 15-task result. No test numbers used to select the following tasks.",
+ "tasks":["BME","ECGFiveDays","FaceFour","Ham","Herring","Meat","OliveOil","OSULeaf","Strawberry","Symbols"],
+ "seeds":[137,281,523,733,947],
+ "classifiers":["original","twin","difference","equal","cross"],
+ "feature_budget":[5040,4956],
+ "operator":"For each series let v be its z-normalized samples and k=tanh(three-point moving average of v with replicated boundary). Use the original CVRM on eight nearly equal contiguous blocks, excluding right padding, then pass residual v - mixture to the second feature bank. Interleave parity within blocks. Fit the classifier on train only.",
+ "contrast":"Per-dataset mean accuracy of equal-residual minus twin-raw. The original single bank, difference bank and cross-validated bank are controls. Use matched total feature count, scale and ridge grid."
+}

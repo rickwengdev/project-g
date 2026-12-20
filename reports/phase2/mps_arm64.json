@@ -1,0 +1,442 @@
+{
+  "device": "mps",
+  "torch": "2.16.0",
+  "architecture": "arm64",
+  "threads": 1,
+  "warmup": 8,
+  "trials": 41,
+  "layers": [
+    {
+      "N": 32,
+      "C": 24,
+      "B": 1,
+      "max_diff": {
+        "equal": 1.1920928955078125e-07,
+        "cross": 1.043081283569336e-07,
+        "anchored": 6.332993507385254e-08
+      },
+      "times": {
+        "equal_torch": {
+          "median_us": 622.792,
+          "p95_us": 675.958
+        },
+        "equal": {
+          "median_us": 337.833,
+          "p95_us": 400.0
+        },
+        "cross_torch": {
+          "median_us": 874.541,
+          "p95_us": 932.666
+        },
+        "cross": {
+          "median_us": 338.166,
+          "p95_us": 361.625
+        },
+        "anchored_torch": {
+          "median_us": 891.959,
+          "p95_us": 946.792
+        },
+        "anchored": {
+          "median_us": 332.917,
+          "p95_us": 351.459
+        },
+        "attention": {
+          "median_us": 307.709,
+          "p95_us": 331.667
+        },
+        "linear": {
+          "median_us": 518.5,
+          "p95_us": 547.375
+        },
+        "conv": {
+          "median_us": 275.542,
+          "p95_us": 320.75
+        }
+      }
+    },
+    {
+      "N": 256,
+      "C": 24,
+      "B": 1,
+      "max_diff": {
+        "equal": 7.450580596923828e-08,
+        "cross": 7.450580596923828e-08,
+        "anchored": 7.450580596923828e-08
+      },
+      "times": {
+        "equal_torch": {
+          "median_us": 680.875,
+          "p95_us": 712.125
+        },
+        "equal": {
+          "median_us": 342.834,
+          "p95_us": 371.708
+        },
+        "cross_torch": {
+          "median_us": 918.916,
+          "p95_us": 973.875
+        },
+        "cross": {
+          "median_us": 350.291,
+          "p95_us": 382.209
+        },
+        "anchored_torch": {
+          "median_us": 919.083,
+          "p95_us": 994.209
+        },
+        "anchored": {
+          "median_us": 346.916,
+          "p95_us": 371.5
+        },
+        "attention": {
+          "median_us": 342.334,
+          "p95_us": 362.584
+        },
+        "linear": {
+          "median_us": 540.042,
+          "p95_us": 594.916
+        },
+        "conv": {
+          "median_us": 276.458,
+          "p95_us": 304.875
+        }
+      }
+    },
+    {
+      "N": 500,
+      "C": 24,
+      "B": 1,
+      "max_diff": {
+        "equal": 8.940696716308594e-08,
+        "cross": 7.450580596923828e-08,
+        "anchored": 5.960464477539063e-08
+      },
+      "times": {
+        "equal_torch": {
+          "median_us": 699.667,
+          "p95_us": 726.0
+        },
+        "equal": {
+          "median_us": 357.625,
+          "p95_us": 376.125
+        },
+        "cross_torch": {
+          "median_us": 958.5,
+          "p95_us": 992.083
+        },
+        "cross": {
+          "median_us": 354.625,
+          "p95_us": 379.042
+        },
+        "anchored_torch": {
+          "median_us": 976.75,
+          "p95_us": 1042.583
+        },
+        "anchored": {
+          "median_us": 353.875,
+          "p95_us": 376.208
+        },
+        "attention": {
+          "median_us": 379.708,
+          "p95_us": 407.625
+        },
+        "linear": {
+          "median_us": 580.708,
+          "p95_us": 619.708
+        },
+        "conv": {
+          "median_us": 284.041,
+          "p95_us": 322.0
+        }
+      }
+    },
+    {
+      "N": 1024,
+      "C": 12,
+      "B": 1,
+      "max_diff": {
+        "equal": 5.960464477539063e-08,
+        "cross": 8.940696716308594e-08,
+        "anchored": 8.940696716308594e-08
+      },
+      "times": {
+        "equal_torch": {
+          "median_us": 663.125,
+          "p95_us": 708.875
+        },
+        "equal": {
+          "median_us": 347.834,
+          "p95_us": 367.917
+        },
+        "cross_torch": {
+          "median_us": 949.917,
+          "p95_us": 991.375
+        },
+        "cross": {
+          "median_us": 342.542,
+          "p95_us": 371.458
+        },
+        "anchored_torch": {
+          "median_us": 952.583,
+          "p95_us": 1002.291
+        },
+        "anchored": {
+          "median_us": 353.917,
+          "p95_us": 370.042
+        },
+        "attention": {
+          "median_us": 535.75,
+          "p95_us": 556.916
+        },
+        "linear": {
+          "median_us": 582.667,
+          "p95_us": 626.625
+        },
+        "conv": {
+          "median_us": 274.042,
+          "p95_us": 304.416
+        }
+      }
+    },
+    {
+      "N": 1024,
+      "C": 24,
+      "B": 1,
+      "max_diff": {
+        "equal": 8.940696716308594e-08,
+        "cross": 7.450580596923828e-08,
+        "anchored": 8.940696716308594e-08
+      },
+      "times": {
+        "equal_torch": {
+          "median_us": 712.167,
+          "p95_us": 741.125
+        },
+        "equal": {
+          "median_us": 380.416,
+          "p95_us": 404.667
+        },
+        "cross_torch": {
+          "median_us": 1033.625,
+          "p95_us": 1063.458
+        },
+        "cross": {
+          "median_us": 387.083,
+          "p95_us": 414.667
+        },
+        "anchored_torch": {
+          "median_us": 1043.375,
+          "p95_us": 1084.208
+        },
+        "anchored": {
+          "median_us": 390.625,
+          "p95_us": 418.667
+        },
+        "attention": {
+          "median_us": 540.834,
+          "p95_us": 561.083
+        },
+        "linear": {
+          "median_us": 612.666,
+          "p95_us": 663.125
+        },
+        "conv": {
+          "median_us": 283.958,
+          "p95_us": 301.584
+        }
+      }
+    },
+    {
+      "N": 1024,
+      "C": 48,
+      "B": 1,
+      "max_diff": {
+        "equal": 7.450580596923828e-08,
+        "cross": 7.450580596923828e-08,
+        "anchored": 7.450580596923828e-08
+      },
+      "times": {
+        "equal_torch": {
+          "median_us": 750.166,
+          "p95_us": 784.959
+        },
+        "equal": {
+          "median_us": 502.833,
+          "p95_us": 530.375
+        },
+        "cross_torch": {
+          "median_us": 1065.792,
+          "p95_us": 1103.667
+        },
+        "cross": {
+          "median_us": 511.0,
+          "p95_us": 558.542
+        },
+        "anchored_torch": {
+          "median_us": 1077.708,
+          "p95_us": 1118.167
+        },
+        "anchored": {
+          "median_us": 512.125,
+          "p95_us": 553.542
+        },
+        "attention": {
+          "median_us": 550.042,
+          "p95_us": 574.959
+        },
+        "linear": {
+          "median_us": 637.166,
+          "p95_us": 704.167
+        },
+        "conv": {
+          "median_us": 309.458,
+          "p95_us": 326.667
+        }
+      }
+    },
+    {
+      "N": 4096,
+      "C": 24,
+      "B": 1,
+      "max_diff": {
+        "equal": 8.940696716308594e-08,
+        "cross": 1.043081283569336e-07,
+        "anchored": 1.1920928955078125e-07
+      },
+      "times": {
+        "equal_torch": {
+          "median_us": 869.083,
+          "p95_us": 897.667
+        },
+        "equal": {
+          "median_us": 441.792,
+          "p95_us": 457.791
+        },
+        "cross_torch": {
+          "median_us": 1249.708,
+          "p95_us": 1273.208
+        },
+        "cross": {
+          "median_us": 434.083,
+          "p95_us": 463.583
+        },
+        "anchored_torch": {
+          "median_us": 1267.792,
+          "p95_us": 1329.542
+        },
+        "anchored": {
+          "median_us": 439.458,
+          "p95_us": 465.083
+        },
+        "attention": {
+          "median_us": 3494.625,
+          "p95_us": 3516.375
+        },
+        "linear": {
+          "median_us": 792.958,
+          "p95_us": 834.791
+        },
+        "conv": {
+          "median_us": 343.084,
+          "p95_us": 366.25
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "dataset": "GunPoint",
+      "checks": {
+        "equal": {
+          "changes": 0,
+          "max_diff": 1.430511474609375e-06
+        },
+        "anchored": {
+          "changes": 0,
+          "max_diff": 1.3113021850585938e-06
+        },
+        "conv": {
+          "changes": 0,
+          "max_diff": 1.6689300537109375e-06
+        },
+        "linear": {
+          "changes": 0,
+          "max_diff": 1.430511474609375e-06
+        },
+        "attention": {
+          "changes": 0,
+          "max_diff": 1.430511474609375e-06
+        }
+      },
+      "times": {
+        "equal": {
+          "median_us": 553.4375,
+          "p95_us": 604.92665
+        },
+        "anchored": {
+          "median_us": 556.3955,
+          "p95_us": 580.1876
+        },
+        "conv": {
+          "median_us": 520.437,
+          "p95_us": 544.4955
+        },
+        "linear": {
+          "median_us": 721.1875,
+          "p95_us": 790.54815
+        },
+        "attention": {
+          "median_us": 535.354,
+          "p95_us": 556.98355
+        }
+      }
+    },
+    {
+      "dataset": "SyntheticControl",
+      "checks": {
+        "equal": {
+          "changes": 0,
+          "max_diff": 7.62939453125e-06
+        },
+        "anchored": {
+          "changes": 0,
+          "max_diff": 7.62939453125e-06
+        },
+        "conv": {
+          "changes": 0,
+          "max_diff": 7.62939453125e-06
+        },
+        "linear": {
+          "changes": 0,
+          "max_diff": 5.7220458984375e-06
+        },
+        "attention": {
+          "changes": 0,
+          "max_diff": 7.62939453125e-06
+        }
+      },
+      "times": {
+        "equal": {
+          "median_us": 541.896,
+          "p95_us": 575.9001999999999
+        },
+        "anchored": {
+          "median_us": 542.2705000000001,
+          "p95_us": 591.31195
+        },
+        "conv": {
+          "median_us": 510.27049999999997,
+          "p95_us": 545.1601999999999
+        },
+        "linear": {
+          "median_us": 707.437,
+          "p95_us": 786.80165
+        },
+        "attention": {
+          "median_us": 519.1255,
+          "p95_us": 567.5271999999999
+        }
+      }
+    }
+  ]
+}

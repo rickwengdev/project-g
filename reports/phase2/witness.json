@@ -1,0 +1,47 @@
+{
+  "digits": {
+    "n": 10800,
+    "violations": 0,
+    "worse_than_equal": 1136,
+    "worse_regularized_target": 281,
+    "total_gain": 103896.78355705233,
+    "total_baseline_sse": 483772.2632863709,
+    "total_projected_cost": 95148.69435775443
+  },
+  "speech": {
+    "n": 52800,
+    "violations": 0,
+    "worse_than_equal": 7211,
+    "worse_regularized_target": 2512,
+    "total_gain": 411304.5313604035,
+    "total_baseline_sse": 1177583.7835561552,
+    "total_projected_cost": 339059.7286522337
+  },
+  "activity": {
+    "n": 70728,
+    "violations": 0,
+    "worse_than_equal": 48434,
+    "worse_regularized_target": 7732,
+    "total_gain": -481.3754918919982,
+    "total_baseline_sse": 365442.4881904885,
+    "total_projected_cost": 59663.120978059356
+  },
+  "age": {
+    "n": 78888,
+    "violations": 0,
+    "worse_than_equal": 17993,
+    "worse_regularized_target": 5353,
+    "total_gain": 196342.2089668333,
+    "total_baseline_sse": 1940001.0973413016,
+    "total_projected_cost": 247454.46421846026
+  },
+  "ford": {
+    "n": 396000,
+    "violations": 0,
+    "worse_than_equal": 56403,
+    "worse_regularized_target": 15731,
+    "total_gain": 1254467.7973534202,
+    "total_baseline_sse": 6595935.814375807,
+    "total_projected_cost": 1224201.4933419102
+  }
+}
