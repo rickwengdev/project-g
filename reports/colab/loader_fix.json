@@ -1,0 +1,6 @@
+{
+  "reason": "The archive loader already appends _val.npz. Removed a second _val from the caller. Original run stopped before metrics. No changes to weights, data, prediction files or scoring rules.",
+  "freeze_sha256": "ed81d4ba027f385a7387d06e9e246ebb949bc5ad79e33853ca1e0b86f0d93144",
+  "before": "d25f6abb960de9029cd05c95eecb668668c0b3880c80d0126eb5640d142e9e15",
+  "after": "c933885e9ecd0300cd2e1fdb495b2f062dc6f57cf018772ebecdc0ba5fd2a09a"
+}

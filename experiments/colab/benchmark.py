@@ -92,7 +92,15 @@ def seal():
 
 
 def verify():
-    if json.loads(LOCK.read_text())["sha256"] != inputs():
+    expected = json.loads(LOCK.read_text())["sha256"]
+    amendment = OUT / "loader_fix.json"
+    if amendment.exists():
+        fix = json.loads(amendment.read_text())
+        source = "experiments/colab/benchmark.py"
+        if fix["freeze_sha256"] != digest(LOCK) or fix["before"] != expected[source]:
+            raise ValueError("Wrong original evaluation manifest")
+        expected[source] = fix["after"]
+    if expected != inputs():
         raise ValueError("Changed model, cohort or evaluator")
 
 
@@ -150,7 +158,7 @@ def candidates(split):
         yield "stock", cached(KEY + "_640")
         yield "motion", previous("wider", "arm_motion")
         for k in ("balanced", "yolo5m", "yolo11m"):
-            yield k, archived(k + "_val")
+            yield k, archived(k)
         yield "robust", previous("wider", "robust")
         yield "protected", previous("wider", "protected")
     else:
