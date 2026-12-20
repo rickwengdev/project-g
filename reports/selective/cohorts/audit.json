@@ -1,0 +1,23 @@
+{
+  "counts": {
+    "main": {
+      "images": 2816,
+      "valid_faces": 8116,
+      "empty": 763
+    },
+    "reserve": {
+      "images": 1248,
+      "valid_faces": 3723,
+      "empty": 319
+    }
+  },
+  "lock_sha256": {
+    "main": "d5c6ec06ccb2f2f308f5841b2c82b1cf5a16e438066f6af3bbf8cb3646cc429b",
+    "reserve": "450ea29115e2abb2670a006d9ba55cea58a07df1dc0c4139cf393de210392a39"
+  },
+  "prior_unique_files": 73310,
+  "unique_received_files": 4064,
+  "unique_decoded_frames": 4064,
+  "exact_hits": 0,
+  "near_duplicate_guard_hits": 0
+}

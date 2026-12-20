@@ -1,0 +1,90 @@
+{
+  "purpose": "reserve",
+  "seed": 24122027,
+  "history": "94b024772cb8ee482670f307970fb0e8ccbb47614cc7317d1063b478421d14a6",
+  "prior_files": 73310,
+  "exact_overlap": 0,
+  "pixel_overlap": 0,
+  "near_guard": {
+    "phash_hamming_max": 7,
+    "dhash_hamming_max": 8,
+    "max_thumbnail_mae": 7.0,
+    "min_centered_correlation": 0.982,
+    "thumbnail_side": 32
+  },
+  "exclusions": {
+    "ufdd": {
+      "near_prior_flip": 2,
+      "near_prior": 7
+    },
+    "fddb": {
+      "near_prior": 8,
+      "pixel": 1,
+      "near_selected": 1
+    },
+    "mask": {
+      "file": 2,
+      "near_prior": 4,
+      "near_selected": 2
+    },
+    "oi": {},
+    "dark": {
+      "near_selected": 3248,
+      "near_prior": 5,
+      "near_selected_flip": 4,
+      "invalid_dark_frame": 9
+    }
+  },
+  "oi_pool": [
+    7787,
+    7846
+  ],
+  "oid_v5_sha256": {
+    "test-annotations-bbox.csv": "fe22e579b9453875601576859d14ef3304058165de139c66b725e599202bd7b1",
+    "test-annotations-human-imagelabels-boxable.csv": "f293c5f7cf5ec61b9ff2eb3e986b8bafac135c930b87d80c8f3a081a7ec5b6d2"
+  },
+  "dark_face_sha256": "30244fab28c6729e089e039098d078297714dbb4b5d7348a3b96f205bb5c0a54",
+  "mask_sha256": "cabae358a60492a1b96da0510c31475414b64100480ae52cadbe00753bbef904",
+  "prior_lock": "97ac568ee5bd066a1017742ae66a7f21fce5c6a57e438258e4be867c55a51289",
+  "panels": {
+    "ufdd": {
+      "images": 128,
+      "faces": 259,
+      "empty": 63,
+      "sha256": "8af7b5f103910aeee92368425727c21533e7010ad1a85eca1cc6e4b6f68463d4"
+    },
+    "fddb": {
+      "images": 256,
+      "faces": 477,
+      "empty": 0,
+      "sha256": "ec6e65dfc2a306b1b284802976f256272e4b95f00f10db00d45a062bfa491132"
+    },
+    "mask": {
+      "images": 96,
+      "faces": 407,
+      "empty": 0,
+      "sha256": "9138ccee7675d10f7440f47cf5f38ac039aef076f90fafb930c50af30eb36ee4",
+      "classes": {
+        "with_mask": 275,
+        "without_mask": 125,
+        "mask_weared_incorrect": 7
+      },
+      "clipped": 0
+    },
+    "oi": {
+      "images": 512,
+      "faces": 441,
+      "empty": 256,
+      "sha256": "fb6caa49c457c205dfcc636e3a8339f6a8440a89fb920030a2f056b576956b00"
+    },
+    "dark": {
+      "images": 256,
+      "faces": 2139,
+      "empty": 0,
+      "sha256": "254d7eaf851f5b8d94ca9787eec32848c735925220e85d80330771ee8a417064",
+      "original_dims": {
+        "1080x720": 256
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "images": 6000,
+    "annotations": 50399
+  },
+  "failures": {
+    "degenerate_boxes": 3,
+    "ends_at_frame_extent": 9,
+    "outside_extent": 1,
+    "images": 13
+  },
+  "eligible": {
+    "images": 5987,
+    "faces": 50287,
+    "mean_faces_per_image": 8.399365291464841,
+    "counts_quantiles_10_50_90": [
+      3.0,
+      7.0,
+      15.0
+    ],
+    "height_quantiles_10_50_90": [
+      6.0,
+      12.0,
+      30.0
+    ],
+    "height_lt_20_share": 0.7492393660389365,
+    "height_lt_10_share": 0.36259868355638636,
+    "single_face_images": 135
+  },
+  "main": {
+    "images": 512,
+    "faces": 4116,
+    "mean_faces_per_image": 8.0390625,
+    "counts_quantiles_10_50_90": [
+      3.0,
+      7.0,
+      15.0
+    ],
+    "height_quantiles_10_50_90": [
+      6.0,
+      13.0,
+      37.5
+    ],
+    "height_lt_20_share": 0.6909620991253644,
+    "height_lt_10_share": 0.32774538386783286,
+    "single_face_images": 14
+  }
+}

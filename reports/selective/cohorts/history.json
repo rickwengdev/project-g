@@ -1,0 +1,29 @@
+{
+  "count": {
+    "single/train.zip": 12878,
+    "val.zip": 3225,
+    "direction/WIDER_test.zip": 16088,
+    "cross/195.zip": 1,
+    "ufdd": 5236,
+    "agedb.tar.gz": 16331,
+    "frontier/lfw.tgz": 13231,
+    "oi": 4784,
+    "fddb": 512,
+    "adapt/ufdd": 256,
+    "adapt/oi": 256,
+    "adapt/fddb": 256,
+    "adapt/extra": 256
+  },
+  "unique_files": 73310,
+  "unique_pixels": 73310,
+  "archive_sha256": "cc5b5c4c97f4c7f06da08bbcca0c2725fd575234253f519791e92e87d957f57a",
+  "sorted_prior_sha256": "18ff6bfd8f44d537b7948bef4729f6d078c62be1a5a0197c9201f0f892046479",
+  "near": {
+    "phash_hamming_max": 7,
+    "dhash_hamming_max": 8,
+    "max_thumbnail_mae": 7.0,
+    "min_centered_correlation": 0.982,
+    "thumbnail_side": 32
+  },
+  "previous_lock": "97ac568ee5bd066a1017742ae66a7f21fce5c6a57e438258e4be867c55a51289"
+}
