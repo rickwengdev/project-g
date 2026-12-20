@@ -64,10 +64,20 @@ class DetectionOnly:
         from experiments.frontier.runtime import model_file
         from experiments.single.deploy import artifact
 
-        if backbone == "scrfd34plain" and variant not in ("original", "center"):
-            raise ValueError("無關鍵點版本只支援 original 或 center。")
         if not LOW <= threshold <= 1:
             raise ValueError("偵測分數門檻需在 0.05 到 1 之間。")
+        if variant in ("start", "selected", "balanced", "geometry"):
+            if backbone != "scrfd34plain":
+                raise ValueError("方向修正只適用於 --backbone scrfd34plain。")
+            from experiments.direction.followup import detector as directional_detector
+
+            self.det = directional_detector(variant, coreml)
+            self.threshold = threshold
+            return
+        if backbone == "scrfd34plain" and variant not in ("original", "center"):
+            raise ValueError(
+                "無關鍵點版無此設定，請使用 original、center、start、geometry、selected 或 balanced。"
+            )
         path = model_file(backbone) if variant == "original" else artifact(backbone, variant)
         if not path.is_file():
             raise ValueError(f"找不到 {path.name}，請先依 experiments/single/README.md 建立模型。")
@@ -329,7 +339,9 @@ def main():
     detect.add_argument("--out", type=Path, help="另存標註照片")
     detect.add_argument("--backbone", choices=("scrfd34", "scrfd10", "scrfd34plain"), default="scrfd34")
     detect.add_argument(
-        "--variant", choices=("center", "original", "folded", "margin"), default="center"
+        "--variant",
+        choices=("center", "original", "folded", "margin", "start", "geometry", "selected", "balanced"),
+        default="center",
     )
     detect.add_argument("--threshold", type=float, default=0.5, help="顯示門檻，預設 0.5")
     args = p.parse_args()

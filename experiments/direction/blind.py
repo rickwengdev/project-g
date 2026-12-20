@@ -40,6 +40,7 @@ def bundle():
                 "public",
                 "rank",
                 "rivals",
+                "units",
             )
         ),
         HERE / "protocol.json",

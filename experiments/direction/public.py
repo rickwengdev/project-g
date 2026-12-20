@@ -73,7 +73,7 @@ def report():
             if k not in headline:
                 yield k, read("replay_" + k)
 
-    summary = wider(stream, tuple(k for k in headline if k != "selected"))
+    summary = wider(stream(), tuple(k for k in headline if k != "selected"))
     for k, v in aliases.items():
         summary["results"][k] = summary["results"][v]
     summary.update(aliases=aliases, direct_minus_replay_pp=error, direct=list(headline))

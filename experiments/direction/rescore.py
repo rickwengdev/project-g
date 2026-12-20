@@ -90,7 +90,7 @@ def run(splits):
         external = split != "unused"
         if external:
             gt = pixels(gt)
-        report = independent(stream, gt, external)
+        report = independent(stream, gt, external, normalized=False)
         report.update(
             metadata,
             unit_conversion="normalized xywh times 384" if external else "none",

@@ -1,0 +1,128 @@
+{
+  "ufdd": {
+    "stock": {
+      "ap50": 0.7687363807068562,
+      "target_count": 1131,
+      "correct_at_half": 734,
+      "false_at_half": 70,
+      "fp_in_empty_at_half": 23,
+      "empty_images_with_fp_at_half": 22
+    },
+    "start": {
+      "ap50": 0.762890213974274,
+      "target_count": 1131,
+      "correct_at_half": 731,
+      "false_at_half": 73,
+      "fp_in_empty_at_half": 23,
+      "empty_images_with_fp_at_half": 22
+    },
+    "selected": {
+      "ap50": 0.7614139046909156,
+      "target_count": 1131,
+      "correct_at_half": 733,
+      "false_at_half": 81,
+      "fp_in_empty_at_half": 30,
+      "empty_images_with_fp_at_half": 29
+    },
+    "geometry": {
+      "ap50": 0.7645688361976378,
+      "target_count": 1131,
+      "correct_at_half": 732,
+      "false_at_half": 72,
+      "fp_in_empty_at_half": 23,
+      "empty_images_with_fp_at_half": 22
+    },
+    "yolo11m": {
+      "ap50": 0.7550061742952495,
+      "target_count": 1131,
+      "correct_at_half": 741,
+      "false_at_half": 102,
+      "fp_in_empty_at_half": 32,
+      "empty_images_with_fp_at_half": 30
+    },
+    "yolo5m": {
+      "ap50": 0.7953752422066708,
+      "target_count": 1131,
+      "correct_at_half": 832,
+      "false_at_half": 129,
+      "fp_in_empty_at_half": 20,
+      "empty_images_with_fp_at_half": 19
+    }
+  },
+  "fresh": {
+    "stock": {
+      "ap50": 0.7687359509839753,
+      "target_count": 1761,
+      "correct_at_half": 1146,
+      "false_at_half": 154,
+      "fp_in_empty_at_half": 74,
+      "empty_images_with_fp_at_half": 68
+    },
+    "start": {
+      "ap50": 0.7650470392685159,
+      "target_count": 1761,
+      "correct_at_half": 1143,
+      "false_at_half": 157,
+      "fp_in_empty_at_half": 74,
+      "empty_images_with_fp_at_half": 68
+    },
+    "selected": {
+      "ap50": 0.7611361891549959,
+      "target_count": 1761,
+      "correct_at_half": 1139,
+      "false_at_half": 174,
+      "fp_in_empty_at_half": 88,
+      "empty_images_with_fp_at_half": 81
+    },
+    "balanced": {
+      "ap50": 0.7626365384380678,
+      "target_count": 1761,
+      "correct_at_half": 1140,
+      "false_at_half": 166,
+      "fp_in_empty_at_half": 82,
+      "empty_images_with_fp_at_half": 76
+    },
+    "yolo5m": {
+      "ap50": 0.8023498983890426,
+      "target_count": 1761,
+      "correct_at_half": 1291,
+      "false_at_half": 167,
+      "fp_in_empty_at_half": 53,
+      "empty_images_with_fp_at_half": 44
+    },
+    "yolo11m": {
+      "ap50": 0.7727263675127483,
+      "target_count": 1761,
+      "correct_at_half": 1168,
+      "false_at_half": 133,
+      "fp_in_empty_at_half": 69,
+      "empty_images_with_fp_at_half": 66
+    }
+  },
+  "unused": {
+    "stock": {
+      "ap50": 0.7846979996376361,
+      "target_count": 25737,
+      "correct_at_half": 15202,
+      "false_at_half": 336,
+      "fp_in_empty_at_half": 0,
+      "empty_images_with_fp_at_half": 0
+    },
+    "start": {
+      "ap50": 0.7918043500087986,
+      "target_count": 25737,
+      "correct_at_half": 15222,
+      "false_at_half": 316,
+      "fp_in_empty_at_half": 0,
+      "empty_images_with_fp_at_half": 0
+    },
+    "selected": {
+      "ap50": 0.7904867948876283,
+      "target_count": 25737,
+      "correct_at_half": 15136,
+      "false_at_half": 314,
+      "fp_in_empty_at_half": 0,
+      "empty_images_with_fp_at_half": 0
+    }
+  }
+}

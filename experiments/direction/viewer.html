@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project G · 方向修正與盲測</title>
+<style>
+:root{color-scheme:light;--ink:#102841;--dim:#4f6476;--line:#d9e2e7;--blue:#2164b2}*{box-sizing:border-box}body{background:#f4f6f8;color:var(--ink);font:15px/1.6 system-ui,"PingFang TC",sans-serif;margin:0;font-variant-numeric:tabular-nums}main{margin:auto;max-width:1180px;padding:38px 24px}header{display:flex;align-items:center;gap:14px;color:var(--dim);font-size:13px;letter-spacing:.04em}header b{background:var(--ink);padding:3px 8px;border-radius:5px;color:white}h1{font-size:clamp(24px,4vw,37px);margin:18px 0 8px;letter-spacing:-.025em}p{color:var(--dim);margin:7px 0 18px}label{display:grid;gap:5px;font-size:13px;font-weight:580}select,button{border:1px solid #a9bbc7;color:inherit;font-size:15px;min-height:42px;border-radius:7px;padding:8px 10px;background:#fff}select{width:100%}button{cursor:pointer}button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}#axes{display:flex;gap:6px;margin:18px 0;flex-wrap:wrap}form,#stats{display:grid;gap:13px;grid-template-columns:2fr 1fr 1fr}#stats{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:22px}#stats div{padding:15px 16px;background:white;border:1px solid var(--line);border-radius:11px;font-size:13px;color:var(--dim)}#stats strong{display:block;font-size:clamp(18px,3vw,26px);color:var(--ink);font-weight:670;line-height:1.4}#info{font-size:14px}.grid{overflow:auto;background:white;border:1px solid var(--line);border-radius:12px}table{border-collapse:collapse;width:100%;min-width:855px;text-align:right}td,th{padding:12px 14px;white-space:nowrap}td{border-top:1px solid #e7edf0}th{background:#e9eef2;font-size:13px;color:var(--dim)}th:first-child,td:first-child{text-align:left}small{display:block;color:var(--dim);font-size:12px}tr.pick{background:#e7f0ff}th:nth-child(3){text-align:center;width:34%}.track{height:24px;position:relative;background:linear-gradient(90deg,transparent 49.7%,#9fadb9 49.7%,#9fadb9 50.3%,transparent 50.3%)}.track b,.track i{position:absolute;background:currentColor;border-radius:8px;top:10px;height:4px}.track i{top:6px;transform:translateX(-50%);height:12px;width:12px;border:1px solid white}.pos{color:#00715c}.neg{color:#ad4027}.neutral{color:#506676}footer{font-size:13px;color:var(--dim);margin:17px 0}a{color:var(--blue)}summary{font-weight:600;cursor:pointer;margin:16px 0}#timing{min-width:560px}#timing td,#timing th{text-align:right;width:auto}#timing td:first-child,#timing th:first-child{text-align:left}
+@media(max-width:720px){main{padding:22px 13px}form,#stats{grid-template-columns:repeat(2,minmax(0,1fr))}form label:first-child{grid-column:span 2}#stats div{padding:11px 12px}}
+</style>
+<main>
+<header><b>PROJECT G</b> 640 × 640　/　單次推論</header>
+<h1>方向敏感的人臉定位修正</h1>
+<p>以相同 SCRFD-34G 無關鍵點骨幹比較。兩個 YOLO 與其他公開模型另列為不同算量的對照。</p>
+<form>
+<label>實驗與資料集<select id="set"></select></label>
+<label>檢視範圍<select id="scope"><option value="main">主要比較</option><option value="ablate">消融</option><option value="all">全部</option></select></label>
+<label>排列方式<select id="order"><option value="list">實驗順序</option><option value="ap">依 AP 由高至低</option></select></label>
+</form>
+<div id="stats"></div>
+<div id="axes"></div>
+<p id="info"></p>
+<div class="grid"><table>
+<thead><tr><th>設定</th><th>AP50</th><th id="range">候選版減對照組</th><th>差值及 95% 區間</th><th>同時下限</th></tr></thead>
+<tbody id="rows"></tbody>
+</table></div>
+<footer>藍底為該輪候選版。圓點代表候選版減去該列 AP，單位是百分點。橫線為配對 95% 區間。綠色表示區間全在零以上，橘色表示全在零以下。灰色區間包含零。主要比較另列經多重比較校正的同時下限。<br>公開驗證集的結果已用來設計第二版。外部盲測與額外留出集的高度分組彼此重疊，無法換算成官方 WIDER 難度。官方隱藏測試沒有本機分數。</footer>
+<details open><summary>部署延遲 · 160 張圖輪替 4 次</summary><div class="grid"><table id="timing"></table></div></details>
+<footer><a href="README.md">研究說明</a> · <a href="tables.md">全表及區間</a></footer>
+</main>
+<script>
+const db=__DATA__, get=k=>document.getElementById(k);
+const sign=x=>(x>0?"+":"")+x.toFixed(4);
+const pct=x=>(100*x).toFixed(4)+"%";
+let axis;
+function render(){
+ const p=db.panels[get("set").value], level=db.metrics[axis], ref=p.rows.selected[axis],scope=get("scope").value;
+ const list=Object.entries(p.rows).filter(([name])=>scope==="all"||name==="selected"||((scope==="main")===p.family.includes(name)));
+ const others=p.family.map(k=>p.rows[k][axis].ap);
+ const cards=[[p.title+" · "+level,pct(ref.ap)],["相對起點（百分點）",sign(p.rows.start[axis].selected_minus_pp)],["最佳對照 AP",pct(Math.max(...others))],["全部主要指標同時領先",p.gate?"通過":"未通過"]];
+ get("stats").innerHTML=cards.map(([t,v])=>"<div>"+t+"<strong>"+v+"</strong></div>").join("");
+ get("info").textContent=p.n.toLocaleString()+" 張照片。"+p.desc+(scope==="ablate"&&list.length===1?" 此組僅比較實際部署版本。":"");
+ get("axes").innerHTML=p.axes.map(k=>'<button type="button" data-axis="'+k+'" aria-pressed="'+(k===axis)+'">'+db.metrics[k]+"</button>").join("");
+ const m=Math.max(.05,...list.flatMap(([,r])=>r[axis].ci95_pp.map(Math.abs)));
+ const scale=Math.ceil(m*20)/20,loc=v=>50+48*v/scale;
+ get("range").textContent="−"+scale.toFixed(2)+"　←　0　→　+"+scale.toFixed(2);
+ if(get("order").value==="ap")list.sort((a,b)=>b[1][axis].ap-a[1][axis].ap);
+ get("rows").innerHTML=list.map(([name,r])=>{
+ const v=r[axis], [a,b]=v.ci95_pp,c=a>0?"pos":b<0?"neg":"neutral",d=v.selected_minus_pp;
+ const title=name==="selected"?p.title:db.labels[name]||name;
+ return '<tr class="'+(name==="selected"?"pick":"")+'"><td>'+title+'<small>'+name+'</small></td><td>'+pct(v.ap)+'</td><td><div class="track '+c+'"><b style="left:'+loc(a)+'%;width:'+(loc(b)-loc(a))+'%"></b><i style="left:'+loc(d)+'%"></i></div></td><td class="'+c+'">'+sign(d)+' ['+sign(a)+', '+sign(b)+']</td><td>'+(v.simultaneous_lower_pp===null?"—":sign(v.simultaneous_lower_pp))+'</td></tr>';
+ }).join("");
+}
+function select(){const p=db.panels[get("set").value];axis=p.axes.includes("hard")?"hard":"overall";get("scope").value="main";render()}
+get("set").innerHTML=Object.entries(db.panels).map(([k,p])=>'<option value="'+k+'">'+p.name+'</option>').join("");
+get("set").onchange=select;get("scope").onchange=get("order").onchange=render;
+get("axes").onclick=e=>{if(e.target.dataset.axis){axis=e.target.dataset.axis;render()}};
+get("timing").innerHTML="<tr><th>設定</th><th>中位 ms</th><th>p95 ms</th><th>相對原版 %</th></tr>"+[["stock","原版"],["start","85.576% 起點"],["selected","第一版"],["balanced","第二版"]].map(([k,t])=>{const v=db.timing[k];return "<tr><td>"+t+"</td><td>"+v.p50_ms.toFixed(3)+"</td><td>"+v.p95_ms.toFixed(3)+"</td><td>"+sign(v.change_pct)+"</td></tr>"}).join("");
+select();
+</script>
+</html>

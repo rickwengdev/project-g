@@ -101,7 +101,11 @@ def wider(stream, challengers):
     return comparisons(results, LEVELS, challengers)
 
 
-def independent(stream, gt, external):
+def independent(stream, gt, external, *, normalized=True):
+    if external and normalized:
+        from .units import pixels
+
+        gt = pixels(gt)
     names = sorted(gt)
     clusters = sorted({k if external else k.split("/")[0] for k in names})
     mapping = {k: clusters.index(k if external else k.split("/")[0]) for k in names}
