@@ -1,0 +1,13 @@
+{
+  "images": 16097,
+  "detections": 966071,
+  "empty": 0,
+  "max_per_image": 750,
+  "archive_sha256": "d05f95d42cf9f18f800d13cabbcecc90f6670e054192a4cabc2085b507c5ee72",
+  "model_sha256": "394e5da83e70f2f316320a20618c3bd3192976b38e2b18bdac261afe6eab3639",
+  "input_sha256": "3b0313e11ea292ec58894b47ac4c0503b230e12540330845d70a7798241f88d3",
+  "manifest": "5dd8ce50f37ab86735bde3a8187cbe62b8268f66d18cd914853d50c6669985df",
+  "submitted": false,
+  "official_scores": null,
+  "list_sha256": "3976ec15b74a64bd1cf1be54bf10fc2c599b4b660d1143b5da42db7ca14462e0"
+}

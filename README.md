@@ -1,5 +1,16 @@
 # Project G｜本機人臉辨識與外觀年齡估計
 
+## 方向敏感定位與盲測
+
+[本輪結果](reports/direction/README.md) · [互動比較](reports/direction/comparison.html) · [全部消融](reports/direction/tables.md) · [使用與重建](experiments/direction/README.md)
+
+同一個 SCRFD-34G 無關鍵點骨幹、一次 640×640 前向推論。第二版在 WIDER 公開驗證集的 Easy、Medium、Hard 為 96.0586%、94.8524%、85.5822%。相對前輪起點三個差值的信賴區間都含零，獨立 UFDD 留出集落後原版。第二版中位延遲為 53.183 ms，保留原有預設值。以下兩個指令適用於本機已有模型的情況。
+
+```sh
+./face --coreml detect ~/Pictures/group.jpg --backbone scrfd34plain --variant start
+./face --coreml detect ~/Pictures/group.jpg --backbone scrfd34plain --variant balanced
+```
+
 ## 單骨幹 640×640 偵測
 
 [實測結果與限制](reports/single/README.md) · [互動圖表](reports/single/ablation.html) · [逐項消融和信賴區間](reports/single/tables.md) · [算子設計與重建](experiments/single/README.md)
