@@ -8,6 +8,31 @@
 
 示範會從測試集取三張照片暫時登錄為 Demo，再用另一張本人照片和一張陌生人的照片查詢。示範結束就釋放臨時名單。平常只辨識自行登錄的人，研究資料集不會成為預設名單。
 
+## 近照模式 v1.1
+
+用 `./face --portrait demo` 試用。近照模式將臉部偵測輸入縮到 160×160，身分和年齡共用一次 MobileFaceNet 推論。適合近距離單人畫面。小臉、遠景和人群仍建議用原有模式。第一版快速模式仍是預設。
+
+| AgeDB 同批近照 | 快速版 | 全精度版 | 近照模式 |
+| --- | ---: | ---: | ---: |
+| 年齡平均絕對誤差 | 7.28 歲 | 7.30 歲 | **5.86 歲** |
+| 辨識與年齡中位延遲 | 17.88 ms | 21.13 ms | **14.15 ms** |
+| 已登錄者正確接受率 | 94.79% | **96.20%** | 95.77% |
+| 陌生人誤認次數 | **2 / 410** | 4 / 410 | 4 / 410 |
+
+比較採用各版都能估齡的 3,265 張照片、156 張共同比速樣本和原有身分測試。測試集與第一版相同。詳見 [資料清理、訓練和驗收](reports/PORTRAIT.md)。年齡是照片外觀估計，不能用來判斷是否成年。
+
+已有這台 Mac 的環境與權重可直接執行下列指令。新環境可先建立下方的 Python 3.12 虛擬環境，再用 `./build_portrait.sh` 單獨建置近照模式。下載資料及模型原始壓縮檔約 661 MB，使用前請先確認下方條款。只建置此版本時，指令需附上 `--portrait`。
+
+```sh
+./face --portrait demo
+./face --portrait enroll "小林" ~/Pictures/a.jpg ~/Pictures/b.jpg ~/Pictures/c.jpg
+./face --portrait scan ~/Pictures/test.jpg
+./face --portrait live
+./face --portrait forget "小林"
+```
+
+近照名單保存在 `private/gallery_portrait.npz`，與第一版分開。訓練後推論只需 `det_int8.onnx`、`portrait_encoder.onnx`、`project_g_portrait.npz`。重跑完整對照請執行 `./reproduce.sh`，已有三組特徵快取和模型時，可用 `.venv/bin/python compare_portrait.py` 更新 [機器可讀的對照結果](reports/portrait.json)。
+
 ## 自己的照片與相機
 
 請使用已取得同意的照片。每張登錄照只放一張清楚的臉，三張照可用不同角度及光線。把下列路徑換成實際照片路徑。
@@ -27,7 +52,7 @@
 - 名單在 `private/gallery.npz`，只存名稱、彙整特徵與模型版本，檔案權限為 0600，未加密。可用 `./face --db 路徑 scan 照片` 指定其他名單。模型更新後需要另建相容名單。模型特徵也屬敏感資料，請勿分享名單及 `data/`。應用本機推論，不上傳照片。
 - 適用於非商業研究。無活體檢測。請勿單獨用於門禁、身分核實、年齡限制、健康或醫療判斷。
 
-## 模型內容
+## 第一版模型內容
 
 | 檔案 | 任務 |
 | --- | --- |
@@ -40,7 +65,7 @@
 
 若要優先降低漏檢，使用 `./face --fp32 demo` 試全精度版。這個版本將偵測器和本機訓練權重換成 `det_500m.onnx`、`project_g_fp32.npz`。登錄、查詢、即時畫面和刪除都在指令前加上 `--fp32`，預設名單為 `private/gallery_fp32.npz`，與快速版分開。雙尺寸人群偵測使用快速版的名單。
 
-## 如何看成績
+## 第一版測試方式
 
 詳見 [實測報告](reports/RESULTS.md)。完整資料包含 [訓練紀錄](reports/training.json)、[全精度訓練紀錄](reports/training_fp32.json)、[辨識與年齡](reports/heldout.json)、[單人延遲](reports/latency.json)、[多人偵測](reports/detection.json) 和 [偵測延遲](reports/detector_latency.json)。
 

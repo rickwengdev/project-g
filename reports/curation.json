@@ -1,0 +1,46 @@
+{
+  "archive_images": 16488,
+  "unique_images": 16331,
+  "duplicate_files": 157,
+  "conflicting_hashes": 16,
+  "train_images": 9829,
+  "train_subjects": 341,
+  "decisions": {
+    "keep": 9720,
+    "split_overlap": 1,
+    "near_duplicate": 15,
+    "inconsistent_metadata": 13,
+    "ambiguous_pair": 43,
+    "no_detection": 37
+  },
+  "train_subjects_kept": 341,
+  "bin_edges": [
+    0,
+    18,
+    30,
+    50,
+    70,
+    111
+  ],
+  "before": [
+    189,
+    1632,
+    4033,
+    2753,
+    1222
+  ],
+  "after": [
+    188,
+    1620,
+    3989,
+    2721,
+    1202
+  ],
+  "weighted": [
+    511.1,
+    1865.6,
+    3222.4,
+    2562.7,
+    1558.2
+  ]
+}

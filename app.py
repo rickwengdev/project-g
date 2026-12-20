@@ -8,6 +8,7 @@ from pathlib import Path
 
 from engine import MODELS, ROOT, Crowd, Detector, Encoder, cv2, np
 from model import Heads, centroid
+from portrait import PortraitEncoder, PortraitHeads, portrait_detector
 
 PRIVATE = ROOT / "private"
 DEFAULT_DB = PRIVATE / "gallery.npz"
@@ -48,12 +49,17 @@ def usable(face):
 
 
 class Pipeline:
-    def __init__(self, db_file=DEFAULT_DB, crowd=False, fp32=False):
-        if crowd and fp32:
-            raise ValueError("人群模式使用量化的偵測器，請單獨使用 --crowd。")
-        self.det = Crowd() if crowd else Detector("scrfd" if fp32 else "int8")
-        self.encoder = Encoder()
-        self.heads = Heads(MODELS / "project_g_fp32.npz") if fp32 else Heads()
+    def __init__(self, db_file=DEFAULT_DB, crowd=False, fp32=False, portrait=False):
+        if sum((crowd, fp32, portrait)) > 1:
+            raise ValueError("請選擇其中一個模式（--portrait、--fp32 或 --crowd）。")
+        if portrait:
+            self.det = portrait_detector()
+            self.encoder = PortraitEncoder()
+            self.heads = PortraitHeads()
+        else:
+            self.det = Crowd() if crowd else Detector("scrfd" if fp32 else "int8")
+            self.encoder = Encoder()
+            self.heads = Heads(MODELS / "project_g_fp32.npz") if fp32 else Heads()
         self.path = db_file
         self.db = load_db(db_file, self.heads.version)
 
@@ -96,8 +102,9 @@ class Pipeline:
             results.append(result)
             if not usable(row):
                 continue
-            v, z, original = self.encoder(img, row)
-            age = float(self.heads.estimate(v, z, original))
+            features = self.encoder(img, row)
+            v = features[0]
+            age = float(self.heads.estimate(*features))
             r = self.heads.radius
             result.update(
                 estimated_age=round(age, 1),
@@ -170,7 +177,8 @@ def demo(pipe):
     from protocol import trials
 
     # Temporary one-person gallery using the first enrolled subject of the first test fold.
-    with np.load(DATA / "features_int8.npz") as data:
+    cache = "portraits.npz" if isinstance(pipe.heads, PortraitHeads) else "features_int8.npz"
+    with np.load(DATA / cache) as data:
         ids = data["ids"]
     e, q, labels = list(trials(ids))[1]
     known = q[labels == 0][0]
@@ -192,7 +200,9 @@ def demo(pipe):
 def main():
     p = argparse.ArgumentParser(description="Project G • 本機人臉辨識與外觀年齡估計")
     p.add_argument("--db", type=Path, help="本機名單路徑")
-    p.add_argument("--fp32", action="store_true", help="使用全精度偵測與對應的名單")
+    modes = p.add_mutually_exclusive_group()
+    modes.add_argument("--portrait", action="store_true", help="近距離人像，辨識與估齡共用網路")
+    modes.add_argument("--fp32", action="store_true", help="使用全精度偵測與對應的名單")
     sub = p.add_subparsers(dest="command", required=True)
     register = sub.add_parser("enroll", help="登錄已同意的對象，建議三張不同照片")
     register.add_argument("name")
@@ -210,10 +220,19 @@ def main():
     try:
         if args.command == "demo":
             with tempfile.TemporaryDirectory() as tmp:
-                result = demo(Pipeline(Path(tmp) / "temporary.npz", fp32=args.fp32))
+                result = demo(
+                    Pipeline(Path(tmp) / "temporary.npz", fp32=args.fp32, portrait=args.portrait)
+                )
         else:
-            db_file = args.db or (PRIVATE / "gallery_fp32.npz" if args.fp32 else DEFAULT_DB)
-            pipe = Pipeline(db_file, getattr(args, "crowd", False), args.fp32)
+            name = (
+                "gallery_portrait.npz"
+                if args.portrait
+                else "gallery_fp32.npz"
+                if args.fp32
+                else DEFAULT_DB.name
+            )
+            db_file = args.db or PRIVATE / name
+            pipe = Pipeline(db_file, getattr(args, "crowd", False), args.fp32, args.portrait)
             if args.command == "enroll":
                 pipe.enroll(args.name, args.photos)
                 result = {"enrolled": args.name, "samples": len(args.photos)}

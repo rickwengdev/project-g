@@ -1,0 +1,3 @@
+a7044810082b50cb6af03b4806a513597441f82868f16ed86e98dd767fb6269d  models/det_int8.onnx
+fe65a0dec740d48d0d20e13c4149e2ac7860d1bb56a5ebe6682edbb0512acb51  models/portrait_encoder.onnx
+f707f6529da28ac22ae6b5abe787d08dd04166285134bbc24773c5b66650312f  models/project_g_portrait.npz

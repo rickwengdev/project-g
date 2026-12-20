@@ -65,8 +65,11 @@ def checked(path, digest):
     return False
 
 
-def fetch():
+def fetch(portrait_only=False):
+    (ROOT / "models").mkdir(exist_ok=True)
     for filename, (url, sha) in FILES.items():
+        if portrait_only and not filename.startswith("data/"):
+            continue
         path = ROOT / filename
         path.parent.mkdir(exist_ok=True, mode=0o700)
         if not checked(path, sha):
@@ -87,4 +90,8 @@ def fetch():
 
 
 if __name__ == "__main__":
-    fetch()
+    import argparse
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--portrait-only", action="store_true")
+    fetch(parser.parse_args().portrait_only)
