@@ -1,0 +1,26 @@
+{
+  "close": {
+    "two_known": {
+      "frames": 26,
+      "correct_frames": 26,
+      "loop_fps": 46.98838705045449
+    },
+    "known_unknown": {
+      "frames": 26,
+      "correct_frames": 26,
+      "loop_fps": 50.01871285918521
+    }
+  },
+  "crowd": {
+    "two_known": {
+      "frames": 26,
+      "correct_frames": 26,
+      "loop_fps": 29.492474227457063
+    },
+    "known_unknown": {
+      "frames": 26,
+      "correct_frames": 26,
+      "loop_fps": 30.260556470831975
+    }
+  }
+}

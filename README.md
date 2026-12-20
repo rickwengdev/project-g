@@ -8,6 +8,42 @@
 
 示範會從測試集取三張照片暫時登錄為 Demo，再用另一張本人照片和一張陌生人的照片查詢。示範結束就釋放臨時名單。平常只辨識自行登錄的人，研究資料集不會成為預設名單。
 
+## Apple Silicon 原生模式 v1.2
+
+[原生版精度、速度與雙人模擬串流驗收](reports/NATIVE.md) · [訓練紀錄](reports/silicon_train.json) · [原生模型校驗碼](reports/SHA256SUMS.native)
+
+原生版在 Apple Silicon Mac 上使用 FP32、NEON 及 Accelerate。近距離偵測配合原圖和鏡像比對。人群模式依比例分配像素，另用學得的定位修正與分數校正。兩者共用一份獨立的原生名單。舊模式和名單均保留，需明確加上 `--native` 才切換。請使用取得本人同意的照片。
+
+```sh
+./face --native demo
+./face --native enroll "小林" ~/Pictures/a.jpg ~/Pictures/b.jpg ~/Pictures/c.jpg
+./face --native scan ~/Pictures/test.jpg
+./face --native scan ~/Pictures/group.jpg --crowd --out ~/Pictures/group-result.jpg
+./face --native live
+./face --native live --crowd
+./face --native forget "小林"
+```
+
+一般相機近距離多人畫面先用 `live`。小臉多時用 `live --crowd`。未登錄者會以未知狀態顯示。低於尺寸要求的臉只有方框。每張可辨識的臉都需要額外運算，單人計時不能直接換算為多人影片幀率。原生名單預設存於 `private/gallery_silicon.npz`，只有使用原生模式登錄的資料才會出現在此名單。
+
+### 建置和回測
+
+僅適用 macOS arm64。需要 Xcode Command Line Tools 提供的 clang++、Accelerate framework、Python 3.12 及下方列出的依賴。請先確認下方的非商業研究條款。
+
+- 此工作區已編譯並訓練完成。只要重編算子可執行 `./build_native.sh`。動態函式庫位於本機 `.native/`。程式以雜湊值確認輸入為已驗證的兩個 ONNX 圖，無法直接替換為任意模型。
+- 首次從 GitHub 取得程式後，建立虛擬環境並安裝 `requirements.lock`，再執行 `./reproduce_native.sh full`。這會重建所有版本和對照資料，改寫本機權重和評測報告。新權重可能需要重新登錄，請保存既有權重及名單。
+- 具備本機 v1.1 的完整資料、特徵與對照快取時可用 `./reproduce_native.sh cached`，只重建原生版。若只需驗收，設定 `VECLIB_MAXIMUM_THREADS=1`、`OMP_NUM_THREADS=1` 及 `OPENBLAS_NUM_THREADS=1`，依序用 `.venv/bin/python` 執行 `bench_silicon.py`、`check_live.py`、`report_native.py`。
+- 原生版執行所需的本機權重為 `models/det_500m.onnx`、`models/w600k_mbf.onnx`、`models/project_g_silicon.npz`，人群模式另需 `models/wide.npz`。未上傳任何模型、原圖、名單及個人特徵。
+- `kernels.cpp` 負責相鄰步幅視窗合併、分組與逐通道卷積、融合啟用函數、空間索引 NMS、相鄰框統計。`native.py` 載入並重排權重，合併共用輸入的分類、框與定位點卷積。`silicon.py` 串接近照及人群路徑。`wide_bench.py` 實作 WIDER 交叉校準，`audit_wide.py` 另測固定解析度及配對重抽樣。
+
+新算子的邊界測試可在專案根目錄獨立執行。它使用人工輸入，不需要研究照片或模型。
+
+```sh
+mkdir -p .native
+clang++ -std=c++17 -O1 -mcpu=native -fsanitize=address,undefined tests/native_bounds.cpp -framework Accelerate -o .native/bounds
+.native/bounds
+```
+
 ## 近照模式 v1.1
 
 用 `./face --portrait demo` 試用。近照模式將臉部偵測輸入縮到 160×160，身分和年齡共用一次 MobileFaceNet 推論。適合近距離單人畫面。小臉、遠景和人群仍建議用原有模式。第一版快速模式仍是預設。

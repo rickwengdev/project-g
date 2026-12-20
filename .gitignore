@@ -21,3 +21,5 @@ private/
 *.webp
 *.mp4
 reports/demo*.json
+
+.native/

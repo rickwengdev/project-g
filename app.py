@@ -49,10 +49,21 @@ def usable(face):
 
 
 class Pipeline:
-    def __init__(self, db_file=DEFAULT_DB, crowd=False, fp32=False, portrait=False):
-        if sum((crowd, fp32, portrait)) > 1:
-            raise ValueError("請選擇其中一個模式（--portrait、--fp32 或 --crowd）。")
-        if portrait:
+    def __init__(self, db_file=DEFAULT_DB, crowd=False, fp32=False, portrait=False, native=False):
+        if sum((native or crowd, fp32, portrait)) > 1:
+            raise ValueError("--portrait、--fp32 與人群或原生模式無法併用。")
+        if native:
+            from silicon import (
+                CloseDetector,
+                SiliconHeads,
+                SymmetricEncoder,
+                WideDetector,
+            )
+
+            self.det = WideDetector() if crowd else CloseDetector()
+            self.encoder = SymmetricEncoder()
+            self.heads = SiliconHeads()
+        elif portrait:
             self.det = portrait_detector()
             self.encoder = PortraitEncoder()
             self.heads = PortraitHeads()
@@ -201,6 +212,7 @@ def main():
     p = argparse.ArgumentParser(description="Project G • 本機人臉辨識與外觀年齡估計")
     p.add_argument("--db", type=Path, help="本機名單路徑")
     modes = p.add_mutually_exclusive_group()
+    modes.add_argument("--native", action="store_true", help="Apple Silicon 原生辨識與估齡")
     modes.add_argument("--portrait", action="store_true", help="近距離人像，辨識與估齡共用網路")
     modes.add_argument("--fp32", action="store_true", help="使用全精度偵測與對應的名單")
     sub = p.add_subparsers(dest="command", required=True)
@@ -212,8 +224,11 @@ def main():
     scan = sub.add_parser("scan", help="分析單張或多人照片")
     scan.add_argument("photo", type=Path)
     scan.add_argument("--out", type=Path, help="另存標註照片")
-    scan.add_argument("--crowd", action="store_true", help="雙尺寸人群偵測")
+    scan.add_argument(
+        "--crowd", action="store_true", help="人群偵測（一般模式雙尺寸，原生模式自動選尺寸）"
+    )
     cam = sub.add_parser("live", help="開啟本機鏡頭，按 Esc 離開")
+    cam.add_argument("--crowd", action="store_true", help="使用人群偵測器")
     cam.add_argument("--camera", type=int, default=0)
     sub.add_parser("demo", help="用本機測試集展示已登錄者和陌生人")
     args = p.parse_args()
@@ -221,18 +236,29 @@ def main():
         if args.command == "demo":
             with tempfile.TemporaryDirectory() as tmp:
                 result = demo(
-                    Pipeline(Path(tmp) / "temporary.npz", fp32=args.fp32, portrait=args.portrait)
+                    Pipeline(
+                        Path(tmp) / "temporary.npz",
+                        fp32=args.fp32,
+                        portrait=args.portrait,
+                        native=args.native,
+                    )
                 )
         else:
-            name = (
-                "gallery_portrait.npz"
-                if args.portrait
-                else "gallery_fp32.npz"
-                if args.fp32
-                else DEFAULT_DB.name
-            )
+            name = DEFAULT_DB.name
+            if args.native:
+                name = "gallery_silicon.npz"
+            elif args.portrait:
+                name = "gallery_portrait.npz"
+            elif args.fp32:
+                name = "gallery_fp32.npz"
             db_file = args.db or PRIVATE / name
-            pipe = Pipeline(db_file, getattr(args, "crowd", False), args.fp32, args.portrait)
+            pipe = Pipeline(
+                db_file,
+                crowd=getattr(args, "crowd", False),
+                fp32=args.fp32,
+                portrait=args.portrait,
+                native=args.native,
+            )
             if args.command == "enroll":
                 pipe.enroll(args.name, args.photos)
                 result = {"enrolled": args.name, "samples": len(args.photos)}
