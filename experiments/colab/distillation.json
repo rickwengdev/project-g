@@ -1,0 +1,7 @@
+{
+  "purpose": "Training operator ablation conditional on the original [1,1,1] receptive field. Same public data and deployed graph. Independent of the evaluation scores of the still-running fixed control.",
+  "arguments": ["--fixed-topology","--no-distill"],
+  "contrast": "Only remove the 0.8 squared residual distillation term. The training-only gate is still computed but its detached output is unused. This identifies the net effect of the loss, not the activation alone.",
+  "evaluation": "Reuse existing WIDER and external diagnostic panels. The primary endpoints were seen; do not claim fresh blind confirmation. No additional GPU trial from these scores.",
+  "steps": 256, "batch_per_domain": 4, "seed":240595
+}

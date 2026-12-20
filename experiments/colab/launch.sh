@@ -15,8 +15,16 @@ if test "${1:-}" = "--fixed-topology";then
 command.append("--fixed-topology")
 ' experiments/colab/remote.py > "$remote"
     grep -q 'command.append("--fixed-topology")' "$remote"
+elif test "${1:-}" = "--fixed-no-distill";then
+    .venv/bin/python -c 'from experiments.colab.benchmark import verify; verify()'
+    pointer=data/colab/latest-nodistill
+    remote=data/colab/remote-nodistill.py
+    sed '/^with subprocess.Popen(/i\
+command.extend(["--fixed-topology", "--no-distill"])
+' experiments/colab/remote.py > "$remote"
+    grep -q -- '--no-distill' "$remote"
 elif test "$#" -ne 0;then
-    echo 'Expected no arguments or --fixed-topology' >&2
+    echo 'Expected no arguments, --fixed-topology, or --fixed-no-distill' >&2
     exit 2
 fi
 session="projectg-$(date +%s)"
