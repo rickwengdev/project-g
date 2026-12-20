@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>交叉驗證殘差混合算子｜Project G</title>
+<style>
+:root{--ink:#162b38;--muted:#536772;--near:#02766b;--far:#355cb9;--line:#d6e0e4}
+*{box-sizing:border-box}
+body{background:#f3f6f6;color:var(--ink);font:16px/1.65 system-ui,"PingFang TC",sans-serif;margin:0}
+main{width:min(1040px,94%);margin:36px auto}
+header{padding:0 4px;margin-bottom:22px}
+small{font:650 12px/1.3 ui-monospace,monospace;letter-spacing:.1em;color:var(--near)}
+h1{font-size:clamp(26px,4vw,39px);margin:.3em 0;font-weight:750;line-height:1.35}
+p{margin:.3em 0 .9em;color:var(--muted)}
+h2{font-size:19px;margin:0 0 .4em}
+section,details{padding:22px 24px;background:white;border:1px solid var(--line);border-radius:12px}
+nav,.cols,.legend{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+nav{margin:0 0 16px;gap:8px}
+.cols{align-items:stretch;margin-bottom:14px}
+.cols section{flex:1 1 334px;min-width:0}
+button{padding:9px 15px;border:1px solid #c7d3d8;background:white;color:var(--ink);border-radius:24px;font:inherit;cursor:pointer}
+button:hover{background:#dcf1eb}
+button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}
+label{display:grid;grid-template-columns:45px 1fr 50px;gap:12px;align-items:center;margin:12px 0}
+input{width:100%;accent-color:var(--near);cursor:pointer}
+input.target{accent-color:var(--ink)}
+output,strong,td{font-variant-numeric:tabular-nums}
+output{text-align:right;font-weight:600}
+.scale{display:flex;overflow:hidden;height:18px;border-radius:6px;background:#e3e9ec;margin-top:20px}
+#local{background:var(--near)}#remote{background:var(--far)}
+.legend{justify-content:space-between;font-size:14px;margin:10px 0}
+.legend span:first-child{color:var(--near)}.legend span:nth-child(2){color:var(--far)}
+table{width:100%;border-collapse:collapse;margin:14px 0}
+th,td{text-align:right;border-bottom:1px solid var(--line);padding:7px 0}
+th:first-child{text-align:left}
+th{font-size:14px;color:var(--muted)}
+#message{font-weight:650;line-height:1.55;margin:0;padding:13px 15px;border-radius:8px}
+summary{cursor:pointer;font-weight:650}
+details{margin-top:14px}details p{margin-top:.9em}footer{font-size:14px;color:var(--muted);margin:18px 6px}
+</style>
+<main>
+<header><small>PROJECT G　/　CVRM　/　01</small>
+<h1>另一半的線索，能幫這一半嗎？</h1>
+<p>選一個情境，或拖動下方數值。算子先看 B 選權重，再把權重用在 A。試著只改 A，看它能不能發現自己選錯了。</p></header>
+<nav aria-label="示範情境">
+<button data-id="0">近處可靠</button><button data-id="1">遠處可靠</button><button data-id="2">兩者都不採用</button><button data-id="3">規律反轉</button>
+</nav>
+<div class="cols">
+<section><h2>1　用 B 決定權重</h2><p>近處預測兩個位置都為 1。遠處預測一正一負，數值為 1 和 −1。</p>
+<label>B₁<input type="range" id="b1" aria-label="驗證值 B1" min="-2" max="2" step=".05"><output id="b1v"></output></label>
+<label>B₂<input type="range" id="b2" aria-label="驗證值 B2" min="-2" max="2" step=".05"><output id="b2v"></output></label>
+<div class="scale"><div id="local"></div><div id="remote"></div></div>
+<div class="legend"><span>近處 <strong id="l"></strong></span><span>遠處 <strong id="r"></strong></span><span>未用 <strong id="z"></strong></span></div>
+<p id="prediction"></p>
+</section>
+<section><h2>2　把權重用在 A</h2><p>下面兩個值只用來核對結果。它們不參與左側的選擇。</p>
+<label>A₁<input type="range" class="target" id="a1" aria-label="目標值 A1" min="-2" max="2" step=".05"><output id="a1v"></output></label>
+<label>A₂<input type="range" class="target" id="a2" aria-label="目標值 A2" min="-2" max="2" step=".05"><output id="a2v"></output></label>
+<table><thead><tr><th>均方誤差 ↓</th><th>零預測</th><th>混合預測</th></tr></thead><tbody>
+<tr><th>驗證 B</th><td id="bzero"></td><td id="bmix"></td></tr>
+<tr><th>目標 A</th><td id="azero"></td><td id="amix"></td></tr></tbody></table>
+<div role="status" id="message"></div></section></div>
+<details><summary>這個例子怎麼算？</summary>
+<p>這是一個頭、兩個位置的合成例子。兩路仿射預測在 A、B 的鍵相同，兩欄互相垂直。近處是常數函數，遠處為 −2k，兩個鍵分別是 −0.5、0.5。權重使用與訓練原型相同的懲罰係數 0.075 與 0.02，限制為非負且總和不超過 1。灰色表示未用的權重額度，原特徵仍由外部殘差路徑保留。</p>
+<p>選「規律反轉」時，B 希望採用近處，A 卻剛好相反。即使 B 的誤差下降，A 也可能比不做預測更差。此處的遠處預測是非零向量，研究報告中的單位置反例另取零向量，故數值不同。</p>
+</details>
+<footer>本機示範只使用合成數值，沒有任何人臉或網路請求。此處衡量特徵預測，無法直接換算成分類準確率。</footer>
+</main>
+<script>
+const presets=[[1,1,1,1],[1,-1,1,-1],[-1,-1,1,1],[1,1,-1,-1]]
+const ids=['b1','b2','a1','a2']
+const el=id=>document.getElementById(id)
+const write=(key,val)=>el(key).textContent=val
+function solve(u,v){
+ const e=u*u+v*v
+ const a=2+.075*(e+4+1e-6)
+ const b=u+v-.02*e,c=u-v-.02*e
+ let x=Math.max(b/a,0),y=Math.max(c/a,0)
+ if(x+y>1){x=Math.max(0,Math.min(1,(b-c+a)/(2*a)));y=1-x}
+ return [x,y]
+}
+const buttons=[...document.querySelectorAll('button')]
+function show(id){
+ const [u,v,p,q]=ids.map(k=>{let s=Number(el(k).value);write(k+'v',s.toFixed(2));return s})
+ const [x,y]=solve(u,v)
+ buttons.forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.id)===id)))
+ el('local').style.width=(x*100)+'%'
+ el('remote').style.width=(y*100)+'%'
+ for(const [k,s] of [['l',x],['r',y],['z',Math.max(0,1-x-y)]])write(k,(100*s).toFixed(1)+'%')
+ write('prediction','預測值為 '+(x+y).toFixed(3)+' 和 '+(x-y).toFixed(3))
+ const mse=(i,j)=>((i-x-y)**2+(j-x+y)**2)/2
+ const loss=mse(p,q),base=(p*p+q*q)/2
+ for(const [k,s] of [['bzero',(u*u+v*v)/2],['bmix',mse(u,v)],['azero',base],['amix',loss]])write(k,s.toFixed(3))
+ const bad=loss>base+1e-9
+ el('message').style.background=bad?'#ffeadb':'#def4ef'
+ write('message',bad?'目標誤差上升了。B 的規律沒有延續到 A。':x+y<1e-9?'兩路都不採用，預測保持為零。':loss<base-1e-9?'這次借用的線索降低了 A 的誤差。':'這次 A 的誤差沒有改變。')
+}
+function choose(i){ids.forEach((k,j)=>el(k).value=presets[i][j]);show(i)}
+buttons.forEach(b=>b.onclick=()=>choose(Number(b.dataset.id)))
+ids.forEach(k=>el(k).oninput=()=>show(-1))
+choose(3)
+</script>
+</html>

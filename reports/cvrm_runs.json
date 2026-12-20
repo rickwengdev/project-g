@@ -1,0 +1,1272 @@
+{
+  "digits": {
+    "cross": {
+      "mean": 0.9666666785875956,
+      "std": 0.009686451091373656,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "digits",
+          "kind": "cross",
+          "metric": "accuracy",
+          "value": 0.9555555582046509,
+          "parameters": 15442,
+          "train": 1347,
+          "test": 450,
+          "epochs": 18,
+          "seconds": 4.731
+        },
+        {
+          "seed": 281,
+          "task": "digits",
+          "kind": "cross",
+          "metric": "accuracy",
+          "value": 0.9733333587646484,
+          "parameters": 15442,
+          "train": 1347,
+          "test": 450,
+          "epochs": 18,
+          "seconds": 4.706
+        },
+        {
+          "seed": 523,
+          "task": "digits",
+          "kind": "cross",
+          "metric": "accuracy",
+          "value": 0.9711111187934875,
+          "parameters": 15442,
+          "train": 1347,
+          "test": 450,
+          "epochs": 18,
+          "seconds": 4.731
+        }
+      ]
+    },
+    "equal": {
+      "mean": 0.9688888788223267,
+      "std": 0.010183524349608244,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "digits",
+          "kind": "equal",
+          "metric": "accuracy",
+          "value": 0.9666666388511658,
+          "parameters": 15442,
+          "train": 1347,
+          "test": 450,
+          "epochs": 18,
+          "seconds": 3.634
+        },
+        {
+          "seed": 281,
+          "task": "digits",
+          "kind": "equal",
+          "metric": "accuracy",
+          "value": 0.9800000190734863,
+          "parameters": 15442,
+          "train": 1347,
+          "test": 450,
+          "epochs": 18,
+          "seconds": 3.624
+        },
+        {
+          "seed": 523,
+          "task": "digits",
+          "kind": "equal",
+          "metric": "accuracy",
+          "value": 0.9599999785423279,
+          "parameters": 15442,
+          "train": 1347,
+          "test": 450,
+          "epochs": 18,
+          "seconds": 3.641
+        }
+      ]
+    },
+    "self": {
+      "mean": 0.9599999785423279,
+      "std": 0.01154699437171005,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "digits",
+          "kind": "self",
+          "metric": "accuracy",
+          "value": 0.9466666579246521,
+          "parameters": 15442,
+          "train": 1347,
+          "test": 450,
+          "epochs": 18,
+          "seconds": 4.702
+        },
+        {
+          "seed": 281,
+          "task": "digits",
+          "kind": "self",
+          "metric": "accuracy",
+          "value": 0.9666666388511658,
+          "parameters": 15442,
+          "train": 1347,
+          "test": 450,
+          "epochs": 18,
+          "seconds": 4.665
+        },
+        {
+          "seed": 523,
+          "task": "digits",
+          "kind": "self",
+          "metric": "accuracy",
+          "value": 0.9666666388511658,
+          "parameters": 15442,
+          "train": 1347,
+          "test": 450,
+          "epochs": 18,
+          "seconds": 4.719
+        }
+      ]
+    },
+    "conv": {
+      "mean": 0.9688888788223267,
+      "std": 0.008012342302679724,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "digits",
+          "kind": "conv",
+          "metric": "accuracy",
+          "value": 0.9599999785423279,
+          "parameters": 15010,
+          "train": 1347,
+          "test": 450,
+          "epochs": 18,
+          "seconds": 3.941
+        },
+        {
+          "seed": 281,
+          "task": "digits",
+          "kind": "conv",
+          "metric": "accuracy",
+          "value": 0.9755555391311646,
+          "parameters": 15010,
+          "train": 1347,
+          "test": 450,
+          "epochs": 18,
+          "seconds": 3.939
+        },
+        {
+          "seed": 523,
+          "task": "digits",
+          "kind": "conv",
+          "metric": "accuracy",
+          "value": 0.9711111187934875,
+          "parameters": 15010,
+          "train": 1347,
+          "test": 450,
+          "epochs": 18,
+          "seconds": 3.941
+        }
+      ]
+    },
+    "attention": {
+      "mean": 0.9666666587193807,
+      "std": 0.006666690111182483,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "digits",
+          "kind": "attention",
+          "metric": "accuracy",
+          "value": 0.9666666388511658,
+          "parameters": 16522,
+          "train": 1347,
+          "test": 450,
+          "epochs": 18,
+          "seconds": 4.523
+        },
+        {
+          "seed": 281,
+          "task": "digits",
+          "kind": "attention",
+          "metric": "accuracy",
+          "value": 0.9733333587646484,
+          "parameters": 16522,
+          "train": 1347,
+          "test": 450,
+          "epochs": 18,
+          "seconds": 4.518
+        },
+        {
+          "seed": 523,
+          "task": "digits",
+          "kind": "attention",
+          "metric": "accuracy",
+          "value": 0.9599999785423279,
+          "parameters": 16522,
+          "train": 1347,
+          "test": 450,
+          "epochs": 18,
+          "seconds": 4.53
+        }
+      ]
+    },
+    "none": {
+      "mean": 0.9644444386164347,
+      "std": 0.002222210168905115,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "digits",
+          "kind": "none",
+          "metric": "accuracy",
+          "value": 0.9622222185134888,
+          "parameters": 14218,
+          "train": 1347,
+          "test": 450,
+          "epochs": 18,
+          "seconds": 2.318
+        },
+        {
+          "seed": 281,
+          "task": "digits",
+          "kind": "none",
+          "metric": "accuracy",
+          "value": 0.9666666388511658,
+          "parameters": 14218,
+          "train": 1347,
+          "test": 450,
+          "epochs": 18,
+          "seconds": 2.32
+        },
+        {
+          "seed": 523,
+          "task": "digits",
+          "kind": "none",
+          "metric": "accuracy",
+          "value": 0.9644444584846497,
+          "parameters": 14218,
+          "train": 1347,
+          "test": 450,
+          "epochs": 18,
+          "seconds": 2.328
+        }
+      ]
+    }
+  },
+  "speech": {
+    "cross": {
+      "mean": 0.9701515038808187,
+      "std": 0.005932382970248136,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "speech",
+          "kind": "cross",
+          "metric": "accuracy",
+          "value": 0.9654545187950134,
+          "parameters": 12706,
+          "train": 6600,
+          "test": 2200,
+          "epochs": 10,
+          "seconds": 7.65
+        },
+        {
+          "seed": 281,
+          "task": "speech",
+          "kind": "cross",
+          "metric": "accuracy",
+          "value": 0.9681817889213562,
+          "parameters": 12706,
+          "train": 6600,
+          "test": 2200,
+          "epochs": 10,
+          "seconds": 7.657
+        },
+        {
+          "seed": 523,
+          "task": "speech",
+          "kind": "cross",
+          "metric": "accuracy",
+          "value": 0.9768182039260864,
+          "parameters": 12706,
+          "train": 6600,
+          "test": 2200,
+          "epochs": 10,
+          "seconds": 7.642
+        }
+      ]
+    },
+    "equal": {
+      "mean": 0.9690908988316854,
+      "std": 0.003936509766749768,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "speech",
+          "kind": "equal",
+          "metric": "accuracy",
+          "value": 0.9668181538581848,
+          "parameters": 12706,
+          "train": 6600,
+          "test": 2200,
+          "epochs": 10,
+          "seconds": 5.979
+        },
+        {
+          "seed": 281,
+          "task": "speech",
+          "kind": "equal",
+          "metric": "accuracy",
+          "value": 0.9736363887786865,
+          "parameters": 12706,
+          "train": 6600,
+          "test": 2200,
+          "epochs": 10,
+          "seconds": 5.983
+        },
+        {
+          "seed": 523,
+          "task": "speech",
+          "kind": "equal",
+          "metric": "accuracy",
+          "value": 0.9668181538581848,
+          "parameters": 12706,
+          "train": 6600,
+          "test": 2200,
+          "epochs": 10,
+          "seconds": 5.987
+        }
+      ]
+    },
+    "self": {
+      "mean": 0.9696969787279764,
+      "std": 0.004320200124565215,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "speech",
+          "kind": "self",
+          "metric": "accuracy",
+          "value": 0.9654545187950134,
+          "parameters": 12706,
+          "train": 6600,
+          "test": 2200,
+          "epochs": 10,
+          "seconds": 7.64
+        },
+        {
+          "seed": 281,
+          "task": "speech",
+          "kind": "self",
+          "metric": "accuracy",
+          "value": 0.9695454835891724,
+          "parameters": 12706,
+          "train": 6600,
+          "test": 2200,
+          "epochs": 10,
+          "seconds": 7.637
+        },
+        {
+          "seed": 523,
+          "task": "speech",
+          "kind": "self",
+          "metric": "accuracy",
+          "value": 0.9740909337997437,
+          "parameters": 12706,
+          "train": 6600,
+          "test": 2200,
+          "epochs": 10,
+          "seconds": 7.633
+        }
+      ]
+    },
+    "conv": {
+      "mean": 0.9672726988792419,
+      "std": 0.0019813158120775922,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "speech",
+          "kind": "conv",
+          "metric": "accuracy",
+          "value": 0.9649999737739563,
+          "parameters": 12130,
+          "train": 6600,
+          "test": 2200,
+          "epochs": 10,
+          "seconds": 4.769
+        },
+        {
+          "seed": 281,
+          "task": "speech",
+          "kind": "conv",
+          "metric": "accuracy",
+          "value": 0.9686363339424133,
+          "parameters": 12130,
+          "train": 6600,
+          "test": 2200,
+          "epochs": 10,
+          "seconds": 4.768
+        },
+        {
+          "seed": 523,
+          "task": "speech",
+          "kind": "conv",
+          "metric": "accuracy",
+          "value": 0.9681817889213562,
+          "parameters": 12130,
+          "train": 6600,
+          "test": 2200,
+          "epochs": 10,
+          "seconds": 4.768
+        }
+      ]
+    },
+    "attention": {
+      "mean": 0.9701515237490336,
+      "std": 0.004575680501754836,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "speech",
+          "kind": "attention",
+          "metric": "accuracy",
+          "value": 0.9695454835891724,
+          "parameters": 13786,
+          "train": 6600,
+          "test": 2200,
+          "epochs": 10,
+          "seconds": 5.602
+        },
+        {
+          "seed": 281,
+          "task": "speech",
+          "kind": "attention",
+          "metric": "accuracy",
+          "value": 0.9659090638160706,
+          "parameters": 13786,
+          "train": 6600,
+          "test": 2200,
+          "epochs": 10,
+          "seconds": 5.604
+        },
+        {
+          "seed": 523,
+          "task": "speech",
+          "kind": "attention",
+          "metric": "accuracy",
+          "value": 0.9750000238418579,
+          "parameters": 13786,
+          "train": 6600,
+          "test": 2200,
+          "epochs": 10,
+          "seconds": 5.607
+        }
+      ]
+    },
+    "none": {
+      "mean": 0.9722727537155151,
+      "std": 0.0012026130853997807,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "speech",
+          "kind": "none",
+          "metric": "accuracy",
+          "value": 0.9727272987365723,
+          "parameters": 11482,
+          "train": 6600,
+          "test": 2200,
+          "epochs": 10,
+          "seconds": 3.73
+        },
+        {
+          "seed": 281,
+          "task": "speech",
+          "kind": "none",
+          "metric": "accuracy",
+          "value": 0.9731818437576294,
+          "parameters": 11482,
+          "train": 6600,
+          "test": 2200,
+          "epochs": 10,
+          "seconds": 3.759
+        },
+        {
+          "seed": 523,
+          "task": "speech",
+          "kind": "none",
+          "metric": "accuracy",
+          "value": 0.9709091186523438,
+          "parameters": 11482,
+          "train": 6600,
+          "test": 2200,
+          "epochs": 10,
+          "seconds": 3.757
+        }
+      ]
+    }
+  },
+  "activity": {
+    "cross": {
+      "mean": 0.906571646531423,
+      "std": 0.006035229182969307,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "activity",
+          "kind": "cross",
+          "metric": "accuracy",
+          "value": 0.9039701223373413,
+          "parameters": 12222,
+          "train": 7352,
+          "test": 2947,
+          "epochs": 10,
+          "seconds": 8.336
+        },
+        {
+          "seed": 281,
+          "task": "activity",
+          "kind": "cross",
+          "metric": "accuracy",
+          "value": 0.9022734761238098,
+          "parameters": 12222,
+          "train": 7352,
+          "test": 2947,
+          "epochs": 10,
+          "seconds": 8.332
+        },
+        {
+          "seed": 523,
+          "task": "activity",
+          "kind": "cross",
+          "metric": "accuracy",
+          "value": 0.9134713411331177,
+          "parameters": 12222,
+          "train": 7352,
+          "test": 2947,
+          "epochs": 10,
+          "seconds": 8.379
+        }
+      ]
+    },
+    "equal": {
+      "mean": 0.9135844310124716,
+      "std": 0.007887709743854332,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "activity",
+          "kind": "equal",
+          "metric": "accuracy",
+          "value": 0.9195792078971863,
+          "parameters": 12222,
+          "train": 7352,
+          "test": 2947,
+          "epochs": 10,
+          "seconds": 6.563
+        },
+        {
+          "seed": 281,
+          "task": "activity",
+          "kind": "equal",
+          "metric": "accuracy",
+          "value": 0.9046487808227539,
+          "parameters": 12222,
+          "train": 7352,
+          "test": 2947,
+          "epochs": 10,
+          "seconds": 6.56
+        },
+        {
+          "seed": 523,
+          "task": "activity",
+          "kind": "equal",
+          "metric": "accuracy",
+          "value": 0.9165253043174744,
+          "parameters": 12222,
+          "train": 7352,
+          "test": 2947,
+          "epochs": 10,
+          "seconds": 6.61
+        }
+      ]
+    },
+    "self": {
+      "mean": 0.9080420732498169,
+      "std": 0.006136138649875106,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "activity",
+          "kind": "self",
+          "metric": "accuracy",
+          "value": 0.9073634147644043,
+          "parameters": 12222,
+          "train": 7352,
+          "test": 2947,
+          "epochs": 10,
+          "seconds": 8.344
+        },
+        {
+          "seed": 281,
+          "task": "activity",
+          "kind": "self",
+          "metric": "accuracy",
+          "value": 0.9022734761238098,
+          "parameters": 12222,
+          "train": 7352,
+          "test": 2947,
+          "epochs": 10,
+          "seconds": 8.333
+        },
+        {
+          "seed": 523,
+          "task": "activity",
+          "kind": "self",
+          "metric": "accuracy",
+          "value": 0.9144893288612366,
+          "parameters": 12222,
+          "train": 7352,
+          "test": 2947,
+          "epochs": 10,
+          "seconds": 8.397
+        }
+      ]
+    },
+    "conv": {
+      "mean": 0.9127926826477051,
+      "std": 0.0017955615775454895,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "activity",
+          "kind": "conv",
+          "metric": "accuracy",
+          "value": 0.9134713411331177,
+          "parameters": 11646,
+          "train": 7352,
+          "test": 2947,
+          "epochs": 10,
+          "seconds": 5.214
+        },
+        {
+          "seed": 281,
+          "task": "activity",
+          "kind": "conv",
+          "metric": "accuracy",
+          "value": 0.9141499996185303,
+          "parameters": 11646,
+          "train": 7352,
+          "test": 2947,
+          "epochs": 10,
+          "seconds": 5.208
+        },
+        {
+          "seed": 523,
+          "task": "activity",
+          "kind": "conv",
+          "metric": "accuracy",
+          "value": 0.9107567071914673,
+          "parameters": 11646,
+          "train": 7352,
+          "test": 2947,
+          "epochs": 10,
+          "seconds": 5.216
+        }
+      ]
+    },
+    "attention": {
+      "mean": 0.9146024187405905,
+      "std": 0.009332038314201298,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "activity",
+          "kind": "attention",
+          "metric": "accuracy",
+          "value": 0.9053274393081665,
+          "parameters": 13302,
+          "train": 7352,
+          "test": 2947,
+          "epochs": 10,
+          "seconds": 6.115
+        },
+        {
+          "seed": 281,
+          "task": "activity",
+          "kind": "attention",
+          "metric": "accuracy",
+          "value": 0.9239904880523682,
+          "parameters": 13302,
+          "train": 7352,
+          "test": 2947,
+          "epochs": 10,
+          "seconds": 6.127
+        },
+        {
+          "seed": 523,
+          "task": "activity",
+          "kind": "attention",
+          "metric": "accuracy",
+          "value": 0.9144893288612366,
+          "parameters": 13302,
+          "train": 7352,
+          "test": 2947,
+          "epochs": 10,
+          "seconds": 6.126
+        }
+      ]
+    },
+    "none": {
+      "mean": 0.9046487808227539,
+      "std": 0.0038240463568535677,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "activity",
+          "kind": "none",
+          "metric": "accuracy",
+          "value": 0.9026128053665161,
+          "parameters": 10998,
+          "train": 7352,
+          "test": 2947,
+          "epochs": 10,
+          "seconds": 4.102
+        },
+        {
+          "seed": 281,
+          "task": "activity",
+          "kind": "none",
+          "metric": "accuracy",
+          "value": 0.9022734761238098,
+          "parameters": 10998,
+          "train": 7352,
+          "test": 2947,
+          "epochs": 10,
+          "seconds": 4.071
+        },
+        {
+          "seed": 523,
+          "task": "activity",
+          "kind": "none",
+          "metric": "accuracy",
+          "value": 0.9090600609779358,
+          "parameters": 10998,
+          "train": 7352,
+          "test": 2947,
+          "epochs": 10,
+          "seconds": 4.091
+        }
+      ]
+    }
+  },
+  "age": {
+    "cross": {
+      "mean": 7.3761647542317705,
+      "std": 0.10343725835178699,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "age",
+          "kind": "cross",
+          "metric": "mae",
+          "value": 7.444527626037598,
+          "parameters": 21697,
+          "train": 9720,
+          "test": 3287,
+          "epochs": 10,
+          "seconds": 19.272
+        },
+        {
+          "seed": 281,
+          "task": "age",
+          "kind": "cross",
+          "metric": "mae",
+          "value": 7.25716495513916,
+          "parameters": 21697,
+          "train": 9720,
+          "test": 3287,
+          "epochs": 10,
+          "seconds": 19.318
+        },
+        {
+          "seed": 523,
+          "task": "age",
+          "kind": "cross",
+          "metric": "mae",
+          "value": 7.426801681518555,
+          "parameters": 21697,
+          "train": 9720,
+          "test": 3287,
+          "epochs": 10,
+          "seconds": 19.33
+        }
+      ]
+    },
+    "equal": {
+      "mean": 7.411040623982747,
+      "std": 0.08576800713887225,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "age",
+          "kind": "equal",
+          "metric": "mae",
+          "value": 7.312618732452393,
+          "parameters": 21697,
+          "train": 9720,
+          "test": 3287,
+          "epochs": 10,
+          "seconds": 15.221
+        },
+        {
+          "seed": 281,
+          "task": "age",
+          "kind": "equal",
+          "metric": "mae",
+          "value": 7.450712203979492,
+          "parameters": 21697,
+          "train": 9720,
+          "test": 3287,
+          "epochs": 10,
+          "seconds": 14.984
+        },
+        {
+          "seed": 523,
+          "task": "age",
+          "kind": "equal",
+          "metric": "mae",
+          "value": 7.469790935516357,
+          "parameters": 21697,
+          "train": 9720,
+          "test": 3287,
+          "epochs": 10,
+          "seconds": 15.258
+        }
+      ]
+    },
+    "self": {
+      "mean": 7.421708742777507,
+      "std": 0.14071941700614862,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "age",
+          "kind": "self",
+          "metric": "mae",
+          "value": 7.460847854614258,
+          "parameters": 21697,
+          "train": 9720,
+          "test": 3287,
+          "epochs": 10,
+          "seconds": 19.24
+        },
+        {
+          "seed": 281,
+          "task": "age",
+          "kind": "self",
+          "metric": "mae",
+          "value": 7.265563011169434,
+          "parameters": 21697,
+          "train": 9720,
+          "test": 3287,
+          "epochs": 10,
+          "seconds": 19.395
+        },
+        {
+          "seed": 523,
+          "task": "age",
+          "kind": "self",
+          "metric": "mae",
+          "value": 7.538715362548828,
+          "parameters": 21697,
+          "train": 9720,
+          "test": 3287,
+          "epochs": 10,
+          "seconds": 19.194
+        }
+      ]
+    },
+    "conv": {
+      "mean": 7.408213297526042,
+      "std": 0.046941410322064885,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "age",
+          "kind": "conv",
+          "metric": "mae",
+          "value": 7.447968006134033,
+          "parameters": 21265,
+          "train": 9720,
+          "test": 3287,
+          "epochs": 10,
+          "seconds": 16.655
+        },
+        {
+          "seed": 281,
+          "task": "age",
+          "kind": "conv",
+          "metric": "mae",
+          "value": 7.356427192687988,
+          "parameters": 21265,
+          "train": 9720,
+          "test": 3287,
+          "epochs": 10,
+          "seconds": 16.391
+        },
+        {
+          "seed": 523,
+          "task": "age",
+          "kind": "conv",
+          "metric": "mae",
+          "value": 7.4202446937561035,
+          "parameters": 21265,
+          "train": 9720,
+          "test": 3287,
+          "epochs": 10,
+          "seconds": 16.617
+        }
+      ]
+    },
+    "attention": {
+      "mean": 7.293940544128418,
+      "std": 0.05137127866937298,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "age",
+          "kind": "attention",
+          "metric": "mae",
+          "value": 7.262868881225586,
+          "parameters": 22777,
+          "train": 9720,
+          "test": 3287,
+          "epochs": 10,
+          "seconds": 18.712
+        },
+        {
+          "seed": 281,
+          "task": "age",
+          "kind": "attention",
+          "metric": "mae",
+          "value": 7.265716552734375,
+          "parameters": 22777,
+          "train": 9720,
+          "test": 3287,
+          "epochs": 10,
+          "seconds": 18.875
+        },
+        {
+          "seed": 523,
+          "task": "age",
+          "kind": "attention",
+          "metric": "mae",
+          "value": 7.353236198425293,
+          "parameters": 22777,
+          "train": 9720,
+          "test": 3287,
+          "epochs": 10,
+          "seconds": 18.63
+        }
+      ]
+    },
+    "none": {
+      "mean": 7.314798196156819,
+      "std": 0.05889325722707112,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "age",
+          "kind": "none",
+          "metric": "mae",
+          "value": 7.342508316040039,
+          "parameters": 20473,
+          "train": 9720,
+          "test": 3287,
+          "epochs": 10,
+          "seconds": 9.943
+        },
+        {
+          "seed": 281,
+          "task": "age",
+          "kind": "none",
+          "metric": "mae",
+          "value": 7.247160911560059,
+          "parameters": 20473,
+          "train": 9720,
+          "test": 3287,
+          "epochs": 10,
+          "seconds": 10.23
+        },
+        {
+          "seed": 523,
+          "task": "age",
+          "kind": "none",
+          "metric": "mae",
+          "value": 7.354725360870361,
+          "parameters": 20473,
+          "train": 9720,
+          "test": 3287,
+          "epochs": 10,
+          "seconds": 10.396
+        }
+      ]
+    }
+  },
+  "ford": {
+    "cross": {
+      "mean": 0.8042929172515869,
+      "std": 0.026049308235436552,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "ford",
+          "kind": "cross",
+          "metric": "accuracy",
+          "value": 0.8204545378684998,
+          "parameters": 11450,
+          "train": 3601,
+          "test": 1320,
+          "epochs": 6,
+          "seconds": 30.928
+        },
+        {
+          "seed": 281,
+          "task": "ford",
+          "kind": "cross",
+          "metric": "accuracy",
+          "value": 0.8181818127632141,
+          "parameters": 11450,
+          "train": 3601,
+          "test": 1320,
+          "epochs": 6,
+          "seconds": 32.225
+        },
+        {
+          "seed": 523,
+          "task": "ford",
+          "kind": "cross",
+          "metric": "accuracy",
+          "value": 0.7742424011230469,
+          "parameters": 11450,
+          "train": 3601,
+          "test": 1320,
+          "epochs": 6,
+          "seconds": 32.378
+        }
+      ]
+    },
+    "equal": {
+      "mean": 0.8555555542310079,
+      "std": 0.028084857258807612,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "ford",
+          "kind": "equal",
+          "metric": "accuracy",
+          "value": 0.8757575750350952,
+          "parameters": 11450,
+          "train": 3601,
+          "test": 1320,
+          "epochs": 6,
+          "seconds": 24.059
+        },
+        {
+          "seed": 281,
+          "task": "ford",
+          "kind": "equal",
+          "metric": "accuracy",
+          "value": 0.8674242496490479,
+          "parameters": 11450,
+          "train": 3601,
+          "test": 1320,
+          "epochs": 6,
+          "seconds": 24.362
+        },
+        {
+          "seed": 523,
+          "task": "ford",
+          "kind": "equal",
+          "metric": "accuracy",
+          "value": 0.8234848380088806,
+          "parameters": 11450,
+          "train": 3601,
+          "test": 1320,
+          "epochs": 6,
+          "seconds": 24.141
+        }
+      ]
+    },
+    "self": {
+      "mean": 0.8075757622718811,
+      "std": 0.050684034105613916,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "ford",
+          "kind": "self",
+          "metric": "accuracy",
+          "value": 0.8454545736312866,
+          "parameters": 11450,
+          "train": 3601,
+          "test": 1320,
+          "epochs": 6,
+          "seconds": 31.565
+        },
+        {
+          "seed": 281,
+          "task": "ford",
+          "kind": "self",
+          "metric": "accuracy",
+          "value": 0.8272727131843567,
+          "parameters": 11450,
+          "train": 3601,
+          "test": 1320,
+          "epochs": 6,
+          "seconds": 31.728
+        },
+        {
+          "seed": 523,
+          "task": "ford",
+          "kind": "self",
+          "metric": "accuracy",
+          "value": 0.75,
+          "parameters": 11450,
+          "train": 3601,
+          "test": 1320,
+          "epochs": 6,
+          "seconds": 31.866
+        }
+      ]
+    },
+    "conv": {
+      "mean": 0.8035353422164917,
+      "std": 0.021053715240951044,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "ford",
+          "kind": "conv",
+          "metric": "accuracy",
+          "value": 0.8189393877983093,
+          "parameters": 10874,
+          "train": 3601,
+          "test": 1320,
+          "epochs": 6,
+          "seconds": 18.148
+        },
+        {
+          "seed": 281,
+          "task": "ford",
+          "kind": "conv",
+          "metric": "accuracy",
+          "value": 0.7795454263687134,
+          "parameters": 10874,
+          "train": 3601,
+          "test": 1320,
+          "epochs": 6,
+          "seconds": 18.146
+        },
+        {
+          "seed": 523,
+          "task": "ford",
+          "kind": "conv",
+          "metric": "accuracy",
+          "value": 0.8121212124824524,
+          "parameters": 10874,
+          "train": 3601,
+          "test": 1320,
+          "epochs": 6,
+          "seconds": 18.315
+        }
+      ]
+    },
+    "attention": {
+      "mean": 0.7924242417017618,
+      "std": 0.034191771717919546,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "ford",
+          "kind": "attention",
+          "metric": "accuracy",
+          "value": 0.814393937587738,
+          "parameters": 12530,
+          "train": 3601,
+          "test": 1320,
+          "epochs": 6,
+          "seconds": 82.047
+        },
+        {
+          "seed": 281,
+          "task": "ford",
+          "kind": "attention",
+          "metric": "accuracy",
+          "value": 0.8098484873771667,
+          "parameters": 12530,
+          "train": 3601,
+          "test": 1320,
+          "epochs": 6,
+          "seconds": 78.965
+        },
+        {
+          "seed": 523,
+          "task": "ford",
+          "kind": "attention",
+          "metric": "accuracy",
+          "value": 0.7530303001403809,
+          "parameters": 12530,
+          "train": 3601,
+          "test": 1320,
+          "epochs": 6,
+          "seconds": 79.0
+        }
+      ]
+    },
+    "none": {
+      "mean": 0.8005050420761108,
+      "std": 0.0203467187445123,
+      "runs": [
+        {
+          "seed": 137,
+          "task": "ford",
+          "kind": "none",
+          "metric": "accuracy",
+          "value": 0.8151515126228333,
+          "parameters": 10226,
+          "train": 3601,
+          "test": 1320,
+          "epochs": 6,
+          "seconds": 14.88
+        },
+        {
+          "seed": 281,
+          "task": "ford",
+          "kind": "none",
+          "metric": "accuracy",
+          "value": 0.7772727012634277,
+          "parameters": 10226,
+          "train": 3601,
+          "test": 1320,
+          "epochs": 6,
+          "seconds": 14.79
+        },
+        {
+          "seed": 523,
+          "task": "ford",
+          "kind": "none",
+          "metric": "accuracy",
+          "value": 0.8090909123420715,
+          "parameters": 10226,
+          "train": 3601,
+          "test": 1320,
+          "epochs": 6,
+          "seconds": 14.935
+        }
+      ]
+    }
+  }
+}
