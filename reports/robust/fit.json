@@ -1,0 +1,12 @@
+{
+  "wider": {
+    "count": 22873,
+    "positives": 8868,
+    "empty_negatives": 40
+  },
+  "ufdd": {
+    "count": 20669,
+    "positives": 1518,
+    "empty_negatives": 10648
+  }
+}
