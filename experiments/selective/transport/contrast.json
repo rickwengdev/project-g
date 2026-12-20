@@ -1,0 +1,10 @@
+{
+ "id":"paired-centroid-v1",
+ "status":"Separate exploratory hypothesis, chosen on calibration signals and partial prior main results, before reserve scoring. Does not replace earlier main/confirmation hypotheses.",
+ "question":"Can conditional within-cell motion, with zero-average movement at first order, predict deviations from a family-held-out consensus beyond a constant translation?",
+ "sources":"Use the same unlabelled stimuli and natural 320-fit photos, with leave-family-out peers. Fit, choose amplitude, certify on disjoint images. Stop at the first locked version for confirmation.",
+ "arms":["contrast_field","contrast_real"],
+ "assumptions":"Fixed median peer correspondence plus a common unknown group bias in +/- 0.025 centre and +/- 0.04 half-extent units and individual errors up to .0005 and .002. This finite model does not cover arbitrary truth or every individual peer. Reweight whole images by [1,1.15].",
+ "guard":"Accept only if normalized risk improvement exceeds 1e-7 under each role on independent selection and witness images and absolute movement <.10. Reject insufficient data or any failed certificate. Verification via recomputation; no labels or reserve reads.",
+ "analysis":"On the same reserve protocol, 2 x 5 one-sided tests at .005. Report these as exploratory and adjust jointly for 4 x 5 across both designs in an additional table. No change to prior success thresholds or public scores."
+}

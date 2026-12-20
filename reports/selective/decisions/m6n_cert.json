@@ -1,0 +1,225 @@
+{
+  "version": "response-envelope-2",
+  "model_sha256": "3378fdbb0c7e8b7057a8f8e2c3be9dfa5c7519b73f9399fc979ca45167f87445",
+  "key": "m6n",
+  "scope": "Normalized edge error on synthetic response envelopes only; no AP guarantee.",
+  "levels": [
+    {
+      "stride": 8,
+      "decoder": "distance",
+      "anchors": [
+        {
+          "cut": "input.240",
+          "channels": 32,
+          "branch_depth": [
+            2,
+            2
+          ],
+          "total": 6,
+          "hits": 4,
+          "solver_hits": 4,
+          "status": "incomplete_reference",
+          "minimum_probability": 0.5855211902876735,
+          "feature_radius": 0.0001,
+          "max_relative_edge_spread": 0.0002287514381152848,
+          "minimum_margin": 0.0036176706595660857,
+          "center_range": [
+            [
+              -0.021800797078353057,
+              0.029811298566268428
+            ],
+            [
+              -0.11729162936720643,
+              -0.05945715189260315
+            ]
+          ],
+          "hidden_sha256": "f24344bab506ba887ed31954e41bf36f63de7bea4346d4c718cee52dd827aae3"
+        }
+      ]
+    },
+    {
+      "stride": 16,
+      "decoder": "distance",
+      "anchors": [
+        {
+          "cut": "input.252",
+          "channels": 64,
+          "branch_depth": [
+            2,
+            2
+          ],
+          "total": 6,
+          "hits": 2,
+          "solver_hits": 2,
+          "status": "incomplete_reference",
+          "minimum_probability": 0.5652962951969267,
+          "feature_radius": 0.0001,
+          "max_relative_edge_spread": 0.00022169819875322193,
+          "minimum_margin": 0.008561617362473961,
+          "center_range": [
+            [
+              -0.023437159662012697,
+              -0.009364082391198864
+            ],
+            [
+              0.0989137975750368,
+              0.11632575209351116
+            ]
+          ],
+          "hidden_sha256": "965ef424deaa75bf60f926ac5d5a988497b6c7f37365fe26c8990e8d621c5198"
+        }
+      ]
+    },
+    {
+      "stride": 32,
+      "decoder": "distance",
+      "anchors": [
+        {
+          "cut": "input.264",
+          "channels": 128,
+          "branch_depth": [
+            2,
+            2
+          ],
+          "total": 6,
+          "hits": 3,
+          "solver_hits": 3,
+          "status": "incomplete_reference",
+          "minimum_probability": 0.5669710192062631,
+          "feature_radius": 0.0001,
+          "max_relative_edge_spread": 0.00045011202202665276,
+          "minimum_margin": 0.00830251643956692,
+          "center_range": [
+            [
+              -0.03937192912390567,
+              -0.0320621429910088
+            ],
+            [
+              0.011920588222739769,
+              0.03064374801459156
+            ]
+          ],
+          "hidden_sha256": "ae5ca48fa3d49a667a9c248d596840a14d61d98af59a6aa385a9ddad495f0359"
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "indices": [
+        0
+      ],
+      "axes": [
+        {
+          "axis": "x",
+          "raw": -0.0008675430320039044,
+          "step": 0.0,
+          "accepted": false,
+          "trials": [],
+          "reason": "reference_not_covered"
+        },
+        {
+          "axis": "y",
+          "raw": 0.018,
+          "step": 0.0,
+          "accepted": false,
+          "trials": [],
+          "reason": "reference_not_covered"
+        }
+      ]
+    },
+    {
+      "indices": [
+        1
+      ],
+      "axes": [
+        {
+          "axis": "x",
+          "raw": 0.00820031051330289,
+          "step": 0.0,
+          "accepted": false,
+          "trials": [],
+          "reason": "reference_not_covered"
+        },
+        {
+          "axis": "y",
+          "raw": -0.018,
+          "step": 0.0,
+          "accepted": false,
+          "trials": [],
+          "reason": "reference_not_covered"
+        }
+      ]
+    },
+    {
+      "indices": [
+        2
+      ],
+      "axes": [
+        {
+          "axis": "x",
+          "raw": 0.018,
+          "step": 0.0,
+          "accepted": false,
+          "trials": [],
+          "reason": "reference_not_covered"
+        },
+        {
+          "axis": "y",
+          "raw": -0.011347580453085091,
+          "step": 0.0,
+          "accepted": false,
+          "trials": [],
+          "reason": "reference_not_covered"
+        }
+      ]
+    }
+  ],
+  "raw": [
+    [
+      -0.0008675430320039044,
+      0.018,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.00820031051330289,
+      -0.018,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.018,
+      -0.011347580453085091,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "theta": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "abstain": true
+}

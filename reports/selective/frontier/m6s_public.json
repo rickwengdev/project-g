@@ -1,0 +1,86 @@
+{
+  "key": "m6s",
+  "backend": "Core ML ALL with CPU fallback",
+  "ort_version": "1.32.0",
+  "wider_val_sha256": "f9efbd09f28c5d2d884be8c0eaef3967158c866a593fc36ab0413e4b2a58a17a",
+  "raw_sha256": "f78621bad48907f182e552e7ee02e3b43d864a4b1c18ac7b663b8b37667f8ccf",
+  "model": {
+    "standard_mac": 16016742400,
+    "convtranspose_mac": 52428800,
+    "conv_mac": 16069171200,
+    "matmul_mac": 0,
+    "total_mac": 16069171200,
+    "conv": 123,
+    "deconv": 2,
+    "sha256": "6d062e273bb411f6f5d169a4bb1d47bb6df897a380af63c0839f155b58e54660",
+    "nodes": 376,
+    "file_bytes": 50030543
+  },
+  "url": "https://github.com/meituan/YOLOv6/releases/download/0.3.1/yolov6s_face.onnx",
+  "model_sha256": "6d062e273bb411f6f5d169a4bb1d47bb6df897a380af63c0839f155b58e54660",
+  "adapter_sha256": "b4f0c74a7a9749142089da8ba268d9df745a56483f7f95cd3bfcf52f8ddaabdd",
+  "script_sha256": "84b92894aeec3782364b518ae9f6f3071ace46c2b10c5ae881eda0c8a19b6022",
+  "images": 3226,
+  "shape": [
+    6
+  ],
+  "settings": "Single 640 square. Pre-NMS top 5000, greedy NMS IoU=.4, post-NMS top 750. Display threshold >=.5. Primary score>.05, exploratory >.005.",
+  "nominal": {
+    "cutoff": 0.05,
+    "uncapped": 735057,
+    "post_nms": 223301,
+    "AP50": {
+      "easy": 0.9618532974969479,
+      "medium": 0.9459980290393417,
+      "hard": 0.8504248906812347
+    },
+    "AP75": {
+      "easy": 0.78109955058006,
+      "medium": 0.7423217205714246,
+      "hard": 0.496436938292642
+    },
+    "display": {
+      "easy": {
+        "tp50": 6866,
+        "fp50": 1371
+      },
+      "medium": {
+        "tp50": 12205,
+        "fp50": 1371
+      },
+      "hard": {
+        "tp50": 22817,
+        "fp50": 1371
+      }
+    }
+  },
+  "exploratory": {
+    "cutoff": 0.005,
+    "uncapped": 6109811,
+    "post_nms": 1679777,
+    "AP50": {
+      "easy": 0.9619733746165515,
+      "medium": 0.946217214247365,
+      "hard": 0.8508752765206684
+    },
+    "AP75": {
+      "easy": 0.7810100518277708,
+      "medium": 0.7422722401537242,
+      "hard": 0.49643684730243004
+    },
+    "display": {
+      "easy": {
+        "tp50": 6866,
+        "fp50": 1371
+      },
+      "medium": {
+        "tp50": 12205,
+        "fp50": 1371
+      },
+      "hard": {
+        "tp50": 22817,
+        "fp50": 1371
+      }
+    }
+  }
+}

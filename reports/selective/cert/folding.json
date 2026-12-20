@@ -1,0 +1,491 @@
+{
+  "summary": {
+    "axes_expanded": 48,
+    "reference_axis_checks": 690,
+    "largest_interval_violation": 0.0,
+    "largest_motion_error": 4.172325134277344e-07,
+    "smallest_fp32_minus_bound": 2.258387705308213e-06
+  },
+  "rows": [
+    {
+      "key": "scrfd05",
+      "level": 0,
+      "axis": 0,
+      "count": 24,
+      "bound": 1.3792120243918013e-06,
+      "fp32_minimum": 3.637599729700014e-06,
+      "max_normalized_motion_error": 2.7785229631070024e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "scrfd05",
+      "level": 1,
+      "axis": 1,
+      "count": 24,
+      "bound": 1.779223301460392e-05,
+      "fp32_minimum": 2.6860469370149075e-05,
+      "max_normalized_motion_error": 1.9817799327189606e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "scrfd05",
+      "level": 2,
+      "axis": 1,
+      "count": 12,
+      "bound": 3.596746391605241e-05,
+      "fp32_minimum": 4.956518023391254e-05,
+      "max_normalized_motion_error": 2.470115954512561e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "scrfd25",
+      "level": 2,
+      "axis": 0,
+      "count": 12,
+      "bound": 0.0007665105013727191,
+      "fp32_minimum": 0.000802647031378001,
+      "max_normalized_motion_error": 2.086162567138672e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "scrfd25",
+      "level": 2,
+      "axis": 1,
+      "count": 12,
+      "bound": 0.0006075608401046823,
+      "fp32_minimum": 0.0006436682306230068,
+      "max_normalized_motion_error": 3.5762786865234375e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "scrfd10",
+      "level": 1,
+      "axis": 0,
+      "count": 24,
+      "bound": 0.00022022175079724078,
+      "fp32_minimum": 0.00025630074087530376,
+      "max_normalized_motion_error": 1.817643642716693e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "scrfd34",
+      "level": 0,
+      "axis": 0,
+      "count": 24,
+      "bound": 2.13269766054572e-06,
+      "fp32_minimum": 5.3575555284623985e-06,
+      "max_normalized_motion_error": 1.1920928955078125e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "scrfd34",
+      "level": 1,
+      "axis": 0,
+      "count": 24,
+      "bound": 2.1326976605454544e-06,
+      "fp32_minimum": 5.3575493438984266e-06,
+      "max_normalized_motion_error": 1.7881393432617188e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "scrfd34",
+      "level": 2,
+      "axis": 0,
+      "count": 24,
+      "bound": 2.132697660545943e-06,
+      "fp32_minimum": 5.357587542675901e-06,
+      "max_normalized_motion_error": 1.1920928955078125e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "scrfd1g",
+      "level": 0,
+      "axis": 0,
+      "count": 24,
+      "bound": 2.2547488666358222e-05,
+      "fp32_minimum": 3.598899347707629e-05,
+      "max_normalized_motion_error": 1.1892615458825723e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "scrfd1g",
+      "level": 1,
+      "axis": 0,
+      "count": 24,
+      "bound": 2.2547488666357158e-05,
+      "fp32_minimum": 3.59888537786901e-05,
+      "max_normalized_motion_error": 1.1920928955078125e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "scrfd1g",
+      "level": 2,
+      "axis": 0,
+      "count": 24,
+      "bound": 2.2547488666358252e-05,
+      "fp32_minimum": 3.5988842137157916e-05,
+      "max_normalized_motion_error": 1.0775028365904438e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "yolo8n",
+      "level": 0,
+      "axis": 0,
+      "count": 6,
+      "bound": 0.0018107418638173421,
+      "fp32_minimum": 0.001976434016853908,
+      "max_normalized_motion_error": 6.51030101529726e-08,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "yolo8n",
+      "level": 1,
+      "axis": 0,
+      "count": 6,
+      "bound": 0.002232948229358958,
+      "fp32_minimum": 0.002390181035222577,
+      "max_normalized_motion_error": 6.440351740799599e-08,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "yolo8n",
+      "level": 1,
+      "axis": 1,
+      "count": 6,
+      "bound": 2.888495648823122e-06,
+      "fp32_minimum": 2.8609135227464785e-05,
+      "max_normalized_motion_error": 1.015224377343138e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "yolo8n",
+      "level": 2,
+      "axis": 0,
+      "count": 6,
+      "bound": 0.00031448298422187505,
+      "fp32_minimum": 0.00039871162304936644,
+      "max_normalized_motion_error": 9.534353329065937e-08,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "yolo8n",
+      "level": 2,
+      "axis": 1,
+      "count": 6,
+      "bound": 0.0015301602736432845,
+      "fp32_minimum": 0.0016768971440185806,
+      "max_normalized_motion_error": 8.716569216415948e-08,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "yolo11n",
+      "level": 2,
+      "axis": 0,
+      "count": 6,
+      "bound": 4.5772707632474706e-05,
+      "fp32_minimum": 0.0001049483323745787,
+      "max_normalized_motion_error": 2.376137548942836e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "yolo11s",
+      "level": 2,
+      "axis": 0,
+      "count": 6,
+      "bound": 0.00019304621008221876,
+      "fp32_minimum": 0.0002992809603827085,
+      "max_normalized_motion_error": 2.1951276850395995e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "yolo11s",
+      "level": 2,
+      "axis": 1,
+      "count": 6,
+      "bound": 0.0045766545729459245,
+      "fp32_minimum": 0.004772124431002445,
+      "max_normalized_motion_error": 2.8831668902329355e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "yolo11m",
+      "level": 0,
+      "axis": 1,
+      "count": 6,
+      "bound": 1.0467440504128135e-05,
+      "fp32_minimum": 2.7516171902409075e-05,
+      "max_normalized_motion_error": 1.9502400409659656e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "yolo11m",
+      "level": 1,
+      "axis": 0,
+      "count": 6,
+      "bound": 0.002539645898403748,
+      "fp32_minimum": 0.0027127465477114216,
+      "max_normalized_motion_error": 1.994453640748184e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "yolo11m",
+      "level": 1,
+      "axis": 1,
+      "count": 6,
+      "bound": 0.005200102654634306,
+      "fp32_minimum": 0.005503064606586306,
+      "max_normalized_motion_error": 1.0461491216709473e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "yolo12s",
+      "level": 1,
+      "axis": 0,
+      "count": 6,
+      "bound": 0.003223009461976315,
+      "fp32_minimum": 0.003594950774040809,
+      "max_normalized_motion_error": 6.535514052163904e-08,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "yolo12s",
+      "level": 2,
+      "axis": 1,
+      "count": 6,
+      "bound": 0.0009387954960927718,
+      "fp32_minimum": 0.0014743781914101017,
+      "max_normalized_motion_error": 3.469762782822017e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "y5p",
+      "level": 0,
+      "axis": 0,
+      "count": 18,
+      "bound": 0.0018818184796142114,
+      "fp32_minimum": 0.0020147778550427234,
+      "max_normalized_motion_error": 8.813653398949406e-08,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "yolo5m",
+      "level": 0,
+      "axis": 0,
+      "count": 18,
+      "bound": 0.0018818184796142114,
+      "fp32_minimum": 0.0020147796859455885,
+      "max_normalized_motion_error": 5.571752702618338e-08,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "y5n",
+      "level": 0,
+      "axis": 0,
+      "count": 18,
+      "bound": 0.00023698955302912548,
+      "fp32_minimum": 0.0002859728862071871,
+      "max_normalized_motion_error": 6.767764198709059e-08,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "y5n",
+      "level": 0,
+      "axis": 1,
+      "count": 18,
+      "bound": 0.0020455048982702824,
+      "fp32_minimum": 0.0021634268928248383,
+      "max_normalized_motion_error": 1.342379841763608e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "y5n",
+      "level": 1,
+      "axis": 0,
+      "count": 18,
+      "bound": 0.0007055987582279252,
+      "fp32_minimum": 0.0007754762846808879,
+      "max_normalized_motion_error": 8.099482884729725e-08,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "y5s",
+      "level": 1,
+      "axis": 0,
+      "count": 18,
+      "bound": 0.0010872619836479551,
+      "fp32_minimum": 0.0011980926172846498,
+      "max_normalized_motion_error": 6.579054956032393e-08,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "y5s",
+      "level": 2,
+      "axis": 0,
+      "count": 18,
+      "bound": 0.00010806965454219948,
+      "fp32_minimum": 0.00012492102163011798,
+      "max_normalized_motion_error": 3.7003183255349126e-08,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "y5s",
+      "level": 2,
+      "axis": 1,
+      "count": 18,
+      "bound": 5.941657602167167e-06,
+      "fp32_minimum": 1.1668504476321725e-05,
+      "max_normalized_motion_error": 2.9165969246073425e-08,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "yunet",
+      "level": 1,
+      "axis": 0,
+      "count": 12,
+      "bound": 0.0029039950541751907,
+      "fp32_minimum": 0.0030107414349913597,
+      "max_normalized_motion_error": 6.512089496812923e-08,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "yunet",
+      "level": 2,
+      "axis": 1,
+      "count": 12,
+      "bound": 8.843273775104562e-05,
+      "fp32_minimum": 0.00015106175851542503,
+      "max_normalized_motion_error": 7.1449527900072085e-09,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "retina50",
+      "level": 0,
+      "axis": 0,
+      "count": 12,
+      "bound": 6.130426091072915e-05,
+      "fp32_minimum": 8.306460804305971e-05,
+      "max_normalized_motion_error": 5.417668995713609e-09,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "retina50",
+      "level": 0,
+      "axis": 1,
+      "count": 12,
+      "bound": 4.378385912201406e-05,
+      "fp32_minimum": 5.41042594704777e-05,
+      "max_normalized_motion_error": 9.427986902461882e-09,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "yolo12l",
+      "level": 0,
+      "axis": 0,
+      "count": 6,
+      "bound": 0.0009938893426340953,
+      "fp32_minimum": 0.0011066513243058477,
+      "max_normalized_motion_error": 1.8207426969937823e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "yolo12l",
+      "level": 0,
+      "axis": 1,
+      "count": 6,
+      "bound": 1.26232836391467e-05,
+      "fp32_minimum": 5.9833225676475264e-05,
+      "max_normalized_motion_error": 1.1202179196409534e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "ys05",
+      "level": 0,
+      "axis": 1,
+      "count": 24,
+      "bound": 3.237956490172622e-05,
+      "fp32_minimum": 4.5988289639353755e-05,
+      "max_normalized_motion_error": 1.1920928955078125e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "ys05",
+      "level": 2,
+      "axis": 0,
+      "count": 12,
+      "bound": 0.000769991527994527,
+      "fp32_minimum": 0.0008061231346800923,
+      "max_normalized_motion_error": 3.5762786865234375e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "ys05",
+      "level": 2,
+      "axis": 1,
+      "count": 12,
+      "bound": 4.367266870641347e-05,
+      "fp32_minimum": 5.492345735547133e-05,
+      "max_normalized_motion_error": 2.980232238769531e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "ys25",
+      "level": 1,
+      "axis": 0,
+      "count": 24,
+      "bound": 0.0006537057787113045,
+      "fp32_minimum": 0.0006898213410750032,
+      "max_normalized_motion_error": 4.172325134277344e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "ys25",
+      "level": 2,
+      "axis": 0,
+      "count": 12,
+      "bound": 7.924174116714175e-05,
+      "fp32_minimum": 9.267027780879289e-05,
+      "max_normalized_motion_error": 2.980232238769531e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "ys25",
+      "level": 2,
+      "axis": 1,
+      "count": 12,
+      "bound": 0.001279613613122099,
+      "fp32_minimum": 0.0013158377259969711,
+      "max_normalized_motion_error": 2.384185791015625e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "ys10",
+      "level": 0,
+      "axis": 0,
+      "count": 24,
+      "bound": 0.00011826192805070747,
+      "fp32_minimum": 0.0001460738305468112,
+      "max_normalized_motion_error": 1.4901161193847656e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "ys10",
+      "level": 1,
+      "axis": 1,
+      "count": 24,
+      "bound": 0.0008118611829154061,
+      "fp32_minimum": 0.0008480053977109492,
+      "max_normalized_motion_error": 3.8743019104003906e-07,
+      "interval_excess": 0.0
+    },
+    {
+      "key": "ys10",
+      "level": 2,
+      "axis": 0,
+      "count": 12,
+      "bound": 0.00028921117120676523,
+      "fp32_minimum": 0.000324842578265816,
+      "max_normalized_motion_error": 2.1659535111295813e-07,
+      "interval_excess": 0.0
+    }
+  ]
+}

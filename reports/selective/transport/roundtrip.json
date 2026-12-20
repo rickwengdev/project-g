@@ -1,0 +1,216 @@
+{
+  "files": {
+    "transport/contrast.json": "58f7d6064b74e339c259b37d45d870a8e046f1187adea0cc5bee581dd67c7389",
+    "transport/policy.json": "8b8aa7d9d3ebfcc07d27f7a30d187274a8a56af72d477d4ed65216a5d2d2261a",
+    "transport/verify.py": "15ce4fed614b9effa6adaee6cd62f117d38f8ce107cb0d23109e147da25257a4",
+    "transport/contrast.py": "9ae3216dafe2b72ca21a450c9488837f2920ffa9c39a0fbf72c79638c7066458",
+    "transport/shift.py": "125f37b3fb58bba9ec1f0befb6d8ef3bec2cd45c79c09c4140aed145b4fda90f",
+    "transport/fit.py": "d999bdf063babd02c6428f2eb385c828311c789686def9967bbaec7bc7df6111",
+    "transport/law.py": "b706b40873ebeed771c0898a15227af0cff74369d505089cd9ec50f2b8f0305d",
+    "external.py": "d2265faa7ff472e3748443bfaeeeb62e1360ec4d474a7d744700bff65f406782",
+    "target.py": "97067575c0137b9e47454fea979bbba523003ff2488fa82d97e61eb2b541c67c",
+    "frontier/yv2.py": "5235dcda967bd2e81cabac2159fb9063a1e9820ad6c3c8c6d7e638b3b4e3ae0d",
+    "cert_yv2.py": "79fcdca4f7a065ec4277b0692f26c448231d742499f1faa52e32976568b7e4d5"
+  },
+  "test": "1a059345fb3236f6fbb35f62c4fe5434e83e2a54060de006be0b3638388b5b76",
+  "source": "First six WIDER training-fit probe images. No annotation read. No held-out access.",
+  "cases": {
+    "m6n": {
+      "compared": 956,
+      "different_counts": 0,
+      "max_px": 0.00018310546875,
+      "max_score": 0.0,
+      "ok": true
+    },
+    "m6s": {
+      "compared": 731,
+      "different_counts": 0,
+      "max_px": 0.000244140625,
+      "max_score": 0.0,
+      "ok": true
+    },
+    "retina50": {
+      "compared": 640,
+      "different_counts": 0,
+      "max_px": 0.0001220703125,
+      "max_score": 0.0,
+      "ok": true
+    },
+    "scrfd05": {
+      "compared": 1529,
+      "different_counts": 0,
+      "max_px": 0.000244140625,
+      "max_score": 0.0,
+      "ok": true
+    },
+    "scrfd05plain": {
+      "compared": 1430,
+      "different_counts": 0,
+      "max_px": 0.000152587890625,
+      "max_score": 0.0,
+      "ok": true
+    },
+    "scrfd10": {
+      "compared": 767,
+      "different_counts": 0,
+      "max_px": 0.000152587890625,
+      "max_score": 0.0,
+      "ok": true
+    },
+    "scrfd1g": {
+      "compared": 1575,
+      "different_counts": 0,
+      "max_px": 0.000244140625,
+      "max_score": 0.0,
+      "ok": true
+    },
+    "scrfd25": {
+      "compared": 1302,
+      "different_counts": 0,
+      "max_px": 0.000152587890625,
+      "max_score": 0.0,
+      "ok": true
+    },
+    "scrfd34": {
+      "compared": 848,
+      "different_counts": 0,
+      "max_px": 0.000274658203125,
+      "max_score": 0.0,
+      "ok": true
+    },
+    "scrfd34plain": {
+      "compared": 708,
+      "different_counts": 0,
+      "max_px": 0.0001220703125,
+      "max_score": 0.0,
+      "ok": true
+    },
+    "y5n": {
+      "compared": 813,
+      "different_counts": 0,
+      "max_px": 0.00018310546875,
+      "max_score": 0.0,
+      "ok": true
+    },
+    "y5p": {
+      "compared": 782,
+      "different_counts": 0,
+      "max_px": 0.0001220703125,
+      "max_score": 0.0,
+      "ok": true
+    },
+    "y5s": {
+      "compared": 779,
+      "different_counts": 0,
+      "max_px": 0.0001220703125,
+      "max_score": 0.0,
+      "ok": true
+    },
+    "y7": {
+      "compared": 759,
+      "different_counts": 0,
+      "max_px": 0.00018310546875,
+      "max_score": 0.0,
+      "ok": true
+    },
+    "y7s": {
+      "compared": 727,
+      "different_counts": 0,
+      "max_px": 0.0001220703125,
+      "max_score": 0.0,
+      "ok": true
+    },
+    "yolo11m": {
+      "compared": 281,
+      "different_counts": 0,
+      "max_px": 0.000244140625,
+      "max_score": 0.0,
+      "ok": true
+    },
+    "yolo11n": {
+      "compared": 287,
+      "different_counts": 0,
+      "max_px": 0.00014495849609375,
+      "max_score": 0.0,
+      "ok": true
+    },
+    "yolo11s": {
+      "compared": 286,
+      "different_counts": 0,
+      "max_px": 0.000244140625,
+      "max_score": 0.0,
+      "ok": true
+    },
+    "yolo12l": {
+      "compared": 282,
+      "different_counts": 0,
+      "max_px": 0.00018310546875,
+      "max_score": 0.0,
+      "ok": true
+    },
+    "yolo12m": {
+      "compared": 272,
+      "different_counts": 0,
+      "max_px": 0.000244140625,
+      "max_score": 0.0,
+      "ok": true
+    },
+    "yolo12s": {
+      "compared": 293,
+      "different_counts": 0,
+      "max_px": 0.00018310546875,
+      "max_score": 0.0,
+      "ok": true
+    },
+    "yolo5m": {
+      "compared": 782,
+      "different_counts": 0,
+      "max_px": 0.0001220703125,
+      "max_score": 0.0,
+      "ok": true
+    },
+    "yolo8n": {
+      "compared": 268,
+      "different_counts": 0,
+      "max_px": 0.00018310546875,
+      "max_score": 0.0,
+      "ok": true
+    },
+    "ys05": {
+      "compared": 1454,
+      "different_counts": 0,
+      "max_px": 0.00018310546875,
+      "max_score": 0.0,
+      "ok": true
+    },
+    "ys10": {
+      "compared": 777,
+      "different_counts": 0,
+      "max_px": 0.00018310546875,
+      "max_score": 0.0,
+      "ok": true
+    },
+    "ys25": {
+      "compared": 1163,
+      "different_counts": 0,
+      "max_px": 0.00018310546875,
+      "max_score": 0.0,
+      "ok": true
+    },
+    "yunet": {
+      "compared": 758,
+      "different_counts": 0,
+      "max_px": 0.0001220703125,
+      "max_score": 0.0,
+      "ok": true
+    },
+    "yv2": {
+      "compared": 1266,
+      "different_counts": 0,
+      "max_px": 0.0001220703125,
+      "max_score": 0.0,
+      "ok": true
+    }
+  },
+  "pass": true
+}

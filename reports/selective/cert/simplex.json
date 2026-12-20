@@ -1,0 +1,1762 @@
+{
+  "summary": {
+    "axes": 15,
+    "complete": 15,
+    "max_depth": 37,
+    "visited": 852159,
+    "leaves": 426087,
+    "min_bound": 1.0101131988623643e-06,
+    "numerical_buffer": 1e-08
+  },
+  "rows": [
+    {
+      "key": "yolo8n",
+      "level": 0,
+      "axis": 0,
+      "step": 0.018,
+      "complete": true,
+      "remaining_fraction": 0.0,
+      "depth": 20,
+      "visited": 27069,
+      "leaves": 13535,
+      "minimum": 1.036712003810072e-06,
+      "tree_sha256": "86f9fbba45d8d7ea3ed791983f809a1c9911b3455fb3f85f737584931c49d53b",
+      "bins": [
+        {
+          "depth": 0,
+          "visited": 1,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 1,
+          "visited": 2,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 2,
+          "visited": 4,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 3,
+          "visited": 8,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 4,
+          "visited": 16,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 5,
+          "visited": 32,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 6,
+          "visited": 64,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 7,
+          "visited": 128,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 8,
+          "visited": 256,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 9,
+          "visited": 512,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 10,
+          "visited": 1024,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 11,
+          "visited": 2048,
+          "leaves": 140,
+          "min_bound": 1.2219821224811406e-06
+        },
+        {
+          "depth": 12,
+          "visited": 3816,
+          "leaves": 962,
+          "min_bound": 1.2002612388258482e-06
+        },
+        {
+          "depth": 13,
+          "visited": 5708,
+          "leaves": 2768,
+          "min_bound": 1.0823783309081743e-06
+        },
+        {
+          "depth": 14,
+          "visited": 5880,
+          "leaves": 3902,
+          "min_bound": 1.036712003810072e-06
+        },
+        {
+          "depth": 15,
+          "visited": 3956,
+          "leaves": 2848,
+          "min_bound": 2.493533656106235e-06
+        },
+        {
+          "depth": 16,
+          "visited": 2216,
+          "leaves": 1746,
+          "min_bound": 2.025730200568368e-06
+        },
+        {
+          "depth": 17,
+          "visited": 940,
+          "leaves": 770,
+          "min_bound": 1.9885555549866395e-06
+        },
+        {
+          "depth": 18,
+          "visited": 340,
+          "leaves": 290,
+          "min_bound": 2.0608616187702184e-06
+        },
+        {
+          "depth": 19,
+          "visited": 100,
+          "leaves": 91,
+          "min_bound": 2.6368161067767063e-05
+        },
+        {
+          "depth": 20,
+          "visited": 18,
+          "leaves": 18,
+          "min_bound": 0.00041734828735031303
+        }
+      ]
+    },
+    {
+      "key": "yolo8n",
+      "level": 1,
+      "axis": 0,
+      "step": 0.018,
+      "complete": true,
+      "remaining_fraction": 0.0,
+      "depth": 11,
+      "visited": 225,
+      "leaves": 113,
+      "minimum": 4.461443776492371e-05,
+      "tree_sha256": "079ad98d2ac779ad076e65d9b38bf44c5cf86c85ade460bd18165b60ecefb8f9",
+      "bins": [
+        {
+          "depth": 0,
+          "visited": 1,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 1,
+          "visited": 2,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 2,
+          "visited": 4,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 3,
+          "visited": 8,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 4,
+          "visited": 16,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 5,
+          "visited": 32,
+          "leaves": 5,
+          "min_bound": 0.00042087832203008084
+        },
+        {
+          "depth": 6,
+          "visited": 54,
+          "leaves": 26,
+          "min_bound": 4.6498779609342755e-05
+        },
+        {
+          "depth": 7,
+          "visited": 56,
+          "leaves": 43,
+          "min_bound": 6.164394374428314e-05
+        },
+        {
+          "depth": 8,
+          "visited": 26,
+          "leaves": 19,
+          "min_bound": 0.0004450514912420877
+        },
+        {
+          "depth": 9,
+          "visited": 14,
+          "leaves": 10,
+          "min_bound": 0.00038051074036840377
+        },
+        {
+          "depth": 10,
+          "visited": 8,
+          "leaves": 6,
+          "min_bound": 4.461443776492371e-05
+        },
+        {
+          "depth": 11,
+          "visited": 4,
+          "leaves": 4,
+          "min_bound": 0.0006910983001941868
+        }
+      ]
+    },
+    {
+      "key": "yolo8n",
+      "level": 1,
+      "axis": 1,
+      "step": 0.00235672380817652,
+      "complete": true,
+      "remaining_fraction": 0.0,
+      "depth": 21,
+      "visited": 7121,
+      "leaves": 3561,
+      "minimum": 1.0241666100122304e-06,
+      "tree_sha256": "1432b0f7db085033b93abdf977eb1afdbc1bb48c6eba705f64bc94d92e3ec138",
+      "bins": [
+        {
+          "depth": 0,
+          "visited": 1,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 1,
+          "visited": 2,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 2,
+          "visited": 4,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 3,
+          "visited": 8,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 4,
+          "visited": 16,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 5,
+          "visited": 32,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 6,
+          "visited": 64,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 7,
+          "visited": 128,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 8,
+          "visited": 256,
+          "leaves": 4,
+          "min_bound": 3.772432064468127e-06
+        },
+        {
+          "depth": 9,
+          "visited": 504,
+          "leaves": 43,
+          "min_bound": 1.4740759928770231e-06
+        },
+        {
+          "depth": 10,
+          "visited": 922,
+          "leaves": 232,
+          "min_bound": 1.1642981823557271e-06
+        },
+        {
+          "depth": 11,
+          "visited": 1380,
+          "leaves": 594,
+          "min_bound": 1.0336058562835873e-06
+        },
+        {
+          "depth": 12,
+          "visited": 1572,
+          "leaves": 1010,
+          "min_bound": 1.0241666100122304e-06
+        },
+        {
+          "depth": 13,
+          "visited": 1124,
+          "leaves": 813,
+          "min_bound": 1.0288910342105647e-06
+        },
+        {
+          "depth": 14,
+          "visited": 622,
+          "leaves": 485,
+          "min_bound": 1.0290191002058223e-06
+        },
+        {
+          "depth": 15,
+          "visited": 274,
+          "leaves": 214,
+          "min_bound": 1.0759756771676517e-06
+        },
+        {
+          "depth": 16,
+          "visited": 120,
+          "leaves": 98,
+          "min_bound": 1.037779992854436e-06
+        },
+        {
+          "depth": 17,
+          "visited": 44,
+          "leaves": 30,
+          "min_bound": 1.2269000474914383e-06
+        },
+        {
+          "depth": 18,
+          "visited": 28,
+          "leaves": 21,
+          "min_bound": 1.7733699754872852e-06
+        },
+        {
+          "depth": 19,
+          "visited": 14,
+          "leaves": 12,
+          "min_bound": 2.0179986234330233e-06
+        },
+        {
+          "depth": 20,
+          "visited": 4,
+          "leaves": 3,
+          "min_bound": 3.3996414371259478e-06
+        },
+        {
+          "depth": 21,
+          "visited": 2,
+          "leaves": 2,
+          "min_bound": 2.2327254508969846e-06
+        }
+      ]
+    },
+    {
+      "key": "yolo8n",
+      "level": 2,
+      "axis": 0,
+      "step": 0.018,
+      "complete": true,
+      "remaining_fraction": 0.0,
+      "depth": 18,
+      "visited": 1667,
+      "leaves": 834,
+      "minimum": 1.0318850244552219e-06,
+      "tree_sha256": "d08b5a7e7b0f19db498e7ae30e17bd814a2f19da2989a25cb05b6048818da70b",
+      "bins": [
+        {
+          "depth": 0,
+          "visited": 1,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 1,
+          "visited": 2,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 2,
+          "visited": 4,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 3,
+          "visited": 8,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 4,
+          "visited": 16,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 5,
+          "visited": 32,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 6,
+          "visited": 64,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 7,
+          "visited": 128,
+          "leaves": 10,
+          "min_bound": 2.7590917144670673e-06
+        },
+        {
+          "depth": 8,
+          "visited": 236,
+          "leaves": 66,
+          "min_bound": 6.3034249132315506e-06
+        },
+        {
+          "depth": 9,
+          "visited": 340,
+          "leaves": 196,
+          "min_bound": 3.069575515422774e-06
+        },
+        {
+          "depth": 10,
+          "visited": 288,
+          "leaves": 183,
+          "min_bound": 1.8215985396180642e-06
+        },
+        {
+          "depth": 11,
+          "visited": 210,
+          "leaves": 143,
+          "min_bound": 1.2752159213062157e-06
+        },
+        {
+          "depth": 12,
+          "visited": 134,
+          "leaves": 93,
+          "min_bound": 2.8572336204144802e-06
+        },
+        {
+          "depth": 13,
+          "visited": 82,
+          "leaves": 55,
+          "min_bound": 1.0318850244552219e-06
+        },
+        {
+          "depth": 14,
+          "visited": 54,
+          "leaves": 36,
+          "min_bound": 8.81914119603506e-06
+        },
+        {
+          "depth": 15,
+          "visited": 36,
+          "leaves": 26,
+          "min_bound": 1.1717763002113757e-06
+        },
+        {
+          "depth": 16,
+          "visited": 20,
+          "leaves": 15,
+          "min_bound": 2.9310350184266278e-05
+        },
+        {
+          "depth": 17,
+          "visited": 10,
+          "leaves": 9,
+          "min_bound": 3.1634754141900047e-05
+        },
+        {
+          "depth": 18,
+          "visited": 2,
+          "leaves": 2,
+          "min_bound": 0.00011282256305000664
+        }
+      ]
+    },
+    {
+      "key": "yolo8n",
+      "level": 2,
+      "axis": 1,
+      "step": 0.018,
+      "complete": true,
+      "remaining_fraction": 0.0,
+      "depth": 8,
+      "visited": 95,
+      "leaves": 48,
+      "minimum": 9.504873270771357e-05,
+      "tree_sha256": "eff8915e7600e4c5b160e85d0d49fc426a20105e39a59786893a5e2a958cf2f1",
+      "bins": [
+        {
+          "depth": 0,
+          "visited": 1,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 1,
+          "visited": 2,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 2,
+          "visited": 4,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 3,
+          "visited": 8,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 4,
+          "visited": 16,
+          "leaves": 6,
+          "min_bound": 0.00013952729424884184
+        },
+        {
+          "depth": 5,
+          "visited": 20,
+          "leaves": 8,
+          "min_bound": 0.00036000577004368056
+        },
+        {
+          "depth": 6,
+          "visited": 24,
+          "leaves": 16,
+          "min_bound": 9.504873270771357e-05
+        },
+        {
+          "depth": 7,
+          "visited": 16,
+          "leaves": 14,
+          "min_bound": 0.00020198308458812652
+        },
+        {
+          "depth": 8,
+          "visited": 4,
+          "leaves": 4,
+          "min_bound": 0.0006212403391067333
+        }
+      ]
+    },
+    {
+      "key": "yolo11n",
+      "level": 2,
+      "axis": 0,
+      "step": 0.007286769607041396,
+      "complete": true,
+      "remaining_fraction": 0.0,
+      "depth": 20,
+      "visited": 11401,
+      "leaves": 5701,
+      "minimum": 1.0127455321723128e-06,
+      "tree_sha256": "a302307da11f28256af4581608b11a5da123da3f3267f0db7dab776b479e6883",
+      "bins": [
+        {
+          "depth": 0,
+          "visited": 1,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 1,
+          "visited": 2,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 2,
+          "visited": 4,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 3,
+          "visited": 8,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 4,
+          "visited": 16,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 5,
+          "visited": 32,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 6,
+          "visited": 64,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 7,
+          "visited": 128,
+          "leaves": 2,
+          "min_bound": 6.8687784363926e-06
+        },
+        {
+          "depth": 8,
+          "visited": 252,
+          "leaves": 27,
+          "min_bound": 1.0208731260493362e-06
+        },
+        {
+          "depth": 9,
+          "visited": 450,
+          "leaves": 84,
+          "min_bound": 1.1277779361480843e-06
+        },
+        {
+          "depth": 10,
+          "visited": 732,
+          "leaves": 173,
+          "min_bound": 1.183815629009426e-06
+        },
+        {
+          "depth": 11,
+          "visited": 1118,
+          "leaves": 313,
+          "min_bound": 1.0477294014762963e-06
+        },
+        {
+          "depth": 12,
+          "visited": 1610,
+          "leaves": 589,
+          "min_bound": 1.0248897252586127e-06
+        },
+        {
+          "depth": 13,
+          "visited": 2042,
+          "leaves": 1077,
+          "min_bound": 1.0127455321723128e-06
+        },
+        {
+          "depth": 14,
+          "visited": 1930,
+          "leaves": 1170,
+          "min_bound": 1.0475528058707123e-06
+        },
+        {
+          "depth": 15,
+          "visited": 1520,
+          "leaves": 1059,
+          "min_bound": 1.0399578223921448e-06
+        },
+        {
+          "depth": 16,
+          "visited": 922,
+          "leaves": 719,
+          "min_bound": 1.0284232399814862e-06
+        },
+        {
+          "depth": 17,
+          "visited": 406,
+          "leaves": 347,
+          "min_bound": 1.3737220168825883e-06
+        },
+        {
+          "depth": 18,
+          "visited": 118,
+          "leaves": 99,
+          "min_bound": 2.753102675587051e-06
+        },
+        {
+          "depth": 19,
+          "visited": 38,
+          "leaves": 34,
+          "min_bound": 2.1457134179364093e-05
+        },
+        {
+          "depth": 20,
+          "visited": 8,
+          "leaves": 8,
+          "min_bound": 2.1517966959158686e-05
+        }
+      ]
+    },
+    {
+      "key": "yolo11s",
+      "level": 2,
+      "axis": 0,
+      "step": 0.018,
+      "complete": true,
+      "remaining_fraction": 0.0,
+      "depth": 29,
+      "visited": 160005,
+      "leaves": 80003,
+      "minimum": 1.0103215276888514e-06,
+      "tree_sha256": "02946f9c21b090301530a90af1a7f04106e4f47277749834db5412d45139430f",
+      "bins": [
+        {
+          "depth": 0,
+          "visited": 1,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 1,
+          "visited": 2,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 2,
+          "visited": 4,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 3,
+          "visited": 8,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 4,
+          "visited": 16,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 5,
+          "visited": 32,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 6,
+          "visited": 64,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 7,
+          "visited": 128,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 8,
+          "visited": 256,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 9,
+          "visited": 512,
+          "leaves": 6,
+          "min_bound": 4.883584434024207e-06
+        },
+        {
+          "depth": 10,
+          "visited": 1012,
+          "leaves": 39,
+          "min_bound": 4.812710209369783e-06
+        },
+        {
+          "depth": 11,
+          "visited": 1946,
+          "leaves": 165,
+          "min_bound": 2.1984214077767786e-06
+        },
+        {
+          "depth": 12,
+          "visited": 3562,
+          "leaves": 636,
+          "min_bound": 1.0197799275460335e-06
+        },
+        {
+          "depth": 13,
+          "visited": 5852,
+          "leaves": 1687,
+          "min_bound": 1.0585787861433233e-06
+        },
+        {
+          "depth": 14,
+          "visited": 8330,
+          "leaves": 2967,
+          "min_bound": 1.3853315000574945e-06
+        },
+        {
+          "depth": 15,
+          "visited": 10726,
+          "leaves": 4587,
+          "min_bound": 1.015498623568219e-06
+        },
+        {
+          "depth": 16,
+          "visited": 12278,
+          "leaves": 5806,
+          "min_bound": 1.0611617936638975e-06
+        },
+        {
+          "depth": 17,
+          "visited": 12944,
+          "leaves": 5503,
+          "min_bound": 1.0144719437717696e-06
+        },
+        {
+          "depth": 18,
+          "visited": 14882,
+          "leaves": 6440,
+          "min_bound": 1.0103215276888514e-06
+        },
+        {
+          "depth": 19,
+          "visited": 16884,
+          "leaves": 8664,
+          "min_bound": 1.0472297491437874e-06
+        },
+        {
+          "depth": 20,
+          "visited": 16440,
+          "leaves": 9854,
+          "min_bound": 1.0121387259773979e-06
+        },
+        {
+          "depth": 21,
+          "visited": 13172,
+          "leaves": 8105,
+          "min_bound": 1.0255985277782677e-06
+        },
+        {
+          "depth": 22,
+          "visited": 10134,
+          "leaves": 5993,
+          "min_bound": 1.0395172601773868e-06
+        },
+        {
+          "depth": 23,
+          "visited": 8282,
+          "leaves": 4463,
+          "min_bound": 1.0190336044210019e-06
+        },
+        {
+          "depth": 24,
+          "visited": 7638,
+          "leaves": 4274,
+          "min_bound": 1.0280849895492433e-06
+        },
+        {
+          "depth": 25,
+          "visited": 6728,
+          "leaves": 4243,
+          "min_bound": 1.054894625852627e-06
+        },
+        {
+          "depth": 26,
+          "visited": 4970,
+          "leaves": 3702,
+          "min_bound": 1.0383938274572985e-06
+        },
+        {
+          "depth": 27,
+          "visited": 2536,
+          "leaves": 2234,
+          "min_bound": 1.1712294509823225e-06
+        },
+        {
+          "depth": 28,
+          "visited": 604,
+          "leaves": 573,
+          "min_bound": 1.2351501925017436e-06
+        },
+        {
+          "depth": 29,
+          "visited": 62,
+          "leaves": 62,
+          "min_bound": 4.944174260886357e-05
+        }
+      ]
+    },
+    {
+      "key": "yolo11s",
+      "level": 2,
+      "axis": 1,
+      "step": 0.018,
+      "complete": true,
+      "remaining_fraction": 0.0,
+      "depth": 8,
+      "visited": 101,
+      "leaves": 51,
+      "minimum": 0.00034783007731712594,
+      "tree_sha256": "0f89315cbe265d24400b2a6bd76ac226fa02d2803fd7982716e3b9345cb65001",
+      "bins": [
+        {
+          "depth": 0,
+          "visited": 1,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 1,
+          "visited": 2,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 2,
+          "visited": 4,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 3,
+          "visited": 8,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 4,
+          "visited": 16,
+          "leaves": 6,
+          "min_bound": 0.000840373756512096
+        },
+        {
+          "depth": 5,
+          "visited": 20,
+          "leaves": 8,
+          "min_bound": 0.0006293371975350226
+        },
+        {
+          "depth": 6,
+          "visited": 24,
+          "leaves": 13,
+          "min_bound": 0.00034783007731712594
+        },
+        {
+          "depth": 7,
+          "visited": 22,
+          "leaves": 20,
+          "min_bound": 0.0005702812611285674
+        },
+        {
+          "depth": 8,
+          "visited": 4,
+          "leaves": 4,
+          "min_bound": 0.0011766018928746178
+        }
+      ]
+    },
+    {
+      "key": "yolo11m",
+      "level": 0,
+      "axis": 1,
+      "step": -0.00225,
+      "complete": true,
+      "remaining_fraction": 0.0,
+      "depth": 37,
+      "visited": 639337,
+      "leaves": 319669,
+      "minimum": 1.0101131988623643e-06,
+      "tree_sha256": "eb58a3162ffd0e10861d359702a7fc562166be9558e2bdacc2c7feb010b5561f",
+      "bins": [
+        {
+          "depth": 0,
+          "visited": 1,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 1,
+          "visited": 2,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 2,
+          "visited": 4,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 3,
+          "visited": 8,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 4,
+          "visited": 16,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 5,
+          "visited": 32,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 6,
+          "visited": 64,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 7,
+          "visited": 128,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 8,
+          "visited": 256,
+          "leaves": 2,
+          "min_bound": 3.7724437342532604e-06
+        },
+        {
+          "depth": 9,
+          "visited": 508,
+          "leaves": 22,
+          "min_bound": 1.7506515313366114e-06
+        },
+        {
+          "depth": 10,
+          "visited": 972,
+          "leaves": 135,
+          "min_bound": 2.320263838002696e-06
+        },
+        {
+          "depth": 11,
+          "visited": 1674,
+          "leaves": 383,
+          "min_bound": 3.954030269084155e-06
+        },
+        {
+          "depth": 12,
+          "visited": 2582,
+          "leaves": 622,
+          "min_bound": 1.0800211164890791e-06
+        },
+        {
+          "depth": 13,
+          "visited": 3920,
+          "leaves": 1071,
+          "min_bound": 1.0263426204749261e-06
+        },
+        {
+          "depth": 14,
+          "visited": 5698,
+          "leaves": 1585,
+          "min_bound": 1.0614776287370987e-06
+        },
+        {
+          "depth": 15,
+          "visited": 8226,
+          "leaves": 2621,
+          "min_bound": 1.0111466226909301e-06
+        },
+        {
+          "depth": 16,
+          "visited": 11210,
+          "leaves": 3769,
+          "min_bound": 1.0131007719647121e-06
+        },
+        {
+          "depth": 17,
+          "visited": 14882,
+          "leaves": 5343,
+          "min_bound": 1.0150009906810746e-06
+        },
+        {
+          "depth": 18,
+          "visited": 19078,
+          "leaves": 7223,
+          "min_bound": 1.0135930369281453e-06
+        },
+        {
+          "depth": 19,
+          "visited": 23710,
+          "leaves": 9162,
+          "min_bound": 1.0163293092752978e-06
+        },
+        {
+          "depth": 20,
+          "visited": 29096,
+          "leaves": 11889,
+          "min_bound": 1.0101296790113473e-06
+        },
+        {
+          "depth": 21,
+          "visited": 34414,
+          "leaves": 14687,
+          "min_bound": 1.011296623370062e-06
+        },
+        {
+          "depth": 22,
+          "visited": 39454,
+          "leaves": 17685,
+          "min_bound": 1.0110215624691942e-06
+        },
+        {
+          "depth": 23,
+          "visited": 43538,
+          "leaves": 19580,
+          "min_bound": 1.0105123636104744e-06
+        },
+        {
+          "depth": 24,
+          "visited": 47916,
+          "leaves": 21827,
+          "min_bound": 1.0103404531450578e-06
+        },
+        {
+          "depth": 25,
+          "visited": 52178,
+          "leaves": 25650,
+          "min_bound": 1.0101131988623643e-06
+        },
+        {
+          "depth": 26,
+          "visited": 53056,
+          "leaves": 27733,
+          "min_bound": 1.0105176152174261e-06
+        },
+        {
+          "depth": 27,
+          "visited": 50646,
+          "leaves": 27492,
+          "min_bound": 1.0109121339280116e-06
+        },
+        {
+          "depth": 28,
+          "visited": 46308,
+          "leaves": 25743,
+          "min_bound": 1.0110853052904418e-06
+        },
+        {
+          "depth": 29,
+          "visited": 41130,
+          "leaves": 23416,
+          "min_bound": 1.0102223176559673e-06
+        },
+        {
+          "depth": 30,
+          "visited": 35428,
+          "leaves": 21652,
+          "min_bound": 1.013834967823502e-06
+        },
+        {
+          "depth": 31,
+          "visited": 27552,
+          "leaves": 17376,
+          "min_bound": 1.0124181028357416e-06
+        },
+        {
+          "depth": 32,
+          "visited": 20352,
+          "leaves": 13352,
+          "min_bound": 1.0117717507501455e-06
+        },
+        {
+          "depth": 33,
+          "visited": 14000,
+          "leaves": 10422,
+          "min_bound": 1.0101356326635683e-06
+        },
+        {
+          "depth": 34,
+          "visited": 7156,
+          "leaves": 5561,
+          "min_bound": 1.0419701101199171e-06
+        },
+        {
+          "depth": 35,
+          "visited": 3190,
+          "leaves": 2750,
+          "min_bound": 1.0452048069061862e-06
+        },
+        {
+          "depth": 36,
+          "visited": 880,
+          "leaves": 844,
+          "min_bound": 1.3083811676452125e-06
+        },
+        {
+          "depth": 37,
+          "visited": 72,
+          "leaves": 72,
+          "min_bound": 1.3284950358034933e-06
+        }
+      ]
+    },
+    {
+      "key": "yolo11m",
+      "level": 1,
+      "axis": 0,
+      "step": 0.018,
+      "complete": true,
+      "remaining_fraction": 0.0,
+      "depth": 8,
+      "visited": 167,
+      "leaves": 84,
+      "minimum": 8.35151600866741e-06,
+      "tree_sha256": "d22066f07321592a60fa060225b7e82aba8d0363d2f59c987f82ccd13c46dec0",
+      "bins": [
+        {
+          "depth": 0,
+          "visited": 1,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 1,
+          "visited": 2,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 2,
+          "visited": 4,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 3,
+          "visited": 8,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 4,
+          "visited": 16,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 5,
+          "visited": 32,
+          "leaves": 6,
+          "min_bound": 5.507695799281142e-05
+        },
+        {
+          "depth": 6,
+          "visited": 52,
+          "leaves": 32,
+          "min_bound": 8.35151600866741e-06
+        },
+        {
+          "depth": 7,
+          "visited": 40,
+          "leaves": 34,
+          "min_bound": 3.0199402705185293e-05
+        },
+        {
+          "depth": 8,
+          "visited": 12,
+          "leaves": 12,
+          "min_bound": 0.0002191494594266834
+        }
+      ]
+    },
+    {
+      "key": "yolo11m",
+      "level": 1,
+      "axis": 1,
+      "step": 0.018,
+      "complete": true,
+      "remaining_fraction": 0.0,
+      "depth": 6,
+      "visited": 55,
+      "leaves": 28,
+      "minimum": 3.133947540759688e-05,
+      "tree_sha256": "d986264529207e6087b0ca30a8a7bd0ab6b3dc0eecd3b9a9a48d789c1f0489d9",
+      "bins": [
+        {
+          "depth": 0,
+          "visited": 1,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 1,
+          "visited": 2,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 2,
+          "visited": 4,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 3,
+          "visited": 8,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 4,
+          "visited": 16,
+          "leaves": 10,
+          "min_bound": 4.310544560166753e-05
+        },
+        {
+          "depth": 5,
+          "visited": 12,
+          "leaves": 6,
+          "min_bound": 3.133947540759688e-05
+        },
+        {
+          "depth": 6,
+          "visited": 12,
+          "leaves": 12,
+          "min_bound": 7.914634754654253e-05
+        }
+      ]
+    },
+    {
+      "key": "yolo12s",
+      "level": 1,
+      "axis": 0,
+      "step": 0.018,
+      "complete": true,
+      "remaining_fraction": 0.0,
+      "depth": 5,
+      "visited": 29,
+      "leaves": 15,
+      "minimum": 5.217851273225048e-06,
+      "tree_sha256": "466224320ad60bbe69ab1de58297953d93fd7811f75d5e3c5786f65cb8c57187",
+      "bins": [
+        {
+          "depth": 0,
+          "visited": 1,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 1,
+          "visited": 2,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 2,
+          "visited": 4,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 3,
+          "visited": 8,
+          "leaves": 4,
+          "min_bound": 0.00015416283960928976
+        },
+        {
+          "depth": 4,
+          "visited": 8,
+          "leaves": 5,
+          "min_bound": 5.217851273225048e-06
+        },
+        {
+          "depth": 5,
+          "visited": 6,
+          "leaves": 6,
+          "min_bound": 4.894226838973335e-05
+        }
+      ]
+    },
+    {
+      "key": "yolo12s",
+      "level": 2,
+      "axis": 1,
+      "step": 0.018,
+      "complete": true,
+      "remaining_fraction": 0.0,
+      "depth": 15,
+      "visited": 4383,
+      "leaves": 2192,
+      "minimum": 1.2478488816460031e-06,
+      "tree_sha256": "31f54ed349e0c7f66590053c8bc47a9649777f8159c3a7f850b25dd4d1061068",
+      "bins": [
+        {
+          "depth": 0,
+          "visited": 1,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 1,
+          "visited": 2,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 2,
+          "visited": 4,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 3,
+          "visited": 8,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 4,
+          "visited": 16,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 5,
+          "visited": 32,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 6,
+          "visited": 64,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 7,
+          "visited": 128,
+          "leaves": 3,
+          "min_bound": 0.00013842165155571268
+        },
+        {
+          "depth": 8,
+          "visited": 250,
+          "leaves": 29,
+          "min_bound": 5.607830816941261e-06
+        },
+        {
+          "depth": 9,
+          "visited": 442,
+          "leaves": 96,
+          "min_bound": 1.0500719278933382e-05
+        },
+        {
+          "depth": 10,
+          "visited": 692,
+          "leaves": 283,
+          "min_bound": 2.9544838736405633e-06
+        },
+        {
+          "depth": 11,
+          "visited": 818,
+          "leaves": 390,
+          "min_bound": 4.795350890543493e-06
+        },
+        {
+          "depth": 12,
+          "visited": 856,
+          "leaves": 521,
+          "min_bound": 1.4585847859731977e-06
+        },
+        {
+          "depth": 13,
+          "visited": 670,
+          "leaves": 510,
+          "min_bound": 1.2478488816460031e-06
+        },
+        {
+          "depth": 14,
+          "visited": 320,
+          "leaves": 280,
+          "min_bound": 4.977279618673081e-06
+        },
+        {
+          "depth": 15,
+          "visited": 80,
+          "leaves": 80,
+          "min_bound": 3.0445666756732533e-05
+        }
+      ]
+    },
+    {
+      "key": "yolo12l",
+      "level": 0,
+      "axis": 0,
+      "step": 0.018,
+      "complete": true,
+      "remaining_fraction": 0.0,
+      "depth": 13,
+      "visited": 393,
+      "leaves": 197,
+      "minimum": 1.3579706193644035e-06,
+      "tree_sha256": "31c902b6f755581736c1565f7fcb01f80ead5871e189ced3f59c0049f6970278",
+      "bins": [
+        {
+          "depth": 0,
+          "visited": 1,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 1,
+          "visited": 2,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 2,
+          "visited": 4,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 3,
+          "visited": 8,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 4,
+          "visited": 16,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 5,
+          "visited": 32,
+          "leaves": 1,
+          "min_bound": 0.00014692953649938806
+        },
+        {
+          "depth": 6,
+          "visited": 62,
+          "leaves": 17,
+          "min_bound": 5.936227172840321e-05
+        },
+        {
+          "depth": 7,
+          "visited": 90,
+          "leaves": 46,
+          "min_bound": 1.8727988223252753e-06
+        },
+        {
+          "depth": 8,
+          "visited": 88,
+          "leaves": 61,
+          "min_bound": 1.3579706193644035e-06
+        },
+        {
+          "depth": 9,
+          "visited": 54,
+          "leaves": 42,
+          "min_bound": 4.8141592618589806e-05
+        },
+        {
+          "depth": 10,
+          "visited": 24,
+          "leaves": 21,
+          "min_bound": 8.177878916689358e-05
+        },
+        {
+          "depth": 11,
+          "visited": 6,
+          "leaves": 4,
+          "min_bound": 0.0001024257615690147
+        },
+        {
+          "depth": 12,
+          "visited": 4,
+          "leaves": 3,
+          "min_bound": 0.0001889610185845945
+        },
+        {
+          "depth": 13,
+          "visited": 2,
+          "leaves": 2,
+          "min_bound": 0.00010326339770780746
+        }
+      ]
+    },
+    {
+      "key": "yolo12l",
+      "level": 0,
+      "axis": 1,
+      "step": 0.0045,
+      "complete": true,
+      "remaining_fraction": 0.0,
+      "depth": 20,
+      "visited": 111,
+      "leaves": 56,
+      "minimum": 2.1882169134535755e-06,
+      "tree_sha256": "10d84e43f77b3c84a1d93a5031d4a50565a5225381d3aa92a26b2e248e5e6798",
+      "bins": [
+        {
+          "depth": 0,
+          "visited": 1,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 1,
+          "visited": 2,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 2,
+          "visited": 4,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 3,
+          "visited": 8,
+          "leaves": 0,
+          "min_bound": null
+        },
+        {
+          "depth": 4,
+          "visited": 16,
+          "leaves": 5,
+          "min_bound": 8.677533812806524e-05
+        },
+        {
+          "depth": 5,
+          "visited": 22,
+          "leaves": 13,
+          "min_bound": 2.1882169134535755e-06
+        },
+        {
+          "depth": 6,
+          "visited": 18,
+          "leaves": 14,
+          "min_bound": 1.9359791976098636e-05
+        },
+        {
+          "depth": 7,
+          "visited": 8,
+          "leaves": 6,
+          "min_bound": 3.043272379869223e-05
+        },
+        {
+          "depth": 8,
+          "visited": 4,
+          "leaves": 2,
+          "min_bound": 4.6246422450339756e-05
+        },
+        {
+          "depth": 9,
+          "visited": 4,
+          "leaves": 2,
+          "min_bound": 5.0596877050891224e-05
+        },
+        {
+          "depth": 10,
+          "visited": 4,
+          "leaves": 3,
+          "min_bound": 1.7887577297554595e-05
+        },
+        {
+          "depth": 11,
+          "visited": 2,
+          "leaves": 1,
+          "min_bound": 7.653637702549887e-05
+        },
+        {
+          "depth": 12,
+          "visited": 2,
+          "leaves": 1,
+          "min_bound": 5.29123982337663e-05
+        },
+        {
+          "depth": 13,
+          "visited": 2,
+          "leaves": 1,
+          "min_bound": 6.709993054192817e-05
+        },
+        {
+          "depth": 14,
+          "visited": 2,
+          "leaves": 1,
+          "min_bound": 6.191623719334309e-05
+        },
+        {
+          "depth": 15,
+          "visited": 2,
+          "leaves": 1,
+          "min_bound": 6.514360539618477e-05
+        },
+        {
+          "depth": 16,
+          "visited": 2,
+          "leaves": 1,
+          "min_bound": 6.556017983540819e-05
+        },
+        {
+          "depth": 17,
+          "visited": 2,
+          "leaves": 1,
+          "min_bound": 5.163303926117855e-05
+        },
+        {
+          "depth": 18,
+          "visited": 2,
+          "leaves": 1,
+          "min_bound": 5.537020407077083e-05
+        },
+        {
+          "depth": 19,
+          "visited": 2,
+          "leaves": 1,
+          "min_bound": 5.039255563413922e-05
+        },
+        {
+          "depth": 20,
+          "visited": 2,
+          "leaves": 2,
+          "min_bound": 5.093244402665061e-06
+        }
+      ]
+    }
+  ]
+}

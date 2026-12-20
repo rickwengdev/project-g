@@ -1,0 +1,184 @@
+{
+  "scope": "Static comparison only. Does not establish weight quality, training data membership or lineage direction.",
+  "v1_best": {
+    "url": "https://github.com/Krasjet-Yu/YOLO-FaceV2/releases/download/v1.0/best.pt",
+    "sha256": "f424fd437b22711207c48aac4c205d844eaea2f3c12e2f3f7ecd7f9650634e44",
+    "state": {
+      "yaml_file": "yolov5s_v2_RFEM_MultiSEAM.yaml",
+      "nc": 1,
+      "no": 6,
+      "nl": 3,
+      "na": 3,
+      "depth_multiple": 0.33,
+      "width_multiple": 0.5,
+      "stride_buffers": {
+        "614": [
+          4.0,
+          8.0,
+          16.0
+        ],
+        "615": [
+          4.0,
+          8.0,
+          16.0
+        ]
+      },
+      "num_batches_tracked_values": {
+        "1": 48,
+        "0": 47
+      }
+    }
+  },
+  "v1_preweight": {
+    "url": "https://github.com/Krasjet-Yu/YOLO-FaceV2/releases/download/v1.0/preweight.pt",
+    "sha256": "fd640aefd5168488da94f77eab587961dc6ccd74068a1a1ebb8346270030a287"
+  },
+  "v2.1": {
+    "n": {
+      "url": "https://github.com/Krasjet-Yu/YOLO-FaceV2/releases/download/v2.1/yolo-facev2n-preweight.pt",
+      "bytes": 3700673,
+      "sha256": "59664914e23a746362e6318c8ba7a4ed69b5c12611d5079c6b96fc6c97e0e5e5",
+      "state": {
+        "yaml_file": "yolov5n_face.yaml",
+        "nc": 1,
+        "no": 6,
+        "nl": 3,
+        "na": 3,
+        "depth_multiple": 0.33,
+        "width_multiple": 0.25,
+        "stride_buffers": {
+          "351": [
+            8.0,
+            16.0,
+            32.0
+          ]
+        }
+      },
+      "compared_to_best": {
+        "identical_conv_buffers": 0,
+        "identical_fp16_values": 0,
+        "names": []
+      }
+    },
+    "s": {
+      "url": "https://github.com/Krasjet-Yu/YOLO-FaceV2/releases/download/v2.1/yolo-facev2s-preweight.pt",
+      "bytes": 14374367,
+      "sha256": "fd640aefd5168488da94f77eab587961dc6ccd74068a1a1ebb8346270030a287",
+      "state": {
+        "yaml_file": "yolov5s_v2.yaml",
+        "nc": 1,
+        "no": 6,
+        "nl": 3,
+        "na": 3,
+        "depth_multiple": 0.33,
+        "width_multiple": 0.5,
+        "stride_buffers": {
+          "94081289998400": [
+            8.0,
+            16.0,
+            32.0
+          ],
+          "94081290001616": [
+            8.0,
+            16.0,
+            32.0
+          ]
+        }
+      },
+      "compared_to_best": {
+        "identical_conv_buffers": 35,
+        "identical_fp16_values": 4201856,
+        "names": [
+          "/model.0/conv/conv/Conv",
+          "/model.1/conv/Conv",
+          "/model.2/cv1/conv/Conv",
+          "/model.2/cv2/conv/Conv",
+          "/model.2/cv3/conv/Conv",
+          "/model.2/m/m.0/cv1/conv/Conv",
+          "/model.2/m/m.0/cv2/conv/Conv",
+          "/model.3/conv/Conv",
+          "/model.4/cv1/conv/Conv",
+          "/model.4/cv2/conv/Conv",
+          "/model.4/cv3/conv/Conv",
+          "/model.4/m/m.0/cv1/conv/Conv",
+          "/model.4/m/m.0/cv2/conv/Conv",
+          "/model.4/m/m.1/cv1/conv/Conv",
+          "/model.4/m/m.1/cv2/conv/Conv",
+          "/model.4/m/m.2/cv1/conv/Conv",
+          "/model.4/m/m.2/cv2/conv/Conv",
+          "/model.5/conv/Conv",
+          "/model.6/cv1/conv/Conv",
+          "/model.6/cv2/conv/Conv",
+          "/model.6/cv3/conv/Conv",
+          "/model.6/m/m.0/cv1/conv/Conv",
+          "/model.6/m/m.0/cv2/conv/Conv",
+          "/model.6/m/m.1/cv1/conv/Conv",
+          "/model.6/m/m.1/cv2/conv/Conv",
+          "/model.6/m/m.2/cv1/conv/Conv",
+          "/model.6/m/m.2/cv2/conv/Conv",
+          "/model.7/conv/Conv",
+          "/model.8/cv1/conv/Conv",
+          "/model.8/cv2/conv/Conv",
+          "/model.9/cv1/conv/Conv",
+          "/model.9/cv2/conv/Conv",
+          "/model.9/cv3/conv/Conv",
+          "/model.9/m/m.0/cv1/conv/Conv",
+          "/model.9/m/m.0/cv2/conv/Conv"
+        ]
+      },
+      "exact_v1_preweight": true
+    },
+    "m": {
+      "url": "https://github.com/Krasjet-Yu/YOLO-FaceV2/releases/download/v2.1/yolo-facev2m-preweight.pt",
+      "bytes": 42405065,
+      "sha256": "759d4b58fae4ea7d7077db34eda6c081ce41a820902b157d628846998072c9bf",
+      "state": {
+        "yaml_file": "yolov5m_face.yaml",
+        "nc": 1,
+        "no": 6,
+        "nl": 3,
+        "na": 3,
+        "depth_multiple": 0.67,
+        "width_multiple": 0.75,
+        "stride_buffers": {
+          "507": [
+            8.0,
+            16.0,
+            32.0
+          ]
+        }
+      },
+      "compared_to_best": {
+        "identical_conv_buffers": 0,
+        "identical_fp16_values": 0,
+        "names": []
+      }
+    },
+    "l": {
+      "url": "https://github.com/Krasjet-Yu/YOLO-FaceV2/releases/download/v2.1/yolo-facev2l-preweight.pt",
+      "bytes": 93664681,
+      "sha256": "f8c7edc4d9eb9bdee2266da6d0cc91fb215ec97458a76a699bc2ba58aa247840",
+      "state": {
+        "yaml_file": "yolov5l_face.yaml",
+        "nc": 1,
+        "no": 6,
+        "nl": 3,
+        "na": 3,
+        "depth_multiple": 1.0,
+        "width_multiple": 1.0,
+        "stride_buffers": {
+          "651": [
+            8.0,
+            16.0,
+            32.0
+          ]
+        }
+      },
+      "compared_to_best": {
+        "identical_conv_buffers": 0,
+        "identical_fp16_values": 0,
+        "names": []
+      }
+    }
+  }
+}

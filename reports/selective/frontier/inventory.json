@@ -1,0 +1,1748 @@
+{
+  "a11n": {
+    "match": {
+      "closest": "yolo8n",
+      "common": 1,
+      "conv": 88,
+      "prior_conv": 73
+    },
+    "status": "within",
+    "mac": {
+      "sha256": "2dfe14171f5b76a05f9bcf0dac7f94b7bff4416b1f29eff7c9ef5830f51c5719",
+      "nodes": 320,
+      "file_bytes": 10583429,
+      "conv_mac": 3155276800,
+      "matmul_mac": 30720000,
+      "conv": 88,
+      "matmul": 2,
+      "total_mac": 3185996800
+    },
+    "info": {
+      "url": "https://huggingface.co/AdamCodd/YOLOv11n-face-detection/resolve/0e97fea5eacb1460b35725c929d813c7095841b5/model.onnx",
+      "alias": "a11n",
+      "license": [
+        "license:apache-2.0"
+      ],
+      "id": "AdamCodd/YOLOv11n-face-detection",
+      "spec": "model.onnx",
+      "sha256": "2dfe14171f5b76a05f9bcf0dac7f94b7bff4416b1f29eff7c9ef5830f51c5719",
+      "bytes": 10583429,
+      "nodes": 320,
+      "inputs": {
+        "images": [
+          1,
+          3,
+          640,
+          640
+        ]
+      },
+      "outputs": {
+        "output0": [
+          1,
+          5,
+          8400
+        ]
+      },
+      "metadata": {
+        "description": "Ultralytics YOLO11n model trained on /kaggle/working/yolo_dataset/dataset.yaml",
+        "author": "Ultralytics",
+        "date": "2025-01-16T19:58:00.562801",
+        "version": "8.3.40",
+        "license": "AGPL-3.0 License (https://ultralytics.com/license)",
+        "docs": "https://docs.ultralytics.com",
+        "stride": "32",
+        "task": "detect",
+        "batch": "1",
+        "imgsz": "[640, 640]",
+        "names": "{0: 'face'}"
+      }
+    }
+  },
+  "d10m": {
+    "match": {
+      "closest": "yolo8n",
+      "common": 1,
+      "conv": 118,
+      "prior_conv": 73
+    },
+    "status": "above",
+    "mac": {
+      "sha256": "75b2b6bb896c0ed3533e69c396f3eb037df24cb190799a3fbdf0168b7107d355",
+      "nodes": 529,
+      "file_bytes": 61451054,
+      "conv_mac": 29421657600,
+      "matmul_mac": 69120000,
+      "conv": 118,
+      "matmul": 2,
+      "total_mac": 29490777600
+    },
+    "info": {
+      "url": "https://huggingface.co/deepghs/yolo-face/resolve/e3662574830c534dfcc9c3b7ea4d89272f8aae4e/yolov10m-face/model.onnx",
+      "alias": "d10m",
+      "license": [
+        "license:other"
+      ],
+      "id": "deepghs/yolo-face",
+      "spec": "yolov10m-face/model.onnx",
+      "sha256": "75b2b6bb896c0ed3533e69c396f3eb037df24cb190799a3fbdf0168b7107d355",
+      "bytes": 61451054,
+      "nodes": 529,
+      "inputs": {
+        "images": [
+          "batch",
+          3,
+          "height",
+          "width"
+        ]
+      },
+      "outputs": {
+        "output0": [
+          "batch",
+          300,
+          6
+        ]
+      },
+      "metadata": {
+        "description": "Ultralytics YOLOv10m model trained on datasets/widerface.yaml",
+        "author": "Ultralytics",
+        "date": "2025-01-30T14:25:33.835447",
+        "version": "8.3.67",
+        "license": "AGPL-3.0 License (https://ultralytics.com/license)",
+        "docs": "https://docs.ultralytics.com",
+        "stride": "32",
+        "task": "detect",
+        "batch": "1",
+        "imgsz": "[640, 640]",
+        "names": "{0: 'face'}",
+        "args": "{'batch': 1, 'half': False, 'dynamic': True, 'simplify': True, 'opset': 14, 'nms': False}"
+      }
+    }
+  },
+  "d10n": {
+    "match": {
+      "closest": "yolo8n",
+      "common": 1,
+      "conv": 83,
+      "prior_conv": 73
+    },
+    "status": "within",
+    "mac": {
+      "sha256": "eb7cba9b40a7925e58ac612a6a7f20c63597be9b1e74349c9d63c6324901d8c8",
+      "nodes": 415,
+      "file_bytes": 9212472,
+      "conv_mac": 3262745600,
+      "matmul_mac": 30720000,
+      "conv": 83,
+      "matmul": 2,
+      "total_mac": 3293465600
+    },
+    "info": {
+      "url": "https://huggingface.co/deepghs/yolo-face/resolve/e3662574830c534dfcc9c3b7ea4d89272f8aae4e/yolov10n-face/model.onnx",
+      "alias": "d10n",
+      "license": [
+        "license:other"
+      ],
+      "id": "deepghs/yolo-face",
+      "spec": "yolov10n-face/model.onnx",
+      "sha256": "eb7cba9b40a7925e58ac612a6a7f20c63597be9b1e74349c9d63c6324901d8c8",
+      "bytes": 9212472,
+      "nodes": 415,
+      "inputs": {
+        "images": [
+          "batch",
+          3,
+          "height",
+          "width"
+        ]
+      },
+      "outputs": {
+        "output0": [
+          "batch",
+          300,
+          6
+        ]
+      },
+      "metadata": {
+        "description": "Ultralytics YOLOv10n model trained on datasets/widerface.yaml",
+        "author": "Ultralytics",
+        "date": "2025-01-30T14:29:07.297772",
+        "version": "8.3.67",
+        "license": "AGPL-3.0 License (https://ultralytics.com/license)",
+        "docs": "https://docs.ultralytics.com",
+        "stride": "32",
+        "task": "detect",
+        "batch": "1",
+        "imgsz": "[640, 640]",
+        "names": "{0: 'face'}",
+        "args": "{'batch': 1, 'half': False, 'dynamic': True, 'simplify': True, 'opset': 14, 'nms': False}"
+      }
+    }
+  },
+  "d10s": {
+    "match": {
+      "closest": "yolo8n",
+      "common": 1,
+      "conv": 86,
+      "prior_conv": 73
+    },
+    "status": "within",
+    "mac": {
+      "sha256": "e776542bdd5bd713580053e61ca3048478b5cfbc8458bb4e64fecaa32c47ea26",
+      "nodes": 424,
+      "file_bytes": 29028707,
+      "conv_mac": 10704921600,
+      "matmul_mac": 61440000,
+      "conv": 86,
+      "matmul": 2,
+      "total_mac": 10766361600
+    },
+    "info": {
+      "url": "https://huggingface.co/deepghs/yolo-face/resolve/e3662574830c534dfcc9c3b7ea4d89272f8aae4e/yolov10s-face/model.onnx",
+      "alias": "d10s",
+      "license": [
+        "license:other"
+      ],
+      "id": "deepghs/yolo-face",
+      "spec": "yolov10s-face/model.onnx",
+      "sha256": "e776542bdd5bd713580053e61ca3048478b5cfbc8458bb4e64fecaa32c47ea26",
+      "bytes": 29028707,
+      "nodes": 424,
+      "inputs": {
+        "images": [
+          "batch",
+          3,
+          "height",
+          "width"
+        ]
+      },
+      "outputs": {
+        "output0": [
+          "batch",
+          300,
+          6
+        ]
+      },
+      "metadata": {
+        "description": "Ultralytics YOLOv10s model trained on datasets/widerface.yaml",
+        "author": "Ultralytics",
+        "date": "2025-01-30T14:30:40.847405",
+        "version": "8.3.67",
+        "license": "AGPL-3.0 License (https://ultralytics.com/license)",
+        "docs": "https://docs.ultralytics.com",
+        "stride": "32",
+        "task": "detect",
+        "batch": "1",
+        "imgsz": "[640, 640]",
+        "names": "{0: 'face'}",
+        "args": "{'batch': 1, 'half': False, 'dynamic': True, 'simplify': True, 'opset': 14, 'nms': False}"
+      }
+    }
+  },
+  "d11s": {
+    "match": {
+      "closest": "yolo11s",
+      "common": 54,
+      "conv": 88,
+      "prior_conv": 88
+    },
+    "status": "within",
+    "mac": {
+      "sha256": "de2d0582451a323af9a0fb05da70f32b4f26fcf411657c2dd491037ecd18efe6",
+      "nodes": 421,
+      "file_bytes": 37805188,
+      "conv_mac": 10648499200,
+      "matmul_mac": 61440000,
+      "conv": 88,
+      "matmul": 2,
+      "total_mac": 10709939200
+    },
+    "info": {
+      "url": "https://huggingface.co/deepghs/yolo-face/resolve/e3662574830c534dfcc9c3b7ea4d89272f8aae4e/yolov11s-face/model.onnx",
+      "alias": "d11s",
+      "license": [
+        "license:other"
+      ],
+      "id": "deepghs/yolo-face",
+      "spec": "yolov11s-face/model.onnx",
+      "sha256": "de2d0582451a323af9a0fb05da70f32b4f26fcf411657c2dd491037ecd18efe6",
+      "bytes": 37805188,
+      "nodes": 421,
+      "inputs": {
+        "images": [
+          "batch",
+          3,
+          "height",
+          "width"
+        ]
+      },
+      "outputs": {
+        "output0": [
+          "batch",
+          5,
+          "(floor(floor(floor(height/2 - 1/2)/2)/2) + 1)*(floor(floor(floor(width/2 - 1/2)/2)/2) + 1) + (floor(floor(floor(floor(height/2 - 1/2)/2)/2)/2) + 1)*(floor(floor(floor(floor(width/2 - 1/2)/2)/2)/2) + 1) + (floor(floor(floor(floor(floor(height/2 - 1/2)/2)/2)/2)/2) + 1)*(floor(floor(floor(floor(floor(width/2 - 1/2)/2)/2)/2)/2) + 1)"
+        ]
+      },
+      "metadata": {
+        "description": "Ultralytics YOLO11s model trained on datasets/widerface.yaml",
+        "author": "Ultralytics",
+        "date": "2025-01-30T14:32:46.895136",
+        "version": "8.3.67",
+        "license": "AGPL-3.0 License (https://ultralytics.com/license)",
+        "docs": "https://docs.ultralytics.com",
+        "stride": "32",
+        "task": "detect",
+        "batch": "1",
+        "imgsz": "[640, 640]",
+        "names": "{0: 'face'}",
+        "args": "{'batch': 1, 'half': False, 'dynamic': True, 'simplify': True, 'opset': 14, 'nms': False}"
+      }
+    }
+  },
+  "d6n": {
+    "match": {
+      "closest": "yolo8n",
+      "common": 1,
+      "conv": 60,
+      "prior_conv": 73
+    },
+    "status": "within",
+    "mac": {
+      "standard_mac": 5835558400,
+      "convtranspose_mac": 13107200,
+      "conv_mac": 5848665600,
+      "matmul_mac": 0,
+      "total_mac": 5848665600,
+      "conv": 60,
+      "deconv": 2,
+      "sha256": "9bdfbffb37e469906b3b29a6d8986c1818262cb337b0ac4ba8278ff544b0225c"
+    },
+    "info": {
+      "url": "https://huggingface.co/deepghs/yolo-face/resolve/e3662574830c534dfcc9c3b7ea4d89272f8aae4e/yolov6n-face/model.onnx",
+      "alias": "d6n",
+      "license": [
+        "license:other"
+      ],
+      "id": "deepghs/yolo-face",
+      "spec": "yolov6n-face/model.onnx",
+      "sha256": "9bdfbffb37e469906b3b29a6d8986c1818262cb337b0ac4ba8278ff544b0225c",
+      "bytes": 17006358,
+      "nodes": 233,
+      "inputs": {
+        "images": [
+          "batch",
+          3,
+          "height",
+          "width"
+        ]
+      },
+      "outputs": {
+        "output0": [
+          "batch",
+          5,
+          "ConvTranspose_48_o0__d2*ConvTranspose_48_o0__d3 + ConvTranspose_60_o0__d2*ConvTranspose_60_o0__d3 + (floor(ConvTranspose_48_o0__d2/2 - 1/2) + 1)*(floor(ConvTranspose_48_o0__d3/2 - 1/2) + 1)"
+        ]
+      },
+      "metadata": {
+        "description": "Ultralytics YOLOv6n model trained on datasets/widerface.yaml",
+        "author": "Ultralytics",
+        "date": "2025-01-30T14:15:45.174782",
+        "version": "8.3.67",
+        "license": "AGPL-3.0 License (https://ultralytics.com/license)",
+        "docs": "https://docs.ultralytics.com",
+        "stride": "32",
+        "task": "detect",
+        "batch": "1",
+        "imgsz": "[960, 960]",
+        "names": "{0: 'face'}",
+        "args": "{'batch': 1, 'half': False, 'dynamic': True, 'simplify': True, 'opset': 14, 'nms': False}"
+      }
+    }
+  },
+  "d8m": {
+    "match": {
+      "closest": "yolo8n",
+      "common": 1,
+      "conv": 84,
+      "prior_conv": 73
+    },
+    "status": "above",
+    "mac": {
+      "sha256": "1aba28e975552dbf695ba9f2b11aec42682a86f5b481e2e3169d26a921dc3866",
+      "nodes": 389,
+      "file_bytes": 103497072,
+      "conv_mac": 39340953600,
+      "matmul_mac": 0,
+      "conv": 84,
+      "matmul": 0,
+      "total_mac": 39340953600
+    },
+    "info": {
+      "url": "https://huggingface.co/deepghs/yolo-face/resolve/e3662574830c534dfcc9c3b7ea4d89272f8aae4e/yolov8m-face/model.onnx",
+      "alias": "d8m",
+      "license": [
+        "license:other"
+      ],
+      "id": "deepghs/yolo-face",
+      "spec": "yolov8m-face/model.onnx",
+      "sha256": "1aba28e975552dbf695ba9f2b11aec42682a86f5b481e2e3169d26a921dc3866",
+      "bytes": 103497072,
+      "nodes": 389,
+      "inputs": {
+        "images": [
+          "batch",
+          3,
+          "height",
+          "width"
+        ]
+      },
+      "outputs": {
+        "output0": [
+          "batch",
+          5,
+          "(floor(floor(floor(height/2 - 1/2)/2)/2) + 1)*(floor(floor(floor(width/2 - 1/2)/2)/2) + 1) + (floor(floor(floor(floor(height/2 - 1/2)/2)/2)/2) + 1)*(floor(floor(floor(floor(width/2 - 1/2)/2)/2)/2) + 1) + (floor(floor(floor(floor(floor(height/2 - 1/2)/2)/2)/2)/2) + 1)*(floor(floor(floor(floor(floor(width/2 - 1/2)/2)/2)/2)/2) + 1)"
+        ]
+      },
+      "metadata": {
+        "description": "Ultralytics YOLOv8m-face model trained on cfg/datasets/WiderFace.yaml",
+        "author": "Ultralytics",
+        "date": "2025-01-30T14:16:36.986844",
+        "version": "8.3.67",
+        "license": "AGPL-3.0 License (https://ultralytics.com/license)",
+        "docs": "https://docs.ultralytics.com",
+        "stride": "32",
+        "task": "detect",
+        "batch": "1",
+        "imgsz": "[960, 960]",
+        "names": "{0: 'face'}",
+        "args": "{'batch': 1, 'half': False, 'dynamic': True, 'simplify': True, 'opset': 14, 'nms': False}"
+      }
+    }
+  },
+  "d8n": {
+    "match": {
+      "closest": "yolo8n",
+      "common": 1,
+      "conv": 64,
+      "prior_conv": 73
+    },
+    "status": "within",
+    "mac": {
+      "sha256": "fd27189bfe5750a017648445700473459a6d02e7c3b0a3bfd8a54af77dd3b046",
+      "nodes": 353,
+      "file_bytes": 12139175,
+      "conv_mac": 4041369600,
+      "matmul_mac": 0,
+      "conv": 64,
+      "matmul": 0,
+      "total_mac": 4041369600
+    },
+    "info": {
+      "url": "https://huggingface.co/deepghs/yolo-face/resolve/e3662574830c534dfcc9c3b7ea4d89272f8aae4e/yolov8n-face/model.onnx",
+      "alias": "d8n",
+      "license": [
+        "license:other"
+      ],
+      "id": "deepghs/yolo-face",
+      "spec": "yolov8n-face/model.onnx",
+      "sha256": "fd27189bfe5750a017648445700473459a6d02e7c3b0a3bfd8a54af77dd3b046",
+      "bytes": 12139175,
+      "nodes": 353,
+      "inputs": {
+        "images": [
+          "batch",
+          3,
+          "height",
+          "width"
+        ]
+      },
+      "outputs": {
+        "output0": [
+          "batch",
+          5,
+          "(floor(floor(floor(height/2 - 1/2)/2)/2) + 1)*(floor(floor(floor(width/2 - 1/2)/2)/2) + 1) + (floor(floor(floor(floor(height/2 - 1/2)/2)/2)/2) + 1)*(floor(floor(floor(floor(width/2 - 1/2)/2)/2)/2) + 1) + (floor(floor(floor(floor(floor(height/2 - 1/2)/2)/2)/2)/2) + 1)*(floor(floor(floor(floor(floor(width/2 - 1/2)/2)/2)/2)/2) + 1)"
+        ]
+      },
+      "metadata": {
+        "description": "Ultralytics YOLOv8n-face model trained on datasets/data.yaml",
+        "author": "Ultralytics",
+        "date": "2025-01-30T14:17:56.858199",
+        "version": "8.3.67",
+        "license": "AGPL-3.0 License (https://ultralytics.com/license)",
+        "docs": "https://docs.ultralytics.com",
+        "stride": "32",
+        "task": "detect",
+        "batch": "1",
+        "imgsz": "[640, 640]",
+        "names": "{0: 'face'}",
+        "args": "{'batch': 1, 'half': False, 'dynamic': True, 'simplify': True, 'opset': 14, 'nms': False}"
+      }
+    }
+  },
+  "kface": {
+    "match": {
+      "closest": "yolo8n",
+      "common": 1,
+      "conv": 120,
+      "prior_conv": 73
+    },
+    "status": "within",
+    "mac": {
+      "sha256": "f19388a336348ef6c8741734c53c8af26a1f564d43795b631dfda19b6885d999",
+      "nodes": 496,
+      "file_bytes": 10534499,
+      "conv_mac": 3158707200,
+      "matmul_mac": 491520000,
+      "conv": 120,
+      "matmul": 16,
+      "total_mac": 3650227200
+    },
+    "info": {
+      "url": "https://huggingface.co/kc12700/yoloface/resolve/7ab1ed57f95d0bce04db643b0a9454cc83201571/onnx/model.onnx",
+      "alias": "kface",
+      "license": [
+        "license:gpl-3.0"
+      ],
+      "id": "kc12700/yoloface",
+      "spec": "onnx/model.onnx",
+      "sha256": "f19388a336348ef6c8741734c53c8af26a1f564d43795b631dfda19b6885d999",
+      "bytes": 10534499,
+      "nodes": 496,
+      "inputs": {
+        "images": [
+          1,
+          3,
+          640,
+          640
+        ]
+      },
+      "outputs": {
+        "output0": [
+          1,
+          5,
+          8400
+        ]
+      },
+      "metadata": {
+        "description": "Ultralytics YOLOv12n model trained on datasets/widerface.yaml",
+        "author": "Ultralytics",
+        "date": "2025-08-27T00:06:28.828591",
+        "version": "8.3.179",
+        "license": "AGPL-3.0 License (https://ultralytics.com/license)",
+        "docs": "https://docs.ultralytics.com",
+        "stride": "32",
+        "task": "detect",
+        "batch": "1",
+        "imgsz": "[640, 640]",
+        "names": "{0: 'face'}",
+        "args": "{'batch': 1, 'half': False, 'dynamic': False, 'simplify': True, 'opset': None, 'nms': False}",
+        "channels": "3"
+      }
+    }
+  },
+  "m6m": {
+    "match": {
+      "closest": "scrfd05",
+      "common": 0,
+      "conv": 121,
+      "prior_conv": 60
+    },
+    "status": "above",
+    "mac": {
+      "standard_mac": 34824379200,
+      "convtranspose_mac": 117964800,
+      "conv_mac": 34942344000,
+      "matmul_mac": 0,
+      "total_mac": 34942344000,
+      "conv": 121,
+      "deconv": 2,
+      "sha256": "300938c36922003a556924db6b4dc7949d23d25337f6dc29a07fd3f6fef1fa11"
+    },
+    "info": {
+      "alias": "m6m",
+      "url": "https://github.com/meituan/YOLOv6/releases/download/0.3.1/yolov6m_face.onnx",
+      "sha256": "300938c36922003a556924db6b4dc7949d23d25337f6dc29a07fd3f6fef1fa11",
+      "inputs": {
+        "images": [
+          1,
+          3,
+          640,
+          640
+        ]
+      },
+      "outputs": {
+        "outputs": [
+          1,
+          8400,
+          16
+        ]
+      },
+      "nodes": 377,
+      "bytes": 99788187,
+      "license": [
+        "check release terms"
+      ]
+    }
+  },
+  "m6n": {
+    "match": {
+      "closest": "scrfd05",
+      "common": 0,
+      "conv": 69,
+      "prior_conv": 60
+    },
+    "status": "within",
+    "mac": {
+      "standard_mac": 5620172800,
+      "convtranspose_mac": 13107200,
+      "conv_mac": 5633280000,
+      "matmul_mac": 0,
+      "total_mac": 5633280000,
+      "conv": 69,
+      "deconv": 2,
+      "sha256": "3378fdbb0c7e8b7057a8f8e2c3be9dfa5c7519b73f9399fc979ca45167f87445"
+    },
+    "info": {
+      "alias": "m6n",
+      "url": "https://github.com/meituan/YOLOv6/releases/download/0.3.1/yolov6n_face.onnx",
+      "sha256": "3378fdbb0c7e8b7057a8f8e2c3be9dfa5c7519b73f9399fc979ca45167f87445",
+      "inputs": {
+        "images": [
+          1,
+          3,
+          640,
+          640
+        ]
+      },
+      "outputs": {
+        "outputs": [
+          1,
+          8400,
+          16
+        ]
+      },
+      "nodes": 200,
+      "bytes": 18869177,
+      "license": [
+        "check release terms"
+      ]
+    }
+  },
+  "m6s": {
+    "match": {
+      "closest": "scrfd05",
+      "common": 0,
+      "conv": 123,
+      "prior_conv": 60
+    },
+    "status": "within",
+    "mac": {
+      "standard_mac": 16016742400,
+      "convtranspose_mac": 52428800,
+      "conv_mac": 16069171200,
+      "matmul_mac": 0,
+      "total_mac": 16069171200,
+      "conv": 123,
+      "deconv": 2,
+      "sha256": "6d062e273bb411f6f5d169a4bb1d47bb6df897a380af63c0839f155b58e54660"
+    },
+    "info": {
+      "alias": "m6s",
+      "url": "https://github.com/meituan/YOLOv6/releases/download/0.3.1/yolov6s_face.onnx",
+      "sha256": "6d062e273bb411f6f5d169a4bb1d47bb6df897a380af63c0839f155b58e54660",
+      "inputs": {
+        "images": [
+          1,
+          3,
+          640,
+          640
+        ]
+      },
+      "outputs": {
+        "outputs": [
+          1,
+          8400,
+          16
+        ]
+      },
+      "nodes": 376,
+      "bytes": 50030543,
+      "license": [
+        "check release terms"
+      ]
+    }
+  },
+  "metrM": {
+    "match": {
+      "closest": "scrfd05",
+      "common": 0,
+      "conv": 53,
+      "prior_conv": 60
+    },
+    "status": "within",
+    "mac": {
+      "sha256": "e889c2c549dd275d81243a82b505db3ed4240ec3f2f3b1eb46eb847dcf3c3bdd",
+      "nodes": 214,
+      "file_bytes": 2648835,
+      "conv_mac": 1234489600,
+      "matmul_mac": 0,
+      "conv": 53,
+      "matmul": 0,
+      "total_mac": 1234489600
+    },
+    "info": {
+      "url": "https://huggingface.co/metrika-labs/FaceDetector-medium/resolve/c5daea0ecaa32d8234011081983b379c7d7a17dd/model.onnx",
+      "alias": "metrM",
+      "license": [
+        "check model card"
+      ],
+      "id": "metrika-labs/FaceDetector-medium",
+      "spec": "model.onnx",
+      "sha256": "e889c2c549dd275d81243a82b505db3ed4240ec3f2f3b1eb46eb847dcf3c3bdd",
+      "bytes": 2648835,
+      "nodes": 214,
+      "inputs": {
+        "input.1": [
+          "batch",
+          3,
+          "height",
+          "width"
+        ]
+      },
+      "outputs": {
+        "score_8": [
+          "batch",
+          "anchors",
+          "Sigmoidscore_8_dim_2"
+        ],
+        "score_16": [
+          "batch",
+          "anchors",
+          "Sigmoidscore_16_dim_2"
+        ],
+        "score_32": [
+          "batch",
+          "anchors",
+          "Sigmoidscore_32_dim_2"
+        ],
+        "bbox_8": [
+          "batch",
+          "anchors",
+          "Reshapebbox_8_dim_2"
+        ],
+        "bbox_16": [
+          "batch",
+          "anchors",
+          "Reshapebbox_16_dim_2"
+        ],
+        "bbox_32": [
+          "batch",
+          "anchors",
+          "Reshapebbox_32_dim_2"
+        ]
+      },
+      "metadata": {}
+    }
+  },
+  "metrS": {
+    "match": {
+      "closest": "scrfd05",
+      "common": 0,
+      "conv": 53,
+      "prior_conv": 60
+    },
+    "status": "within",
+    "mac": {
+      "sha256": "019f04bea7793c298bf9a49d626f0b75a7c3d4918bbffd59a299272c5c0803f5",
+      "nodes": 123,
+      "file_bytes": 317322,
+      "conv_mac": 536261600,
+      "matmul_mac": 0,
+      "conv": 53,
+      "matmul": 0,
+      "total_mac": 536261600
+    },
+    "info": {
+      "url": "https://huggingface.co/metrika-labs/FaceDetector-small/resolve/2714889ad582cd222ecb462c3388ae75ee910394/onnx/model.onnx",
+      "alias": "metrS",
+      "license": [
+        "license:apache-2.0"
+      ],
+      "id": "metrika-labs/FaceDetector-small",
+      "spec": "onnx/model.onnx",
+      "sha256": "019f04bea7793c298bf9a49d626f0b75a7c3d4918bbffd59a299272c5c0803f5",
+      "bytes": 317322,
+      "nodes": 123,
+      "inputs": {
+        "input": [
+          "batch",
+          3,
+          "height",
+          "width"
+        ]
+      },
+      "outputs": {
+        "cls_8": [
+          "batch",
+          "anchors_8",
+          "Sigmoidcls_8_dim_2"
+        ],
+        "cls_16": [
+          "batch",
+          "anchors_16",
+          "Sigmoidcls_16_dim_2"
+        ],
+        "cls_32": [
+          "batch",
+          "anchors_32",
+          "Sigmoidcls_32_dim_2"
+        ],
+        "obj_8": [
+          "batch",
+          "anchors_8",
+          "Sigmoidobj_8_dim_2"
+        ],
+        "obj_16": [
+          "batch",
+          "anchors_16",
+          "Sigmoidobj_16_dim_2"
+        ],
+        "obj_32": [
+          "batch",
+          "anchors_32",
+          "Sigmoidobj_32_dim_2"
+        ],
+        "bbox_8": [
+          "batch",
+          "anchors_8",
+          "Reshapebbox_8_dim_2"
+        ],
+        "bbox_16": [
+          "batch",
+          "anchors_16",
+          "Reshapebbox_16_dim_2"
+        ],
+        "bbox_32": [
+          "batch",
+          "anchors_32",
+          "Reshapebbox_32_dim_2"
+        ],
+        "kps_8": [
+          "batch",
+          "anchors_8",
+          "Concatkps_8_dim_2"
+        ],
+        "kps_16": [
+          "batch",
+          "anchors_16",
+          "Concatkps_16_dim_2"
+        ],
+        "kps_32": [
+          "batch",
+          "anchors_32",
+          "Concatkps_32_dim_2"
+        ]
+      },
+      "metadata": {}
+    }
+  },
+  "metrT": {
+    "match": {
+      "closest": "scrfd05",
+      "common": 0,
+      "conv": 47,
+      "prior_conv": 60
+    },
+    "status": "within",
+    "mac": {
+      "sha256": "4ce6ab4135fb1cf0902277f19c1b8fc38d3c577210d9f8bfd8c07c5a41164cdd",
+      "nodes": 114,
+      "file_bytes": 230183,
+      "conv_mac": 338092000,
+      "matmul_mac": 0,
+      "conv": 47,
+      "matmul": 0,
+      "total_mac": 338092000
+    },
+    "info": {
+      "url": "https://huggingface.co/metrika-labs/FaceDetector-tiny/resolve/a64bfa4403e53b1cc3eb2298dadae0df02f791b0/onnx/model.onnx",
+      "alias": "metrT",
+      "license": [
+        "license:apache-2.0"
+      ],
+      "id": "metrika-labs/FaceDetector-tiny",
+      "spec": "onnx/model.onnx",
+      "sha256": "4ce6ab4135fb1cf0902277f19c1b8fc38d3c577210d9f8bfd8c07c5a41164cdd",
+      "bytes": 230183,
+      "nodes": 114,
+      "inputs": {
+        "input": [
+          "batch",
+          3,
+          "height",
+          "width"
+        ]
+      },
+      "outputs": {
+        "cls_8": [
+          "batch",
+          "anchors_8",
+          "Sigmoidcls_8_dim_2"
+        ],
+        "cls_16": [
+          "batch",
+          "anchors_16",
+          "Sigmoidcls_16_dim_2"
+        ],
+        "cls_32": [
+          "batch",
+          "anchors_32",
+          "Sigmoidcls_32_dim_2"
+        ],
+        "obj_8": [
+          "batch",
+          "anchors_8",
+          "Sigmoidobj_8_dim_2"
+        ],
+        "obj_16": [
+          "batch",
+          "anchors_16",
+          "Sigmoidobj_16_dim_2"
+        ],
+        "obj_32": [
+          "batch",
+          "anchors_32",
+          "Sigmoidobj_32_dim_2"
+        ],
+        "bbox_8": [
+          "batch",
+          "anchors_8",
+          "Reshapebbox_8_dim_2"
+        ],
+        "bbox_16": [
+          "batch",
+          "anchors_16",
+          "Reshapebbox_16_dim_2"
+        ],
+        "bbox_32": [
+          "batch",
+          "anchors_32",
+          "Reshapebbox_32_dim_2"
+        ],
+        "kps_8": [
+          "batch",
+          "anchors_8",
+          "Concatkps_8_dim_2"
+        ],
+        "kps_16": [
+          "batch",
+          "anchors_16",
+          "Concatkps_16_dim_2"
+        ],
+        "kps_32": [
+          "batch",
+          "anchors_32",
+          "Concatkps_32_dim_2"
+        ]
+      },
+      "metadata": {}
+    }
+  },
+  "pose11n": {
+    "match": {
+      "closest": "yolo8n",
+      "common": 1,
+      "conv": 97,
+      "prior_conv": 73
+    },
+    "status": "within",
+    "mac": {
+      "sha256": "27ef93e9ccc9e1f49ecdb29d443d1b986c31c8e69230e19584e888fcec86984f",
+      "nodes": 355,
+      "file_bytes": 10982686,
+      "conv_mac": 3279865600,
+      "matmul_mac": 30720000,
+      "conv": 97,
+      "matmul": 2,
+      "total_mac": 3310585600
+    },
+    "info": {
+      "url": "https://huggingface.co/huygiatrng/yolov11n-face-pose-5kp/resolve/1cf3a0cf09d558a902c6c4cf6d2164df49807493/face_5kp_yolo11n.onnx",
+      "alias": "pose11n",
+      "license": [
+        "license:mit"
+      ],
+      "id": "huygiatrng/yolov11n-face-pose-5kp",
+      "spec": "face_5kp_yolo11n.onnx",
+      "sha256": "27ef93e9ccc9e1f49ecdb29d443d1b986c31c8e69230e19584e888fcec86984f",
+      "bytes": 10982686,
+      "nodes": 355,
+      "inputs": {
+        "images": [
+          1,
+          3,
+          640,
+          640
+        ]
+      },
+      "outputs": {
+        "output0": [
+          1,
+          20,
+          8400
+        ]
+      },
+      "metadata": {
+        "description": "Ultralytics YOLO11n-pose model trained on face_dataset/data.yaml",
+        "author": "Ultralytics",
+        "date": "2025-09-08T02:29:03.599816",
+        "version": "8.3.184",
+        "license": "AGPL-3.0 License (https://ultralytics.com/license)",
+        "docs": "https://docs.ultralytics.com",
+        "stride": "32",
+        "task": "pose",
+        "batch": "1",
+        "imgsz": "[640, 640]",
+        "names": "{0: 'face'}",
+        "args": "{'batch': 1, 'half': False, 'dynamic': False, 'simplify': True, 'opset': 11, 'nms': False}",
+        "channels": "3",
+        "kpt_shape": "[5, 3]"
+      }
+    }
+  },
+  "r025": {
+    "match": {
+      "closest": "scrfd05",
+      "common": 0,
+      "conv": 59,
+      "prior_conv": 60
+    },
+    "status": "within",
+    "mac": {
+      "sha256": "b7a7acab55e104dce6f32cdfff929bd83946da5cd869b9e2e9bdffafd1b7e4a5",
+      "nodes": 237,
+      "file_bytes": 1736694,
+      "conv_mac": 1058560000,
+      "matmul_mac": 0,
+      "conv": 59,
+      "matmul": 0,
+      "total_mac": 1058560000
+    },
+    "info": {
+      "url": "https://huggingface.co/tysirai/RetinaFace-MobileNet0.25-ONNX/resolve/4c01b57572d48cecc04cab22b99638469633773c/retinaface_mv1_0.25.onnx",
+      "alias": "r025",
+      "license": [
+        "license:mit"
+      ],
+      "id": "tysirai/RetinaFace-MobileNet0.25-ONNX",
+      "spec": "retinaface_mv1_0.25.onnx",
+      "sha256": "b7a7acab55e104dce6f32cdfff929bd83946da5cd869b9e2e9bdffafd1b7e4a5",
+      "bytes": 1736694,
+      "nodes": 237,
+      "inputs": {
+        "input": [
+          "batch_size",
+          3,
+          "height",
+          "width"
+        ]
+      },
+      "outputs": {
+        "loc": [
+          "batch_size",
+          "Concatloc_dim_1",
+          "Concatloc_dim_2"
+        ],
+        "conf": [
+          "batch_size",
+          "Softmaxconf_dim_1",
+          "Softmaxconf_dim_2"
+        ],
+        "landmarks": [
+          "batch_size",
+          "Concatlandmarks_dim_1",
+          "Concatlandmarks_dim_2"
+        ]
+      },
+      "metadata": {}
+    }
+  },
+  "scrfd10gn": {
+    "match": {
+      "closest": "scrfd05",
+      "common": 0,
+      "conv": 55,
+      "prior_conv": 60
+    },
+    "status": "within",
+    "mac": {
+      "sha256": "2112d066c1dce6cc648670e69cf90561b9287bb1945153f3b461a487131255b9",
+      "nodes": 212,
+      "file_bytes": 16273449,
+      "conv_mac": 12856844800,
+      "matmul_mac": 0,
+      "conv": 55,
+      "matmul": 0,
+      "total_mac": 12856844800
+    },
+    "info": {
+      "url": "https://huggingface.co/kunkunlin1221/face-detection_scrfd-10g-gnkps/resolve/eb0e349519cd951b2a9423dac45b39e8ce5a71b8/scrfd_10g_gnkps_fp32.onnx",
+      "alias": "scrfd10gn",
+      "license": [
+        "license:apache-2.0"
+      ],
+      "id": "kunkunlin1221/face-detection_scrfd-10g-gnkps",
+      "spec": "scrfd_10g_gnkps_fp32.onnx",
+      "sha256": "2112d066c1dce6cc648670e69cf90561b9287bb1945153f3b461a487131255b9",
+      "bytes": 16273449,
+      "nodes": 212,
+      "inputs": {
+        "blob": [
+          "b",
+          3,
+          "h",
+          "w"
+        ]
+      },
+      "outputs": {
+        "box_8": [
+          "b",
+          "na",
+          "Reshapebox_8_dim_2"
+        ],
+        "score_8": [
+          "b",
+          "na",
+          "Reshapescore_8_dim_2"
+        ],
+        "lmk5pt_8": [
+          "b",
+          "na",
+          "Reshapelmk5pt_8_dim_2"
+        ],
+        "box_16": [
+          "b",
+          "na",
+          "Reshapebox_16_dim_2"
+        ],
+        "score_16": [
+          "b",
+          "na",
+          "Reshapescore_16_dim_2"
+        ],
+        "lmk5pt_16": [
+          "b",
+          "na",
+          "Reshapelmk5pt_16_dim_2"
+        ],
+        "box_32": [
+          "b",
+          "na",
+          "Reshapebox_32_dim_2"
+        ],
+        "score_32": [
+          "b",
+          "na",
+          "Reshapescore_32_dim_2"
+        ],
+        "lmk5pt_32": [
+          "b",
+          "na",
+          "Reshapelmk5pt_32_dim_2"
+        ]
+      },
+      "metadata": {
+        "WiderfaceEvaluation": "{\"easy\": 0.943, \"medium\": 0.931, \"hard\": 0.801}",
+        "Date": "\"2025-02-11 19:00:20\"",
+        "AncStrides": "[8, 16, 32]",
+        "AncScales": "[1, 2]",
+        "ScoreTH": "0.5",
+        "ColorMode": "\"rgb\"",
+        "NMSTH": "0.45",
+        "InputSize": "[1, 3, 640, 640]",
+        "Mean": "[128, 128, 128]",
+        "Std": "[127.5, 127.5, 127.5]",
+        "Macs": "\"12.86 GMACs\"",
+        "Params": "\"4.06 M\"",
+        "NISTEvaluation": "{\"kiosk\": {\"mAP\": 0.8642, \"mAP75\": 0.9897, \"mAP50\": 0.9901, \"nme\": 0.0122}, \"border_crossing\": {\"mAP\": 0.8735, \"mAP75\": 0.99, \"mAP50\": 1.0, \"nme\": 0.0"
+      }
+    }
+  },
+  "scrfd10k": {
+    "match": {
+      "closest": "scrfd10",
+      "common": 58,
+      "conv": 58,
+      "prior_conv": 58
+    },
+    "status": "shared_conv_kernels",
+    "info": {
+      "url": "https://huggingface.co/kasireddy08/SCRFD_10g/resolve/99eb2388f48a159e9023336cbe9fa8fda8534a01/scrfd_10g.onnx",
+      "alias": "scrfd10k",
+      "license": [],
+      "id": "kasireddy08/SCRFD_10g",
+      "spec": "scrfd_10g.onnx",
+      "sha256": "5838f7fe053675b1c7a08b633df49e7af5495cee0493c7dcf6697200b85b5b91",
+      "bytes": 16923827,
+      "nodes": 158,
+      "inputs": {
+        "input.1": [
+          1,
+          3,
+          "?",
+          "?"
+        ]
+      },
+      "outputs": {
+        "448": [
+          12800,
+          1
+        ],
+        "471": [
+          3200,
+          1
+        ],
+        "494": [
+          800,
+          1
+        ],
+        "451": [
+          12800,
+          4
+        ],
+        "474": [
+          3200,
+          4
+        ],
+        "497": [
+          800,
+          4
+        ],
+        "454": [
+          12800,
+          10
+        ],
+        "477": [
+          3200,
+          10
+        ],
+        "500": [
+          800,
+          10
+        ]
+      },
+      "metadata": {}
+    }
+  },
+  "u26l": {
+    "match": {
+      "closest": "scrfd05",
+      "common": 0,
+      "conv": 166,
+      "prior_conv": 60
+    },
+    "status": "above",
+    "mac": {
+      "sha256": "8672c0aea1a14cc8f318ba0e999d14dcaa430543ab3caf9c369662bb0491636e",
+      "nodes": 724,
+      "file_bytes": 99585937,
+      "conv_mac": 43043635200,
+      "matmul_mac": 184320000,
+      "conv": 166,
+      "matmul": 6,
+      "total_mac": 43227955200
+    },
+    "info": {
+      "url": "https://huggingface.co/uralman/yolo26l-widerface/resolve/26575e6398120e9823078b5b35711b9b45b4bf34/model.onnx",
+      "alias": "u26l",
+      "license": [
+        "license:agpl-3.0"
+      ],
+      "id": "uralman/yolo26l-widerface",
+      "spec": "model.onnx",
+      "sha256": "8672c0aea1a14cc8f318ba0e999d14dcaa430543ab3caf9c369662bb0491636e",
+      "bytes": 99585937,
+      "nodes": 724,
+      "inputs": {
+        "images": [
+          "batch",
+          3,
+          "height",
+          "width"
+        ]
+      },
+      "outputs": {
+        "output0": [
+          "batch",
+          300,
+          6
+        ]
+      },
+      "metadata": {
+        "description": "Ultralytics YOLO26l model trained on /home/jovyan/people/artyugin/yolo-face/configs/data_widerface.yaml",
+        "author": "Ultralytics",
+        "date": "2026-08-01T16:33:30.343074+03:00",
+        "version": "8.4.114",
+        "license": "AGPL-3.0 License (https://ultralytics.com/license)",
+        "docs": "https://docs.ultralytics.com",
+        "stride": "32",
+        "task": "detect",
+        "head": "Detect",
+        "batch": "1",
+        "imgsz": "[1280, 1280]",
+        "names": "{0: 'face'}",
+        "args": "{'data': None, 'batch': 1, 'fraction': 1.0, 'quantize': None, 'dynamic': True, 'simplify': True, 'opset': 17, 'nms': False}",
+        "channels": "3",
+        "end2end": "True"
+      }
+    }
+  },
+  "y7lite": {
+    "match": {
+      "closest": "scrfd05",
+      "common": 0,
+      "conv": 80,
+      "prior_conv": 60
+    },
+    "status": "within",
+    "mac": {
+      "sha256": "0570fb8472d2eba1350612c0d4d691abe1337e3f173069438940dc3686f0e335",
+      "nodes": 1401,
+      "file_bytes": 5474361,
+      "conv_mac": 1409804800,
+      "matmul_mac": 0,
+      "conv": 80,
+      "matmul": 0,
+      "total_mac": 1409804800
+    },
+    "info": {
+      "alias": "y7lite",
+      "url": "https://github.com/clibdev/yolov7-face/releases/download/1.0.0/yolov7-lite-s-face.onnx",
+      "sha256": "0570fb8472d2eba1350612c0d4d691abe1337e3f173069438940dc3686f0e335",
+      "inputs": {
+        "images": [
+          1,
+          3,
+          640,
+          640
+        ]
+      },
+      "outputs": {
+        "2033": [
+          1,
+          25200,
+          21
+        ],
+        "onnx::Slice_1012": [
+          1,
+          3,
+          80,
+          80,
+          21
+        ],
+        "onnx::Slice_1361": [
+          1,
+          3,
+          40,
+          40,
+          21
+        ],
+        "onnx::Slice_1709": [
+          1,
+          3,
+          20,
+          20,
+          21
+        ]
+      },
+      "nodes": 1401,
+      "bytes": 5474361,
+      "license": [
+        "check release terms"
+      ]
+    }
+  },
+  "y7tiny": {
+    "match": {
+      "closest": "scrfd05",
+      "common": 0,
+      "conv": 61,
+      "prior_conv": 60
+    },
+    "status": "within",
+    "mac": {
+      "sha256": "76c213da5cda623984ab8c0ca97cf30fec1f75ced7fff9a0e1a1afbda8efdbc0",
+      "nodes": 1117,
+      "file_bytes": 25350766,
+      "conv_mac": 6575104000,
+      "matmul_mac": 0,
+      "conv": 61,
+      "matmul": 0,
+      "total_mac": 6575104000
+    },
+    "info": {
+      "alias": "y7tiny",
+      "url": "https://github.com/clibdev/yolov7-face/releases/download/1.0.0/yolov7-tiny-face.onnx",
+      "sha256": "76c213da5cda623984ab8c0ca97cf30fec1f75ced7fff9a0e1a1afbda8efdbc0",
+      "inputs": {
+        "images": [
+          1,
+          3,
+          640,
+          640
+        ]
+      },
+      "outputs": {
+        "1381": [
+          1,
+          25200,
+          21
+        ],
+        "onnx::Slice_360": [
+          1,
+          3,
+          80,
+          80,
+          21
+        ],
+        "onnx::Slice_709": [
+          1,
+          3,
+          40,
+          40,
+          21
+        ],
+        "onnx::Slice_1057": [
+          1,
+          3,
+          20,
+          20,
+          21
+        ]
+      },
+      "nodes": 1117,
+      "bytes": 25350766,
+      "license": [
+        "check release terms"
+      ]
+    }
+  },
+  "ys05": {
+    "match": {
+      "closest": "scrfd05",
+      "common": 0,
+      "conv": 60,
+      "prior_conv": 60
+    },
+    "status": "within",
+    "mac": {
+      "sha256": "ab65b098c3cf4f41d77b64ee8b4364166f981392820011137bd53b5e5e091925",
+      "nodes": 239,
+      "file_bytes": 2548814,
+      "conv_mac": 733545600,
+      "matmul_mac": 0,
+      "conv": 60,
+      "matmul": 0,
+      "total_mac": 733545600
+    },
+    "info": {
+      "alias": "ys05",
+      "url": "https://github.com/yakhyo/scrfd-pytorch/releases/download/weights/scrfd_500m_kps.onnx",
+      "sha256": "ab65b098c3cf4f41d77b64ee8b4364166f981392820011137bd53b5e5e091925",
+      "inputs": {
+        "input": [
+          "batch_size",
+          3,
+          "height",
+          "width"
+        ]
+      },
+      "outputs": {
+        "loc": [
+          "batch_size",
+          "num_anchors",
+          "Concatloc_dim_2"
+        ],
+        "conf": [
+          "batch_size",
+          "num_anchors",
+          "Sigmoidconf_dim_2"
+        ],
+        "landmarks": [
+          "batch_size",
+          "num_anchors",
+          "Concatlandmarks_dim_2"
+        ]
+      },
+      "nodes": 239,
+      "bytes": 2548814,
+      "license": [
+        "check release terms"
+      ]
+    }
+  },
+  "ys10": {
+    "match": {
+      "closest": "scrfd05",
+      "common": 0,
+      "conv": 58,
+      "prior_conv": 60
+    },
+    "status": "within",
+    "mac": {
+      "sha256": "479027021e80ac9d99ec8dd55ad0acf474d019a5550a9aef40d433e22a269e9b",
+      "nodes": 251,
+      "file_bytes": 16944947,
+      "conv_mac": 13340684800,
+      "matmul_mac": 0,
+      "conv": 58,
+      "matmul": 0,
+      "total_mac": 13340684800
+    },
+    "info": {
+      "alias": "ys10",
+      "url": "https://github.com/yakhyo/scrfd-pytorch/releases/download/weights/scrfd_10g_kps.onnx",
+      "sha256": "479027021e80ac9d99ec8dd55ad0acf474d019a5550a9aef40d433e22a269e9b",
+      "inputs": {
+        "input": [
+          "batch_size",
+          3,
+          "height",
+          "width"
+        ]
+      },
+      "outputs": {
+        "loc": [
+          "batch_size",
+          "num_anchors",
+          "Concatloc_dim_2"
+        ],
+        "conf": [
+          "batch_size",
+          "num_anchors",
+          "Sigmoidconf_dim_2"
+        ],
+        "landmarks": [
+          "batch_size",
+          "num_anchors",
+          "Concatlandmarks_dim_2"
+        ]
+      },
+      "nodes": 251,
+      "bytes": 16944947,
+      "license": [
+        "check release terms"
+      ]
+    }
+  },
+  "ys25": {
+    "match": {
+      "closest": "scrfd05",
+      "common": 0,
+      "conv": 57,
+      "prior_conv": 60
+    },
+    "status": "within",
+    "mac": {
+      "sha256": "f1a55fb4f7406ddcfdf8e781eae232a518d449329f60ae5e4f169fbadbf6e333",
+      "nodes": 250,
+      "file_bytes": 3312939,
+      "conv_mac": 3428121600,
+      "matmul_mac": 0,
+      "conv": 57,
+      "matmul": 0,
+      "total_mac": 3428121600
+    },
+    "info": {
+      "alias": "ys25",
+      "url": "https://github.com/yakhyo/scrfd-pytorch/releases/download/weights/scrfd_2.5g_kps.onnx",
+      "sha256": "f1a55fb4f7406ddcfdf8e781eae232a518d449329f60ae5e4f169fbadbf6e333",
+      "inputs": {
+        "input": [
+          "batch_size",
+          3,
+          "height",
+          "width"
+        ]
+      },
+      "outputs": {
+        "loc": [
+          "batch_size",
+          "num_anchors",
+          "Concatloc_dim_2"
+        ],
+        "conf": [
+          "batch_size",
+          "num_anchors",
+          "Sigmoidconf_dim_2"
+        ],
+        "landmarks": [
+          "batch_size",
+          "num_anchors",
+          "Concatlandmarks_dim_2"
+        ]
+      },
+      "nodes": 250,
+      "bytes": 3312939,
+      "license": [
+        "check release terms"
+      ]
+    }
+  },
+  "yun26": {
+    "match": {
+      "closest": "yunet",
+      "common": 53,
+      "conv": 53,
+      "prior_conv": 53
+    },
+    "status": "shared_conv_kernels",
+    "info": {
+      "url": "https://huggingface.co/pollen-robotics/face_detection_yunet_2026may/resolve/2b8e922362946a0db67e861bae0f77826980effd/face_detection_yunet_2026may.onnx",
+      "alias": "yun26",
+      "license": [
+        "license:mit"
+      ],
+      "id": "pollen-robotics/face_detection_yunet_2026may",
+      "spec": "face_detection_yunet_2026may.onnx",
+      "sha256": "ebafce4e3c118d6554634be5c27ab333b4c047a9a8c3faf1d7cf93101c22f0f0",
+      "bytes": 229738,
+      "nodes": 106,
+      "inputs": {
+        "input": [
+          1,
+          3,
+          "height",
+          "width"
+        ]
+      },
+      "outputs": {
+        "cls_8": [
+          1,
+          "anchors",
+          1
+        ],
+        "cls_16": [
+          1,
+          "anchors",
+          1
+        ],
+        "cls_32": [
+          1,
+          "anchors",
+          1
+        ],
+        "obj_8": [
+          1,
+          "anchors",
+          1
+        ],
+        "obj_16": [
+          1,
+          "anchors",
+          1
+        ],
+        "obj_32": [
+          1,
+          "anchors",
+          1
+        ],
+        "bbox_8": [
+          1,
+          "anchors",
+          4
+        ],
+        "bbox_16": [
+          1,
+          "anchors",
+          4
+        ],
+        "bbox_32": [
+          1,
+          "anchors",
+          4
+        ],
+        "kps_8": [
+          1,
+          "anchors",
+          10
+        ],
+        "kps_16": [
+          1,
+          "anchors",
+          10
+        ],
+        "kps_32": [
+          1,
+          "anchors",
+          10
+        ]
+      },
+      "metadata": {}
+    }
+  },
+  "yv2": {
+    "match": {
+      "closest": "scrfd05",
+      "common": 0,
+      "conv": 98,
+      "prior_conv": 60
+    },
+    "status": "within",
+    "mac": {
+      "sha256": "8ad769e4e9fd5869baa4243367e041df901a228e121a1602deec85074d2bd7ed",
+      "nodes": 982,
+      "file_bytes": 75277364,
+      "conv_mac": 10368259840,
+      "matmul_mac": 10752,
+      "conv": 98,
+      "matmul": 6,
+      "total_mac": 10368270592
+    },
+    "info": {
+      "alias": "yv2",
+      "url": "https://github.com/clibdev/YOLO-FaceV2/releases/download/1.0.0/yolo-facev2.onnx",
+      "sha256": "8ad769e4e9fd5869baa4243367e041df901a228e121a1602deec85074d2bd7ed",
+      "inputs": {
+        "images": [
+          1,
+          3,
+          640,
+          640
+        ]
+      },
+      "outputs": {
+        "output": [
+          1,
+          100800,
+          6
+        ],
+        "onnx::Sigmoid_921": [
+          1,
+          3,
+          160,
+          160,
+          6
+        ],
+        "onnx::Sigmoid_1124": [
+          1,
+          3,
+          80,
+          80,
+          6
+        ],
+        "onnx::Sigmoid_1326": [
+          1,
+          3,
+          40,
+          40,
+          6
+        ]
+      },
+      "nodes": 982,
+      "bytes": 75277364,
+      "license": [
+        "check release terms"
+      ]
+    }
+  }
+}

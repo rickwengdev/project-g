@@ -1,0 +1,8 @@
+{
+  "d11s_sha256": "de2d0582451a323af9a0fb05da70f32b4f26fcf411657c2dd491037ecd18efe6",
+  "older_yolo11s_sha256": "f32d722e99d818c35d04a650a27f98e7f42a7010290542eb263fd79ae4bb148e",
+  "same_named_4d": 88,
+  "identical": 54,
+  "max_abs_difference": 1.1920928955078125e-07,
+  "decision": "Exclude near-identical candidate d11s even though 34 hashes differ."
+}

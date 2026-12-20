@@ -1,0 +1,220 @@
+{
+  "case": "yv2",
+  "prior_main": "c71b739753eadc1697ec61a076efd65d3dd5c0244669e792eba1c15c5d78d624",
+  "main_panel_sha": "d5c6ec06ccb2f2f308f5841b2c82b1cf5a16e438066f6af3bbf8cb3646cc429b",
+  "before": {
+    "sha256": "8ad769e4e9fd5869baa4243367e041df901a228e121a1602deec85074d2bd7ed",
+    "nodes": 982,
+    "file_bytes": 75277364,
+    "conv_mac": 10368259840,
+    "matmul_mac": 10752,
+    "conv": 98,
+    "matmul": 6,
+    "total_mac": 10368270592
+  },
+  "scope": "Supplementary diagnostic only. Never count as a vote in the primary experiment.",
+  "files": {
+    "external.py": "d2265faa7ff472e3748443bfaeeeb62e1360ec4d474a7d744700bff65f406782",
+    "target.py": "97067575c0137b9e47454fea979bbba523003ff2488fa82d97e61eb2b541c67c",
+    "cert_yv2.py": "79fcdca4f7a065ec4277b0692f26c448231d742499f1faa52e32976568b7e4d5"
+  },
+  "note": "WIDER original score already known; train_v2 and FDDB membership unresolved. External validation cannot eliminate this risk.",
+  "cert": {
+    "cost": {
+      "sha256": "39ee258dd509ece3faa9ebbb0d967df1988aff461e68d9352bdb037819b694ff",
+      "nodes": 982,
+      "file_bytes": 75277364,
+      "conv_mac": 10368259840,
+      "matmul_mac": 10752,
+      "conv": 98,
+      "matmul": 6,
+      "total_mac": 10368270592
+    },
+    "theta": [
+      [
+        -0.018,
+        -0.009,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.018,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "raw": [
+      [
+        -0.018,
+        -0.018,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.018,
+        -0.009851254613613818,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.018,
+        0.009751985974304432,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "receipt": "f31052eb8e072d3045eec8d2150837a2da692cfd40b2b0ce9be76d4b06043eac",
+    "changes": [
+      "model.34.m.0.weight",
+      "model.34.m.0.bias",
+      "model.34.m.1.weight",
+      "model.34.m.1.bias"
+    ],
+    "refused": false
+  },
+  "field": {
+    "cost": {
+      "sha256": "6c2e2a4405749c9e80e2e00160294e4f4bbb034713af1d35aa0cff14ab5d30a2",
+      "nodes": 982,
+      "file_bytes": 75277364,
+      "conv_mac": 10368259840,
+      "matmul_mac": 10752,
+      "conv": 98,
+      "matmul": 6,
+      "total_mac": 10368270592
+    },
+    "theta": [
+      [
+        0.0,
+        -0.013913772190412331,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -0.014506571116845408,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -0.006931176148461318,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "raw": [
+      [
+        0.0008396859416754738,
+        -0.013913772190412331,
+        -0.004407677305734765,
+        0.02067121402392325,
+        0.0
+      ],
+      [
+        0.0006458151579570063,
+        -0.014506571116845408,
+        -0.0012541736589044322,
+        0.025031610700780214,
+        0.0
+      ],
+      [
+        -7.612481425599561e-05,
+        -0.013862352296922635,
+        -4.4646287526023734e-05,
+        0.008957142935876931,
+        0.0
+      ]
+    ],
+    "receipt": "032e350c3133509e6b3f8f644fbeda73924967a502f0f2dc67b0ad039c446f9d",
+    "changes": [
+      "model.34.m.0.weight",
+      "model.34.m.0.bias",
+      "model.34.m.1.weight",
+      "model.34.m.1.bias",
+      "model.34.m.2.weight",
+      "model.34.m.2.bias"
+    ],
+    "refused": false
+  },
+  "real": {
+    "cost": {
+      "sha256": "85ce1db294d699b7eec16ae26d20b7e10ced4574e43db33a3cba786919f35961",
+      "nodes": 982,
+      "file_bytes": 75277364,
+      "conv_mac": 10368259840,
+      "matmul_mac": 10752,
+      "conv": 98,
+      "matmul": 6,
+      "total_mac": 10368270592
+    },
+    "theta": [
+      [
+        0.0,
+        -0.0032087558363839944,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "raw": [
+      [
+        0.0012943375614816153,
+        -0.012835023345535978,
+        0.00906770324183288,
+        0.011936999975854717,
+        0.0
+      ],
+      [
+        -0.00048353896534473345,
+        -0.0076117739620433595,
+        0.00353347340375217,
+        -0.0009632274443987616,
+        0.0
+      ],
+      [
+        0.0005036935804736875,
+        -0.0011728062615339848,
+        0.0017714815416582919,
+        -0.0008822314496536117,
+        0.0
+      ]
+    ],
+    "receipt": "d75d380793c6a510ff053f04a50178aad2f78bc00f24c850c1ff6795948c8824",
+    "changes": [
+      "model.34.m.0.weight",
+      "model.34.m.0.bias"
+    ],
+    "refused": false
+  }
+}

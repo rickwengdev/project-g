@@ -1,0 +1,15 @@
+{
+  "checkpoint": "m6s",
+  "images": 16,
+  "protocol": "WIDER train dev, height proxies in original pixels, first n images, 640x640, cutoff .05, NMS=.4",
+  "sha256": "6d062e273bb411f6f5d169a4bb1d47bb6df897a380af63c0839f155b58e54660",
+  "backend": "cpu",
+  "AP50": {
+    "overall": 0.9770166361257815,
+    "height50": 1.0,
+    "height25": 0.994079794079794,
+    "height10": 0.9818084151104395
+  },
+  "AP75": 0.7399232479275745,
+  "seconds": 6.360597708960995
+}

@@ -1,0 +1,1205 @@
+{
+  "module_hash": "c825461d19352a690a663f3959ed0a785646b8e36c351c082aa92d309e41ee85",
+  "rows": {
+    "check": {
+      "certificate": {
+        "key": "slim1",
+        "version": "response-envelope-2-slim",
+        "model_sha256": "3b1aeb1eccfd1f1b787d8f93511007575ae0b7d96f5e693ef71f56109e41f7ef",
+        "scope": "Synthetic normalized edge risk only, not AP or unknown target boxes.",
+        "anchors_px": [
+          [
+            [
+              4.0,
+              5.0
+            ],
+            [
+              6.0,
+              8.0
+            ],
+            [
+              10.0,
+              12.0
+            ]
+          ],
+          [
+            [
+              15.0,
+              19.0
+            ],
+            [
+              23.0,
+              30.0
+            ],
+            [
+              39.0,
+              52.0
+            ]
+          ],
+          [
+            [
+              72.0,
+              97.0
+            ],
+            [
+              123.0,
+              164.0
+            ],
+            [
+              209.0,
+              297.0
+            ]
+          ]
+        ],
+        "strides": [
+          8,
+          16,
+          32
+        ],
+        "levels": [
+          {
+            "stride": 8,
+            "decoder": "anchor",
+            "anchors": [
+              {
+                "status": "ok",
+                "hits": 6,
+                "total": 6,
+                "minimum_probability": 0.5501865372992839,
+                "center_range": [
+                  [
+                    0.06032368659283062,
+                    0.08604663719766956
+                  ],
+                  [
+                    0.23922464526095885,
+                    0.40637453090237696
+                  ]
+                ]
+              },
+              {
+                "status": "incomplete_reference",
+                "hits": 5,
+                "total": 6,
+                "minimum_probability": 0.5502240778537261,
+                "center_range": [
+                  [
+                    0.0696749492446282,
+                    0.3446563850319728
+                  ],
+                  [
+                    0.17505991886248948,
+                    0.29776683359989875
+                  ]
+                ]
+              },
+              {
+                "status": "incomplete_reference",
+                "hits": 3,
+                "total": 6,
+                "minimum_probability": 0.550244023791394,
+                "center_range": [
+                  [
+                    0.006917163032628812,
+                    0.1920567800694882
+                  ],
+                  [
+                    0.15946151961755065,
+                    0.35962303263929507
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "stride": 16,
+            "decoder": "anchor",
+            "anchors": [
+              {
+                "status": "ok",
+                "hits": 6,
+                "total": 6,
+                "minimum_probability": 0.5509720780733266,
+                "center_range": [
+                  [
+                    -0.1432540984890611,
+                    -0.03201015214437892
+                  ],
+                  [
+                    0.02278450816605781,
+                    0.061379709290832724
+                  ]
+                ]
+              },
+              {
+                "status": "no_verified_crossing",
+                "hits": 0,
+                "total": 6
+              },
+              {
+                "status": "incomplete_reference",
+                "hits": 5,
+                "total": 6,
+                "minimum_probability": 0.5509179387007017,
+                "center_range": [
+                  [
+                    0.10384005955651027,
+                    0.21369954996306553
+                  ],
+                  [
+                    -0.06872618276746459,
+                    -0.038792259480362835
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "stride": 32,
+            "decoder": "anchor",
+            "anchors": [
+              {
+                "status": "ok",
+                "hits": 6,
+                "total": 6,
+                "minimum_probability": 0.5584592221349935,
+                "center_range": [
+                  [
+                    0.01345048139172344,
+                    0.059489457323364414
+                  ],
+                  [
+                    0.010121811882797076,
+                    0.018290033028654097
+                  ]
+                ]
+              },
+              {
+                "status": "no_verified_crossing",
+                "hits": 0,
+                "total": 6
+              },
+              {
+                "status": "no_verified_crossing",
+                "hits": 0,
+                "total": 6
+              }
+            ]
+          }
+        ],
+        "groups": [
+          {
+            "indices": [
+              0
+            ],
+            "axes": [
+              {
+                "axis": "x",
+                "raw": -0.018,
+                "step": 0.0,
+                "accepted": false,
+                "trials": [],
+                "reason": "reference_not_covered"
+              },
+              {
+                "axis": "y",
+                "raw": -0.018,
+                "step": 0.0,
+                "accepted": false,
+                "trials": [],
+                "reason": "reference_not_covered"
+              }
+            ]
+          },
+          {
+            "indices": [
+              1
+            ],
+            "axes": [
+              {
+                "axis": "x",
+                "raw": -0.014649833171265041,
+                "step": 0.0,
+                "accepted": false,
+                "trials": [],
+                "reason": "reference_not_covered"
+              },
+              {
+                "axis": "y",
+                "raw": 0.0034702964361321767,
+                "step": 0.0,
+                "accepted": false,
+                "trials": [],
+                "reason": "reference_not_covered"
+              }
+            ]
+          },
+          {
+            "indices": [
+              2
+            ],
+            "axes": [
+              {
+                "axis": "x",
+                "raw": -0.017279365564802907,
+                "step": 0.0,
+                "accepted": false,
+                "trials": [],
+                "reason": "reference_not_covered"
+              },
+              {
+                "axis": "y",
+                "raw": -0.006824436327251525,
+                "step": 0.0,
+                "accepted": false,
+                "trials": [],
+                "reason": "reference_not_covered"
+              }
+            ]
+          }
+        ],
+        "theta": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "raw": [
+          [
+            -0.018,
+            -0.018,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -0.014649833171265041,
+            0.0034702964361321767,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -0.017279365564802907,
+            -0.006824436327251525,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "abstain": true
+      },
+      "folded_hash": "3b1aeb1eccfd1f1b787d8f93511007575ae0b7d96f5e693ef71f56109e41f7ef",
+      "accepted": 0,
+      "identity": true,
+      "checks": [],
+      "max_gauge": 0.0,
+      "max_raw_gauge": 1.734723475976807e-17
+    },
+    "full": {
+      "certificate": {
+        "key": "slim1",
+        "version": "response-envelope-2-slim",
+        "model_sha256": "f844095a8b9dca930869e71d01c28b44496a2b29c21a47e7ebabe439f80066dc",
+        "scope": "Synthetic normalized edge risk only, not AP or unknown target boxes.",
+        "anchors_px": [
+          [
+            [
+              4.0,
+              5.0
+            ],
+            [
+              6.0,
+              8.0
+            ],
+            [
+              10.0,
+              12.0
+            ]
+          ],
+          [
+            [
+              15.0,
+              19.0
+            ],
+            [
+              23.0,
+              30.0
+            ],
+            [
+              39.0,
+              52.0
+            ]
+          ],
+          [
+            [
+              72.0,
+              97.0
+            ],
+            [
+              123.0,
+              164.0
+            ],
+            [
+              209.0,
+              297.0
+            ]
+          ]
+        ],
+        "strides": [
+          8,
+          16,
+          32
+        ],
+        "levels": [
+          {
+            "stride": 8,
+            "decoder": "anchor",
+            "anchors": [
+              {
+                "status": "ok",
+                "hits": 6,
+                "total": 6,
+                "minimum_probability": 0.5501865393593766,
+                "center_range": [
+                  [
+                    -0.030588692387715964,
+                    0.002304352113953618
+                  ],
+                  [
+                    -0.10700366282030771,
+                    -0.00729910614385266
+                  ]
+                ]
+              },
+              {
+                "status": "no_verified_crossing",
+                "hits": 0,
+                "total": 6
+              },
+              {
+                "status": "ok",
+                "hits": 6,
+                "total": 6,
+                "minimum_probability": 0.5502440238158068,
+                "center_range": [
+                  [
+                    -0.007515964234443784,
+                    0.13270938231691246
+                  ],
+                  [
+                    0.014391291103201639,
+                    0.32645274958565884
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "stride": 16,
+            "decoder": "anchor",
+            "anchors": [
+              {
+                "status": "ok",
+                "hits": 6,
+                "total": 6,
+                "minimum_probability": 0.5509720765792178,
+                "center_range": [
+                  [
+                    -0.10331256506117945,
+                    -0.03069055467467383
+                  ],
+                  [
+                    0.09143485856418927,
+                    0.122236665041276
+                  ]
+                ]
+              },
+              {
+                "status": "no_verified_crossing",
+                "hits": 0,
+                "total": 6
+              },
+              {
+                "status": "incomplete_reference",
+                "hits": 3,
+                "total": 6,
+                "minimum_probability": 0.5509179387395617,
+                "center_range": [
+                  [
+                    0.24513896312456296,
+                    0.3668462729310266
+                  ],
+                  [
+                    0.00455198290854965,
+                    0.02805475272852985
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "stride": 32,
+            "decoder": "anchor",
+            "anchors": [
+              {
+                "status": "ok",
+                "hits": 6,
+                "total": 6,
+                "minimum_probability": 0.5584592214132635,
+                "center_range": [
+                  [
+                    -0.009116337410561969,
+                    -0.003928496146990203
+                  ],
+                  [
+                    -0.010211962718096632,
+                    -0.008281682669505344
+                  ]
+                ]
+              },
+              {
+                "status": "incomplete_reference",
+                "hits": 2,
+                "total": 6,
+                "minimum_probability": 0.5564315910601308,
+                "center_range": [
+                  [
+                    0.0774021072263374,
+                    0.10175934125602103
+                  ],
+                  [
+                    -0.4730173851944081,
+                    -0.21692787919557377
+                  ]
+                ]
+              },
+              {
+                "status": "no_verified_crossing",
+                "hits": 0,
+                "total": 6
+              }
+            ]
+          }
+        ],
+        "groups": [
+          {
+            "indices": [
+              0
+            ],
+            "axes": [
+              {
+                "axis": "x",
+                "raw": -0.0051161261255001375,
+                "step": 0.0,
+                "accepted": false,
+                "trials": [],
+                "reason": "reference_not_covered"
+              },
+              {
+                "axis": "y",
+                "raw": -0.010388639337871108,
+                "step": 0.0,
+                "accepted": false,
+                "trials": [],
+                "reason": "reference_not_covered"
+              }
+            ]
+          },
+          {
+            "indices": [
+              1
+            ],
+            "axes": [
+              {
+                "axis": "x",
+                "raw": -0.018,
+                "step": 0.0,
+                "accepted": false,
+                "trials": [],
+                "reason": "reference_not_covered"
+              },
+              {
+                "axis": "y",
+                "raw": -0.018,
+                "step": 0.0,
+                "accepted": false,
+                "trials": [],
+                "reason": "reference_not_covered"
+              }
+            ]
+          },
+          {
+            "indices": [
+              2
+            ],
+            "axes": [
+              {
+                "axis": "x",
+                "raw": -0.018,
+                "step": 0.0,
+                "accepted": false,
+                "trials": [],
+                "reason": "reference_not_covered"
+              },
+              {
+                "axis": "y",
+                "raw": 0.018,
+                "step": 0.0,
+                "accepted": false,
+                "trials": [],
+                "reason": "reference_not_covered"
+              }
+            ]
+          }
+        ],
+        "theta": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "raw": [
+          [
+            -0.0051161261255001375,
+            -0.010388639337871108,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -0.018,
+            -0.018,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -0.018,
+            0.018,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "abstain": true
+      },
+      "folded_hash": "f844095a8b9dca930869e71d01c28b44496a2b29c21a47e7ebabe439f80066dc",
+      "accepted": 0,
+      "identity": true,
+      "checks": [],
+      "max_gauge": 0.0,
+      "max_raw_gauge": 2.0816681711721685e-17
+    },
+    "manipulation_test": {
+      "certificate": {
+        "key": "slim1",
+        "version": "response-envelope-2-slim",
+        "model_sha256": "6cedecaf92b03900d44594452c06f2fb7bdc0ce76c0d9a0c0c21010007a2b7d1",
+        "scope": "Synthetic normalized edge risk only, not AP or unknown target boxes.",
+        "anchors_px": [
+          [
+            [
+              4.0,
+              5.0
+            ],
+            [
+              6.0,
+              8.0
+            ],
+            [
+              10.0,
+              12.0
+            ]
+          ],
+          [
+            [
+              15.0,
+              19.0
+            ],
+            [
+              23.0,
+              30.0
+            ],
+            [
+              39.0,
+              52.0
+            ]
+          ],
+          [
+            [
+              72.0,
+              97.0
+            ],
+            [
+              123.0,
+              164.0
+            ],
+            [
+              209.0,
+              297.0
+            ]
+          ]
+        ],
+        "strides": [
+          8,
+          16,
+          32
+        ],
+        "levels": [
+          {
+            "stride": 8,
+            "decoder": "anchor",
+            "anchors": [
+              {
+                "status": "ok",
+                "hits": 6,
+                "total": 6,
+                "minimum_probability": 0.5577099400279815,
+                "center_range": [
+                  [
+                    0.34647030988773153,
+                    0.34647030988773153
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ]
+                ]
+              },
+              {
+                "status": "ok",
+                "hits": 6,
+                "total": 6,
+                "minimum_probability": 0.5577099400279815,
+                "center_range": [
+                  [
+                    0.23098020659182103,
+                    0.23098020659182103
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ]
+                ]
+              },
+              {
+                "status": "ok",
+                "hits": 6,
+                "total": 6,
+                "minimum_probability": 0.5577099400279815,
+                "center_range": [
+                  [
+                    0.13858812395509262,
+                    0.13858812395509262
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "stride": 16,
+            "decoder": "anchor",
+            "anchors": [
+              {
+                "status": "ok",
+                "hits": 6,
+                "total": 6,
+                "minimum_probability": 0.5509720780733266,
+                "center_range": [
+                  [
+                    -0.1432540984890611,
+                    -0.03201015214437892
+                  ],
+                  [
+                    0.02278450816605781,
+                    0.061379709290832724
+                  ]
+                ]
+              },
+              {
+                "status": "no_verified_crossing",
+                "hits": 0,
+                "total": 6
+              },
+              {
+                "status": "incomplete_reference",
+                "hits": 5,
+                "total": 6,
+                "minimum_probability": 0.5509179387007017,
+                "center_range": [
+                  [
+                    0.10384005955651027,
+                    0.21369954996306553
+                  ],
+                  [
+                    -0.06872618276746459,
+                    -0.038792259480362835
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "stride": 32,
+            "decoder": "anchor",
+            "anchors": [
+              {
+                "status": "ok",
+                "hits": 6,
+                "total": 6,
+                "minimum_probability": 0.5584592221349935,
+                "center_range": [
+                  [
+                    0.01345048139172344,
+                    0.059489457323364414
+                  ],
+                  [
+                    0.010121811882797076,
+                    0.018290033028654097
+                  ]
+                ]
+              },
+              {
+                "status": "no_verified_crossing",
+                "hits": 0,
+                "total": 6
+              },
+              {
+                "status": "no_verified_crossing",
+                "hits": 0,
+                "total": 6
+              }
+            ]
+          }
+        ],
+        "groups": [
+          {
+            "indices": [
+              0
+            ],
+            "axes": [
+              {
+                "axis": "x",
+                "raw": -0.018,
+                "step": -0.018,
+                "accepted": true,
+                "trials": [
+                  {
+                    "step": -0.018,
+                    "levels": [
+                      {
+                        "stride": 8,
+                        "intervals": [
+                          [
+                            [
+                              0.34547030988773153,
+                              0.34747030988773153
+                            ],
+                            [
+                              -0.02072454991544206,
+                              -0.02071854991544206
+                            ],
+                            [
+                              -3e-06,
+                              3e-06
+                            ]
+                          ],
+                          [
+                            [
+                              0.22998020659182103,
+                              0.23198020659182103
+                            ],
+                            [
+                              -0.02073864269734973,
+                              -0.020732642697349733
+                            ],
+                            [
+                              -3e-06,
+                              3e-06
+                            ]
+                          ],
+                          [
+                            [
+                              0.13758812395509262,
+                              0.13958812395509262
+                            ],
+                            [
+                              -0.02076608573406358,
+                              -0.020760085734063582
+                            ],
+                            [
+                              -3e-06,
+                              3e-06
+                            ]
+                          ]
+                        ],
+                        "minima": [
+                          0.013885969399825742,
+                          0.009106292419245833,
+                          0.00528164132990771
+                        ],
+                        "worst_weights": [
+                          0.5,
+                          0.5,
+                          2.0
+                        ],
+                        "bound": 0.007353137856450402
+                      }
+                    ],
+                    "bound": 0.007353137856450402
+                  },
+                  {
+                    "step": -0.009,
+                    "levels": [
+                      {
+                        "stride": 8,
+                        "intervals": [
+                          [
+                            [
+                              0.34547030988773153,
+                              0.34747030988773153
+                            ],
+                            [
+                              -0.010356605108047947,
+                              -0.010350605108047948
+                            ],
+                            [
+                              -3e-06,
+                              3e-06
+                            ]
+                          ],
+                          [
+                            [
+                              0.22998020659182103,
+                              0.23198020659182103
+                            ],
+                            [
+                              -0.010360205293268853,
+                              -0.010354205293268854
+                            ],
+                            [
+                              -3e-06,
+                              3e-06
+                            ]
+                          ],
+                          [
+                            [
+                              0.13758812395509262,
+                              0.13958812395509262
+                            ],
+                            [
+                              -0.01036731361098824,
+                              -0.010361313610988241
+                            ],
+                            [
+                              -3e-06,
+                              3e-06
+                            ]
+                          ]
+                        ],
+                        "minima": [
+                          0.007044458473302975,
+                          0.004655254968625039,
+                          0.0027437705741472267
+                        ],
+                        "worst_weights": [
+                          0.5,
+                          0.5,
+                          2.0
+                        ],
+                        "bound": 0.003779132623086153
+                      }
+                    ],
+                    "bound": 0.003779132623086153
+                  },
+                  {
+                    "step": -0.0045,
+                    "levels": [
+                      {
+                        "stride": 8,
+                        "intervals": [
+                          [
+                            [
+                              0.34547030988773153,
+                              0.34747030988773153
+                            ],
+                            [
+                              -0.005177986823493822,
+                              -0.005171986823493821
+                            ],
+                            [
+                              -3e-06,
+                              3e-06
+                            ]
+                          ],
+                          [
+                            [
+                              0.22998020659182103,
+                              0.23198020659182103
+                            ],
+                            [
+                              -0.005178896622443628,
+                              -0.005172896622443628
+                            ],
+                            [
+                              -3e-06,
+                              3e-06
+                            ]
+                          ],
+                          [
+                            [
+                              0.13758812395509262,
+                              0.13958812395509262
+                            ],
+                            [
+                              -0.005180704521168991,
+                              -0.00517470452116899
+                            ],
+                            [
+                              -3e-06,
+                              3e-06
+                            ]
+                          ]
+                        ],
+                        "minima": [
+                          0.0035467263245929554,
+                          0.0023525087993489487,
+                          0.0013971181982977477
+                        ],
+                        "worst_weights": [
+                          0.5,
+                          0.5,
+                          2.0
+                        ],
+                        "bound": 0.001914617986188816
+                      }
+                    ],
+                    "bound": 0.001914617986188816
+                  },
+                  {
+                    "step": -0.00225,
+                    "levels": [
+                      {
+                        "stride": 8,
+                        "intervals": [
+                          [
+                            [
+                              0.34547030988773153,
+                              0.34747030988773153
+                            ],
+                            [
+                              -0.002590036607265336,
+                              -0.002584036607265336
+                            ],
+                            [
+                              -3e-06,
+                              3e-06
+                            ]
+                          ],
+                          [
+                            [
+                              0.22998020659182103,
+                              0.23198020659182103
+                            ],
+                            [
+                              -0.0025902652473181525,
+                              -0.0025842652473181526
+                            ],
+                            [
+                              -3e-06,
+                              3e-06
+                            ]
+                          ],
+                          [
+                            [
+                              0.13758812395509262,
+                              0.13958812395509262
+                            ],
+                            [
+                              -0.0025907210922942593,
+                              -0.0025847210922942594
+                            ],
+                            [
+                              -3e-06,
+                              3e-06
+                            ]
+                          ]
+                        ],
+                        "minima": [
+                          0.001778678600758709,
+                          0.001181921275064088,
+                          0.000704513059946899
+                        ],
+                        "worst_weights": [
+                          0.5,
+                          0.5,
+                          2.0
+                        ],
+                        "bound": 0.0009631086859350655
+                      }
+                    ],
+                    "bound": 0.0009631086859350655
+                  }
+                ],
+                "reason": "positive_worst_case_decrease"
+              },
+              {
+                "axis": "y",
+                "raw": -0.0,
+                "step": 0.0,
+                "accepted": false,
+                "trials": [],
+                "reason": "zero_center_proposal"
+              }
+            ]
+          },
+          {
+            "indices": [
+              1
+            ],
+            "axes": [
+              {
+                "axis": "x",
+                "raw": -0.014649833171265041,
+                "step": 0.0,
+                "accepted": false,
+                "trials": [],
+                "reason": "reference_not_covered"
+              },
+              {
+                "axis": "y",
+                "raw": 0.0034702964361321767,
+                "step": 0.0,
+                "accepted": false,
+                "trials": [],
+                "reason": "reference_not_covered"
+              }
+            ]
+          },
+          {
+            "indices": [
+              2
+            ],
+            "axes": [
+              {
+                "axis": "x",
+                "raw": -0.017279365564802907,
+                "step": 0.0,
+                "accepted": false,
+                "trials": [],
+                "reason": "reference_not_covered"
+              },
+              {
+                "axis": "y",
+                "raw": -0.006824436327251525,
+                "step": 0.0,
+                "accepted": false,
+                "trials": [],
+                "reason": "reference_not_covered"
+              }
+            ]
+          }
+        ],
+        "theta": [
+          [
+            -0.018,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "raw": [
+          [
+            -0.018,
+            -0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -0.014649833171265041,
+            0.0034702964361321767,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -0.017279365564802907,
+            -0.006824436327251525,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "abstain": false
+      },
+      "folded_hash": "044ec0990276c5c27f14cdfe25a17492d7f4822501030981dac0f0fa268eb474",
+      "accepted": 1,
+      "identity": false,
+      "checks": [
+        {
+          "axis": 0,
+          "layer": 0,
+          "fp32": 0.007395716571087073,
+          "bound": 0.007353137856450402
+        }
+      ],
+      "max_gauge": 0.0,
+      "max_raw_gauge": 1.734723475976807e-17
+    }
+  }
+}

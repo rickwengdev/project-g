@@ -1,0 +1,3 @@
+# Generated numeric records remain available byte-for-byte for independent verification.
+decisions/*.json linguist-generated=true
+transport/receipts/*.json linguist-generated=true

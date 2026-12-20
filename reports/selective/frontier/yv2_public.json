@@ -1,0 +1,84 @@
+{
+  "key": "yv2",
+  "backend": "Core ML ALL with CPU fallback",
+  "ort_version": "1.32.0",
+  "wider_val_sha256": "f9efbd09f28c5d2d884be8c0eaef3967158c866a593fc36ab0413e4b2a58a17a",
+  "raw_sha256": "5221eb4c2b6b3beb5341312f0daed01dfa4795ae8f9257f683ea6ee696448a92",
+  "model": {
+    "sha256": "8ad769e4e9fd5869baa4243367e041df901a228e121a1602deec85074d2bd7ed",
+    "nodes": 982,
+    "file_bytes": 75277364,
+    "conv_mac": 10368259840,
+    "matmul_mac": 10752,
+    "conv": 98,
+    "matmul": 6,
+    "total_mac": 10368270592
+  },
+  "url": "https://github.com/clibdev/YOLO-FaceV2/releases/download/1.0.0/yolo-facev2.onnx",
+  "model_sha256": "8ad769e4e9fd5869baa4243367e041df901a228e121a1602deec85074d2bd7ed",
+  "adapter_sha256": "5235dcda967bd2e81cabac2159fb9063a1e9820ad6c3c8c6d7e638b3b4e3ae0d",
+  "script_sha256": "84b92894aeec3782364b518ae9f6f3071ace46c2b10c5ae881eda0c8a19b6022",
+  "images": 3226,
+  "shape": [
+    18
+  ],
+  "settings": "Single 640 square. Pre-NMS top 5000, greedy NMS IoU=.4, post-NMS top 750. Display threshold >=.5. Primary score>.05, exploratory >.005.",
+  "nominal": {
+    "cutoff": 0.05,
+    "uncapped": 995015,
+    "post_nms": 48241,
+    "AP50": {
+      "easy": 0.9823061396704822,
+      "medium": 0.9693236028107655,
+      "hard": 0.8911601330087459
+    },
+    "AP75": {
+      "easy": 0.8151614032671334,
+      "medium": 0.7723006938646872,
+      "hard": 0.533815529131777
+    },
+    "display": {
+      "easy": {
+        "tp50": 7035,
+        "fp50": 1121
+      },
+      "medium": {
+        "tp50": 12625,
+        "fp50": 1121
+      },
+      "hard": {
+        "tp50": 24905,
+        "fp50": 1121
+      }
+    }
+  },
+  "exploratory": {
+    "cutoff": 0.005,
+    "uncapped": 1941200,
+    "post_nms": 98705,
+    "AP50": {
+      "easy": 0.9827553969637127,
+      "medium": 0.9708059817709912,
+      "hard": 0.9014161062795415
+    },
+    "AP75": {
+      "easy": 0.8152466316564945,
+      "medium": 0.7724332388155132,
+      "hard": 0.5345756179309232
+    },
+    "display": {
+      "easy": {
+        "tp50": 7035,
+        "fp50": 1121
+      },
+      "medium": {
+        "tp50": 12625,
+        "fp50": 1121
+      },
+      "hard": {
+        "tp50": 24905,
+        "fp50": 1121
+      }
+    }
+  }
+}

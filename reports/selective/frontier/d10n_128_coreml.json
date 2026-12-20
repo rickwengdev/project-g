@@ -1,0 +1,15 @@
+{
+  "checkpoint": "d10n",
+  "images": 128,
+  "protocol": "WIDER train dev, height proxies in original pixels, first n images, 640x640, cutoff .05, NMS=.4",
+  "sha256": "eb7cba9b40a7925e58ac612a6a7f20c63597be9b1e74349c9d63c6324901d8c8",
+  "backend": "coreml",
+  "AP50": {
+    "overall": 0.5856964681164186,
+    "height50": 0.971075044421777,
+    "height25": 0.9275944335665647,
+    "height10": 0.7256972823676687
+  },
+  "AP75": 0.31008406422444024,
+  "seconds": 1.851554875029251
+}

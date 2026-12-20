@@ -1,0 +1,144 @@
+{
+  "releases": {
+    "author": {
+      "url": "https://github.com/Krasjet-Yu/YOLO-FaceV2/releases/download/v1.0/best.pt",
+      "sha256": "f424fd437b22711207c48aac4c205d844eaea2f3c12e2f3f7ecd7f9650634e44",
+      "bytes": 37911727
+    },
+    "mirror": {
+      "url": "https://github.com/clibdev/YOLO-FaceV2/releases/download/1.0.0/yolo-facev2.pt",
+      "sha256": "f424fd437b22711207c48aac4c205d844eaea2f3c12e2f3f7ecd7f9650634e44",
+      "bytes": 37911727
+    }
+  },
+  "source_tag": "v1.0",
+  "source_commit": "29bab8b31507c39ac61665a77334103215604d99",
+  "mirror_readme_commit": "0fdd6605f2c880e262d1c1be8403380a22e526e4",
+  "onnx_sha256": "8ad769e4e9fd5869baa4243367e041df901a228e121a1602deec85074d2bd7ed",
+  "direct_checks": {
+    "model.34.m.0.weight": {
+      "buffer": "archive/data/605",
+      "shape": [
+        18,
+        128,
+        1,
+        1
+      ],
+      "exact": true
+    },
+    "model.34.m.0.bias": {
+      "buffer": "archive/data/606",
+      "shape": [
+        18
+      ],
+      "exact": true
+    },
+    "model.34.m.1.weight": {
+      "buffer": "archive/data/607",
+      "shape": [
+        18,
+        256,
+        1,
+        1
+      ],
+      "exact": true
+    },
+    "model.34.m.1.bias": {
+      "buffer": "archive/data/608",
+      "shape": [
+        18
+      ],
+      "exact": true
+    },
+    "model.34.m.2.weight": {
+      "buffer": "archive/data/609",
+      "shape": [
+        18,
+        512,
+        1,
+        1
+      ],
+      "exact": true
+    },
+    "model.34.m.2.bias": {
+      "buffer": "archive/data/610",
+      "shape": [
+        18
+      ],
+      "exact": true
+    },
+    "anchors": {
+      "buffer": "archive/data/604",
+      "shape": [
+        3,
+        3,
+        2
+      ],
+      "exact": true
+    }
+  },
+  "static_metadata": {
+    "epoch": -1,
+    "training_results": null,
+    "yaml_file": "yolov5s_v2_RFEM_MultiSEAM.yaml",
+    "no": 6,
+    "nl": 3,
+    "na": 3,
+    "train_manifest_literals": []
+  },
+  "recipes": {
+    "README.md": {
+      "url": "https://raw.githubusercontent.com/Krasjet-Yu/YOLO-FaceV2/29bab8b31507c39ac61665a77334103215604d99/README.md",
+      "sha256": "0713701c10acdb072866f382e31ed80c4064b47318cab53759d3ab14c6eb3ad2"
+    },
+    "data/WIDER_FACE.yaml": {
+      "url": "https://raw.githubusercontent.com/Krasjet-Yu/YOLO-FaceV2/29bab8b31507c39ac61665a77334103215604d99/data/WIDER_FACE.yaml",
+      "sha256": "5ff45ce4288dfd8021071f9487c45aabce4179f78f7d2d4f6457df6cd3758c06"
+    },
+    "data/FACEV2.yaml": {
+      "url": "https://raw.githubusercontent.com/Krasjet-Yu/YOLO-FaceV2/29bab8b31507c39ac61665a77334103215604d99/data/FACEV2.yaml",
+      "sha256": "cdb180b2f8fb9cf7d4b6a2565c778a3ed514df27dbd6056b1f6e734d72181206"
+    },
+    "data/convert.py": {
+      "url": "https://raw.githubusercontent.com/Krasjet-Yu/YOLO-FaceV2/29bab8b31507c39ac61665a77334103215604d99/data/convert.py",
+      "sha256": "3c446c1bfa1a2db92e3fc005d91130e7927ee8c947c94f1a6d56cd680313fa60"
+    },
+    "data/voc_label.py": {
+      "url": "https://raw.githubusercontent.com/Krasjet-Yu/YOLO-FaceV2/29bab8b31507c39ac61665a77334103215604d99/data/voc_label.py",
+      "sha256": "6a1e6980108973798be0a04d8d01d8e5cacd1c1fdaa6ed9bea6faeb307be517c"
+    },
+    "train.py": {
+      "url": "https://raw.githubusercontent.com/Krasjet-Yu/YOLO-FaceV2/29bab8b31507c39ac61665a77334103215604d99/train.py",
+      "sha256": "3e2ebf0ad64ef6378fb33ee9e0f030c3cb66103a84b74b6be2335f7b85966d35"
+    },
+    "widerface_pred.py": {
+      "url": "https://raw.githubusercontent.com/Krasjet-Yu/YOLO-FaceV2/29bab8b31507c39ac61665a77334103215604d99/widerface_pred.py",
+      "sha256": "398d16a13b922cef5f16a91e2289ef7081c438d24529e1202fc490a067b4857f"
+    },
+    "widerface_evaluate/evaluation.py": {
+      "url": "https://raw.githubusercontent.com/Krasjet-Yu/YOLO-FaceV2/29bab8b31507c39ac61665a77334103215604d99/widerface_evaluate/evaluation.py",
+      "sha256": "d410184a9c02c2d555a1b37068eba8b846d056ea2147bc3f290b41571a69277b"
+    }
+  },
+  "wider": {
+    "sha256": "c7561e4f5e7a118c249e0a5c5c902b0de90bbf120d7da9fa28d99041f68a8a5c",
+    "parts": {
+      "train": {
+        "file": "wider_face_split/wider_face_train_bbx_gt.txt",
+        "listed": 12880,
+        "zero_faces": 4,
+        "survive_convert": 12876
+      },
+      "val": {
+        "file": "wider_face_split/wider_face_val_bbx_gt.txt",
+        "listed": 3226,
+        "zero_faces": 0,
+        "survive_convert": 3226
+      }
+    },
+    "union": 16102,
+    "note": "COUNT MATCH ONLY. No evidence of which actual manifest was supplied for best.pt."
+  },
+  "code_license_comment": "https://github.com/Krasjet-Yu/YOLO-FaceV2/issues/13#issuecomment-1225927484",
+  "scope": "Author statement answers a code-license question. It does not separately license the weights or data."
+}

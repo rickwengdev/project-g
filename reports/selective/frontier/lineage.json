@@ -1,0 +1,692 @@
+{
+  "archive_sha256": "f424fd437b22711207c48aac4c205d844eaea2f3c12e2f3f7ecd7f9650634e44",
+  "onnx_sha256": "8ad769e4e9fd5869baa4243367e041df901a228e121a1602deec85074d2bd7ed",
+  "weights": {
+    "conv_bn": 68,
+    "raw": 30
+  },
+  "max_conv_weight_abs": 1.1920928955078125e-07,
+  "max_bias_abs": 9.5367431640625e-07,
+  "conv_layout": "archive/data/<index>, type, max absolute weight and bias differences. BN eps=0.001.",
+  "conv": {
+    "/model.0/conv/conv/Conv": [
+      0,
+      "conv_bn",
+      0.0,
+      9.5367431640625e-07
+    ],
+    "/model.1/conv/Conv": [
+      6,
+      "conv_bn",
+      1.4901161193847656e-08,
+      2.384185791015625e-07
+    ],
+    "/model.2/cv1/conv/Conv": [
+      12,
+      "conv_bn",
+      0.0,
+      1.1920928955078125e-07
+    ],
+    "/model.2/m/m.0/cv1/conv/Conv": [
+      30,
+      "conv_bn",
+      0.0,
+      2.384185791015625e-07
+    ],
+    "/model.2/m/m.0/cv2/conv/Conv": [
+      36,
+      "conv_bn",
+      0.0,
+      2.384185791015625e-07
+    ],
+    "/model.2/cv2/conv/Conv": [
+      18,
+      "conv_bn",
+      0.0,
+      1.1920928955078125e-07
+    ],
+    "/model.2/cv3/conv/Conv": [
+      24,
+      "conv_bn",
+      0.0,
+      1.1920928955078125e-07
+    ],
+    "/model.3/conv/Conv": [
+      42,
+      "conv_bn",
+      0.0,
+      2.384185791015625e-07
+    ],
+    "/model.4/cv1/conv/Conv": [
+      48,
+      "conv_bn",
+      0.0,
+      1.1920928955078125e-07
+    ],
+    "/model.4/m/m.0/cv1/conv/Conv": [
+      66,
+      "conv_bn",
+      0.0,
+      2.384185791015625e-07
+    ],
+    "/model.4/m/m.0/cv2/conv/Conv": [
+      72,
+      "conv_bn",
+      0.0,
+      2.384185791015625e-07
+    ],
+    "/model.4/m/m.1/cv1/conv/Conv": [
+      78,
+      "conv_bn",
+      0.0,
+      2.384185791015625e-07
+    ],
+    "/model.4/m/m.1/cv2/conv/Conv": [
+      84,
+      "conv_bn",
+      0.0,
+      5.960464477539063e-08
+    ],
+    "/model.4/m/m.2/cv1/conv/Conv": [
+      90,
+      "conv_bn",
+      0.0,
+      2.384185791015625e-07
+    ],
+    "/model.4/m/m.2/cv2/conv/Conv": [
+      96,
+      "conv_bn",
+      0.0,
+      1.1920928955078125e-07
+    ],
+    "/model.4/cv2/conv/Conv": [
+      54,
+      "conv_bn",
+      0.0,
+      2.384185791015625e-07
+    ],
+    "/model.4/cv3/conv/Conv": [
+      60,
+      "conv_bn",
+      2.9802322387695312e-08,
+      2.384185791015625e-07
+    ],
+    "/model.5/conv/Conv": [
+      102,
+      "conv_bn",
+      1.4901161193847656e-08,
+      2.384185791015625e-07
+    ],
+    "/model.6/cv1/conv/Conv": [
+      108,
+      "conv_bn",
+      0.0,
+      5.960464477539063e-08
+    ],
+    "/model.6/m/m.0/cv1/conv/Conv": [
+      126,
+      "conv_bn",
+      1.1920928955078125e-07,
+      2.384185791015625e-07
+    ],
+    "/model.6/m/m.0/cv2/conv/Conv": [
+      132,
+      "conv_bn",
+      0.0,
+      1.1920928955078125e-07
+    ],
+    "/model.6/m/m.1/cv1/conv/Conv": [
+      138,
+      "conv_bn",
+      0.0,
+      2.384185791015625e-07
+    ],
+    "/model.6/m/m.1/cv2/conv/Conv": [
+      144,
+      "conv_bn",
+      0.0,
+      1.1920928955078125e-07
+    ],
+    "/model.6/m/m.2/cv1/conv/Conv": [
+      150,
+      "conv_bn",
+      0.0,
+      1.1920928955078125e-07
+    ],
+    "/model.6/m/m.2/cv2/conv/Conv": [
+      156,
+      "conv_bn",
+      4.470348358154297e-08,
+      1.1920928955078125e-07
+    ],
+    "/model.6/cv2/conv/Conv": [
+      114,
+      "conv_bn",
+      5.960464477539063e-08,
+      5.960464477539063e-08
+    ],
+    "/model.6/cv3/conv/Conv": [
+      120,
+      "conv_bn",
+      0.0,
+      1.1920928955078125e-07
+    ],
+    "/model.7/conv/Conv": [
+      162,
+      "conv_bn",
+      1.4901161193847656e-08,
+      1.1920928955078125e-07
+    ],
+    "/model.8/cv1/conv/Conv": [
+      168,
+      "conv_bn",
+      0.0,
+      1.1920928955078125e-07
+    ],
+    "/model.8/cv2/conv/Conv": [
+      174,
+      "conv_bn",
+      2.9802322387695312e-08,
+      9.5367431640625e-07
+    ],
+    "/model.9/cv1/conv/Conv": [
+      180,
+      "conv_bn",
+      0.0,
+      2.384185791015625e-07
+    ],
+    "/model.9/m/m.0/cv1/conv/Conv": [
+      198,
+      "conv_bn",
+      2.9802322387695312e-08,
+      5.960464477539063e-08
+    ],
+    "/model.9/m/m.0/cv2/conv/Conv": [
+      204,
+      "conv_bn",
+      2.9802322387695312e-08,
+      5.960464477539063e-08
+    ],
+    "/model.9/cv2/conv/Conv": [
+      186,
+      "conv_bn",
+      0.0,
+      2.384185791015625e-07
+    ],
+    "/model.9/cv3/conv/Conv": [
+      192,
+      "conv_bn",
+      5.960464477539063e-08,
+      1.1920928955078125e-07
+    ],
+    "/model.10/conv/Conv": [
+      210,
+      "conv_bn",
+      1.4901161193847656e-08,
+      1.1920928955078125e-07
+    ],
+    "/model.13/cv1/conv/Conv": [
+      216,
+      "conv_bn",
+      0.0,
+      1.1920928955078125e-07
+    ],
+    "/model.13/m/m.0/cv1/conv/Conv": [
+      234,
+      "conv_bn",
+      0.0,
+      2.384185791015625e-07
+    ],
+    "/model.13/m/m.0/cv2/conv/Conv": [
+      240,
+      "conv_bn",
+      1.4901161193847656e-08,
+      1.1920928955078125e-07
+    ],
+    "/model.13/cv2/conv/Conv": [
+      222,
+      "conv_bn",
+      2.9802322387695312e-08,
+      1.1920928955078125e-07
+    ],
+    "/model.13/cv3/conv/Conv": [
+      228,
+      "conv_bn",
+      0.0,
+      1.1920928955078125e-07
+    ],
+    "/model.14/conv/Conv": [
+      246,
+      "conv_bn",
+      2.9802322387695312e-08,
+      1.1920928955078125e-07
+    ],
+    "/model.17/cv1/conv/Conv": [
+      252,
+      "conv_bn",
+      0.0,
+      1.1920928955078125e-07
+    ],
+    "/model.17/m/m.0/cv1/conv/Conv": [
+      270,
+      "conv_bn",
+      0.0,
+      2.384185791015625e-07
+    ],
+    "/model.17/m/m.0/cv2/conv/Conv": [
+      276,
+      "conv_bn",
+      0.0,
+      2.384185791015625e-07
+    ],
+    "/model.17/cv2/conv/Conv": [
+      258,
+      "conv_bn",
+      1.4901161193847656e-08,
+      1.1920928955078125e-07
+    ],
+    "/model.17/cv3/conv/Conv": [
+      264,
+      "conv_bn",
+      0.0,
+      4.76837158203125e-07
+    ],
+    "/model.18/conv/Conv": [
+      282,
+      "conv_bn",
+      0.0,
+      2.384185791015625e-07
+    ],
+    "/model.21/cv1/conv/Conv": [
+      288,
+      "conv_bn",
+      0.0,
+      5.960464477539063e-08
+    ],
+    "/model.21/m/m.0/cv1/conv/Conv": [
+      306,
+      "conv_bn",
+      0.0,
+      5.960464477539063e-08
+    ],
+    "/model.21/m/m.0/cv2/conv/Conv": [
+      312,
+      "conv_bn",
+      0.0,
+      5.960464477539063e-08
+    ],
+    "/model.21/cv2/conv/Conv": [
+      294,
+      "conv_bn",
+      0.0,
+      2.9802322387695312e-08
+    ],
+    "/model.21/cv3/conv/Conv": [
+      300,
+      "conv_bn",
+      0.0,
+      5.960464477539063e-08
+    ],
+    "/model.22/conv/Conv": [
+      318,
+      "conv_bn",
+      1.4901161193847656e-08,
+      5.960464477539063e-08
+    ],
+    "/model.24/cv1/conv/Conv": [
+      324,
+      "conv_bn",
+      0.0,
+      1.1920928955078125e-07
+    ],
+    "/model.24/m/m.0/cv1/conv/Conv": [
+      342,
+      "conv_bn",
+      0.0,
+      2.9802322387695312e-08
+    ],
+    "/model.24/m/m.0/cv2/conv/Conv": [
+      348,
+      "conv_bn",
+      0.0,
+      2.9802322387695312e-08
+    ],
+    "/model.24/cv2/conv/Conv": [
+      330,
+      "conv_bn",
+      0.0,
+      2.9802322387695312e-08
+    ],
+    "/model.24/cv3/conv/Conv": [
+      336,
+      "conv_bn",
+      0.0,
+      5.960464477539063e-08
+    ],
+    "/model.25/conv/Conv": [
+      354,
+      "conv_bn",
+      1.1175870895385742e-08,
+      5.960464477539063e-08
+    ],
+    "/model.27/cv1/conv/Conv": [
+      360,
+      "conv_bn",
+      1.4901161193847656e-08,
+      5.960464477539063e-08
+    ],
+    "/model.27/m/m.0/cv1/conv/Conv": [
+      378,
+      "conv_bn",
+      2.9802322387695312e-08,
+      2.9802322387695312e-08
+    ],
+    "/model.27/m/m.0/cv2/conv/Conv": [
+      384,
+      "conv_bn",
+      0.0,
+      2.9802322387695312e-08
+    ],
+    "/model.27/cv2/conv/Conv": [
+      366,
+      "conv_bn",
+      0.0,
+      5.960464477539063e-08
+    ],
+    "/model.27/cv3/conv/Conv": [
+      372,
+      "conv_bn",
+      0.0,
+      5.960464477539063e-08
+    ],
+    "/model.28/DCovN0/DCovN0.0/Conv": [
+      390,
+      "raw",
+      0.0,
+      0.0
+    ],
+    "/model.28/DCovN0/DCovN0.3/DCovN0.3.0/fn/fn.0/Conv": [
+      397,
+      "raw",
+      0.0,
+      0.0
+    ],
+    "/model.28/DCovN0/DCovN0.3/DCovN0.3.1/Conv": [
+      404,
+      "raw",
+      0.0,
+      0.0
+    ],
+    "/model.28/DCovN1/DCovN1.0/Conv": [
+      411,
+      "raw",
+      0.0,
+      0.0
+    ],
+    "/model.28/DCovN1/DCovN1.3/DCovN1.3.0/fn/fn.0/Conv": [
+      418,
+      "raw",
+      0.0,
+      0.0
+    ],
+    "/model.28/DCovN1/DCovN1.3/DCovN1.3.1/Conv": [
+      425,
+      "raw",
+      0.0,
+      0.0
+    ],
+    "/model.28/DCovN2/DCovN2.0/Conv": [
+      432,
+      "raw",
+      0.0,
+      0.0
+    ],
+    "/model.28/DCovN2/DCovN2.3/DCovN2.3.0/fn/fn.0/Conv": [
+      439,
+      "raw",
+      0.0,
+      0.0
+    ],
+    "/model.28/DCovN2/DCovN2.3/DCovN2.3.1/Conv": [
+      446,
+      "raw",
+      0.0,
+      0.0
+    ],
+    "/model.29/conv/Conv": [
+      455,
+      "conv_bn",
+      0.0,
+      1.1920928955078125e-07
+    ],
+    "/model.30/DCovN0/DCovN0.0/Conv": [
+      461,
+      "raw",
+      0.0,
+      0.0
+    ],
+    "/model.30/DCovN0/DCovN0.3/DCovN0.3.0/fn/fn.0/Conv": [
+      468,
+      "raw",
+      0.0,
+      0.0
+    ],
+    "/model.30/DCovN0/DCovN0.3/DCovN0.3.1/Conv": [
+      475,
+      "raw",
+      0.0,
+      0.0
+    ],
+    "/model.30/DCovN1/DCovN1.0/Conv": [
+      482,
+      "raw",
+      0.0,
+      0.0
+    ],
+    "/model.30/DCovN1/DCovN1.3/DCovN1.3.0/fn/fn.0/Conv": [
+      489,
+      "raw",
+      0.0,
+      0.0
+    ],
+    "/model.30/DCovN1/DCovN1.3/DCovN1.3.1/Conv": [
+      496,
+      "raw",
+      0.0,
+      0.0
+    ],
+    "/model.30/DCovN2/DCovN2.0/Conv": [
+      503,
+      "raw",
+      0.0,
+      0.0
+    ],
+    "/model.30/DCovN2/DCovN2.3/DCovN2.3.0/fn/fn.0/Conv": [
+      510,
+      "raw",
+      0.0,
+      0.0
+    ],
+    "/model.30/DCovN2/DCovN2.3/DCovN2.3.1/Conv": [
+      517,
+      "raw",
+      0.0,
+      0.0
+    ],
+    "/model.31/conv/Conv": [
+      526,
+      "conv_bn",
+      2.9802322387695312e-08,
+      1.1920928955078125e-07
+    ],
+    "/model.32/DCovN0/DCovN0.0/Conv": [
+      532,
+      "raw",
+      0.0,
+      0.0
+    ],
+    "/model.32/DCovN0/DCovN0.3/DCovN0.3.0/fn/fn.0/Conv": [
+      539,
+      "raw",
+      0.0,
+      0.0
+    ],
+    "/model.32/DCovN0/DCovN0.3/DCovN0.3.1/Conv": [
+      546,
+      "raw",
+      0.0,
+      0.0
+    ],
+    "/model.32/DCovN1/DCovN1.0/Conv": [
+      553,
+      "raw",
+      0.0,
+      0.0
+    ],
+    "/model.32/DCovN1/DCovN1.3/DCovN1.3.0/fn/fn.0/Conv": [
+      560,
+      "raw",
+      0.0,
+      0.0
+    ],
+    "/model.32/DCovN1/DCovN1.3/DCovN1.3.1/Conv": [
+      567,
+      "raw",
+      0.0,
+      0.0
+    ],
+    "/model.32/DCovN2/DCovN2.0/Conv": [
+      574,
+      "raw",
+      0.0,
+      0.0
+    ],
+    "/model.32/DCovN2/DCovN2.3/DCovN2.3.0/fn/fn.0/Conv": [
+      581,
+      "raw",
+      0.0,
+      0.0
+    ],
+    "/model.32/DCovN2/DCovN2.3/DCovN2.3.1/Conv": [
+      588,
+      "raw",
+      0.0,
+      0.0
+    ],
+    "/model.33/conv/Conv": [
+      597,
+      "conv_bn",
+      0.0,
+      1.1920928955078125e-07
+    ],
+    "/model.34/m.0/Conv": [
+      605,
+      "raw",
+      0.0,
+      0.0
+    ],
+    "/model.34/m.1/Conv": [
+      607,
+      "raw",
+      0.0,
+      0.0
+    ],
+    "/model.34/m.2/Conv": [
+      609,
+      "raw",
+      0.0,
+      0.0
+    ]
+  },
+  "matmul_transposed_exact": {
+    "/model.28/fc/fc.0/MatMul": 453,
+    "/model.28/fc/fc.2/MatMul": 454,
+    "/model.30/fc/fc.0/MatMul": 524,
+    "/model.30/fc/fc.2/MatMul": 525,
+    "/model.32/fc/fc.0/MatMul": 595,
+    "/model.32/fc/fc.2/MatMul": 596
+  },
+  "bn_exact_candidates": {
+    "/model.28/DCovN0/DCovN0.2/BatchNormalization": [
+      392
+    ],
+    "/model.28/DCovN0/DCovN0.3/DCovN0.3.0/fn/fn.2/BatchNormalization": [
+      399
+    ],
+    "/model.28/DCovN0/DCovN0.3/DCovN0.3.3/BatchNormalization": [
+      406
+    ],
+    "/model.28/DCovN1/DCovN1.2/BatchNormalization": [
+      413
+    ],
+    "/model.28/DCovN1/DCovN1.3/DCovN1.3.0/fn/fn.2/BatchNormalization": [
+      420
+    ],
+    "/model.28/DCovN1/DCovN1.3/DCovN1.3.3/BatchNormalization": [
+      427
+    ],
+    "/model.28/DCovN2/DCovN2.2/BatchNormalization": [
+      434
+    ],
+    "/model.28/DCovN2/DCovN2.3/DCovN2.3.0/fn/fn.2/BatchNormalization": [
+      441
+    ],
+    "/model.28/DCovN2/DCovN2.3/DCovN2.3.3/BatchNormalization": [
+      448
+    ],
+    "/model.30/DCovN0/DCovN0.2/BatchNormalization": [
+      463
+    ],
+    "/model.30/DCovN0/DCovN0.3/DCovN0.3.0/fn/fn.2/BatchNormalization": [
+      470
+    ],
+    "/model.30/DCovN0/DCovN0.3/DCovN0.3.3/BatchNormalization": [
+      477
+    ],
+    "/model.30/DCovN1/DCovN1.2/BatchNormalization": [
+      484
+    ],
+    "/model.30/DCovN1/DCovN1.3/DCovN1.3.0/fn/fn.2/BatchNormalization": [
+      491
+    ],
+    "/model.30/DCovN1/DCovN1.3/DCovN1.3.3/BatchNormalization": [
+      498
+    ],
+    "/model.30/DCovN2/DCovN2.2/BatchNormalization": [
+      505
+    ],
+    "/model.30/DCovN2/DCovN2.3/DCovN2.3.0/fn/fn.2/BatchNormalization": [
+      512
+    ],
+    "/model.30/DCovN2/DCovN2.3/DCovN2.3.3/BatchNormalization": [
+      519
+    ],
+    "/model.32/DCovN0/DCovN0.2/BatchNormalization": [
+      534
+    ],
+    "/model.32/DCovN0/DCovN0.3/DCovN0.3.0/fn/fn.2/BatchNormalization": [
+      541
+    ],
+    "/model.32/DCovN0/DCovN0.3/DCovN0.3.3/BatchNormalization": [
+      548
+    ],
+    "/model.32/DCovN1/DCovN1.2/BatchNormalization": [
+      555
+    ],
+    "/model.32/DCovN1/DCovN1.3/DCovN1.3.0/fn/fn.2/BatchNormalization": [
+      562
+    ],
+    "/model.32/DCovN1/DCovN1.3/DCovN1.3.3/BatchNormalization": [
+      569
+    ],
+    "/model.32/DCovN2/DCovN2.2/BatchNormalization": [
+      576
+    ],
+    "/model.32/DCovN2/DCovN2.3/DCovN2.3.0/fn/fn.2/BatchNormalization": [
+      583
+    ],
+    "/model.32/DCovN2/DCovN2.3/DCovN2.3.3/BatchNormalization": [
+      590
+    ]
+  }
+}

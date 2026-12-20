@@ -1,0 +1,29 @@
+{
+  "purpose": "Standalone labelled WIDER training baseline, separate from all unlabelled adapter fits.",
+  "seed": 721006,
+  "wider_train_sha256": "e23b76129c825cafae8be944f65310b2e1ba1c76885afe732f179c41e5ed6d59",
+  "split_sha256": "c7561e4f5e7a118c249e0a5c5c902b0de90bbf120d7da9fa28d99041f68a8a5c",
+  "label_payload_sha256": "b3de1adffec8396cedcb8f709a9805b81d3249420532d7b707d4902c69a56518",
+  "train_candidates": 12880,
+  "val_unique": 3226,
+  "exclusions": {
+    "exact_pixels": 3,
+    "near": 3,
+    "calibration": 320
+  },
+  "near_rule": "Exclude any train example with pHash <=10 and dHash <=12 from any public validation frame. Deduplicate exact decoded pixels within training and against validation. This is a screen, not identity-disjointness.",
+  "calibration": "First 320 old WIDER fit images disjoint and removed from model training and monitoring.",
+  "monitor": "Fixed training-only diagnostics. Checkpoint is always final EMA, never selected by validation, external panels or monitor score.",
+  "splits": {
+    "fit": {
+      "count": 12362,
+      "boxes": 151279,
+      "sha256": "987a8c4627d393b4512a1990e313172596879711ca580073b281d78636d1dbaa"
+    },
+    "monitor": {
+      "count": 192,
+      "boxes": 2508,
+      "sha256": "ea4b34957d9a80d8de52e81aad05cf4b32021b4f14d0c1f2a1b7d701dc81a918"
+    }
+  }
+}

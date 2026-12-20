@@ -1,0 +1,14 @@
+{
+ "id":"translation-replication-v1",
+ "stage":"Independent confirmation planned after observing raw primary outputs for the first checkpoints, before any reserve inference or scoring. Does not replace the main study.",
+ "source_free":"Apply the given detector to deterministic mathematical stimuli and integer shifts of the same tensors; no real images or labels, other detector, existing calibration delta or reference boxes. Stimulus locations are not targets. The initial weights have their own training history. Always distinguish stimulus-based calibration from the static, no-forward weight transform.",
+ "optional":"Separate identical procedure on 320 previously used WIDER fit images and their translated views, ignoring labels.",
+ "endpoints":["synthetic","photographic"],
+ "geometry":"Centre-only correction. Paired equal-stage proposals with original and translated scores >=0.35, minimum side two pixels, mutual IoU >=0.45, margin >21. No score, proposal, width or depth change targeted. Nonlinear heads can change decoded width. Freeze original candidate IDs for calibration. Use unlabelled response pairs only.",
+ "witness":"Three independent sets of probe IDs per domain: fitting, proposal selection and certification. Reweight a whole matched image by [1,1.15], common unknown centre drift within 0.025 side lengths plus per-object 0.0005, analogous half-extent drift within .04 plus per-object .002. Accept individual axis if and only if the chosen step passes the same finite-risk guard in both selection and certification sets; insufficient support (<8 images or <24 pairs), out-of-trust movement (>0.10 normalized) or bound <= 1e-7 rejects. No AP guarantee.",
+ "controls":["base","synthetic","photographic","synthetic_raw","photographic_raw","synthetic_x","synthetic_y","photographic_x","photographic_y","synthetic_inverse","photographic_inverse","cert","field","real"],
+ "population":"Same 27 checkpoints and 18 primary originals under 24G as the main experiment. yv2 and compact student are engineering supplements only; never count as independent primary wins.",
+ "test":"Previously isolated reserve only: UFDD 128, FDDB 256, Make ML 96, OI test 512, DARK FACE 256. Equal within, then across eligible families, 4000 paired image draws. Both methods x five panels = 10 one-sided simultaneous lower AP50 bounds (q=.005). Each endpoint needs every domain lower>0, positive AP50 for a majority of participating families per domain, active majority of eligible checkpoints, and mean AP75 decline <=1 pp. No tuning on reserve. Statistical aggregations include all refusals.",
+ "seed":24122190,
+ "reserve_sha256":"450ea29115e2abb2670a006d9ba55cea58a07df1dc0c4139cf393de210392a39"
+}

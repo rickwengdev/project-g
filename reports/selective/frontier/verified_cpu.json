@@ -1,0 +1,275 @@
+{
+  "theta": [
+    [
+      0.008,
+      -0.013,
+      0.027,
+      -0.016,
+      -0.03
+    ],
+    [
+      -0.012,
+      0.004,
+      -0.014,
+      0.021,
+      0.0
+    ],
+    [
+      0.011,
+      0.015,
+      0.02,
+      -0.035,
+      -0.08
+    ]
+  ],
+  "weights": {
+    "m6n": {
+      "key": "m6n",
+      "original": {
+        "standard_mac": 5620172800,
+        "convtranspose_mac": 13107200,
+        "conv_mac": 5633280000,
+        "matmul_mac": 0,
+        "total_mac": 5633280000,
+        "conv": 69,
+        "deconv": 2,
+        "sha256": "3378fdbb0c7e8b7057a8f8e2c3be9dfa5c7519b73f9399fc979ca45167f87445",
+        "nodes": 200,
+        "file_bytes": 18869177
+      },
+      "updated": {
+        "standard_mac": 5620172800,
+        "convtranspose_mac": 13107200,
+        "conv_mac": 5633280000,
+        "matmul_mac": 0,
+        "total_mac": 5633280000,
+        "conv": 69,
+        "deconv": 2,
+        "sha256": "29a8f5e51f9a25439f0d603b6b5883f8cf0cea82932651439653cecb7eed6ddc",
+        "nodes": 200,
+        "file_bytes": 18869177
+      },
+      "source": "https://github.com/meituan/YOLOv6/releases/download/0.3.1/yolov6n_face.onnx",
+      "status": "verified",
+      "outputs": 6,
+      "checked": 1592,
+      "changes": [
+        "detect.cls_preds.0.weight",
+        "detect.cls_preds.0.bias",
+        "detect.cls_preds.2.weight",
+        "detect.cls_preds.2.bias",
+        "detect.reg_preds.0.weight",
+        "detect.reg_preds.0.bias",
+        "detect.reg_preds.1.weight",
+        "detect.reg_preds.1.bias",
+        "detect.reg_preds.2.weight",
+        "detect.reg_preds.2.bias"
+      ],
+      "abs_err_pix_score": [
+        0.000244140625,
+        2.980232238769531e-07
+      ],
+      "decoder_comparison": [
+        0.0,
+        0.0
+      ],
+      "cpu_reserved_name_exact": true
+    },
+    "m6s": {
+      "key": "m6s",
+      "original": {
+        "standard_mac": 16016742400,
+        "convtranspose_mac": 52428800,
+        "conv_mac": 16069171200,
+        "matmul_mac": 0,
+        "total_mac": 16069171200,
+        "conv": 123,
+        "deconv": 2,
+        "sha256": "6d062e273bb411f6f5d169a4bb1d47bb6df897a380af63c0839f155b58e54660",
+        "nodes": 376,
+        "file_bytes": 50030543
+      },
+      "updated": {
+        "standard_mac": 16016742400,
+        "convtranspose_mac": 52428800,
+        "conv_mac": 16069171200,
+        "matmul_mac": 0,
+        "total_mac": 16069171200,
+        "conv": 123,
+        "deconv": 2,
+        "sha256": "c087aad18b05ca83d1f1b947940b6a4f6c51fcdcebbe2cb5b37475e9f80e8b8e",
+        "nodes": 376,
+        "file_bytes": 50030543
+      },
+      "source": "https://github.com/meituan/YOLOv6/releases/download/0.3.1/yolov6s_face.onnx",
+      "status": "verified",
+      "outputs": 6,
+      "checked": 1320,
+      "changes": [
+        "detect.cls_preds.0.weight",
+        "detect.cls_preds.0.bias",
+        "detect.cls_preds.2.weight",
+        "detect.cls_preds.2.bias",
+        "detect.reg_preds.0.weight",
+        "detect.reg_preds.0.bias",
+        "detect.reg_preds.1.weight",
+        "detect.reg_preds.1.bias",
+        "detect.reg_preds.2.weight",
+        "detect.reg_preds.2.bias"
+      ],
+      "abs_err_pix_score": [
+        0.00018310546875,
+        4.76837158203125e-07
+      ],
+      "decoder_comparison": [
+        0.0,
+        0.0
+      ],
+      "cpu_reserved_name_exact": true
+    },
+    "ys05": {
+      "key": "ys05",
+      "original": {
+        "sha256": "ab65b098c3cf4f41d77b64ee8b4364166f981392820011137bd53b5e5e091925",
+        "nodes": 239,
+        "file_bytes": 2548814,
+        "conv_mac": 733545600,
+        "matmul_mac": 0,
+        "conv": 60,
+        "matmul": 0,
+        "total_mac": 733545600
+      },
+      "updated": {
+        "sha256": "bc2e19c8b35f7e799699a3b2832600a0750adab8754957ee7f6a648ec66a5f36",
+        "nodes": 239,
+        "file_bytes": 2548814,
+        "conv_mac": 733545600,
+        "matmul_mac": 0,
+        "conv": 60,
+        "matmul": 0,
+        "total_mac": 733545600
+      },
+      "source": "https://github.com/yakhyo/scrfd-pytorch/releases/download/weights/scrfd_500m_kps.onnx",
+      "status": "verified",
+      "outputs": 6,
+      "checked": 1997,
+      "changes": [
+        "class_head.class_head.0.weight",
+        "class_head.class_head.0.bias",
+        "class_head.class_head.2.weight",
+        "class_head.class_head.2.bias",
+        "bbox_head.bbox_head.0.weight",
+        "bbox_head.bbox_head.0.bias",
+        "bbox_head.bbox_head.1.weight",
+        "bbox_head.bbox_head.1.bias",
+        "bbox_head.bbox_head.2.weight",
+        "bbox_head.bbox_head.2.bias"
+      ],
+      "abs_err_pix_score": [
+        0.0001220703125,
+        1.1920928955078125e-07
+      ],
+      "decoder_comparison": [
+        0.0,
+        0.0
+      ],
+      "cpu_reserved_name_exact": null
+    },
+    "ys25": {
+      "key": "ys25",
+      "original": {
+        "sha256": "f1a55fb4f7406ddcfdf8e781eae232a518d449329f60ae5e4f169fbadbf6e333",
+        "nodes": 250,
+        "file_bytes": 3312939,
+        "conv_mac": 3428121600,
+        "matmul_mac": 0,
+        "conv": 57,
+        "matmul": 0,
+        "total_mac": 3428121600
+      },
+      "updated": {
+        "sha256": "361156492db3a1c3f6dcaaf6cb6e13ba5cb33961db1a27a71fa63333e648ea7a",
+        "nodes": 250,
+        "file_bytes": 3312939,
+        "conv_mac": 3428121600,
+        "matmul_mac": 0,
+        "conv": 57,
+        "matmul": 0,
+        "total_mac": 3428121600
+      },
+      "source": "https://github.com/yakhyo/scrfd-pytorch/releases/download/weights/scrfd_2.5g_kps.onnx",
+      "status": "verified",
+      "outputs": 6,
+      "checked": 1436,
+      "changes": [
+        "class_head.class_head.0.weight",
+        "class_head.class_head.0.bias",
+        "class_head.class_head.2.weight",
+        "class_head.class_head.2.bias",
+        "bbox_head.bbox_head.0.weight",
+        "bbox_head.bbox_head.0.bias",
+        "bbox_head.bbox_head.1.weight",
+        "bbox_head.bbox_head.1.bias",
+        "bbox_head.bbox_head.2.weight",
+        "bbox_head.bbox_head.2.bias"
+      ],
+      "abs_err_pix_score": [
+        0.0001220703125,
+        1.7881393432617188e-07
+      ],
+      "decoder_comparison": [
+        0.0,
+        0.0
+      ],
+      "cpu_reserved_name_exact": null
+    },
+    "ys10": {
+      "key": "ys10",
+      "original": {
+        "sha256": "479027021e80ac9d99ec8dd55ad0acf474d019a5550a9aef40d433e22a269e9b",
+        "nodes": 251,
+        "file_bytes": 16944947,
+        "conv_mac": 13340684800,
+        "matmul_mac": 0,
+        "conv": 58,
+        "matmul": 0,
+        "total_mac": 13340684800
+      },
+      "updated": {
+        "sha256": "99db928035c22c1dd557dd9a22ba3b449c31c6029c2ecfb4e38b1d75ea2a85bf",
+        "nodes": 251,
+        "file_bytes": 16944947,
+        "conv_mac": 13340684800,
+        "matmul_mac": 0,
+        "conv": 58,
+        "matmul": 0,
+        "total_mac": 13340684800
+      },
+      "source": "https://github.com/yakhyo/scrfd-pytorch/releases/download/weights/scrfd_10g_kps.onnx",
+      "status": "verified",
+      "outputs": 6,
+      "checked": 1132,
+      "changes": [
+        "class_head.class_head.0.weight",
+        "class_head.class_head.0.bias",
+        "class_head.class_head.2.weight",
+        "class_head.class_head.2.bias",
+        "bbox_head.bbox_head.0.weight",
+        "bbox_head.bbox_head.0.bias",
+        "bbox_head.bbox_head.1.weight",
+        "bbox_head.bbox_head.1.bias",
+        "bbox_head.bbox_head.2.weight",
+        "bbox_head.bbox_head.2.bias"
+      ],
+      "abs_err_pix_score": [
+        0.0001220703125,
+        1.4901161193847656e-07
+      ],
+      "decoder_comparison": [
+        0.0,
+        0.0
+      ],
+      "cpu_reserved_name_exact": null
+    }
+  }
+}
