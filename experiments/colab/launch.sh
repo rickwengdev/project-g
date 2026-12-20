@@ -7,26 +7,12 @@ export COLAB_CLI_ASSIGN_RETRIES=0 COLAB_CLI_REQUEST_TIMEOUT=100
 test -s data/colab/job.zip
 remote=experiments/colab/remote.py
 pointer=data/colab/latest
-if test "${1:-}" = "--fixed-topology";then
-    .venv/bin/python -c 'from experiments.colab.benchmark import verify; verify()'
-    pointer=data/colab/latest-fixed
-    remote=data/colab/remote-fixed.py
-    sed '/^with subprocess.Popen(/i\
-command.append("--fixed-topology")
-' experiments/colab/remote.py > "$remote"
-    grep -q 'command.append("--fixed-topology")' "$remote"
-elif test "${1:-}" = "--fixed-no-distill";then
-    .venv/bin/python -c 'from experiments.colab.benchmark import verify; verify()'
-    pointer=data/colab/latest-nodistill
-    remote=data/colab/remote-nodistill.py
-    sed '/^with subprocess.Popen(/i\
-command.extend(["--fixed-topology", "--no-distill"])
-' experiments/colab/remote.py > "$remote"
-    grep -q -- '--no-distill' "$remote"
-elif test "$#" -ne 0;then
-    echo 'Expected no arguments, --fixed-topology, or --fixed-no-distill' >&2
-    exit 2
-fi
+case "${1:-}" in
+    --fixed-topology) exec .venv/bin/python -u -m experiments.colab.controlled_run fixed ;;
+    --fixed-no-distill) exec .venv/bin/python -u -m experiments.colab.controlled_run nodistill ;;
+    "") ;;
+    *) echo 'Expected no arguments, --fixed-topology, or --fixed-no-distill' >&2; exit 2 ;;
+esac
 session="projectg-$(date +%s)"
 out="data/colab/$session"
 mkdir "$out"

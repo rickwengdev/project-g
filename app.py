@@ -66,6 +66,14 @@ class DetectionOnly:
 
         if not LOW <= threshold <= 1:
             raise ValueError("偵測分數門檻需在 0.05 到 1 之間。")
+        if variant in ("fixed", "nodistill", "guard"):
+            if backbone != "scrfd34plain":
+                raise ValueError("感受野與權重對照只適用於 --backbone scrfd34plain。")
+            from experiments.colab.controls import detector as control_detector
+
+            self.det = control_detector(variant, coreml)
+            self.threshold = threshold
+            return
         if variant == "joint":
             if backbone != "scrfd34plain":
                 raise ValueError("聯合訓練模型只適用於 --backbone scrfd34plain。")
@@ -373,6 +381,9 @@ def main():
             "robust",
             "protected",
             "joint",
+            "fixed",
+            "nodistill",
+            "guard",
         ),
         default="center",
     )

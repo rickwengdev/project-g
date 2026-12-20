@@ -1,8 +1,11 @@
 """Regression tests for the differentiable and deployable paths; no cloud requests."""
 
+import json
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from unittest.mock import patch
+from zipfile import ZipFile
 
 import numpy as np
 import onnx
@@ -10,7 +13,7 @@ import torch
 
 from experiments.frontier.runtime import Session
 
-from .audit import SOURCE, structural
+from .audit import OUT, ROOT, SOURCE, STUDENT, structural
 from .graph import DetectorGraph
 from .train import ContrastGate, locations, match, priors, project_pair
 
@@ -20,6 +23,61 @@ class TrainingContract(unittest.TestCase):
     def setUpClass(cls):
         torch.set_num_threads(2)
         torch.manual_seed(83)
+
+    def test_t4_artifact(self):
+        from app import DetectionOnly
+        from dataset import decode
+        from experiments.direction.base import KEY
+        from experiments.single.cache import tensor
+        from experiments.single.dataset import VAL, names
+
+        from .benchmark import verify
+
+        verify()
+        result = json.loads((OUT / "training.json").read_text())
+        self.assertEqual(result["device"], "cuda")
+        self.assertEqual(result["steps"], len(result["history"]))
+        self.assertEqual(result["conflicts"], sum(v["cosine"] < 0 for v in result["history"]))
+        self.assertEqual(result["dilation"], min(result["search"], key=lambda r: r["value"])["dilation"])
+        budget = structural(STUDENT, result["dilation"])
+        self.assertTrue(
+            budget["classification_changed"]
+            and budget["regression_changed"]
+            and budget["backbone_changed"]
+        )
+        with ZipFile(VAL) as z:
+            im = decode(z.read("WIDER_val/images/" + names("val")[1]))
+        x, _ = tensor(im)
+        real = Session(KEY, 640, False, file=STUDENT).run(x)
+        with torch.no_grad():
+            check = DetectorGraph(STUDENT, dilation=result["dilation"])(torch.from_numpy(x))
+        for v, y in zip(real, check, strict=True):
+            np.testing.assert_allclose(v, y, atol=4e-5, rtol=4e-5)
+        pipe = DetectionOnly(KEY, "joint", 0.5, False)
+        with patch.object(pipe.det.net, "run", wraps=pipe.det.net.run) as run:
+            results = pipe.analyze(im)
+            self.assertEqual(run.call_count, 1)
+            self.assertTrue(all(set(r) == {"box_xyxy", "detection"} for r in results))
+            self.assertGreater(len(results), 1)
+        with self.assertRaises(ValueError):
+            DetectionOnly("scrfd10", "joint", 0.5, False)
+
+    def test_no_prior_images(self):
+        from experiments.robust.data import ROOT as previous
+        from experiments.robust.data import old_split
+
+        oi = json.loads((ROOT / "oi.json").read_text())
+        uf = json.loads((ROOT / "ufdd.json").read_text())
+        self.assertEqual(len(oi), 768)
+        self.assertEqual(len(uf), 768)
+        for panel in ("oi", "extra"):
+            old = json.loads((previous / (panel + ".json")).read_text())
+            self.assertFalse(set(old.keys()) & set(oi.keys()))
+            self.assertFalse(set(old.values()) & set(oi.values()))
+        past = set(json.loads((previous / "new.json").read_text()).values())
+        for part in ("fit", "dev"):
+            past.update(old_split(part)[0].values())
+        self.assertFalse(past & set(uf.values()))
 
     def test_converted_outputs(self):
         net = DetectorGraph(SOURCE)

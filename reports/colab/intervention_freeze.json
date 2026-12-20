@@ -1,0 +1,24 @@
+{
+  "sha256": {
+    "experiments/colab/intervention.json": "88af3a9becfb7aedf4123d24a7eb990848df629f6e03be45f361139ec6d9a666",
+    "experiments/colab/controls.py": "f2b76e2d7d4c3688b7de839fb6a7ad0c1d72c05fc28f0ee398d8ac1a593f14bc",
+    "experiments/colab/selector.py": "51429cd432ba78630dc1534f6747388b119e5b8d95c8c257bf438598991b87ee",
+    "experiments/colab/guard.py": "ec24af4865adb9a99a79f0031b99ea353c63055abc0d1ef93b5c4189fe75bd82",
+    "experiments/colab/recovery.py": "fa6e2a828cf72b40c8b6758e88e5ae41c186a737e2405f456a02eab70a433985",
+    "experiments/colab/new_panel.py": "2931fdb4f7948c41d7d782081defb65d042b5a9e2c9c42f2afce03b13d8ab386",
+    "data/robust/motion.onnx": "f5acd23f41057bdd33a85335a93db04e7214e81a5b6ba5d00a5c4ecef4905061",
+    "data/colab/fixed.onnx": "420941f640107ed76ab78f7740dd3bd983800913e4fa7fc35a47a553f9cd25f0",
+    "data/colab/guard.onnx": "645b6a68d3e114b826b9b86164044f578a539c5eeea187f1081007db52c023cd",
+    "data/colab/audit_oi.json": "86ac477fe7624c178e9795f1c863a11a1668ff9f04646fc5da79f3a19195e83d",
+    "data/colab/audit_ufdd.json": "050b31a70143e27bd41a91183672479ae7ee96a28d7342b7d575f74b71d5494d",
+    "reports/colab/guard.json": "a874dbf3c36d040a42657a2a9bbf8f7749eef10aa494f02ff758662712af7ca7",
+    "reports/colab/fixed_training.json": "42df4aa0b13fbbf650229ffcb40b9fa692f369a30d9af63bebf786e132bd3d00",
+    "reports/colab/freeze.json": "ed81d4ba027f385a7387d06e9e246ebb949bc5ad79e33853ca1e0b86f0d93144",
+    "reports/colab/loader_fix.json": "3bcb3ebef4158c91418033c20304e526fb763559fb1e893438d5cf699cebfb4b"
+  },
+  "counts": {
+    "oi": 512,
+    "ufdd": 512
+  },
+  "status": "Exploratory after primary failure. No secondary audit score used for selection. Use all images and fixed score cutoff 0.5. No reselection."
+}
