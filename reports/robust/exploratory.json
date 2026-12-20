@@ -1,0 +1,22 @@
+{
+  "first": "46bcaf8343e43ca6ef76ee5c300fe27d0799bf405ecfa6ccc575323c001ffa75",
+  "files": {
+    "experiments/robust/follow.py": "4b92119a8fb8c20f023d1d063093f0413a3e73f4f18cccd6cd6c9a9d981bc459",
+    "experiments/robust/protect.py": "40f219de360a37737244fa0b5c0e544f93fdf4d666a32e3565074732ebac1f6e",
+    "experiments/robust/extra_data.py": "db20e52a615bbc7fab5469c232cef076c5f7a644bdcdb2a3242a7efd810ecc89",
+    "data/robust/extra.json": "ca1dc78e046de9692113f1a54941916a8ab1c3d1b5ce91aa7acb1bee6c64cc7a",
+    "data/robust/protected.onnx": "2782f5cd590079b13beb45451494ac665a7a7bf5e7288f583186495a2be95010",
+    "data/robust/protected_filters.npz": "4783b4bf46518ddcf3f2706113acc034806a073591314d18644b2fbe9ec57ef6",
+    "reports/robust/protected.json": "5e35017f1e54df436ada7ee2fbca724c2eada8f9c08ba5215226eff73d17a69a"
+  },
+  "reason": "Exploratory after seeing public WIDER performance of the primary. Keep the same geometry, penalize rank changes on high-quality large positives and retain a scaled size prior. No original blind scores available at lock.",
+  "extra": "Next 512 verified positive and 512 negative Open Images V5 val using the original rule, no duplicate bytes or image IDs. No reuse of the primary blind panels. Same endpoints and bootstrap. No new candidate after scoring.",
+  "family": [
+    "stock",
+    "balanced",
+    "robust",
+    "motion",
+    "yolo5m",
+    "yolo11m"
+  ]
+}
