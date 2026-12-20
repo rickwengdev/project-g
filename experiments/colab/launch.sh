@@ -21,7 +21,7 @@ trap release EXIT
 trap 'exit 130' INT TERM
 colab usage
 colab upload -s "$session" data/colab/job.zip job.zip
-colab exec -s "$session" -f experiments/colab/remote.py --timeout 310
+colab exec -s "$session" -f experiments/colab/remote.py --timeout 1150
 colab download -s "$session" projectg/result.json "$out/result.json"
 colab download -s "$session" projectg/student.onnx "$out/student.onnx" || colab download -s "$session" projectg/student.onnx "$out/student.onnx"
 .venv/bin/python -c 'import json,sys,hashlib,pathlib; p=pathlib.Path(sys.argv[1]); r=json.loads((p/"result.json").read_text()); assert hashlib.sha256((p/"student.onnx").read_bytes()).hexdigest()==r["onnx_sha256"]; print("Model digest verified",r["onnx_sha256"])' "$out"

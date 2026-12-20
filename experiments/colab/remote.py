@@ -3,6 +3,7 @@
 import importlib.util
 import subprocess
 import sys
+import threading
 from pathlib import Path
 from zipfile import ZipFile
 
@@ -26,23 +27,41 @@ if importlib.util.find_spec("onnx") is None:
         timeout=160,
     )
 print("Running bounded two-domain training", flush=True)
-subprocess.run(
-    [
-        sys.executable,
-        "-u",
-        "train.py",
-        "--batch",
-        "4",
-        "--steps",
-        "256",
-        "--search-n",
-        "64",
-        "--check-n",
-        "128",
-        "--max-seconds",
-        "780",
-    ],
-    cwd=target,
-    check=True,
-    timeout=1050,
-)
+
+
+# Forward child progress to the notebook stream. Inheriting file descriptors
+# bypasses the Jupyter IOPub output hook and may look idle to a CLI client.
+def forward(stream):
+    for line in stream:
+        print(line.rstrip(), flush=True)
+
+
+command = [
+    sys.executable,
+    "-u",
+    "train.py",
+    "--batch",
+    "4",
+    "--steps",
+    "256",
+    "--search-n",
+    "64",
+    "--check-n",
+    "128",
+    "--max-seconds",
+    "780",
+]
+with subprocess.Popen(
+    command, cwd=target, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True
+) as worker:
+    reader = threading.Thread(target=forward, args=(worker.stdout,), daemon=True)
+    reader.start()
+    try:
+        rc = worker.wait(timeout=1050)
+    except subprocess.TimeoutExpired:
+        worker.kill()
+        worker.wait()
+        raise
+    reader.join(timeout=3)
+    if rc:
+        raise RuntimeError(f"Colab training process exited with status {rc}")

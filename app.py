@@ -66,6 +66,14 @@ class DetectionOnly:
 
         if not LOW <= threshold <= 1:
             raise ValueError("偵測分數門檻需在 0.05 到 1 之間。")
+        if variant == "joint":
+            if backbone != "scrfd34plain":
+                raise ValueError("聯合訓練模型只適用於 --backbone scrfd34plain。")
+            from experiments.colab.audit import detector as joint_detector
+
+            self.det = joint_detector(coreml)
+            self.threshold = threshold
+            return
         if variant in ("robust", "motion", "rank_only", "protected"):
             if backbone != "scrfd34plain":
                 raise ValueError("跨域排序只適用於 --backbone scrfd34plain。")
@@ -364,6 +372,7 @@ def main():
             "rank_only",
             "robust",
             "protected",
+            "joint",
         ),
         default="center",
     )
