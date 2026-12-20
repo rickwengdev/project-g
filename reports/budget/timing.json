@@ -1,0 +1,311 @@
+{
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "ort": "1.32.0",
+  "scope": "Decoded frame to final detections with letterbox, preprocessing, network, decoding and NMS, batch one",
+  "coreml": {
+    "seed": 624781,
+    "frames": 96,
+    "rounds": 2,
+    "warmup": 8,
+    "provider": "Core ML ALL with CPU fallback",
+    "ms": {
+      "yolo": {
+        "p50_ms": 22.712270999999998,
+        "p95_ms": 23.3686167,
+        "change_pct": 0.5487749593683589,
+        "ci95_pct": [
+          0.2072382163330777,
+          0.8929394728943914
+        ],
+        "over_3pct": false,
+        "relative_to": "yolo5m",
+        "mean_kept": 13.28125
+      },
+      "light": {
+        "p50_ms": 12.7683125,
+        "p95_ms": 13.451746199999999,
+        "change_pct": 0.1480457471163099,
+        "ci95_pct": [
+          -0.08614814370182161,
+          0.39145501356043666
+        ],
+        "over_3pct": false,
+        "relative_to": "scrfd10",
+        "mean_kept": 37.625
+      },
+      "other": {
+        "p50_ms": 14.0859375,
+        "p95_ms": 14.83262675,
+        "change_pct": 0.11430821832592031,
+        "ci95_pct": [
+          -0.3484594042725983,
+          0.5687763050441742
+        ],
+        "over_3pct": false,
+        "relative_to": "yolo11s",
+        "mean_kept": 9.677083333333334
+      },
+      "compact": {
+        "p50_ms": 38.3949585,
+        "p95_ms": 39.1548356,
+        "change_pct": -27.615294566384698,
+        "ci95_pct": [
+          -27.68415568289449,
+          -27.549666571546663
+        ],
+        "over_3pct": false,
+        "relative_to": "motion",
+        "mean_kept": 56.614583333333336
+      },
+      "yolo5m": {
+        "p50_ms": 22.588312,
+        "p95_ms": 23.23986875,
+        "change_pct": 0.0,
+        "ci95_pct": [
+          0.0,
+          0.0
+        ],
+        "over_3pct": false,
+        "relative_to": "yolo5m",
+        "mean_kept": 8.9375
+      },
+      "yolo11m": {
+        "p50_ms": 32.3519165,
+        "p95_ms": 32.98310205,
+        "change_pct": 43.224143973219434,
+        "ci95_pct": [
+          42.77214664271413,
+          43.638579319014745
+        ],
+        "over_3pct": true,
+        "relative_to": "yolo5m",
+        "mean_kept": 8.364583333333334
+      },
+      "motion": {
+        "p50_ms": 53.042916,
+        "p95_ms": 53.791126750000004,
+        "change_pct": 134.82461194975528,
+        "ci95_pct": [
+          134.0949135944888,
+          135.58328482084684
+        ],
+        "over_3pct": true,
+        "relative_to": "yolo5m",
+        "mean_kept": 35.552083333333336
+      },
+      "scrfd10": {
+        "p50_ms": 12.749437499999999,
+        "p95_ms": 13.538387499999999,
+        "change_pct": -43.5573694041414,
+        "ci95_pct": [
+          -43.751661820427806,
+          -43.37204901803298
+        ],
+        "over_3pct": false,
+        "relative_to": "yolo5m",
+        "mean_kept": 38.322916666666664
+      },
+      "yolo11s": {
+        "p50_ms": 14.0698545,
+        "p95_ms": 14.845833549999998,
+        "change_pct": -37.711793160994056,
+        "ci95_pct": [
+          -37.99356563470536,
+          -37.4995153003958
+        ],
+        "over_3pct": false,
+        "relative_to": "yolo5m",
+        "mean_kept": 9.645833333333334
+      },
+      "pruned": {
+        "p50_ms": 22.705478999999997,
+        "p95_ms": 23.2481106,
+        "change_pct": 0.51870631147648,
+        "ci95_pct": [
+          0.08392660927685813,
+          0.8457191377093071
+        ],
+        "over_3pct": false,
+        "relative_to": "yolo5m",
+        "mean_kept": 8.9375
+      },
+      "geometry": {
+        "p50_ms": 22.686020999999997,
+        "p95_ms": 23.567339949999997,
+        "change_pct": 0.432564416499992,
+        "ci95_pct": [
+          0.09213183127185776,
+          0.7935532859867989
+        ],
+        "over_3pct": false,
+        "relative_to": "yolo5m",
+        "mean_kept": 8.9375
+      },
+      "temperature": {
+        "p50_ms": 22.691896,
+        "p95_ms": 23.2405641,
+        "change_pct": 0.4585734427610344,
+        "ci95_pct": [
+          0.09526311147988965,
+          0.7415745016525149
+        ],
+        "over_3pct": false,
+        "relative_to": "yolo5m",
+        "mean_kept": 13.229166666666666
+      }
+    }
+  },
+  "cpu": {
+    "seed": 624781,
+    "frames": 24,
+    "rounds": 1,
+    "warmup": 3,
+    "provider": "CPUExecutionProvider, single thread",
+    "ms": {
+      "yolo": {
+        "p50_ms": 573.5677085,
+        "p95_ms": 582.6486206,
+        "change_pct": -0.3722823740000214,
+        "ci95_pct": [
+          -0.5318625267800478,
+          -0.03231330944310616
+        ],
+        "over_3pct": false,
+        "relative_to": "yolo5m",
+        "mean_kept": 7.958333333333333
+      },
+      "light": {
+        "p50_ms": 331.839458,
+        "p95_ms": 333.5136606,
+        "change_pct": -0.0071942265462698884,
+        "ci95_pct": [
+          -0.06681947095862867,
+          0.07508842511776415
+        ],
+        "over_3pct": false,
+        "relative_to": "scrfd10",
+        "mean_kept": 26.833333333333332
+      },
+      "other": {
+        "p50_ms": 276.601708,
+        "p95_ms": 281.10709375,
+        "change_pct": -0.016176061042916245,
+        "ci95_pct": [
+          -0.2711089629997998,
+          0.32736091420304536
+        ],
+        "over_3pct": false,
+        "relative_to": "yolo11s",
+        "mean_kept": 5.583333333333333
+      },
+      "compact": {
+        "p50_ms": 602.8123335,
+        "p95_ms": 615.9711723999999,
+        "change_pct": -43.90180455063829,
+        "ci95_pct": [
+          -44.03568754480189,
+          -43.83889669377334
+        ],
+        "over_3pct": false,
+        "relative_to": "motion",
+        "mean_kept": 46.458333333333336
+      },
+      "yolo5m": {
+        "p50_ms": 575.710979,
+        "p95_ms": 579.8235125,
+        "change_pct": 0.0,
+        "ci95_pct": [
+          0.0,
+          0.0
+        ],
+        "over_3pct": false,
+        "relative_to": "yolo5m",
+        "mean_kept": 6.041666666666667
+      },
+      "yolo11m": {
+        "p50_ms": 812.2431039999999,
+        "p95_ms": 823.03216075,
+        "change_pct": 41.085220471364316,
+        "ci95_pct": [
+          40.93268133786252,
+          41.2430078318383
+        ],
+        "over_3pct": true,
+        "relative_to": "yolo5m",
+        "mean_kept": 5.708333333333333
+      },
+      "motion": {
+        "p50_ms": 1074.566354,
+        "p95_ms": 1105.7803714,
+        "change_pct": 86.65031468854447,
+        "ci95_pct": [
+          86.39359813796683,
+          87.08894429382663
+        ],
+        "over_3pct": true,
+        "relative_to": "yolo5m",
+        "mean_kept": 26.625
+      },
+      "scrfd10": {
+        "p50_ms": 331.863333,
+        "p95_ms": 336.4181767,
+        "change_pct": -42.35591379958726,
+        "ci95_pct": [
+          -42.45551573488492,
+          -42.29793183018725
+        ],
+        "over_3pct": false,
+        "relative_to": "yolo5m",
+        "mean_kept": 27.708333333333332
+      },
+      "yolo11s": {
+        "p50_ms": 276.6464585,
+        "p95_ms": 291.18800619999996,
+        "change_pct": -51.94698927219867,
+        "ci95_pct": [
+          -52.02157303812505,
+          -51.81288232521256
+        ],
+        "over_3pct": false,
+        "relative_to": "yolo5m",
+        "mean_kept": 5.583333333333333
+      },
+      "pruned": {
+        "p50_ms": 573.75225,
+        "p95_ms": 585.0373313,
+        "change_pct": -0.3402278350505328,
+        "ci95_pct": [
+          -0.4865864978195472,
+          -0.16581778203883957
+        ],
+        "over_3pct": false,
+        "relative_to": "yolo5m",
+        "mean_kept": 6.041666666666667
+      },
+      "geometry": {
+        "p50_ms": 573.599042,
+        "p95_ms": 588.4239107,
+        "change_pct": -0.3668397993153216,
+        "ci95_pct": [
+          -0.500178906637655,
+          -0.16546692682163852
+        ],
+        "over_3pct": false,
+        "relative_to": "yolo5m",
+        "mean_kept": 6.083333333333333
+      },
+      "temperature": {
+        "p50_ms": 573.217,
+        "p95_ms": 596.73164815,
+        "change_pct": -0.4331998330710962,
+        "ci95_pct": [
+          -0.5956588468539303,
+          -0.25548123166850845
+        ],
+        "over_3pct": false,
+        "relative_to": "yolo5m",
+        "mean_kept": 7.875
+      }
+    }
+  }
+}

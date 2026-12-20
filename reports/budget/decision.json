@@ -1,0 +1,54 @@
+{
+  "yolo": {
+    "gates": {
+      "easy": false,
+      "medium": false,
+      "hard": false,
+      "budget": true,
+      "ufdd_vs_yolo5m": false,
+      "ufdd_vs_yolo11m": true,
+      "oi_vs_yolo5m": false,
+      "oi_vs_yolo11m": false
+    },
+    "passes": false
+  },
+  "light": {
+    "gates": {
+      "easy": false,
+      "medium": false,
+      "hard": false,
+      "budget": true,
+      "ufdd_vs_yolo5m": false,
+      "ufdd_vs_yolo11m": false,
+      "oi_vs_yolo5m": false,
+      "oi_vs_yolo11m": false
+    },
+    "passes": false
+  },
+  "other": {
+    "gates": {
+      "easy": false,
+      "medium": false,
+      "hard": false,
+      "budget": true,
+      "ufdd_vs_yolo5m": false,
+      "ufdd_vs_yolo11m": false,
+      "oi_vs_yolo5m": false,
+      "oi_vs_yolo11m": false
+    },
+    "passes": false
+  },
+  "compact": {
+    "gates": {
+      "easy": false,
+      "medium": false,
+      "hard": false,
+      "budget": true,
+      "ufdd_vs_yolo5m": false,
+      "ufdd_vs_yolo11m": false,
+      "oi_vs_yolo5m": false,
+      "oi_vs_yolo11m": false
+    },
+    "passes": false
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "order": [
+    "1000_threshold_AP50",
+    "unbinned_AP50"
+  ],
+  "panels": {
+    "wider": {
+      "baseline": [
+        0.8200331214189269,
+        0.8201039028856612
+      ],
+      "changed_survivor_images_fixed_inputs": 401,
+      "nms_survivors": 17570,
+      "raised_scores_on_baseline_ids": 22752,
+      "lowered_scores_on_baseline_ids": 110572,
+      "post_nms_ids_pp": [
+        0.004415313957417677,
+        0.004106959759175854
+      ],
+      "pre_nms_ids_pp": [
+        0.01433259839036527,
+        0.01398012676384619
+      ],
+      "normal_pp": [
+        0.006396405355002521,
+        0.006449083944670697
+      ],
+      "nonincreasing_diagnostic_pp": [
+        -0.00591539519505524,
+        -0.006108747928212921
+      ]
+    },
+    "ufdd": {
+      "baseline": [
+        0.7991927427387667,
+        0.7993470403611046
+      ],
+      "changed_survivor_images_fixed_inputs": 112,
+      "nms_survivors": 1817,
+      "raised_scores_on_baseline_ids": 2914,
+      "lowered_scores_on_baseline_ids": 12081,
+      "post_nms_ids_pp": [
+        -0.06066313445208804,
+        -0.06309627280312036
+      ],
+      "pre_nms_ids_pp": [
+        0.07150125852670719,
+        0.06949094854864502
+      ],
+      "normal_pp": [
+        0.07290221934922458,
+        0.06949094854864502
+      ],
+      "nonincreasing_diagnostic_pp": [
+        0.06486742921225641,
+        0.06295273838441418
+      ]
+    }
+  }
+}

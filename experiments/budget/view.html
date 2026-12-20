@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project G · 單骨幹人臉偵測實驗</title>
+<style>
+:root{--paper:#f8f7f2;--ink:#142f32;--teal:#006d62;--grey:#536566;--line:#d1d8d3;--warm:#a64a26}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang TC",sans-serif;margin:0;font-variant-numeric:tabular-nums}
+main{max-width:1120px;padding:28px clamp(16px,4vw,46px) 72px;margin:auto}
+header,section{padding:23px 0;border-top:1px solid var(--line)}
+header{border-top:4px solid var(--ink)}
+.bar,.controls{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.bar{justify-content:space-between}small,.label{font-size:13px;letter-spacing:.06em;color:var(--grey)}
+.label{font-family:ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase}
+h1,h2,h3,p{margin:0 0 10px}h1{font-size:clamp(28px,4vw,42px);font-weight:650;letter-spacing:-.035em;margin-top:24px;line-height:1.26}
+h2{font-size:23px;line-height:1.25}
+p{max-width:59em;color:var(--grey)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);margin-top:18px;gap:12px}
+.card{padding:14px 18px;background:white;border-left:3px solid var(--teal)}
+.card b{display:block;font-weight:560;font-size:clamp(26px,4vw,40px);line-height:1.4;letter-spacing:-.03em}
+select,button{border:1px solid #b4c4bd;border-radius:6px;color:var(--ink);background:white;padding:7px 11px;font:inherit;font-size:14px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+button:hover{border-color:var(--teal)}
+.scroll{overflow:auto;margin:14px 0}
+table{width:100%;text-align:right;border-collapse:collapse;white-space:nowrap;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:9px 12px}
+th{color:var(--grey);font-size:13px;font-weight:550}
+th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:var(--paper);padding-left:6px}
+tr.chosen td{background:#dff0e8;font-weight:600}
+tr.ref td{background:#ebede8}td.win{color:var(--teal);font-weight:700}
+a{color:var(--teal)}
+.up{color:var(--teal)}.down{color:var(--warm)}
+#note{padding-top:10px;min-height:36px}
+#compare{font-size:17px;margin:12px 0}
+#contrast{background:#fff;border:1px solid var(--line);padding:10px 18px;margin:12px 0}
+.row{display:grid;grid-template-columns:112px 1fr 225px;align-items:center;gap:16px;padding:9px 0}
+.axis{height:22px;position:relative;background:linear-gradient(90deg,transparent 49.8%,#96aaa6 49.8% 50.2%,transparent 50.2%)}
+.range{height:3px;position:absolute;top:10px;background:currentColor}
+.dot{width:10px;height:10px;position:absolute;top:6px;background:currentColor;border-radius:50%;transform:translateX(-50%)}
+.num{text-align:right;font-size:14px}
+@media(max-width:720px){main{padding-top:14px}.cards{gap:6px}.card{padding:10px 7px}.card b{font-size:21px}.card small{display:block;font-size:11px;letter-spacing:0}.row{grid-template-columns:1fr 1fr;gap:0}.axis{grid-area:2/1/3/3}.num{white-space:nowrap}.bar{align-items:flex-start}h2{font-size:20px}td,th{font-size:13px;padding:8px}}
+</style>
+<main>
+<header>
+<div class="bar"><span class="label">Project G　/　Detection study　·　24G</span><small>單骨幹　640 × 640　單次推論</small></div>
+<h1>幾何修正能救回多少小臉？</h1>
+<p>四個候選、十二組比較。選擇候選與對手，檢查各難度的增益、兩套獨立留出影像和推論成本。</p>
+<div class="controls"><label>候選　<select id="arm"></select></label><label>對照　<select id="ref"></select></label></div>
+<div id="cards" class="cards"></div>
+</header>
+<section>
+<h2>配對 AP 差值</h2>
+<div id="compare"></div><div id="contrast"></div>
+<small>圓點為候選減對照的百分點差值，線段為單項 95% 配對區間。中線為零。各列共用比例。WIDER 依 61 個事件類別重抽，外部資料依影像重抽，均為 4,000 次。</small>
+<p id="note"></p>
+</section>
+<section>
+<div class="bar"><h2>精度與延遲</h2><div class="controls"><select id="backend" aria-label="運算後端"><option value="coreml">Core ML</option><option value="cpu">CPU 單執行緒</option></select></div></div>
+<div class="controls" id="tabs"><button data-panel="wider">WIDER 驗證</button><button data-panel="ufdd">UFDD 留出</button><button data-panel="oi">Open Images 留出</button></div>
+<div class="scroll" id="results"></div>
+<p id="caption"></p><small>算量以十億次卷積乘加計，注意力矩陣乘法另計。延遲含前處理、推論、解碼、NMS，從解碼後的影像起算。色底分別標示所選候選與對照。</small>
+</section>
+<section>
+<h2>把幾何修正和分數縮放分開</h2>
+<p>四個版本都用同一個剪枝骨幹。所有物件分數的 logit 乘 0.7，會放進更多低分候選。表中另列經 NMS 留下的平均框數和最低評測門檻下的召回率。</p>
+<div class="scroll" id="factors"></div><p id="effect"></p>
+</section>
+<section><h2>通過標準</h2>
+<p>卷積上限 24G，WIDER 驗證要求 Easy ≥ 96.50、Medium ≥ 95.50、Hard ≥ 87.00。兩個留出面板都要勝過兩個 YOLO 對照，16 次單側比較做 Bonferroni 校正。這些是專案驗收條件，官方隱藏測試未送評。</p>
+<small>偵測指標無法代表身分辨識或年齡估計。兩組留出影像排除了既有開發與評測項目，無法核查第三方全部預訓練影像。</small>
+</section>
+</main>
+<script>
+const D=__PAYLOAD__;
+const el=k=>document.getElementById(k), fmt=(x,n=2)=>Number(x).toFixed(n), pct=x=>fmt(x*100,3), sign=x=>(x>=0?'+':'')+fmt(x,3);
+const keys=['yolo','light','other','compact'], levels=['easy','medium','hard'], names=['Easy','Medium','Hard'], fields=[...levels.map((s,i)=>['wider',s,names[i]]),['ufdd','overall','UFDD'],['oi','overall','Open Images']];
+const opt=arr=>arr.map(k=>'<option value="'+k+'">'+D.names[k]+'</option>').join('');
+let panel='wider';
+el('arm').innerHTML=opt(keys);
+function controls(){
+ const a=el('arm').value,old=el('ref').value;
+ const keys=Object.keys(D.wider.comparisons[a]);
+ el('ref').innerHTML=opt(keys);
+ el('ref').value=keys.includes(old)?old:'yolo5m';
+ render()
+}
+function render(){
+ const a=el('arm').value,b=el('ref').value,backend=el('backend').value;
+ const z=D.wider.results[a].ap;
+ el('cards').innerHTML=levels.map((s,i)=>'<div class="card"><small>'+names[i]+'</small><b>'+pct(z[s])+'%</b><small>距目標 '+sign(100*z[s]-[96.5,95.5,87][i])+' pp</small></div>').join('');
+ const rows=fields.map(([s,k,title])=>[title,D[s].comparisons[a][b][k]]);
+ const m=Math.max(.05,...rows.flatMap(r=>r[1].ci95_pp.map(Math.abs)))*1.08;
+ const pos=x=>50+50*x/m;
+ el('compare').textContent=D.names[a]+'　−　'+D.names[b];
+ el('contrast').innerHTML=rows.map(([t,r])=>{
+   const [lo,hi]=r.ci95_pp;
+   return '<div class="row"><span>'+t+'</span><div class="axis '+(lo>0?'up':hi<0?'down':'')+'"><i class="range" style="left:'+pos(lo)+'%;width:'+(pos(hi)-pos(lo))+'%"></i><i class="dot" style="left:'+pos(r.pp)+'%"></i></div><span class="num">'+sign(r.pp)+'　['+sign(lo)+', '+sign(hi)+']</span></div>'
+ }).join('');
+ const gates=D.decision[a].gates;
+ el('note').textContent='符合 '+Object.values(gates).filter(Boolean).length+' / 8 項驗收條件。'+(D.decision[a].passes?'已通過。':'尚未通過全部條件。');
+ const pub=panel==='wider',data=D[panel],metric=pub?levels:['overall'];
+ const order=[...keys,'yolo5m','yolo11m','scrfd10','yolo11s','motion','pruned','geometry','temperature'];
+ const best=metric.map(l=>Math.max(...order.map(k=>data.results[k].ap[l])));
+ const head=['模型','卷積 G',...(pub?names:['AP50','空圖誤報張數']),'命中','誤報','p50 ms','p95 ms'];
+ const table=(h,body)=>'<table><thead><tr>'+h.map(k=>'<th>'+k+'</th>').join('')+'</tr></thead><tbody>'+body+'</tbody></table>';
+ el('results').innerHTML=table(head,order.map(k=>{
+    const r=data.results[k],t=D.timing[backend].ms[k],u=r.display;
+    return '<tr class="'+(a===k?'chosen':b===k?'ref':'')+'"><td>'+D.names[k]+'</td><td>'+fmt(D.cost[k].conv_mac/1e9,4)+'</td>'+metric.map((l,i)=>'<td class="'+(best[i]===r.ap[l]?'win':'')+'">'+pct(r.ap[l])+'</td>').join('')+(pub?'':'<td>'+u.empty_images_with_fp_at_half+' / '+data.empty+'</td>')+'<td>'+u.correct_at_half+'</td><td>'+u.false_at_half+'</td><td>'+fmt(t.p50_ms)+'</td><td>'+fmt(t.p95_ms)+'</td></tr>'
+ }).join(''));
+ el('caption').textContent=(pub?'3,226 張公開驗證影像。命中和誤報取 Hard，':data.images+' 張留出影像。命中和誤報取全體有效框，')+'顯示門檻 0.5。延遲樣本為同一批 WIDER 影像。';
+ const mdata=D.mech[panel],l=pub?'hard':'overall',f=['pruned','geometry','temperature','yolo'];
+ el('factors').innerHTML=table(['組合',pub?'Hard AP':'AP50','召回率 %','平均框數','命中目標數'],f.map((k,i)=>{
+    const r=mdata.raw[k],stats=r.stats[l];
+    return '<tr><td>'+['剪枝','剪枝＋幾何','剪枝＋溫度','剪枝＋幾何＋溫度'][i]+'</td><td>'+pct(data.results[k].ap[l])+'</td><td>'+pct(stats.max_recall)+'</td><td>'+fmt(r.n/data.images)+'</td><td>'+stats.detected+' / '+stats.truth+'</td></tr>'
+ }).join(''));
+ const com=mdata.common.yolo;
+ el('effect').textContent='把完整候選和僅幾何版限制在相同座標的 '+com.same_boxes.toLocaleString()+' 個最終框，改用所有相異分數計算 AP，溫度調整的差異為 '+(com.exact_delta_pp[l]>=0?'+':'')+fmt(com.exact_delta_pp[l],5)+' 個百分點。此分析只解釋機制。';
+ for(const button of document.querySelectorAll('[data-panel]'))button.setAttribute('aria-pressed',String(button.dataset.panel===panel));
+}
+el('tabs').onclick=e=>{if(e.target.dataset.panel){panel=e.target.dataset.panel;render()}};
+el('arm').onchange=controls;
+el('ref').onchange=el('backend').onchange=render;
+controls()
+</script>
+</html>

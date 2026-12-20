@@ -1,0 +1,754 @@
+{
+  "wider": {
+    "raw": {
+      "yolo": {
+        "n": 77863,
+        "stats": {
+          "easy": {
+            "max_recall": 0.9775343225627513,
+            "ap_all_scores": 0.9555179501101394,
+            "loss_to_recall": 0.0220163724526119,
+            "detected": 7049,
+            "truth": 7211,
+            "missed": 162
+          },
+          "medium": {
+            "max_recall": 0.9640363390644944,
+            "ap_all_scores": 0.9403330066908164,
+            "loss_to_recall": 0.023703332373677943,
+            "detected": 12840,
+            "truth": 13319,
+            "missed": 479
+          },
+          "hard": {
+            "max_recall": 0.9004631078290256,
+            "ap_all_scores": 0.8658279070663399,
+            "loss_to_recall": 0.03463520076268567,
+            "detected": 28777,
+            "truth": 31958,
+            "missed": 3181
+          }
+        }
+      },
+      "light": {
+        "n": 195263,
+        "stats": {
+          "easy": {
+            "max_recall": 0.9779503536264041,
+            "ap_all_scores": 0.950848195585603,
+            "loss_to_recall": 0.027102158040801183,
+            "detected": 7052,
+            "truth": 7211,
+            "missed": 159
+          },
+          "medium": {
+            "max_recall": 0.9659884375703882,
+            "ap_all_scores": 0.9354085961521958,
+            "loss_to_recall": 0.030579841418192366,
+            "detected": 12866,
+            "truth": 13319,
+            "missed": 453
+          },
+          "hard": {
+            "max_recall": 0.8794042180361725,
+            "ap_all_scores": 0.8262567690130872,
+            "loss_to_recall": 0.053147449023085325,
+            "detected": 28104,
+            "truth": 31958,
+            "missed": 3854
+          }
+        }
+      },
+      "other": {
+        "n": 48381,
+        "stats": {
+          "easy": {
+            "max_recall": 0.9676882540563029,
+            "ap_all_scores": 0.9525101274983485,
+            "loss_to_recall": 0.015178126557954363,
+            "detected": 6978,
+            "truth": 7211,
+            "missed": 233
+          },
+          "medium": {
+            "max_recall": 0.9511224566408889,
+            "ap_all_scores": 0.9344074085105407,
+            "loss_to_recall": 0.016715048130348187,
+            "detected": 12668,
+            "truth": 13319,
+            "missed": 651
+          },
+          "hard": {
+            "max_recall": 0.8610363602227924,
+            "ap_all_scores": 0.8289499828283386,
+            "loss_to_recall": 0.03208637739445375,
+            "detected": 27517,
+            "truth": 31958,
+            "missed": 4441
+          }
+        }
+      },
+      "compact": {
+        "n": 281141,
+        "stats": {
+          "easy": {
+            "max_recall": 0.9771182914990986,
+            "ap_all_scores": 0.9364131696466973,
+            "loss_to_recall": 0.04070512185240127,
+            "detected": 7046,
+            "truth": 7211,
+            "missed": 165
+          },
+          "medium": {
+            "max_recall": 0.9650123883174413,
+            "ap_all_scores": 0.9190687943263642,
+            "loss_to_recall": 0.04594359399107706,
+            "detected": 12853,
+            "truth": 13319,
+            "missed": 466
+          },
+          "hard": {
+            "max_recall": 0.8716440327930408,
+            "ap_all_scores": 0.792615391208418,
+            "loss_to_recall": 0.07902864158462286,
+            "detected": 27856,
+            "truth": 31958,
+            "missed": 4102
+          }
+        }
+      },
+      "yolo5m": {
+        "n": 56102,
+        "stats": {
+          "easy": {
+            "max_recall": 0.9717098876716128,
+            "ap_all_scores": 0.9532789273068455,
+            "loss_to_recall": 0.018430960364767324,
+            "detected": 7007,
+            "truth": 7211,
+            "missed": 204
+          },
+          "medium": {
+            "max_recall": 0.9563781064644493,
+            "ap_all_scores": 0.9370752953849315,
+            "loss_to_recall": 0.019302811079517812,
+            "detected": 12738,
+            "truth": 13319,
+            "missed": 581
+          },
+          "hard": {
+            "max_recall": 0.8844420802303022,
+            "ap_all_scores": 0.8557237280728924,
+            "loss_to_recall": 0.02871835215740981,
+            "detected": 28265,
+            "truth": 31958,
+            "missed": 3693
+          }
+        }
+      },
+      "yolo11m": {
+        "n": 47874,
+        "stats": {
+          "easy": {
+            "max_recall": 0.9717098876716128,
+            "ap_all_scores": 0.9576258923992159,
+            "loss_to_recall": 0.014083995272396899,
+            "detected": 7007,
+            "truth": 7211,
+            "missed": 204
+          },
+          "medium": {
+            "max_recall": 0.9596816577821158,
+            "ap_all_scores": 0.9452974270352269,
+            "loss_to_recall": 0.014384230746888882,
+            "detected": 12782,
+            "truth": 13319,
+            "missed": 537
+          },
+          "hard": {
+            "max_recall": 0.8827210714062207,
+            "ap_all_scores": 0.854825782247305,
+            "loss_to_recall": 0.027895289158915704,
+            "detected": 28210,
+            "truth": 31958,
+            "missed": 3748
+          }
+        }
+      },
+      "motion": {
+        "n": 182027,
+        "stats": {
+          "easy": {
+            "max_recall": 0.9834974344751075,
+            "ap_all_scores": 0.9602043893435723,
+            "loss_to_recall": 0.023293045131535184,
+            "detected": 7092,
+            "truth": 7211,
+            "missed": 119
+          },
+          "medium": {
+            "max_recall": 0.9755236879645619,
+            "ap_all_scores": 0.9481659868942025,
+            "loss_to_recall": 0.027357701070359397,
+            "detected": 12993,
+            "truth": 13319,
+            "missed": 326
+          },
+          "hard": {
+            "max_recall": 0.9058764628575005,
+            "ap_all_scores": 0.8561122050959125,
+            "loss_to_recall": 0.04976425776158799,
+            "detected": 28950,
+            "truth": 31958,
+            "missed": 3008
+          }
+        }
+      },
+      "scrfd10": {
+        "n": 200089,
+        "stats": {
+          "easy": {
+            "max_recall": 0.9778116766051865,
+            "ap_all_scores": 0.9506633538030079,
+            "loss_to_recall": 0.027148322802178604,
+            "detected": 7051,
+            "truth": 7211,
+            "missed": 160
+          },
+          "medium": {
+            "max_recall": 0.9670395675351002,
+            "ap_all_scores": 0.9361599548947481,
+            "loss_to_recall": 0.030879612640352105,
+            "detected": 12880,
+            "truth": 13319,
+            "missed": 439
+          },
+          "hard": {
+            "max_recall": 0.8776519181425622,
+            "ap_all_scores": 0.8236525795350871,
+            "loss_to_recall": 0.05399933860747508,
+            "detected": 28048,
+            "truth": 31958,
+            "missed": 3910
+          }
+        }
+      },
+      "yolo11s": {
+        "n": 48399,
+        "stats": {
+          "easy": {
+            "max_recall": 0.967965608098738,
+            "ap_all_scores": 0.9528272605119238,
+            "loss_to_recall": 0.015138347586814205,
+            "detected": 6980,
+            "truth": 7211,
+            "missed": 231
+          },
+          "medium": {
+            "max_recall": 0.9511224566408889,
+            "ap_all_scores": 0.9345021052746928,
+            "loss_to_recall": 0.016620351366196107,
+            "detected": 12668,
+            "truth": 13319,
+            "missed": 651
+          },
+          "hard": {
+            "max_recall": 0.859941172789286,
+            "ap_all_scores": 0.8284130677635853,
+            "loss_to_recall": 0.03152810502570069,
+            "detected": 27482,
+            "truth": 31958,
+            "missed": 4476
+          }
+        }
+      },
+      "pruned": {
+        "n": 56103,
+        "stats": {
+          "easy": {
+            "max_recall": 0.9717098876716128,
+            "ap_all_scores": 0.9532798051218285,
+            "loss_to_recall": 0.018430082549784288,
+            "detected": 7007,
+            "truth": 7211,
+            "missed": 204
+          },
+          "medium": {
+            "max_recall": 0.9563781064644493,
+            "ap_all_scores": 0.937075969408796,
+            "loss_to_recall": 0.019302137055653312,
+            "detected": 12738,
+            "truth": 13319,
+            "missed": 581
+          },
+          "hard": {
+            "max_recall": 0.8844420802303022,
+            "ap_all_scores": 0.8557241497965473,
+            "loss_to_recall": 0.028717930433754923,
+            "detected": 28265,
+            "truth": 31958,
+            "missed": 3693
+          }
+        }
+      },
+      "geometry": {
+        "n": 56207,
+        "stats": {
+          "easy": {
+            "max_recall": 0.9724032727777008,
+            "ap_all_scores": 0.9545934415776132,
+            "loss_to_recall": 0.01780983120008761,
+            "detected": 7012,
+            "truth": 7211,
+            "missed": 199
+          },
+          "medium": {
+            "max_recall": 0.9569787521585704,
+            "ap_all_scores": 0.9383506540918669,
+            "loss_to_recall": 0.018628098066703513,
+            "detected": 12746,
+            "truth": 13319,
+            "missed": 573
+          },
+          "hard": {
+            "max_recall": 0.8875398961136491,
+            "ap_all_scores": 0.8598213282882005,
+            "loss_to_recall": 0.02771856782544868,
+            "detected": 28364,
+            "truth": 31958,
+            "missed": 3594
+          }
+        }
+      },
+      "temperature": {
+        "n": 77613,
+        "stats": {
+          "easy": {
+            "max_recall": 0.9767022604354458,
+            "ap_all_scores": 0.9541738725720267,
+            "loss_to_recall": 0.022528387863419153,
+            "detected": 7043,
+            "truth": 7211,
+            "missed": 168
+          },
+          "medium": {
+            "max_recall": 0.9635858547939035,
+            "ap_all_scores": 0.9390838696855656,
+            "loss_to_recall": 0.024501985108337898,
+            "detected": 12834,
+            "truth": 13319,
+            "missed": 485
+          },
+          "hard": {
+            "max_recall": 0.8970523812503911,
+            "ap_all_scores": 0.8615242223546729,
+            "loss_to_recall": 0.035528158895718254,
+            "detected": 28668,
+            "truth": 31958,
+            "missed": 3290
+          }
+        }
+      }
+    },
+    "common": {
+      "temperature": {
+        "parent": "pruned",
+        "same_boxes": 55762,
+        "fraction_of_parent": 0.9939218936598756,
+        "ap_delta_pp": {
+          "easy": 0.0002679211689393668,
+          "medium": 0.00039557174345006274,
+          "hard": 0.0003476378789279977
+        },
+        "exact_delta_pp": {
+          "easy": -0.00023839254266189158,
+          "medium": -0.00012340273805033775,
+          "hard": 0.0002875399090607189
+        }
+      },
+      "yolo": {
+        "parent": "geometry",
+        "same_boxes": 55867,
+        "fraction_of_parent": 0.9939509313786539,
+        "ap_delta_pp": {
+          "easy": 0.0002313252165375701,
+          "medium": 0.0002968506983336283,
+          "hard": 0.0002992541744628596
+        },
+        "exact_delta_pp": {
+          "easy": -0.0001848923929070878,
+          "medium": -9.347667646597557e-05,
+          "hard": 0.00027988873686490834
+        }
+      }
+    }
+  },
+  "oi": {
+    "raw": {
+      "yolo": {
+        "n": 1261,
+        "stats": {
+          "overall": {
+            "max_recall": 0.9240506329113924,
+            "ap_all_scores": 0.8605120128594372,
+            "loss_to_recall": 0.06353862005195521,
+            "detected": 438,
+            "truth": 474,
+            "missed": 36
+          }
+        }
+      },
+      "light": {
+        "n": 3995,
+        "stats": {
+          "overall": {
+            "max_recall": 0.8966244725738397,
+            "ap_all_scores": 0.8016167408491992,
+            "loss_to_recall": 0.0950077317246405,
+            "detected": 425,
+            "truth": 474,
+            "missed": 49
+          }
+        }
+      },
+      "other": {
+        "n": 921,
+        "stats": {
+          "overall": {
+            "max_recall": 0.8966244725738397,
+            "ap_all_scores": 0.8362227760035277,
+            "loss_to_recall": 0.060401696570312025,
+            "detected": 425,
+            "truth": 474,
+            "missed": 49
+          }
+        }
+      },
+      "compact": {
+        "n": 9772,
+        "stats": {
+          "overall": {
+            "max_recall": 0.9282700421940928,
+            "ap_all_scores": 0.7783463328275122,
+            "loss_to_recall": 0.14992370936658062,
+            "detected": 440,
+            "truth": 474,
+            "missed": 34
+          }
+        }
+      },
+      "yolo5m": {
+        "n": 902,
+        "stats": {
+          "overall": {
+            "max_recall": 0.9177215189873418,
+            "ap_all_scores": 0.8574156885660147,
+            "loss_to_recall": 0.06030583042132709,
+            "detected": 435,
+            "truth": 474,
+            "missed": 39
+          }
+        }
+      },
+      "yolo11m": {
+        "n": 887,
+        "stats": {
+          "overall": {
+            "max_recall": 0.9071729957805907,
+            "ap_all_scores": 0.8474208303896184,
+            "loss_to_recall": 0.05975216539097239,
+            "detected": 430,
+            "truth": 474,
+            "missed": 44
+          }
+        }
+      },
+      "motion": {
+        "n": 6289,
+        "stats": {
+          "overall": {
+            "max_recall": 0.9282700421940928,
+            "ap_all_scores": 0.8121447970909912,
+            "loss_to_recall": 0.11612524510310163,
+            "detected": 440,
+            "truth": 474,
+            "missed": 34
+          }
+        }
+      },
+      "scrfd10": {
+        "n": 4107,
+        "stats": {
+          "overall": {
+            "max_recall": 0.9029535864978903,
+            "ap_all_scores": 0.8049727883268508,
+            "loss_to_recall": 0.09798079817103944,
+            "detected": 428,
+            "truth": 474,
+            "missed": 46
+          }
+        }
+      },
+      "yolo11s": {
+        "n": 922,
+        "stats": {
+          "overall": {
+            "max_recall": 0.8987341772151899,
+            "ap_all_scores": 0.8372825045877368,
+            "loss_to_recall": 0.0614516726274531,
+            "detected": 426,
+            "truth": 474,
+            "missed": 48
+          }
+        }
+      },
+      "pruned": {
+        "n": 902,
+        "stats": {
+          "overall": {
+            "max_recall": 0.9177215189873418,
+            "ap_all_scores": 0.8574538533949148,
+            "loss_to_recall": 0.06026766559242702,
+            "detected": 435,
+            "truth": 474,
+            "missed": 39
+          }
+        }
+      },
+      "geometry": {
+        "n": 902,
+        "stats": {
+          "overall": {
+            "max_recall": 0.9177215189873418,
+            "ap_all_scores": 0.8580584391511443,
+            "loss_to_recall": 0.05966307983619745,
+            "detected": 435,
+            "truth": 474,
+            "missed": 39
+          }
+        }
+      },
+      "temperature": {
+        "n": 1260,
+        "stats": {
+          "overall": {
+            "max_recall": 0.9240506329113924,
+            "ap_all_scores": 0.8599102238688288,
+            "loss_to_recall": 0.06414040904256368,
+            "detected": 438,
+            "truth": 474,
+            "missed": 36
+          }
+        }
+      }
+    },
+    "common": {
+      "temperature": {
+        "parent": "pruned",
+        "same_boxes": 900,
+        "fraction_of_parent": 0.9977827050997783,
+        "ap_delta_pp": {
+          "overall": 0.00025652865329739427
+        },
+        "exact_delta_pp": {
+          "overall": 0.000211080921352913
+        }
+      },
+      "yolo": {
+        "parent": "geometry",
+        "same_boxes": 900,
+        "fraction_of_parent": 0.9977827050997783,
+        "ap_delta_pp": {
+          "overall": 0.0006059008320402626
+        },
+        "exact_delta_pp": {
+          "overall": 0.0002089432020180304
+        }
+      }
+    }
+  },
+  "ufdd": {
+    "raw": {
+      "yolo": {
+        "n": 1985,
+        "stats": {
+          "overall": {
+            "max_recall": 0.8612143742255266,
+            "ap_all_scores": 0.8085555092995942,
+            "loss_to_recall": 0.052658864925932414,
+            "detected": 695,
+            "truth": 807,
+            "missed": 112
+          }
+        }
+      },
+      "light": {
+        "n": 8992,
+        "stats": {
+          "overall": {
+            "max_recall": 0.8364312267657993,
+            "ap_all_scores": 0.7535289634097613,
+            "loss_to_recall": 0.08290226335603801,
+            "detected": 675,
+            "truth": 807,
+            "missed": 132
+          }
+        }
+      },
+      "other": {
+        "n": 1236,
+        "stats": {
+          "overall": {
+            "max_recall": 0.8079306071871127,
+            "ap_all_scores": 0.7523562000438925,
+            "loss_to_recall": 0.05557440714322026,
+            "detected": 652,
+            "truth": 807,
+            "missed": 155
+          }
+        }
+      },
+      "compact": {
+        "n": 21772,
+        "stats": {
+          "overall": {
+            "max_recall": 0.8451053283767038,
+            "ap_all_scores": 0.6986993513678235,
+            "loss_to_recall": 0.14640597700888036,
+            "detected": 682,
+            "truth": 807,
+            "missed": 125
+          }
+        }
+      },
+      "yolo5m": {
+        "n": 1330,
+        "stats": {
+          "overall": {
+            "max_recall": 0.8500619578686494,
+            "ap_all_scores": 0.8055615078708649,
+            "loss_to_recall": 0.044500449997784464,
+            "detected": 686,
+            "truth": 807,
+            "missed": 121
+          }
+        }
+      },
+      "yolo11m": {
+        "n": 1252,
+        "stats": {
+          "overall": {
+            "max_recall": 0.8203221809169765,
+            "ap_all_scores": 0.7676289803919738,
+            "loss_to_recall": 0.052693200525002704,
+            "detected": 662,
+            "truth": 807,
+            "missed": 145
+          }
+        }
+      },
+      "motion": {
+        "n": 13200,
+        "stats": {
+          "overall": {
+            "max_recall": 0.8500619578686494,
+            "ap_all_scores": 0.757496954566226,
+            "loss_to_recall": 0.09256500330242334,
+            "detected": 686,
+            "truth": 807,
+            "missed": 121
+          }
+        }
+      },
+      "scrfd10": {
+        "n": 9304,
+        "stats": {
+          "overall": {
+            "max_recall": 0.8488228004956629,
+            "ap_all_scores": 0.7571371720164387,
+            "loss_to_recall": 0.09168562847922423,
+            "detected": 685,
+            "truth": 807,
+            "missed": 122
+          }
+        }
+      },
+      "yolo11s": {
+        "n": 1236,
+        "stats": {
+          "overall": {
+            "max_recall": 0.7955390334572491,
+            "ap_all_scores": 0.7422377980479227,
+            "loss_to_recall": 0.05330123540932641,
+            "detected": 642,
+            "truth": 807,
+            "missed": 165
+          }
+        }
+      },
+      "pruned": {
+        "n": 1330,
+        "stats": {
+          "overall": {
+            "max_recall": 0.8500619578686494,
+            "ap_all_scores": 0.8055732568548222,
+            "loss_to_recall": 0.04448870101382718,
+            "detected": 686,
+            "truth": 807,
+            "missed": 121
+          }
+        }
+      },
+      "geometry": {
+        "n": 1333,
+        "stats": {
+          "overall": {
+            "max_recall": 0.8463444857496902,
+            "ap_all_scores": 0.8021617582000915,
+            "loss_to_recall": 0.04418272754959873,
+            "detected": 683,
+            "truth": 807,
+            "missed": 124
+          }
+        }
+      },
+      "temperature": {
+        "n": 1989,
+        "stats": {
+          "overall": {
+            "max_recall": 0.8612143742255266,
+            "ap_all_scores": 0.8105765676040487,
+            "loss_to_recall": 0.05063780662147788,
+            "detected": 695,
+            "truth": 807,
+            "missed": 112
+          }
+        }
+      }
+    },
+    "common": {
+      "temperature": {
+        "parent": "pruned",
+        "same_boxes": 1322,
+        "fraction_of_parent": 0.9939849624060151,
+        "ap_delta_pp": {
+          "overall": -0.0003238409054584501
+        },
+        "exact_delta_pp": {
+          "overall": 0.00025203827735964524
+        }
+      },
+      "yolo": {
+        "parent": "geometry",
+        "same_boxes": 1325,
+        "fraction_of_parent": 0.9939984996249063,
+        "ap_delta_pp": {
+          "overall": -0.0001700837616191997
+        },
+        "exact_delta_pp": {
+          "overall": 0.0002490469661831085
+        }
+      }
+    }
+  }
+}

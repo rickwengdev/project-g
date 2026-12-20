@@ -1,5 +1,16 @@
 # Project G｜本機人臉辨識與外觀年齡估計
 
+## 單骨幹 24G 偵測實驗
+
+[四條路線與統計結果](reports/budget/README.md)　[互動比較](reports/budget/comparison.html)　[模型重建與執行](experiments/budget/README.md)
+
+固定一次 640×640 推論。YOLOv5m-face 改版使用 23.9994G 卷積 MAC，WIDER 公開驗證的 Easy、Medium、Hard AP50 為 95.544%、94.026%、86.573%。其中等算量、固定分數的幾何修正讓 Hard 提高 0.410 個百分點。兩個新外部面板相對原版的增益區間都跨零，仍未通過全部目標。實驗入口只輸出臉框和分數，既有預設不變。
+
+```sh
+./face --coreml detect ~/Pictures/group.jpg --backbone yolo5m --variant budget
+./face --coreml detect --camera 0 --backbone yolo5m --variant budget
+```
+
 ## Colab 聯合訓練與感受野診斷
 
 [實驗結果](reports/colab/README.md)　[完整消融](reports/colab/diagnosis.md)　[互動圖表](reports/colab/comparison.html)　[實作與重建](experiments/colab/README.md)
