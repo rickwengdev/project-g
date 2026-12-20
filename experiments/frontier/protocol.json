@@ -1,0 +1,21 @@
+{
+  "status": "Engineering evaluation plan, no third-party preregistration. Frozen before reading new strong model scores. Some legacy splits have previously been examined.",
+  "detection": {
+    "split": "3226 WIDER validation images, Easy / Medium / Hard difficulty lists, 1000 score thresholds, IoU 0.5",
+    "controls_640": ["YuNet","YOLOv8n-face","SCRFD-500M-KPS","SCRFD-2.5G-KPS","SCRFD-10G-KPS","SCRFD-34G-GNKPS","RetinaFace-R50"],
+    "pre_filter": 0.05, "nms_iou": 0.4, "max_output": 750,
+    "candidate": "Resolution-aware IoU consensus. Compare 10G alone, multiscale 10G and the same pyramid with a small-face 500M pass. Fixed view set 640,1280,1920. Also test equal-resolution multi-model voting. No learned calibrator on WIDER validation.",
+    "exclusion": "v1.2 wide.npz used 645 validation labels, so it is ineligible for clean full-set comparison."
+  },
+  "identity": {
+    "split": "AgeDB fixed gallery, 3 reference shots, 36 people, threshold from independent calibration, 710 known /410 unknown, count misses",
+    "targets": [0.01,0.005],
+    "controls": "shared 256 then 160 SCRFD and alignment; compare raw MBF, current head, R50, R100, flip test-time augmentation",
+    "candidate": "first accept only when v1.2 clears 0.45 and top-2 gap 0.15, else rescore with larger encoder; report cost for known and unknown queries",
+    "secondary": "LFW standard 6000 pairs, 10-fold accuracy, no target threshold chosen on own fold, no training"
+  },
+  "age": {
+    "split": "AgeDB same 341 train, 56 tune, 57 calibration, 113 test people. Compare fixed MiVOLOv2 face only and existing v1.2 predictions on all available test images",
+    "optimization": "add second moments and a multiscale age regression feature path. Train on curated training IDs, select by original 55% overall and 45% macro MAE on tune IDs only."
+  }
+}

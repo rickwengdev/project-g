@@ -23,14 +23,14 @@ def load_db(path, version):
         return dict(zip(f["names"].tolist(), f["vectors"], strict=True))
 
 
-def save_db(path, version, db):
+def save_db(path, version, db, width=513):
     path.parent.mkdir(mode=0o700, parents=True, exist_ok=True)
     with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as temp:
         np.savez(
             temp,
             version=version,
             names=np.array(list(db), dtype=str),
-            vectors=np.asarray(list(db.values()), np.float32).reshape(-1, 513),
+            vectors=np.asarray(list(db.values()), np.float32).reshape(-1, width),
         )
     os.replace(temp.name, path)
 
@@ -49,10 +49,40 @@ def usable(face):
 
 
 class Pipeline:
-    def __init__(self, db_file=DEFAULT_DB, crowd=False, fp32=False, portrait=False, native=False):
-        if sum((native or crowd, fp32, portrait)) > 1:
+    def __init__(
+        self,
+        db_file=DEFAULT_DB,
+        crowd=False,
+        fp32=False,
+        portrait=False,
+        native=False,
+        frontier=False,
+        coreml=False,
+        precise_age=False,
+    ):
+        self.age_fusion = None
+        if precise_age and not frontier:
+            raise ValueError("請搭配 --frontier 使用 --precise-age。")
+        self.frontier = frontier
+        self.pool = centroid
+        if coreml and not frontier:
+            raise ValueError("請搭配 --frontier 使用 --coreml。")
+        if sum((native, fp32, portrait, frontier)) > 1 or (crowd and (fp32 or portrait)):
             raise ValueError("--portrait、--fp32 與人群或原生模式無法併用。")
-        if native:
+        if frontier:
+            from experiments.frontier.cascade import CascadeHeads, joint_template
+            from experiments.frontier.pyramid import Pyramid
+            from silicon import CloseDetector, SymmetricEncoder
+
+            self.det = Pyramid("large_pair", coreml=coreml) if crowd else CloseDetector()
+            self.encoder = SymmetricEncoder()
+            self.heads = CascadeHeads(coreml)
+            self.pool = joint_template
+            if precise_age:
+                from experiments.frontier.age_fusion import AgeFusion
+
+                self.age_fusion = AgeFusion(self.heads, coreml)
+        elif native:
             from silicon import (
                 CloseDetector,
                 SiliconHeads,
@@ -79,17 +109,21 @@ class Pipeline:
         if len(rows) != 1 or not usable(rows[0]):
             raise ValueError("每張登錄照片都需要一張清楚、夠大且單獨的人臉。")
         raw = self.encoder(img, rows[0])[0]
+        if self.frontier:
+            return self.heads.enroll_vector(raw, img, rows[0])
         return self.heads.descriptor(raw)
 
     def enroll(self, name, files):
         if name in self.db or not name.strip() or len(name) > 48 or not name.isprintable():
             raise ValueError("名稱已存在或無效。若要重新登錄，請先用 forget 移除舊資料。")
         vectors = np.stack([self.encode_one(read_image(file)) for file in files])
-        similarities = self.heads.compare(vectors, vectors)
+        similarities = (
+            self.heads.enroll_scores(vectors) if self.frontier else self.heads.compare(vectors, vectors)
+        )
         if np.any(similarities[np.triu_indices(len(files), 1)] < self.heads.threshold):
             raise ValueError("登錄照片之間的相似度不足，請確認是否為同一人。")
-        self.db[name] = centroid(vectors)
-        save_db(self.path, self.heads.version, self.db)
+        self.db[name] = self.pool(vectors)
+        save_db(self.path, self.heads.version, self.db, getattr(self.heads, "width", 513))
 
     def analyze(self, img):
         results = []
@@ -117,6 +151,10 @@ class Pipeline:
             v = features[0]
             age = float(self.heads.estimate(*features))
             r = self.heads.radius
+            if self.age_fusion is not None:
+                age = self.age_fusion(img, row, age)
+                r = self.age_fusion.radius
+                result["age_model"] = "native+mivolo_v2"
             result.update(
                 estimated_age=round(age, 1),
                 age_interval=[max(0, int(np.floor(age - r))), min(110, int(np.ceil(age + r)))],
@@ -124,8 +162,13 @@ class Pipeline:
                 status="no_gallery",
             )
             if self.db:
-                probe = self.heads.descriptor(v)
-                sims = self.heads.compare(probe, np.stack(list(self.db.values())))[0]
+                gallery = np.stack(list(self.db.values()))
+                if self.frontier:
+                    sims, used = self.heads.rank(v, img, row, gallery)
+                    result["r100_used"] = used
+                else:
+                    probe = self.heads.descriptor(v)
+                    sims = self.heads.compare(probe, gallery)[0]
                 best = int(sims.argmax())
                 if sims[best] >= self.heads.threshold:
                     result.update(name=list(self.db)[best], status="matched")
@@ -201,7 +244,7 @@ def demo(pipe):
             frames[i] = decode(raw)
         if len(frames) == len(ix):
             break
-    pipe.db = {"Demo": centroid(np.stack([pipe.encode_one(frames[j]) for j in e[0]]))}
+    pipe.db = {"Demo": pipe.pool(np.stack([pipe.encode_one(frames[j]) for j in e[0]]))}
     return {
         "enrolled_probe": pipe.analyze(frames[known]),
         "unregistered_probe": pipe.analyze(frames[unknown]),
@@ -212,6 +255,9 @@ def main():
     p = argparse.ArgumentParser(description="Project G • 本機人臉辨識與外觀年齡估計")
     p.add_argument("--db", type=Path, help="本機名單路徑")
     modes = p.add_mutually_exclusive_group()
+    modes.add_argument("--frontier", action="store_true", help="實驗模式，必要時用 R100 重新比對")
+    p.add_argument("--precise-age", action="store_true", help="選用原生估齡與 MiVOLO v2 雙模型融合")
+    p.add_argument("--coreml", action="store_true", help="用 Core ML 加速 --frontier 的外部模型")
     modes.add_argument("--native", action="store_true", help="Apple Silicon 原生辨識與估齡")
     modes.add_argument("--portrait", action="store_true", help="近距離人像，辨識與估齡共用網路")
     modes.add_argument("--fp32", action="store_true", help="使用全精度偵測與對應的名單")
@@ -241,11 +287,16 @@ def main():
                         fp32=args.fp32,
                         portrait=args.portrait,
                         native=args.native,
+                        frontier=args.frontier,
+                        coreml=args.coreml,
+                        precise_age=args.precise_age,
                     )
                 )
         else:
             name = DEFAULT_DB.name
-            if args.native:
+            if args.frontier:
+                name = "gallery_frontier.npz"
+            elif args.native:
                 name = "gallery_silicon.npz"
             elif args.portrait:
                 name = "gallery_portrait.npz"
@@ -258,6 +309,9 @@ def main():
                 fp32=args.fp32,
                 portrait=args.portrait,
                 native=args.native,
+                frontier=args.frontier,
+                coreml=args.coreml,
+                precise_age=args.precise_age,
             )
             if args.command == "enroll":
                 pipe.enroll(args.name, args.photos)
@@ -266,7 +320,7 @@ def main():
                 if args.name not in pipe.db:
                     raise ValueError("找不到此名稱。")
                 del pipe.db[args.name]
-                save_db(pipe.path, pipe.heads.version, pipe.db)
+                save_db(pipe.path, pipe.heads.version, pipe.db, getattr(pipe.heads, "width", 513))
                 result = {"removed": args.name}
             elif args.command == "live":
                 return live(pipe, args.camera)
@@ -281,7 +335,7 @@ def main():
                     with args.out.open("xb") as out:
                         out.write(data.tobytes())
         print(json.dumps(result, ensure_ascii=False, indent=2))
-    except (ValueError, OSError, cv2.error) as error:
+    except (ValueError, OSError, RuntimeError, cv2.error) as error:
         p.error(str(error))
 
 

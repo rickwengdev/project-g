@@ -1,0 +1,9 @@
+{
+  "source":"UCR fixed train/test splits; neither of the two earlier UCR panels is reused",
+  "tasks":["BeetleFly","DiatomSizeReduction","FaceAll","Fish","Lightning2","MiddlePhalanxOutlineCorrect","ShapeletSim","ToeSegmentation1","Wine","WormsTwoClass"],
+  "seeds":[137,281,523,733,947],
+  "methods":["MiniRocket","MultiRocket","mean","class_gate","class_gate_residual","class_gate_raw"],
+  "validation":"3-fold stratified train-only predictions with feature and readout refitting in every fold. Class-score mixing minimizes squared error of one-hot labels, step 0.1 on simplex.",
+  "features":"aeon defaults. Third bank MiniRocket on the cross-prediction residual or independently seeded raw control.",
+  "primary":"class_gate_residual minus class_gate_raw; report all methods and paired intervals. Exploratory follow-up only."
+}

@@ -1,5 +1,22 @@
 # Project G｜本機人臉辨識與外觀年齡估計
 
+## 強模型對照與精度模式
+
+[最新評估與成本](reports/frontier/README.md) · [完整來源與重建方式](experiments/frontier/README.md)
+
+此分支在原版之外增加選用的 `--frontier`。一般查詢先用 v1.2，需要複核時才執行 R100。加上 `--crowd` 時使用雙尺度、雙骨幹投票。加上 `--precise-age` 時會融合 MiVOLO v2，會顯著增加每張臉的延遲。此模式不適合作為身分核實、門禁或年齡核驗的唯一依據。
+
+```sh
+./face --frontier --coreml demo
+./face --frontier --coreml enroll "小林" ~/Pictures/a.jpg ~/Pictures/b.jpg ~/Pictures/c.jpg
+./face --frontier --coreml scan ~/Pictures/test.jpg
+./face --frontier --coreml --precise-age scan ~/Pictures/group.jpg --crowd
+./face --frontier --coreml live
+./face --frontier --coreml forget "小林"
+```
+
+上述指令假設已取得本機模型。省略 `--coreml` 會以較慢的 CPU 執行外部模型。首次啟用可能需要較長的編譯和載入時間。精度模式名單另存於 `private/gallery_frontier.npz`，原名單不會自動移轉。若需多人即時畫面，請優先選用較輕量的 `./face --native live`。
+
 ## CVRM 第二輪｜30 組資料與原生加速
 
 [研究摘要](reports/phase2/README.md) · [七頁英文初稿](output/pdf/cvrm-transfer-study.pdf) · [重跑實驗](experiments/phase2/README.md)

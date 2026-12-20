@@ -1,0 +1,1445 @@
+{
+  "datasets": {
+    "BeetleFly": {
+      "train": 20,
+      "test": 20,
+      "length": 512,
+      "runs": [
+        {
+          "seed": 137,
+          "correct": {
+            "MiniRocket": 17,
+            "MultiRocket": 17,
+            "mean": 18,
+            "class_gate": 17,
+            "class_gate_residual": 17,
+            "class_gate_raw": 17
+          },
+          "weights_two": [
+            0.0,
+            1.0
+          ],
+          "weights_residual": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "weights_raw": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 281,
+          "correct": {
+            "MiniRocket": 18,
+            "MultiRocket": 18,
+            "mean": 18,
+            "class_gate": 18,
+            "class_gate_residual": 18,
+            "class_gate_raw": 18
+          },
+          "weights_two": [
+            0.6,
+            0.4
+          ],
+          "weights_residual": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "weights_raw": [
+            0.4,
+            0.4,
+            0.2
+          ]
+        },
+        {
+          "seed": 523,
+          "correct": {
+            "MiniRocket": 18,
+            "MultiRocket": 17,
+            "mean": 18,
+            "class_gate": 18,
+            "class_gate_residual": 18,
+            "class_gate_raw": 18
+          },
+          "weights_two": [
+            0.7,
+            0.3
+          ],
+          "weights_residual": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "weights_raw": [
+            0.7,
+            0.3,
+            0.0
+          ]
+        },
+        {
+          "seed": 733,
+          "correct": {
+            "MiniRocket": 18,
+            "MultiRocket": 18,
+            "mean": 18,
+            "class_gate": 18,
+            "class_gate_residual": 18,
+            "class_gate_raw": 18
+          },
+          "weights_two": [
+            0.0,
+            1.0
+          ],
+          "weights_residual": [
+            0.0,
+            0.3,
+            0.7
+          ],
+          "weights_raw": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 947,
+          "correct": {
+            "MiniRocket": 18,
+            "MultiRocket": 18,
+            "mean": 18,
+            "class_gate": 17,
+            "class_gate_residual": 18,
+            "class_gate_raw": 17
+          },
+          "weights_two": [
+            0.1,
+            0.9
+          ],
+          "weights_residual": [
+            0.0,
+            0.2,
+            0.8
+          ],
+          "weights_raw": [
+            0.0,
+            0.8,
+            0.2
+          ]
+        }
+      ]
+    },
+    "DiatomSizeReduction": {
+      "oof_rows": 15,
+      "train": 16,
+      "test": 306,
+      "length": 345,
+      "runs": [
+        {
+          "seed": 137,
+          "correct": {
+            "MiniRocket": 283,
+            "MultiRocket": 294,
+            "mean": 286,
+            "class_gate": 290,
+            "class_gate_residual": 299,
+            "class_gate_raw": 290
+          },
+          "weights_two": [
+            0.3,
+            0.7
+          ],
+          "weights_residual": [
+            0.0,
+            0.4,
+            0.6
+          ],
+          "weights_raw": [
+            0.3,
+            0.7,
+            0.0
+          ]
+        },
+        {
+          "seed": 281,
+          "correct": {
+            "MiniRocket": 284,
+            "MultiRocket": 295,
+            "mean": 286,
+            "class_gate": 295,
+            "class_gate_residual": 299,
+            "class_gate_raw": 295
+          },
+          "weights_two": [
+            0.0,
+            1.0
+          ],
+          "weights_residual": [
+            0.0,
+            0.1,
+            0.9
+          ],
+          "weights_raw": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 523,
+          "correct": {
+            "MiniRocket": 285,
+            "MultiRocket": 294,
+            "mean": 287,
+            "class_gate": 294,
+            "class_gate_residual": 296,
+            "class_gate_raw": 294
+          },
+          "weights_two": [
+            0.0,
+            1.0
+          ],
+          "weights_residual": [
+            0.0,
+            0.7,
+            0.3
+          ],
+          "weights_raw": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 733,
+          "correct": {
+            "MiniRocket": 284,
+            "MultiRocket": 295,
+            "mean": 286,
+            "class_gate": 295,
+            "class_gate_residual": 298,
+            "class_gate_raw": 295
+          },
+          "weights_two": [
+            0.0,
+            1.0
+          ],
+          "weights_residual": [
+            0.0,
+            0.5,
+            0.5
+          ],
+          "weights_raw": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 947,
+          "correct": {
+            "MiniRocket": 283,
+            "MultiRocket": 296,
+            "mean": 287,
+            "class_gate": 296,
+            "class_gate_residual": 296,
+            "class_gate_raw": 296
+          },
+          "weights_two": [
+            0.0,
+            1.0
+          ],
+          "weights_residual": [
+            0.0,
+            0.7,
+            0.3
+          ],
+          "weights_raw": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    "FaceAll": {
+      "train": 560,
+      "test": 1690,
+      "length": 131,
+      "runs": [
+        {
+          "seed": 137,
+          "correct": {
+            "MiniRocket": 1354,
+            "MultiRocket": 1357,
+            "mean": 1354,
+            "class_gate": 1354,
+            "class_gate_residual": 1354,
+            "class_gate_raw": 1356
+          },
+          "weights_two": [
+            0.5,
+            0.5
+          ],
+          "weights_residual": [
+            0.5,
+            0.5,
+            0.0
+          ],
+          "weights_raw": [
+            0.3,
+            0.5,
+            0.2
+          ]
+        },
+        {
+          "seed": 281,
+          "correct": {
+            "MiniRocket": 1363,
+            "MultiRocket": 1354,
+            "mean": 1357,
+            "class_gate": 1357,
+            "class_gate_residual": 1357,
+            "class_gate_raw": 1357
+          },
+          "weights_two": [
+            0.5,
+            0.5
+          ],
+          "weights_residual": [
+            0.5,
+            0.5,
+            0.0
+          ],
+          "weights_raw": [
+            0.3,
+            0.5,
+            0.2
+          ]
+        },
+        {
+          "seed": 523,
+          "correct": {
+            "MiniRocket": 1364,
+            "MultiRocket": 1359,
+            "mean": 1360,
+            "class_gate": 1360,
+            "class_gate_residual": 1360,
+            "class_gate_raw": 1360
+          },
+          "weights_two": [
+            0.5,
+            0.5
+          ],
+          "weights_residual": [
+            0.5,
+            0.5,
+            0.0
+          ],
+          "weights_raw": [
+            0.3,
+            0.5,
+            0.2
+          ]
+        },
+        {
+          "seed": 733,
+          "correct": {
+            "MiniRocket": 1354,
+            "MultiRocket": 1355,
+            "mean": 1354,
+            "class_gate": 1354,
+            "class_gate_residual": 1354,
+            "class_gate_raw": 1359
+          },
+          "weights_two": [
+            0.5,
+            0.5
+          ],
+          "weights_residual": [
+            0.5,
+            0.5,
+            0.0
+          ],
+          "weights_raw": [
+            0.2,
+            0.5,
+            0.3
+          ]
+        },
+        {
+          "seed": 947,
+          "correct": {
+            "MiniRocket": 1363,
+            "MultiRocket": 1357,
+            "mean": 1363,
+            "class_gate": 1361,
+            "class_gate_residual": 1361,
+            "class_gate_raw": 1358
+          },
+          "weights_two": [
+            0.4,
+            0.6
+          ],
+          "weights_residual": [
+            0.4,
+            0.6,
+            0.0
+          ],
+          "weights_raw": [
+            0.2,
+            0.5,
+            0.3
+          ]
+        }
+      ]
+    },
+    "Fish": {
+      "oof_rows": 175,
+      "train": 175,
+      "test": 175,
+      "length": 463,
+      "runs": [
+        {
+          "seed": 137,
+          "correct": {
+            "MiniRocket": 171,
+            "MultiRocket": 172,
+            "mean": 172,
+            "class_gate": 173,
+            "class_gate_residual": 173,
+            "class_gate_raw": 173
+          },
+          "weights_two": [
+            0.4,
+            0.6
+          ],
+          "weights_residual": [
+            0.4,
+            0.6,
+            0.0
+          ],
+          "weights_raw": [
+            0.1,
+            0.6,
+            0.3
+          ]
+        },
+        {
+          "seed": 281,
+          "correct": {
+            "MiniRocket": 172,
+            "MultiRocket": 173,
+            "mean": 173,
+            "class_gate": 173,
+            "class_gate_residual": 173,
+            "class_gate_raw": 173
+          },
+          "weights_two": [
+            0.2,
+            0.8
+          ],
+          "weights_residual": [
+            0.1,
+            0.8,
+            0.1
+          ],
+          "weights_raw": [
+            0.0,
+            0.8,
+            0.2
+          ]
+        },
+        {
+          "seed": 523,
+          "correct": {
+            "MiniRocket": 170,
+            "MultiRocket": 172,
+            "mean": 172,
+            "class_gate": 172,
+            "class_gate_residual": 172,
+            "class_gate_raw": 172
+          },
+          "weights_two": [
+            0.3,
+            0.7
+          ],
+          "weights_residual": [
+            0.3,
+            0.7,
+            0.0
+          ],
+          "weights_raw": [
+            0.0,
+            0.7,
+            0.3
+          ]
+        },
+        {
+          "seed": 733,
+          "correct": {
+            "MiniRocket": 171,
+            "MultiRocket": 172,
+            "mean": 173,
+            "class_gate": 173,
+            "class_gate_residual": 173,
+            "class_gate_raw": 172
+          },
+          "weights_two": [
+            0.2,
+            0.8
+          ],
+          "weights_residual": [
+            0.2,
+            0.8,
+            0.0
+          ],
+          "weights_raw": [
+            0.1,
+            0.8,
+            0.1
+          ]
+        },
+        {
+          "seed": 947,
+          "correct": {
+            "MiniRocket": 171,
+            "MultiRocket": 172,
+            "mean": 172,
+            "class_gate": 172,
+            "class_gate_residual": 172,
+            "class_gate_raw": 172
+          },
+          "weights_two": [
+            0.4,
+            0.6
+          ],
+          "weights_residual": [
+            0.3,
+            0.6,
+            0.1
+          ],
+          "weights_raw": [
+            0.4,
+            0.6,
+            0.0
+          ]
+        }
+      ]
+    },
+    "Lightning2": {
+      "train": 60,
+      "test": 61,
+      "length": 637,
+      "runs": [
+        {
+          "seed": 137,
+          "correct": {
+            "MiniRocket": 47,
+            "MultiRocket": 43,
+            "mean": 47,
+            "class_gate": 47,
+            "class_gate_residual": 46,
+            "class_gate_raw": 47
+          },
+          "weights_two": [
+            0.8,
+            0.2
+          ],
+          "weights_residual": [
+            0.7,
+            0.2,
+            0.1
+          ],
+          "weights_raw": [
+            0.8,
+            0.2,
+            0.0
+          ]
+        },
+        {
+          "seed": 281,
+          "correct": {
+            "MiniRocket": 47,
+            "MultiRocket": 44,
+            "mean": 47,
+            "class_gate": 44,
+            "class_gate_residual": 44,
+            "class_gate_raw": 44
+          },
+          "weights_two": [
+            0.0,
+            1.0
+          ],
+          "weights_residual": [
+            0.0,
+            0.8,
+            0.2
+          ],
+          "weights_raw": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 523,
+          "correct": {
+            "MiniRocket": 46,
+            "MultiRocket": 45,
+            "mean": 46,
+            "class_gate": 45,
+            "class_gate_residual": 45,
+            "class_gate_raw": 46
+          },
+          "weights_two": [
+            0.3,
+            0.7
+          ],
+          "weights_residual": [
+            0.0,
+            0.5,
+            0.5
+          ],
+          "weights_raw": [
+            0.0,
+            0.6,
+            0.4
+          ]
+        },
+        {
+          "seed": 733,
+          "correct": {
+            "MiniRocket": 46,
+            "MultiRocket": 44,
+            "mean": 46,
+            "class_gate": 46,
+            "class_gate_residual": 46,
+            "class_gate_raw": 46
+          },
+          "weights_two": [
+            0.9,
+            0.1
+          ],
+          "weights_residual": [
+            0.5,
+            0.0,
+            0.5
+          ],
+          "weights_raw": [
+            0.9,
+            0.1,
+            0.0
+          ]
+        },
+        {
+          "seed": 947,
+          "correct": {
+            "MiniRocket": 46,
+            "MultiRocket": 44,
+            "mean": 46,
+            "class_gate": 46,
+            "class_gate_residual": 48,
+            "class_gate_raw": 46
+          },
+          "weights_two": [
+            0.4,
+            0.6
+          ],
+          "weights_residual": [
+            0.0,
+            0.2,
+            0.8
+          ],
+          "weights_raw": [
+            0.4,
+            0.6,
+            0.0
+          ]
+        }
+      ]
+    },
+    "MiddlePhalanxOutlineCorrect": {
+      "oof_rows": 600,
+      "train": 600,
+      "test": 291,
+      "length": 80,
+      "runs": [
+        {
+          "seed": 137,
+          "correct": {
+            "MiniRocket": 247,
+            "MultiRocket": 246,
+            "mean": 249,
+            "class_gate": 248,
+            "class_gate_residual": 249,
+            "class_gate_raw": 249
+          },
+          "weights_two": [
+            0.1,
+            0.9
+          ],
+          "weights_residual": [
+            0.0,
+            0.7,
+            0.3
+          ],
+          "weights_raw": [
+            0.1,
+            0.8,
+            0.1
+          ]
+        },
+        {
+          "seed": 281,
+          "correct": {
+            "MiniRocket": 243,
+            "MultiRocket": 246,
+            "mean": 246,
+            "class_gate": 245,
+            "class_gate_residual": 247,
+            "class_gate_raw": 246
+          },
+          "weights_two": [
+            0.2,
+            0.8
+          ],
+          "weights_residual": [
+            0.1,
+            0.7,
+            0.2
+          ],
+          "weights_raw": [
+            0.0,
+            0.6,
+            0.4
+          ]
+        },
+        {
+          "seed": 523,
+          "correct": {
+            "MiniRocket": 249,
+            "MultiRocket": 251,
+            "mean": 247,
+            "class_gate": 246,
+            "class_gate_residual": 251,
+            "class_gate_raw": 248
+          },
+          "weights_two": [
+            0.3,
+            0.7
+          ],
+          "weights_residual": [
+            0.2,
+            0.6,
+            0.2
+          ],
+          "weights_raw": [
+            0.1,
+            0.7,
+            0.2
+          ]
+        },
+        {
+          "seed": 733,
+          "correct": {
+            "MiniRocket": 246,
+            "MultiRocket": 248,
+            "mean": 249,
+            "class_gate": 250,
+            "class_gate_residual": 249,
+            "class_gate_raw": 250
+          },
+          "weights_two": [
+            0.3,
+            0.7
+          ],
+          "weights_residual": [
+            0.1,
+            0.6,
+            0.3
+          ],
+          "weights_raw": [
+            0.3,
+            0.7,
+            0.0
+          ]
+        },
+        {
+          "seed": 947,
+          "correct": {
+            "MiniRocket": 245,
+            "MultiRocket": 249,
+            "mean": 248,
+            "class_gate": 249,
+            "class_gate_residual": 248,
+            "class_gate_raw": 249
+          },
+          "weights_two": [
+            0.3,
+            0.7
+          ],
+          "weights_residual": [
+            0.1,
+            0.6,
+            0.3
+          ],
+          "weights_raw": [
+            0.3,
+            0.7,
+            0.0
+          ]
+        }
+      ]
+    },
+    "ShapeletSim": {
+      "train": 20,
+      "test": 180,
+      "length": 500,
+      "runs": [
+        {
+          "seed": 137,
+          "correct": {
+            "MiniRocket": 180,
+            "MultiRocket": 180,
+            "mean": 180,
+            "class_gate": 180,
+            "class_gate_residual": 180,
+            "class_gate_raw": 180
+          },
+          "weights_two": [
+            0.0,
+            1.0
+          ],
+          "weights_residual": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "weights_raw": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 281,
+          "correct": {
+            "MiniRocket": 180,
+            "MultiRocket": 180,
+            "mean": 180,
+            "class_gate": 180,
+            "class_gate_residual": 180,
+            "class_gate_raw": 180
+          },
+          "weights_two": [
+            0.0,
+            1.0
+          ],
+          "weights_residual": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "weights_raw": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 523,
+          "correct": {
+            "MiniRocket": 180,
+            "MultiRocket": 180,
+            "mean": 180,
+            "class_gate": 180,
+            "class_gate_residual": 180,
+            "class_gate_raw": 180
+          },
+          "weights_two": [
+            0.0,
+            1.0
+          ],
+          "weights_residual": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "weights_raw": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 733,
+          "correct": {
+            "MiniRocket": 180,
+            "MultiRocket": 180,
+            "mean": 180,
+            "class_gate": 180,
+            "class_gate_residual": 180,
+            "class_gate_raw": 180
+          },
+          "weights_two": [
+            0.0,
+            1.0
+          ],
+          "weights_residual": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "weights_raw": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 947,
+          "correct": {
+            "MiniRocket": 180,
+            "MultiRocket": 180,
+            "mean": 180,
+            "class_gate": 180,
+            "class_gate_residual": 180,
+            "class_gate_raw": 180
+          },
+          "weights_two": [
+            0.0,
+            1.0
+          ],
+          "weights_residual": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "weights_raw": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    "ToeSegmentation1": {
+      "oof_rows": 40,
+      "train": 40,
+      "test": 228,
+      "length": 277,
+      "runs": [
+        {
+          "seed": 137,
+          "correct": {
+            "MiniRocket": 218,
+            "MultiRocket": 217,
+            "mean": 220,
+            "class_gate": 218,
+            "class_gate_residual": 218,
+            "class_gate_raw": 218
+          },
+          "weights_two": [
+            1.0,
+            0.0
+          ],
+          "weights_residual": [
+            0.9,
+            0.0,
+            0.1
+          ],
+          "weights_raw": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 281,
+          "correct": {
+            "MiniRocket": 218,
+            "MultiRocket": 217,
+            "mean": 219,
+            "class_gate": 218,
+            "class_gate_residual": 218,
+            "class_gate_raw": 218
+          },
+          "weights_two": [
+            1.0,
+            0.0
+          ],
+          "weights_residual": [
+            0.9,
+            0.0,
+            0.1
+          ],
+          "weights_raw": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 523,
+          "correct": {
+            "MiniRocket": 219,
+            "MultiRocket": 217,
+            "mean": 220,
+            "class_gate": 219,
+            "class_gate_residual": 217,
+            "class_gate_raw": 219
+          },
+          "weights_two": [
+            0.6,
+            0.4
+          ],
+          "weights_residual": [
+            0.6,
+            0.0,
+            0.4
+          ],
+          "weights_raw": [
+            0.0,
+            0.4,
+            0.6
+          ]
+        },
+        {
+          "seed": 733,
+          "correct": {
+            "MiniRocket": 219,
+            "MultiRocket": 217,
+            "mean": 219,
+            "class_gate": 219,
+            "class_gate_residual": 218,
+            "class_gate_raw": 219
+          },
+          "weights_two": [
+            0.2,
+            0.8
+          ],
+          "weights_residual": [
+            0.2,
+            0.6,
+            0.2
+          ],
+          "weights_raw": [
+            0.2,
+            0.8,
+            0.0
+          ]
+        },
+        {
+          "seed": 947,
+          "correct": {
+            "MiniRocket": 218,
+            "MultiRocket": 217,
+            "mean": 220,
+            "class_gate": 220,
+            "class_gate_residual": 217,
+            "class_gate_raw": 220
+          },
+          "weights_two": [
+            0.2,
+            0.8
+          ],
+          "weights_residual": [
+            0.1,
+            0.7,
+            0.2
+          ],
+          "weights_raw": [
+            0.2,
+            0.8,
+            0.0
+          ]
+        }
+      ]
+    },
+    "Wine": {
+      "train": 57,
+      "test": 54,
+      "length": 234,
+      "runs": [
+        {
+          "seed": 137,
+          "correct": {
+            "MiniRocket": 47,
+            "MultiRocket": 49,
+            "mean": 49,
+            "class_gate": 47,
+            "class_gate_residual": 47,
+            "class_gate_raw": 46
+          },
+          "weights_two": [
+            1.0,
+            0.0
+          ],
+          "weights_residual": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "weights_raw": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "seed": 281,
+          "correct": {
+            "MiniRocket": 46,
+            "MultiRocket": 49,
+            "mean": 49,
+            "class_gate": 46,
+            "class_gate_residual": 46,
+            "class_gate_raw": 46
+          },
+          "weights_two": [
+            1.0,
+            0.0
+          ],
+          "weights_residual": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "weights_raw": [
+            0.9,
+            0.0,
+            0.1
+          ]
+        },
+        {
+          "seed": 523,
+          "correct": {
+            "MiniRocket": 46,
+            "MultiRocket": 48,
+            "mean": 48,
+            "class_gate": 46,
+            "class_gate_residual": 46,
+            "class_gate_raw": 46
+          },
+          "weights_two": [
+            1.0,
+            0.0
+          ],
+          "weights_residual": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "weights_raw": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 733,
+          "correct": {
+            "MiniRocket": 46,
+            "MultiRocket": 48,
+            "mean": 47,
+            "class_gate": 46,
+            "class_gate_residual": 46,
+            "class_gate_raw": 44
+          },
+          "weights_two": [
+            1.0,
+            0.0
+          ],
+          "weights_residual": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "weights_raw": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "seed": 947,
+          "correct": {
+            "MiniRocket": 46,
+            "MultiRocket": 46,
+            "mean": 49,
+            "class_gate": 46,
+            "class_gate_residual": 46,
+            "class_gate_raw": 46
+          },
+          "weights_two": [
+            1.0,
+            0.0
+          ],
+          "weights_residual": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "weights_raw": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    "WormsTwoClass": {
+      "oof_rows": 181,
+      "train": 181,
+      "test": 77,
+      "length": 900,
+      "runs": [
+        {
+          "seed": 137,
+          "correct": {
+            "MiniRocket": 60,
+            "MultiRocket": 60,
+            "mean": 61,
+            "class_gate": 61,
+            "class_gate_residual": 61,
+            "class_gate_raw": 61
+          },
+          "weights_two": [
+            0.8,
+            0.2
+          ],
+          "weights_residual": [
+            0.7,
+            0.2,
+            0.1
+          ],
+          "weights_raw": [
+            0.8,
+            0.2,
+            0.0
+          ]
+        },
+        {
+          "seed": 281,
+          "correct": {
+            "MiniRocket": 59,
+            "MultiRocket": 60,
+            "mean": 60,
+            "class_gate": 60,
+            "class_gate_residual": 60,
+            "class_gate_raw": 60
+          },
+          "weights_two": [
+            0.4,
+            0.6
+          ],
+          "weights_residual": [
+            0.4,
+            0.6,
+            0.0
+          ],
+          "weights_raw": [
+            0.4,
+            0.6,
+            0.0
+          ]
+        },
+        {
+          "seed": 523,
+          "correct": {
+            "MiniRocket": 60,
+            "MultiRocket": 61,
+            "mean": 61,
+            "class_gate": 61,
+            "class_gate_residual": 61,
+            "class_gate_raw": 60
+          },
+          "weights_two": [
+            0.2,
+            0.8
+          ],
+          "weights_residual": [
+            0.2,
+            0.8,
+            0.0
+          ],
+          "weights_raw": [
+            0.0,
+            0.7,
+            0.3
+          ]
+        },
+        {
+          "seed": 733,
+          "correct": {
+            "MiniRocket": 62,
+            "MultiRocket": 61,
+            "mean": 61,
+            "class_gate": 61,
+            "class_gate_residual": 61,
+            "class_gate_raw": 60
+          },
+          "weights_two": [
+            0.5,
+            0.5
+          ],
+          "weights_residual": [
+            0.5,
+            0.5,
+            0.0
+          ],
+          "weights_raw": [
+            0.0,
+            0.4,
+            0.6
+          ]
+        },
+        {
+          "seed": 947,
+          "correct": {
+            "MiniRocket": 60,
+            "MultiRocket": 60,
+            "mean": 59,
+            "class_gate": 60,
+            "class_gate_residual": 60,
+            "class_gate_raw": 62
+          },
+          "weights_two": [
+            0.7,
+            0.3
+          ],
+          "weights_residual": [
+            0.7,
+            0.3,
+            0.0
+          ],
+          "weights_raw": [
+            0.0,
+            0.2,
+            0.8
+          ]
+        }
+      ]
+    }
+  },
+  "means": {
+    "BeetleFly": {
+      "MiniRocket": 0.89,
+      "MultiRocket": 0.8800000000000001,
+      "mean": 0.9,
+      "class_gate": 0.8800000000000001,
+      "class_gate_residual": 0.89,
+      "class_gate_raw": 0.8800000000000001
+    },
+    "DiatomSizeReduction": {
+      "MiniRocket": 0.9274509803921569,
+      "MultiRocket": 0.9633986928104575,
+      "mean": 0.9359477124183005,
+      "class_gate": 0.9607843137254902,
+      "class_gate_residual": 0.9725490196078432,
+      "class_gate_raw": 0.9607843137254902
+    },
+    "FaceAll": {
+      "MiniRocket": 0.8044970414201182,
+      "MultiRocket": 0.8026035502958581,
+      "mean": 0.8033136094674556,
+      "class_gate": 0.8030769230769231,
+      "class_gate_residual": 0.8030769230769231,
+      "class_gate_raw": 0.8035502958579882
+    },
+    "Fish": {
+      "MiniRocket": 0.9771428571428571,
+      "MultiRocket": 0.984,
+      "mean": 0.9851428571428572,
+      "class_gate": 0.9862857142857142,
+      "class_gate_residual": 0.9862857142857142,
+      "class_gate_raw": 0.9851428571428572
+    },
+    "Lightning2": {
+      "MiniRocket": 0.760655737704918,
+      "MultiRocket": 0.7213114754098361,
+      "mean": 0.760655737704918,
+      "class_gate": 0.7475409836065574,
+      "class_gate_residual": 0.7508196721311475,
+      "class_gate_raw": 0.7508196721311475
+    },
+    "MiddlePhalanxOutlineCorrect": {
+      "MiniRocket": 0.845360824742268,
+      "MultiRocket": 0.852233676975945,
+      "mean": 0.8515463917525774,
+      "class_gate": 0.8508591065292096,
+      "class_gate_residual": 0.8549828178694159,
+      "class_gate_raw": 0.8536082474226804
+    },
+    "ShapeletSim": {
+      "MiniRocket": 1.0,
+      "MultiRocket": 1.0,
+      "mean": 1.0,
+      "class_gate": 1.0,
+      "class_gate_residual": 1.0,
+      "class_gate_raw": 1.0
+    },
+    "ToeSegmentation1": {
+      "MiniRocket": 0.9578947368421052,
+      "MultiRocket": 0.9517543859649122,
+      "mean": 0.9631578947368421,
+      "class_gate": 0.9596491228070176,
+      "class_gate_residual": 0.9543859649122807,
+      "class_gate_raw": 0.9596491228070176
+    },
+    "Wine": {
+      "MiniRocket": 0.8555555555555556,
+      "MultiRocket": 0.8888888888888888,
+      "mean": 0.8962962962962963,
+      "class_gate": 0.8555555555555556,
+      "class_gate_residual": 0.8555555555555556,
+      "class_gate_raw": 0.8444444444444444
+    },
+    "WormsTwoClass": {
+      "MiniRocket": 0.7818181818181819,
+      "MultiRocket": 0.7844155844155843,
+      "mean": 0.7844155844155843,
+      "class_gate": 0.787012987012987,
+      "class_gate_residual": 0.787012987012987,
+      "class_gate_raw": 0.787012987012987
+    }
+  },
+  "macro": {
+    "MiniRocket": 0.8800375915618159,
+    "MultiRocket": 0.8828606254761482,
+    "mean": 0.8880476083934831,
+    "class_gate": 0.8830764706599457,
+    "class_gate_residual": 0.8854668654451869,
+    "class_gate_raw": 0.8825011940544613
+  },
+  "primary": {
+    "mean_pp": 0.29656713907300003,
+    "ci95_pp": [
+      -0.02560639818769999,
+      0.6581969166389995
+    ],
+    "wins": 5,
+    "ties": 3,
+    "losses": 2,
+    "sign_p": 0.453125,
+    "bootstrap_tasks": 10,
+    "resamples": 20000
+  },
+  "without_singleton_task": {
+    "mean_pp": 0.19880008916555555,
+    "ci95_pp": [
+      -0.09950704179999999,
+      0.5292060965477778
+    ],
+    "wins": 4,
+    "ties": 3,
+    "losses": 2,
+    "sign_p": 0.6875,
+    "bootstrap_tasks": 9,
+    "resamples": 20000
+  }
+}

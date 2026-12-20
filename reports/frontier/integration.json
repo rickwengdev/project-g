@@ -1,0 +1,16 @@
+{
+  "subjects": 2,
+  "mode": "coreml",
+  "states": [
+    "matched",
+    "unknown"
+  ],
+  "r100_used": [
+    true,
+    true
+  ],
+  "age_models": [
+    "native+mivolo_v2",
+    "native+mivolo_v2"
+  ]
+}

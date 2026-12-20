@@ -1,0 +1,470 @@
+{
+  "calibration_impostors": 207,
+  "known": 710,
+  "unknown": 410,
+  "fallback_known": 0.21971830985915494,
+  "fallback_unknown": 1.0,
+  "fallback_all": 0.5053571428571428,
+  "targets": {
+    "0.01": {
+      "mbf_raw": {
+        "threshold": 0.32135939598083496,
+        "known_probes": 710,
+        "unknown_probes": 410,
+        "missed_known": 0,
+        "rank1": 0.9788732394366197,
+        "dir": 0.9492957746478873,
+        "fpir": 0.004878048780487805,
+        "false_positives": 2,
+        "wrong_name_when_known": 0
+      },
+      "mbf_flip": {
+        "threshold": 0.3189757168292999,
+        "known_probes": 710,
+        "unknown_probes": 410,
+        "missed_known": 0,
+        "rank1": 0.9788732394366197,
+        "dir": 0.9478873239436619,
+        "fpir": 0.004878048780487805,
+        "false_positives": 2,
+        "wrong_name_when_known": 0
+      },
+      "native": {
+        "threshold": 0.30690526962280273,
+        "known_probes": 710,
+        "unknown_probes": 410,
+        "missed_known": 0,
+        "rank1": 0.9788732394366197,
+        "dir": 0.9535211267605633,
+        "fpir": 0.004878048780487805,
+        "false_positives": 2,
+        "wrong_name_when_known": 0,
+        "paired_minus_mbf_flip": {
+          "delta": [
+            0.0,
+            0.005633802816901409
+          ],
+          "ci95": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.012821428571428565
+            ]
+          ]
+        }
+      },
+      "r100_raw": {
+        "threshold": 0.3029578626155853,
+        "known_probes": 710,
+        "unknown_probes": 410,
+        "missed_known": 0,
+        "rank1": 0.9830985915492958,
+        "dir": 0.9732394366197183,
+        "fpir": 0.0024390243902439024,
+        "false_positives": 1,
+        "wrong_name_when_known": 0
+      },
+      "r100_flip": {
+        "threshold": 0.30939286947250366,
+        "known_probes": 710,
+        "unknown_probes": 410,
+        "missed_known": 0,
+        "rank1": 0.9830985915492958,
+        "dir": 0.9732394366197183,
+        "fpir": 0.004878048780487805,
+        "false_positives": 2,
+        "wrong_name_when_known": 0
+      },
+      "r50_raw": {
+        "threshold": 0.29530420899391174,
+        "known_probes": 710,
+        "unknown_probes": 410,
+        "missed_known": 0,
+        "rank1": 0.9802816901408451,
+        "dir": 0.9732394366197183,
+        "fpir": 0.0024390243902439024,
+        "false_positives": 1,
+        "wrong_name_when_known": 0
+      },
+      "r50_flip": {
+        "threshold": 0.29079148173332214,
+        "known_probes": 710,
+        "unknown_probes": 410,
+        "missed_known": 0,
+        "rank1": 0.9830985915492958,
+        "dir": 0.9732394366197183,
+        "fpir": 0.0024390243902439024,
+        "false_positives": 1,
+        "wrong_name_when_known": 0
+      },
+      "cascade_single": {
+        "threshold": 0.296758234500885,
+        "known_probes": 710,
+        "unknown_probes": 410,
+        "missed_known": 0,
+        "rank1": 0.9830985915492958,
+        "dir": 0.9732394366197183,
+        "fpir": 0.0,
+        "false_positives": 0,
+        "wrong_name_when_known": 0,
+        "paired_minus_r100_raw": {
+          "delta": [
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "paired_minus_native": {
+          "delta": [
+            0.004225352112676056,
+            0.01971830985915493
+          ],
+          "ci95": [
+            [
+              0.0,
+              0.009749303621169917
+            ],
+            [
+              0.010201869765247139,
+              0.029331662832730847
+            ]
+          ]
+        }
+      },
+      "always_fused": {
+        "threshold": 0.2954559624195099,
+        "known_probes": 710,
+        "unknown_probes": 410,
+        "missed_known": 0,
+        "rank1": 0.9830985915492958,
+        "dir": 0.9732394366197183,
+        "fpir": 0.0024390243902439024,
+        "false_positives": 1,
+        "wrong_name_when_known": 0
+      },
+      "cascade": {
+        "threshold": 0.2954559624195099,
+        "known_probes": 710,
+        "unknown_probes": 410,
+        "missed_known": 0,
+        "rank1": 0.9830985915492958,
+        "dir": 0.9732394366197183,
+        "fpir": 0.0024390243902439024,
+        "false_positives": 1,
+        "wrong_name_when_known": 0,
+        "paired_minus_native": {
+          "delta": [
+            0.004225352112676056,
+            0.01971830985915493
+          ],
+          "ci95": [
+            [
+              0.0,
+              0.009749303621169917
+            ],
+            [
+              0.010201869765247139,
+              0.029331662832730847
+            ]
+          ]
+        },
+        "paired_minus_r100_flip": {
+          "delta": [
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      },
+      "r50_r100": {
+        "threshold": 0.3003099858760834,
+        "known_probes": 710,
+        "unknown_probes": 410,
+        "missed_known": 0,
+        "rank1": 0.9830985915492958,
+        "dir": 0.971830985915493,
+        "fpir": 0.0024390243902439024,
+        "false_positives": 1,
+        "wrong_name_when_known": 0
+      },
+      "three_way": {
+        "threshold": 0.28956693410873413,
+        "known_probes": 710,
+        "unknown_probes": 410,
+        "missed_known": 0,
+        "rank1": 0.9830985915492958,
+        "dir": 0.9746478873239437,
+        "fpir": 0.0024390243902439024,
+        "false_positives": 1,
+        "wrong_name_when_known": 0,
+        "paired_minus_r100_flip": {
+          "delta": [
+            0.0,
+            0.0014084507042253522
+          ],
+          "ci95": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.004299240064781356
+            ]
+          ]
+        }
+      }
+    },
+    "0.005": {
+      "mbf_raw": {
+        "threshold": 0.32889261841773987,
+        "known_probes": 710,
+        "unknown_probes": 410,
+        "missed_known": 0,
+        "rank1": 0.9788732394366197,
+        "dir": 0.9422535211267605,
+        "fpir": 0.0024390243902439024,
+        "false_positives": 1,
+        "wrong_name_when_known": 0
+      },
+      "mbf_flip": {
+        "threshold": 0.3410179913043976,
+        "known_probes": 710,
+        "unknown_probes": 410,
+        "missed_known": 0,
+        "rank1": 0.9788732394366197,
+        "dir": 0.9394366197183098,
+        "fpir": 0.0,
+        "false_positives": 0,
+        "wrong_name_when_known": 0
+      },
+      "native": {
+        "threshold": 0.3102598786354065,
+        "known_probes": 710,
+        "unknown_probes": 410,
+        "missed_known": 0,
+        "rank1": 0.9788732394366197,
+        "dir": 0.9535211267605633,
+        "fpir": 0.0024390243902439024,
+        "false_positives": 1,
+        "wrong_name_when_known": 0,
+        "paired_minus_mbf_flip": {
+          "delta": [
+            0.0,
+            0.014084507042253521
+          ],
+          "ci95": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.002777777777777778,
+              0.03089887640449438
+            ]
+          ]
+        }
+      },
+      "r100_raw": {
+        "threshold": 0.3081927001476288,
+        "known_probes": 710,
+        "unknown_probes": 410,
+        "missed_known": 0,
+        "rank1": 0.9830985915492958,
+        "dir": 0.9732394366197183,
+        "fpir": 0.0024390243902439024,
+        "false_positives": 1,
+        "wrong_name_when_known": 0
+      },
+      "r100_flip": {
+        "threshold": 0.3144473731517792,
+        "known_probes": 710,
+        "unknown_probes": 410,
+        "missed_known": 0,
+        "rank1": 0.9830985915492958,
+        "dir": 0.9732394366197183,
+        "fpir": 0.0024390243902439024,
+        "false_positives": 1,
+        "wrong_name_when_known": 0
+      },
+      "r50_raw": {
+        "threshold": 0.30458101630210876,
+        "known_probes": 710,
+        "unknown_probes": 410,
+        "missed_known": 0,
+        "rank1": 0.9802816901408451,
+        "dir": 0.9704225352112676,
+        "fpir": 0.0,
+        "false_positives": 0,
+        "wrong_name_when_known": 0
+      },
+      "r50_flip": {
+        "threshold": 0.30898046493530273,
+        "known_probes": 710,
+        "unknown_probes": 410,
+        "missed_known": 0,
+        "rank1": 0.9830985915492958,
+        "dir": 0.971830985915493,
+        "fpir": 0.0,
+        "false_positives": 0,
+        "wrong_name_when_known": 0
+      },
+      "cascade_single": {
+        "threshold": 0.30400559306144714,
+        "known_probes": 710,
+        "unknown_probes": 410,
+        "missed_known": 0,
+        "rank1": 0.9830985915492958,
+        "dir": 0.9732394366197183,
+        "fpir": 0.0,
+        "false_positives": 0,
+        "wrong_name_when_known": 0,
+        "paired_minus_r100_raw": {
+          "delta": [
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "paired_minus_native": {
+          "delta": [
+            0.004225352112676056,
+            0.01971830985915493
+          ],
+          "ci95": [
+            [
+              0.0,
+              0.009749303621169917
+            ],
+            [
+              0.010201869765247139,
+              0.029331662832730847
+            ]
+          ]
+        }
+      },
+      "always_fused": {
+        "threshold": 0.30869659781455994,
+        "known_probes": 710,
+        "unknown_probes": 410,
+        "missed_known": 0,
+        "rank1": 0.9830985915492958,
+        "dir": 0.9732394366197183,
+        "fpir": 0.0,
+        "false_positives": 0,
+        "wrong_name_when_known": 0
+      },
+      "cascade": {
+        "threshold": 0.30869659781455994,
+        "known_probes": 710,
+        "unknown_probes": 410,
+        "missed_known": 0,
+        "rank1": 0.9830985915492958,
+        "dir": 0.9732394366197183,
+        "fpir": 0.0,
+        "false_positives": 0,
+        "wrong_name_when_known": 0,
+        "paired_minus_native": {
+          "delta": [
+            0.004225352112676056,
+            0.01971830985915493
+          ],
+          "ci95": [
+            [
+              0.0,
+              0.009749303621169917
+            ],
+            [
+              0.010201869765247139,
+              0.029331662832730847
+            ]
+          ]
+        },
+        "paired_minus_r100_flip": {
+          "delta": [
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      },
+      "r50_r100": {
+        "threshold": 0.30308011174201965,
+        "known_probes": 710,
+        "unknown_probes": 410,
+        "missed_known": 0,
+        "rank1": 0.9830985915492958,
+        "dir": 0.971830985915493,
+        "fpir": 0.0024390243902439024,
+        "false_positives": 1,
+        "wrong_name_when_known": 0
+      },
+      "three_way": {
+        "threshold": 0.3019587993621826,
+        "known_probes": 710,
+        "unknown_probes": 410,
+        "missed_known": 0,
+        "rank1": 0.9830985915492958,
+        "dir": 0.9732394366197183,
+        "fpir": 0.0,
+        "false_positives": 0,
+        "wrong_name_when_known": 0,
+        "paired_minus_r100_flip": {
+          "delta": [
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

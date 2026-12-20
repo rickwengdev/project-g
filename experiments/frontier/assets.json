@@ -1,0 +1,67 @@
+{
+  "mivolo": {
+    "url": "https://huggingface.co/Sam-Apostel/mivolo-v2-age-onnx/resolve/8eb4cd8f5dd4bd28df2c9a43b24bc54d6d139d36/mivolo_v2_age.onnx",
+    "bytes": 117773501,
+    "sha256": "2db5e05be33b3f120518a86f29a4a65eb0a01c2967219b8787a7dead9b796951"
+  },
+  "r100": {
+    "url": "https://huggingface.co/immich-app/antelopev2/resolve/51ca7e153bccebdbae224779e23c9c243e2fec85/recognition/model.onnx",
+    "bytes": 260665334,
+    "sha256": "4ab1d6435d639628a6f3e5008dd4f929edf4c4124b1a7169e1048f9fef534cdf"
+  },
+  "r50": {
+    "url": "https://huggingface.co/immich-app/buffalo_l/resolve/d09715916a0778919a770c343533641e250b8699/recognition/model.onnx",
+    "bytes": 174383860,
+    "sha256": "4c06341c33c2ca1f86781dab0e829f88ad5b64be9fba56e56bc9ebdefc619e43"
+  },
+  "retina50": {
+    "url": "https://huggingface.co/nakamura196/retinaface-r50-onnx/resolve/b4181a5aca26d7ccf0e236c7c6d9acf5d9c78f2b/retinaface_r50.onnx",
+    "bytes": 109110500,
+    "sha256": "ea3f7d12894980d52d3fd7f3f5cab463d48e9cfbcc06f40616bdeeab3e3f31d1"
+  },
+  "scrfd10": {
+    "url": "https://huggingface.co/RuteNL/SCRFD-face-detection-ONNX/resolve/3d9a1b3bc9f8a50635817929118fb9184f5bc30b/10g_bnkps.onnx",
+    "bytes": 16923827,
+    "sha256": "5838f7fe053675b1c7a08b633df49e7af5495cee0493c7dcf6697200b85b5b91"
+  },
+  "scrfd25": {
+    "url": "https://huggingface.co/RuteNL/SCRFD-face-detection-ONNX/resolve/3d9a1b3bc9f8a50635817929118fb9184f5bc30b/2.5g_bnkps.onnx",
+    "bytes": 3291737,
+    "sha256": "3f1ac54e769cb5fd76eda11ac3c088eed78d1f51a935a839d04d49b0e770219e"
+  },
+  "scrfd34": {
+    "url": "https://huggingface.co/RuteNL/SCRFD-face-detection-ONNX/resolve/3d9a1b3bc9f8a50635817929118fb9184f5bc30b/34g_gnkps.onnx",
+    "bytes": 39424525,
+    "sha256": "aa19f0e7f4d120d4cf990086639ab74a0136adceaebd232e0dc4745e0cfd4257"
+  },
+  "wider_easy_val.mat": {
+    "url": "https://huggingface.co/amd/retinaface/resolve/7b695077cf7d5fcfed590fb4c6184d05247d5f05/widerface_evaluate/ground_truth/wider_easy_val.mat",
+    "bytes": 409036,
+    "sha256": "c2fb672d16f75653eb89fb8bc437a7d060896a71cd7a65c1a5a3e4479024099c"
+  },
+  "wider_face_val.mat": {
+    "url": "https://huggingface.co/amd/retinaface/resolve/7b695077cf7d5fcfed590fb4c6184d05247d5f05/widerface_evaluate/ground_truth/wider_face_val.mat",
+    "bytes": 397768,
+    "sha256": "1dfe6a9853950f9dde256b5e8bb75d8f272e6bc02a15ae1968f5a9b883f458cb"
+  },
+  "wider_hard_val.mat": {
+    "url": "https://huggingface.co/amd/retinaface/resolve/7b695077cf7d5fcfed590fb4c6184d05247d5f05/widerface_evaluate/ground_truth/wider_hard_val.mat",
+    "bytes": 424085,
+    "sha256": "bb1af19dc5bc4dd9517dd8ae8096326c68175f2c3411763bdd4f23fa98638b78"
+  },
+  "wider_medium_val.mat": {
+    "url": "https://huggingface.co/amd/retinaface/resolve/7b695077cf7d5fcfed590fb4c6184d05247d5f05/widerface_evaluate/ground_truth/wider_medium_val.mat",
+    "bytes": 412725,
+    "sha256": "4a031970bc132cef5cfacd05068aabcf4fe15d4a31a1e9f4f00eb134fdf449c1"
+  },
+  "lfw.tgz": {
+    "url": "https://ndownloader.figshare.com/files/5976018",
+    "sha256": "055f7d9c632d7370e6fb4afc7468d40f970c34a80d4c6f50ffec63f5a8d536c0",
+    "bytes": 180566744
+  },
+  "pairs.txt": {
+    "url": "https://ndownloader.figshare.com/files/5976006",
+    "sha256": "ea42330c62c92989f9d7c03237ed5d591365e89b3e649747777b70e692dc1592",
+    "bytes": 155335
+  }
+}
