@@ -66,6 +66,19 @@ class DetectionOnly:
 
         if not LOW <= threshold <= 1:
             raise ValueError("偵測分數門檻需在 0.05 到 1 之間。")
+        if variant in ("robust", "motion", "rank_only", "protected"):
+            if backbone != "scrfd34plain":
+                raise ValueError("跨域排序只適用於 --backbone scrfd34plain。")
+            if variant == "protected":
+                from experiments.robust.follow import detector as protected_detector
+
+                self.det = protected_detector(coreml)
+            else:
+                from experiments.robust.infer import model as rank_detector
+
+                self.det = rank_detector(variant, coreml)
+            self.threshold = threshold
+            return
         if variant in ("start", "selected", "balanced", "geometry"):
             if backbone != "scrfd34plain":
                 raise ValueError("方向修正只適用於 --backbone scrfd34plain。")
@@ -75,9 +88,7 @@ class DetectionOnly:
             self.threshold = threshold
             return
         if backbone == "scrfd34plain" and variant not in ("original", "center"):
-            raise ValueError(
-                "無關鍵點版無此設定，請使用 original、center、start、geometry、selected 或 balanced。"
-            )
+            raise ValueError("無關鍵點版不支援 folded 與 margin，請查看 detect --help。")
         path = model_file(backbone) if variant == "original" else artifact(backbone, variant)
         if not path.is_file():
             raise ValueError(f"找不到 {path.name}，請先依 experiments/single/README.md 建立模型。")
@@ -340,7 +351,20 @@ def main():
     detect.add_argument("--backbone", choices=("scrfd34", "scrfd10", "scrfd34plain"), default="scrfd34")
     detect.add_argument(
         "--variant",
-        choices=("center", "original", "folded", "margin", "start", "geometry", "selected", "balanced"),
+        choices=(
+            "center",
+            "original",
+            "folded",
+            "margin",
+            "start",
+            "geometry",
+            "selected",
+            "balanced",
+            "motion",
+            "rank_only",
+            "robust",
+            "protected",
+        ),
         default="center",
     )
     detect.add_argument("--threshold", type=float, default=0.5, help="顯示門檻，預設 0.5")

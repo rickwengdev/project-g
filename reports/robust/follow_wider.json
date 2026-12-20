@@ -1,0 +1,388 @@
+{
+  "reps": 4000,
+  "seed": 482817,
+  "family": [
+    "stock",
+    "balanced",
+    "robust",
+    "motion",
+    "yolo5m",
+    "yolo11m",
+    "start",
+    "scrfd34",
+    "scrfd10",
+    "retina50"
+  ],
+  "comparisons": 30,
+  "all_positive": false,
+  "all_simultaneous_lower_positive": false,
+  "results": {
+    "selected": {
+      "easy": {
+        "ap": 0.9601005767204212,
+        "selected_minus_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "simultaneous_lower_pp": null
+      },
+      "medium": {
+        "ap": 0.9485211054652745,
+        "selected_minus_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "simultaneous_lower_pp": null
+      },
+      "hard": {
+        "ap": 0.856270279464847,
+        "selected_minus_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "simultaneous_lower_pp": null
+      }
+    },
+    "robust": {
+      "easy": {
+        "ap": 0.9589161170046557,
+        "selected_minus_pp": 0.1184459715765418,
+        "ci95_pp": [
+          0.06433101080219106,
+          0.1646789127260534
+        ],
+        "simultaneous_lower_pp": 0.04127187766651552
+      },
+      "medium": {
+        "ap": 0.9479827910907723,
+        "selected_minus_pp": 0.05383143745021357,
+        "ci95_pp": [
+          0.014761369924068679,
+          0.08864507256992032
+        ],
+        "simultaneous_lower_pp": -0.0004675703321554425
+      },
+      "hard": {
+        "ap": 0.8562258701593041,
+        "selected_minus_pp": 0.004440930554294731,
+        "ci95_pp": [
+          -0.025637847964055382,
+          0.02779939149515298
+        ],
+        "simultaneous_lower_pp": -0.035728534917561006
+      }
+    },
+    "yolo5m": {
+      "easy": {
+        "ap": 0.9532099945732172,
+        "selected_minus_pp": 0.689058214720395,
+        "ci95_pp": [
+          0.2207247559646941,
+          1.1229761399197353
+        ],
+        "simultaneous_lower_pp": 0.049117224682165506
+      },
+      "medium": {
+        "ap": 0.9370107121266906,
+        "selected_minus_pp": 1.1510393338583835,
+        "ci95_pp": [
+          0.654932983393674,
+          1.6328363993481025
+        ],
+        "simultaneous_lower_pp": 0.49070004270862083
+      },
+      "hard": {
+        "ap": 0.855640429029746,
+        "selected_minus_pp": 0.06298504351009981,
+        "ci95_pp": [
+          -0.6120776891972209,
+          0.6020079830766668
+        ],
+        "simultaneous_lower_pp": -0.9958864641303088
+      }
+    },
+    "yolo11m": {
+      "easy": {
+        "ap": 0.9575721367983594,
+        "selected_minus_pp": 0.25284399220617537,
+        "ci95_pp": [
+          -0.1398387777088833,
+          0.5978229139426797
+        ],
+        "simultaneous_lower_pp": -0.3545884033868626
+      },
+      "medium": {
+        "ap": 0.9452482779322937,
+        "selected_minus_pp": 0.3272827532980749,
+        "ci95_pp": [
+          -0.019772736001331115,
+          0.638773675536282
+        ],
+        "simultaneous_lower_pp": -0.1788465426547256
+      },
+      "hard": {
+        "ap": 0.8547459535554662,
+        "selected_minus_pp": 0.1524325909380786,
+        "ci95_pp": [
+          -0.35540817807993036,
+          0.6464037422632624
+        ],
+        "simultaneous_lower_pp": -0.6698911392129923
+      }
+    },
+    "stock": {
+      "easy": {
+        "ap": 0.9604488860127479,
+        "selected_minus_pp": -0.0348309292326765,
+        "ci95_pp": [
+          -0.16708402900033642,
+          0.09999934253643984
+        ],
+        "simultaneous_lower_pp": -0.23508942014608164
+      },
+      "medium": {
+        "ap": 0.9479495358119474,
+        "selected_minus_pp": 0.05715696533270531,
+        "ci95_pp": [
+          -0.050644224318057145,
+          0.16513175481114722
+        ],
+        "simultaneous_lower_pp": -0.09636996349351629
+      },
+      "hard": {
+        "ap": 0.8516605710865133,
+        "selected_minus_pp": 0.46097083783337434,
+        "ci95_pp": [
+          0.26891592496760847,
+          0.5999360845285728
+        ],
+        "simultaneous_lower_pp": 0.16248473789321732
+      }
+    },
+    "motion": {
+      "easy": {
+        "ap": 0.960140095090612,
+        "selected_minus_pp": -0.00395183701908941,
+        "ci95_pp": [
+          -0.1171420987346794,
+          0.11531785215078916
+        ],
+        "simultaneous_lower_pp": -0.1581027756548945
+      },
+      "medium": {
+        "ap": 0.9480920956029535,
+        "selected_minus_pp": 0.04290098623209726,
+        "ci95_pp": [
+          -0.0468212859897002,
+          0.13323090245281613
+        ],
+        "simultaneous_lower_pp": -0.0763721245087457
+      },
+      "hard": {
+        "ap": 0.8559469421441438,
+        "selected_minus_pp": 0.032333732070322085,
+        "ci95_pp": [
+          -0.016707128083361666,
+          0.06761808439848166
+        ],
+        "simultaneous_lower_pp": -0.043086310661983596
+      }
+    },
+    "balanced": {
+      "easy": {
+        "ap": 0.96058575683061,
+        "selected_minus_pp": -0.0485180110188832,
+        "ci95_pp": [
+          -0.14695707543303793,
+          0.05002565608355077
+        ],
+        "simultaneous_lower_pp": -0.188139759403205
+      },
+      "medium": {
+        "ap": 0.9485238010607974,
+        "selected_minus_pp": -0.00026955955229057693,
+        "ci95_pp": [
+          -0.08837409266816115,
+          0.08316649218361505
+        ],
+        "simultaneous_lower_pp": -0.11809878485596798
+      },
+      "hard": {
+        "ap": 0.8558220760820676,
+        "selected_minus_pp": 0.044820338277939964,
+        "ci95_pp": [
+          -0.009437529512561769,
+          0.08274928250303071
+        ],
+        "simultaneous_lower_pp": -0.03195811166236906
+      }
+    },
+    "start": {
+      "easy": {
+        "ap": 0.9603915223292718,
+        "selected_minus_pp": -0.0290945608850679,
+        "ci95_pp": [
+          -0.16145084762285378,
+          0.09902755963110856
+        ],
+        "simultaneous_lower_pp": -0.2217264359906398
+      },
+      "medium": {
+        "ap": 0.9479939225240926,
+        "selected_minus_pp": 0.05271829411818141,
+        "ci95_pp": [
+          -0.056020130074428964,
+          0.15355034192025194
+        ],
+        "simultaneous_lower_pp": -0.10376501611331129
+      },
+      "hard": {
+        "ap": 0.8557602498302942,
+        "selected_minus_pp": 0.05100296345528221,
+        "ci95_pp": [
+          -0.024277110252857725,
+          0.10355680268854918
+        ],
+        "simultaneous_lower_pp": -0.07070976692073005
+      }
+    },
+    "scrfd34": {
+      "easy": {
+        "ap": 0.9578052492652337,
+        "selected_minus_pp": 0.2295327455187457,
+        "ci95_pp": [
+          -0.38398833851810615,
+          0.9298453633389642
+        ],
+        "simultaneous_lower_pp": -0.5661210527455289
+      },
+      "medium": {
+        "ap": 0.9475028093858269,
+        "selected_minus_pp": 0.10182960794475893,
+        "ci95_pp": [
+          -0.3379296312552682,
+          0.5291513645775634
+        ],
+        "simultaneous_lower_pp": -0.5058744046965937
+      },
+      "hard": {
+        "ap": 0.843660332054633,
+        "selected_minus_pp": 1.260994741021404,
+        "ci95_pp": [
+          0.5818061218178342,
+          1.723954609626298
+        ],
+        "simultaneous_lower_pp": 0.2683586467646375
+      }
+    },
+    "scrfd10": {
+      "easy": {
+        "ap": 0.9505981714446583,
+        "selected_minus_pp": 0.9502405275762849,
+        "ci95_pp": [
+          0.30194240194255956,
+          1.7058196460201198
+        ],
+        "simultaneous_lower_pp": 0.15770207991336782
+      },
+      "medium": {
+        "ap": 0.9360822424600326,
+        "selected_minus_pp": 1.2438863005241885,
+        "ci95_pp": [
+          0.6391505677208043,
+          1.8813500792522966
+        ],
+        "simultaneous_lower_pp": 0.4523779789031599
+      },
+      "hard": {
+        "ap": 0.8234817143053299,
+        "selected_minus_pp": 3.2788565159517113,
+        "ci95_pp": [
+          2.565704626365902,
+          3.8185218002372743
+        ],
+        "simultaneous_lower_pp": 2.1765102944529486
+      }
+    },
+    "retina50": {
+      "easy": {
+        "ap": 0.9411788579077918,
+        "selected_minus_pp": 1.8921718812629384,
+        "ci95_pp": [
+          0.8621354520635341,
+          2.964484728089866
+        ],
+        "simultaneous_lower_pp": 0.5870145257900059
+      },
+      "medium": {
+        "ap": 0.9041875987796466,
+        "selected_minus_pp": 4.4333506685627855,
+        "ci95_pp": [
+          2.9061504298022127,
+          5.937719369926295
+        ],
+        "simultaneous_lower_pp": 2.436971665150943
+      },
+      "hard": {
+        "ap": 0.6450887879882014,
+        "selected_minus_pp": 21.118149147664568,
+        "ci95_pp": [
+          16.90917402865912,
+          24.092283231821444
+        ],
+        "simultaneous_lower_pp": 14.842830008978176
+      }
+    }
+  },
+  "at_half": {
+    "selected": {
+      "correct_at_half": 21418,
+      "false_at_half": 744
+    },
+    "robust": {
+      "correct_at_half": 21519,
+      "false_at_half": 769
+    },
+    "yolo5m": {
+      "correct_at_half": 24843,
+      "false_at_half": 2030
+    },
+    "yolo11m": {
+      "correct_at_half": 22370,
+      "false_at_half": 823
+    },
+    "stock": {
+      "correct_at_half": 21135,
+      "false_at_half": 695
+    },
+    "motion": {
+      "correct_at_half": 21146,
+      "false_at_half": 676
+    },
+    "balanced": {
+      "correct_at_half": 21097,
+      "false_at_half": 670
+    },
+    "start": {
+      "correct_at_half": 21145,
+      "false_at_half": 678
+    },
+    "scrfd34": {
+      "correct_at_half": 21557,
+      "false_at_half": 799
+    },
+    "scrfd10": {
+      "correct_at_half": 20233,
+      "false_at_half": 697
+    },
+    "retina50": {
+      "correct_at_half": 16702,
+      "false_at_half": 1248
+    }
+  },
+  "images": 3226,
+  "selected": "protected"
+}

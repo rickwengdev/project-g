@@ -1,5 +1,17 @@
 # Project G｜本機人臉辨識與外觀年齡估計
 
+## 固定定位權重與跨域排序
+
+[實驗結果](reports/robust/README.md)　[互動消融](reports/robust/comparison.html)　[中文論文草稿](research_notes/robust_ranking_zh.md)　[執行與重建](experiments/robust/README.md)
+
+主模型在 WIDER 驗證集的 Hard AP50 為 85.6226%，較純幾何版提高 0.0279 個百分點。兩批主要留出影像的結果方向相反。UFDD 有進步，Open Images 的無臉誤報減少但整體 AP 下降。保留原有預設值。以下選項只做多人臉框偵測，需已建立本機研究權重。
+
+```sh
+./face --coreml detect ~/Pictures/group.jpg --backbone scrfd34plain --variant motion
+./face --coreml detect ~/Pictures/group.jpg --backbone scrfd34plain --variant robust
+./face --coreml detect ~/Pictures/group.jpg --backbone scrfd34plain --variant protected
+```
+
 ## 方向敏感定位與盲測
 
 [本輪結果](reports/direction/README.md) · [互動比較](reports/direction/comparison.html) · [全部消融](reports/direction/tables.md) · [使用與重建](experiments/direction/README.md)

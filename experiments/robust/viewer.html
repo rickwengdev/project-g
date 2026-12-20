@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project G · 跨域排序與盲測</title>
+<style>
+:root{color-scheme:light;--ink:#102841;--dim:#4f6476;--line:#d9e2e7;--blue:#2164b2}*{box-sizing:border-box}body{background:#f4f6f8;color:var(--ink);font:15px/1.6 system-ui,"PingFang TC",sans-serif;margin:0;font-variant-numeric:tabular-nums}main{margin:auto;max-width:1180px;padding:38px 24px}header{display:flex;align-items:center;gap:14px;color:var(--dim);font-size:13px;letter-spacing:.04em}header b{background:var(--ink);padding:3px 8px;border-radius:5px;color:white}h1{font-size:clamp(24px,4vw,37px);margin:18px 0 8px;letter-spacing:-.025em}p{color:var(--dim);margin:7px 0 18px}label{display:grid;gap:5px;font-size:13px;font-weight:580}select,button{border:1px solid #a9bbc7;color:inherit;font-size:15px;min-height:42px;border-radius:7px;padding:8px 10px;background:#fff}select{width:100%}button{cursor:pointer}button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}#axes{display:flex;gap:6px;margin:18px 0;flex-wrap:wrap}form,#stats{display:grid;gap:13px;grid-template-columns:2fr 1fr 1fr}#stats{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:22px}#stats div{padding:15px 16px;background:white;border:1px solid var(--line);border-radius:11px;font-size:13px;color:var(--dim)}#stats strong{display:block;font-size:clamp(18px,3vw,26px);color:var(--ink);font-weight:670;line-height:1.4}#info{font-size:14px}.grid{overflow:auto;background:white;border:1px solid var(--line);border-radius:12px}table{border-collapse:collapse;width:100%;min-width:855px;text-align:right}td,th{padding:12px 14px;white-space:nowrap}td{border-top:1px solid #e7edf0}th{background:#e9eef2;font-size:13px;color:var(--dim)}th:first-child,td:first-child{text-align:left}small{display:block;color:var(--dim);font-size:12px}tr.pick{background:#e7f0ff}th:nth-child(3){text-align:center;width:34%}.track{height:24px;position:relative;background:linear-gradient(90deg,transparent 49.7%,#9fadb9 49.7%,#9fadb9 50.3%,transparent 50.3%)}.track b,.track i{position:absolute;background:currentColor;border-radius:8px;top:10px;height:4px}.track i{top:6px;transform:translateX(-50%);height:12px;width:12px;border:1px solid white}.pos{color:#00715c}.neg{color:#ad4027}.neutral{color:#506676}footer{font-size:13px;color:var(--dim);margin:17px 0}a{color:var(--blue)}summary{font-weight:600;cursor:pointer;margin:16px 0}#timing{min-width:560px}#timing td,#timing th{text-align:right;width:auto}#timing td:first-child,#timing th:first-child{text-align:left}
+@media(max-width:720px){main{padding:22px 13px}form,#stats{grid-template-columns:repeat(2,minmax(0,1fr))}form label:first-child{grid-column:span 2}#stats div{padding:11px 12px}}
+</style>
+<main>
+<header><b>PROJECT G</b> 單骨幹　/　640 × 640</header>
+<h1>鎖定人臉定位後，排序能改善多少？</h1>
+<p>每組只比較同一批照片。綠色代表候選版的配對區間完全高於零，橘色代表低於零，灰色代表含零。</p>
+<form>
+<label>實驗與影像來源<select id="set"></select></label>
+<label>顯示範圍<select id="scope"><option value="main">主要比較</option><option value="factor">四因子平均效應</option><option value="abl">逐一消融</option><option value="all">所有設定</option></select></label>
+<label>排列方式<select id="order"><option value="list">實驗順序</option><option value="ap">數值由大至小</option></select></label>
+</form>
+<div id="stats"></div><div id="axes"></div><p id="info"></p>
+<div class="grid"><table><thead><tr><th>設定</th><th>AP50</th><th id="range">差值</th><th>差值及 95% 區間</th><th>同時下限</th></tr></thead><tbody id="rows"></tbody></table></div>
+<footer id="legend"></footer>
+<details open id="alarms"><summary>無臉圖片與相同召回率下的誤報</summary><div class="grid"><table><thead><tr><th>版本</th><th>無臉圖片誤報數</th><th>無臉誤報率</th><th>影像 AUC</th><th>召回達 60% 時的誤報框數</th></tr></thead><tbody id="alarm"></tbody></table></div><footer>無臉誤報率為 0.5 門檻下至少誤報一個框的無臉圖片比例。影像 AUC 以每張圖最大分數區分有臉和無臉。相同召回率僅供診斷，沒有重設部署門檻。</footer></details>
+<details open><summary>單次推論與後處理，配對測速</summary><div class="grid"><table id="timing"></table></div></details>
+<footer><a href="README.md">研究說明</a>　<a href="tables.md">完整數值</a>　外部臉高組別可以重疊，無法代替官方難度分組。對手模型的計算量不同。主要比較的同時下限採 Bonferroni 校正。</footer>
+</main>
+<script>
+const db=__DATA__, get=id=>document.getElementById(id);
+const pp=n=>(n>0?"+":"")+n.toFixed(4),pct=n=>(100*n).toFixed(4)+"%";
+let axis;
+function render(){
+ const key=get("set").value,p=db.panels[key],scope=get("scope").value,fx=scope==="factor";
+ const val=p.values.selected[axis];
+ const cards=[[p.target+" "+db.metrics[axis],pct(val.ap)],["相對純定位（百分點）",pp(p.values.motion[axis].selected_minus_pp)],["相對前版（百分點）",pp(p.values.balanced[axis].selected_minus_pp)],["所有主要指標同時領先",p.gate?"通過":"未通過"]];
+ get("stats").innerHTML=cards.map(([t,v])=>"<div>"+t+"<strong>"+v+"</strong></div>").join("");
+ get("axes").innerHTML=p.axes.map(k=>'<button type="button" data-axis="'+k+'" aria-pressed="'+(axis===k)+'">'+db.metrics[k]+'</button>').join("");
+ get("info").textContent=p.n.toLocaleString()+" 張。"+p.desc;
+ let list=fx?Object.entries(p.effects).map(([key,row])=>[key,db.groups[key],null,row[axis].pp,row[axis].ci95,null]):
+ Object.entries(p.values).filter(([k])=>scope==="all"||k==="selected"||((scope==="main")===p.family.includes(k))).map(([k,row])=>[k,p.labels[k],row[axis].ap,row[axis].selected_minus_pp,row[axis].ci95_pp,row[axis].simultaneous_lower_pp]);
+ if(get("order").value==="ap")list.sort((a,b)=>fx?b[3]-a[3]:b[2]-a[2]);
+ const lim=Math.ceil(20*Math.max(.05,...list.flatMap(r=>r[4].map(Math.abs))))/20;
+ const loc=v=>50+48*v/lim;
+ get("range").textContent="−"+lim.toFixed(2)+"　←　0　→　+"+lim.toFixed(2);
+ get("rows").innerHTML=list.map(([k,label,ap,d,[a,b],lb])=>{
+  const c=a>0?"pos":b<0?"neg":"neutral";
+  return '<tr class="'+(k==="selected"?"pick":"")+'"><td>'+label+'<small>'+k+'</small></td><td>'+(ap===null?'—':pct(ap))+'</td><td><div class="track '+c+'"><b style="left:'+loc(a)+'%;width:'+(loc(b)-loc(a))+'%"></b><i style="left:'+loc(d)+'%"></i></div></td><td class="'+c+'">'+pp(d)+' ['+pp(a)+', '+pp(b)+']</td><td>'+(lb===null?'—':pp(lb))+'</td></tr>';
+ }).join("");
+ get("legend").textContent=(fx?"每項差值是開啟此因子減去關閉此因子，在其他三個開關的八組設定取平均。":"藍底是該輪候選版。差值為候選版減去該列，單位為百分點。")+" 橫線為 4,000 次配對重抽的 95% 區間。G 代表中心修正，H 代表困難負例，Q 代表品質配對，D 代表跨域訓練。";
+ const diag=db.diagnostics[key];get('alarms').hidden=!diag;
+ if(diag)get("alarm").innerHTML=Object.entries(diag.models).map(([k,r])=>{
+ const name=({protected:"探索版",robust:"主模型",motion:"純幾何",no_hard:"移除困難負例加權",no_iou:"移除品質配對",no_domain:"僅 WIDER 訓練"})[k]||p.labels[k]||k;
+ return "<tr><td>"+name+"</td><td>"+r.empty_fp+" / "+diag.empty+"</td><td>"+pct(r.empty_fp/diag.empty)+"</td><td>"+pct(r.image_auc)+"</td><td>"+(r.at_recall_60?r.at_recall_60.fp:"未達")+"</td></tr>";
+ }).join("");
+}
+function choose(){const p=db.panels[get("set").value];get("scope").value="main";get("scope").options[1].disabled=Object.keys(p.effects).length===0;axis=p.axes.includes("hard")?"hard":"overall";render()}
+get("set").innerHTML=Object.entries(db.panels).map(([k,p])=>'<option value="'+k+'">'+p.name+'</option>').join("");
+get("set").onchange=choose;get("scope").onchange=get("order").onchange=render;
+get("axes").onclick=e=>{if(e.target.dataset.axis){axis=e.target.dataset.axis;render()}};
+get("timing").innerHTML="<tr><th>設定</th><th>中位 ms</th><th>p95 ms</th><th>相對原版 %</th></tr>"+[["stock","原版"],["balanced","上輪第二版"],["motion","純幾何"],["robust","主模型"],["protected","探索版"]].map(([k,t])=>{const v=db.timing[k];return "<tr><td>"+t+"</td><td>"+v.p50_ms.toFixed(3)+"</td><td>"+v.p95_ms.toFixed(3)+"</td><td>"+pp(v.change_pct)+"</td></tr>"}).join("");
+choose();
+</script>
+</html>
