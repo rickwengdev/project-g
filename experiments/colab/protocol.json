@@ -1,0 +1,9 @@
+{
+  "scope": "First end-to-end Colab pilot for the no-landmark SCRFD-34G model. One 640x640 forward, 44875673600 Conv MACs and 398 nodes. No extra test-time networks.",
+  "reference": "Prior frozen motion model, plus prior balanced and robust systems and available public detectors on WIDER validation. Same trained model for every endpoint, no validation-based substitution.",
+  "training": "256 paired steps of 4 WIDER and 4 UFDD fit images from the previous development archives. Rank quality gate and local multibranch training only. Search one uniform and three single-level dilation changes on 64 dev images per domain. Extra proxy check on the subsequent 128 per domain. Neither proxy is detection AP.",
+  "external": "Select 384 positive and 384 negative Open Images V5 validation photos, excluding the previous 1200 and 1024 panels, other data and duplicate content. Additionally use 768 previously unused UFDD images without prior ID or byte overlap. These are new photos in known domains, not independent third-party verification.",
+  "comparisons": ["motion", "balanced", "yolo5m", "yolo11m"],
+  "seed": 931247,
+  "metrics": "WIDER validation at Easy, Medium, Hard AP50. External global AP50; false alarms on empty frames at display threshold 0.5. Paired bootstrap by event in WIDER and by image externally. The validation set and data domains were previously seen. No claim on the hidden WIDER test."
+}
