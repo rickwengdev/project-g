@@ -1,0 +1,107 @@
+{
+  "ArrowHead": {
+    "train": 36,
+    "test": 175,
+    "classes": 3,
+    "length": 251,
+    "input": 248
+  },
+  "Beef": {
+    "train": 30,
+    "test": 30,
+    "classes": 5,
+    "length": 470,
+    "input": 472
+  },
+  "CBF": {
+    "train": 30,
+    "test": 900,
+    "classes": 3,
+    "length": 128,
+    "input": 128
+  },
+  "Chinatown": {
+    "train": 20,
+    "test": 343,
+    "classes": 2,
+    "length": 24,
+    "input": 32
+  },
+  "Coffee": {
+    "train": 28,
+    "test": 28,
+    "classes": 2,
+    "length": 286,
+    "input": 288
+  },
+  "ECG200": {
+    "train": 100,
+    "test": 100,
+    "classes": 2,
+    "length": 96,
+    "input": 96
+  },
+  "GunPoint": {
+    "train": 50,
+    "test": 150,
+    "classes": 2,
+    "length": 150,
+    "input": 152
+  },
+  "ItalyPowerDemand": {
+    "train": 67,
+    "test": 1029,
+    "classes": 2,
+    "length": 24,
+    "input": 32
+  },
+  "Lightning7": {
+    "train": 70,
+    "test": 73,
+    "classes": 7,
+    "length": 319,
+    "input": 320
+  },
+  "MoteStrain": {
+    "train": 20,
+    "test": 1252,
+    "classes": 2,
+    "length": 84,
+    "input": 80
+  },
+  "Plane": {
+    "train": 105,
+    "test": 105,
+    "classes": 7,
+    "length": 144,
+    "input": 144
+  },
+  "SonyAIBORobotSurface1": {
+    "train": 20,
+    "test": 601,
+    "classes": 2,
+    "length": 70,
+    "input": 72
+  },
+  "SyntheticControl": {
+    "train": 300,
+    "test": 300,
+    "classes": 6,
+    "length": 60,
+    "input": 64
+  },
+  "Trace": {
+    "train": 100,
+    "test": 100,
+    "classes": 4,
+    "length": 275,
+    "input": 272
+  },
+  "TwoLeadECG": {
+    "train": 23,
+    "test": 1139,
+    "classes": 2,
+    "length": 82,
+    "input": 80
+  }
+}

@@ -68,12 +68,12 @@ class Backbone(nn.Module):
         return self.readout(torch.cat((pool.flatten(1), y.flatten(1, -2).amax(1)), 1))
 
 
-def run(task, kind, seed, smoke=False):
+def run(task, kind, seed, smoke=False, *, factory=Backbone, destination=CACHE):
     torch.manual_seed(seed)
     with np.load(CACHE / f"input_{task}.npz") as f:
         x, y, z, labels = [torch.from_numpy(f[k]) for k in ("train", "y", "test", "labels")]
     regress = task == "age"
-    net = Backbone(x.shape[1:-1], x.size(-1), 1 if regress else int(y.max() + 1), kind)
+    net = factory(x.shape[1:-1], x.size(-1), 1 if regress else int(y.max() + 1), kind)
     opt = torch.optim.AdamW(net.parameters(), lr=0.003, weight_decay=0.01)
     epochs = {"digits": 18, "ford": 6}.get(task, 10)
     batch = 32 if task == "ford" else 128
@@ -115,7 +115,7 @@ def run(task, kind, seed, smoke=False):
         "seconds": round(seconds, 3),
     }
     if not smoke:
-        name = CACHE / f"{task}_{seed}_{kind}"
+        name = destination / f"{task}_{seed}_{kind}"
         np.save(str(name) + ".npy", err.numpy())
         if (kind == "cross" or task == "ford") and seed == SEEDS[0]:
             torch.save(net.state_dict(), str(name) + ".pt")
