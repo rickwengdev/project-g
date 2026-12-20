@@ -1,0 +1,84 @@
+{
+  "sha256": "5a3df6d6ffbed995e6cd6be37972da905f395e0a32265e42735937d1930cbb7a",
+  "selected": "half_geometry_temperature_1",
+  "runtime": "ONNX Runtime CoreML + CPU fallback",
+  "p3_p4_original_pruned_captured_cells_bitwise_equal": true,
+  "dev": {
+    "wider": {
+      "yolo5m": {
+        "overall": 0.8137464330193792,
+        "height50": 0.9843133871343022,
+        "height25": 0.9719616021200879,
+        "height10": 0.8972951106210677,
+        "images": 1024,
+        "empty": 1,
+        "empty_fp50": 1,
+        "before_nms": 213157,
+        "after_nms": 17512,
+        "above_050": 9136
+      },
+      "pruned": {
+        "overall": 0.8137460342295939,
+        "height50": 0.9843136250638885,
+        "height25": 0.9719607001268099,
+        "height10": 0.8972946800300767,
+        "images": 1024,
+        "empty": 1,
+        "empty_fp50": 1,
+        "before_nms": 213157,
+        "after_nms": 17512,
+        "above_050": 9136
+      },
+      "candidate": {
+        "overall": 0.8235095504327038,
+        "height50": 0.9852766972508549,
+        "height25": 0.9732246456849432,
+        "height10": 0.9027572448042425,
+        "images": 1024,
+        "empty": 1,
+        "empty_fp50": 1,
+        "before_nms": 279714,
+        "after_nms": 24030,
+        "above_050": 9116
+      }
+    },
+    "ufdd": {
+      "yolo5m": {
+        "overall": 0.7953752422066704,
+        "height50": 0.8521353782257751,
+        "height25": 0.8891018254746167,
+        "height10": 0.8626248335176794,
+        "images": 628,
+        "empty": 334,
+        "empty_fp50": 19,
+        "before_nms": 29503,
+        "after_nms": 1811,
+        "above_050": 961
+      },
+      "pruned": {
+        "overall": 0.7953627141438797,
+        "height50": 0.851749378710221,
+        "height25": 0.8890210645608722,
+        "height10": 0.8626036194100523,
+        "images": 628,
+        "empty": 334,
+        "empty_fp50": 19,
+        "before_nms": 29503,
+        "after_nms": 1811,
+        "above_050": 961
+      },
+      "candidate": {
+        "overall": 0.8050232545670938,
+        "height50": 0.8538841742138599,
+        "height25": 0.901401715225938,
+        "height10": 0.8740220209927141,
+        "images": 628,
+        "empty": 334,
+        "empty_fp50": 19,
+        "before_nms": 43589,
+        "after_nms": 2710,
+        "above_050": 955
+      }
+    }
+  }
+}

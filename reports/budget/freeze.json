@@ -1,0 +1,170 @@
+{
+  "protocol": "budget24-v1",
+  "cost": {
+    "yolo": {
+      "sha256": "5a3df6d6ffbed995e6cd6be37972da905f395e0a32265e42735937d1930cbb7a",
+      "nodes": 342,
+      "file_bytes": 83773026,
+      "conv_mac": 23999385600,
+      "matmul_mac": 0,
+      "conv": 88,
+      "matmul": 0,
+      "total_mac": 23999385600
+    },
+    "light": {
+      "sha256": "dcc503cbc302e10c6afec18f53b53ac8c619bc84b88b2e89fd650952b720286f",
+      "nodes": 158,
+      "file_bytes": 16923827,
+      "conv_mac": 13340684800,
+      "matmul_mac": 0,
+      "conv": 58,
+      "matmul": 0,
+      "total_mac": 13340684800
+    },
+    "other": {
+      "sha256": "d54d3b71da7fee108ef72315273f9bc252a977e02c58069dacae2dd22bb485d8",
+      "nodes": 439,
+      "file_bytes": 37893898,
+      "conv_mac": 10648499200,
+      "matmul_mac": 61440000,
+      "conv": 88,
+      "matmul": 2,
+      "total_mac": 10709939200
+    },
+    "compact": {
+      "sha256": "cbc35464f6fe2aa23226335d23c58426e29b7695eeb3e475055b8cf1f89d10ee",
+      "nodes": 398,
+      "file_bytes": 27755643,
+      "conv_mac": 23820697600,
+      "matmul_mac": 0,
+      "conv": 158,
+      "matmul": 0,
+      "total_mac": 23820697600
+    },
+    "yolo5m": {
+      "sha256": "034013964231fc6d9f14b1a03bab9986747ec8cc1c9c22ea8f50cdbf3455baa2",
+      "nodes": 347,
+      "file_bytes": 84265369,
+      "conv_mac": 24101568000,
+      "matmul_mac": 0,
+      "conv": 91,
+      "matmul": 0,
+      "total_mac": 24101568000
+    },
+    "yolo11m": {
+      "sha256": "0c8d44c97d890fb3f199a818abf510c48fc0a937f0c3daec26c221ec802123f5",
+      "nodes": 506,
+      "file_bytes": 80307675,
+      "conv_mac": 33820902400,
+      "matmul_mac": 61440000,
+      "conv": 113,
+      "matmul": 2,
+      "total_mac": 33882342400
+    },
+    "motion": {
+      "sha256": "f5acd23f41057bdd33a85335a93db04e7214e81a5b6ba5d00a5c4ecef4905061",
+      "nodes": 398,
+      "file_bytes": 39169161,
+      "conv_mac": 44875673600,
+      "matmul_mac": 0,
+      "conv": 158,
+      "matmul": 0,
+      "total_mac": 44875673600
+    },
+    "scrfd10": {
+      "sha256": "5838f7fe053675b1c7a08b633df49e7af5495cee0493c7dcf6697200b85b5b91",
+      "nodes": 158,
+      "file_bytes": 16923827,
+      "conv_mac": 13340684800,
+      "matmul_mac": 0,
+      "conv": 58,
+      "matmul": 0,
+      "total_mac": 13340684800
+    },
+    "yolo11s": {
+      "sha256": "f32d722e99d818c35d04a650a27f98e7f42a7010290542eb263fd79ae4bb148e",
+      "nodes": 439,
+      "file_bytes": 37893898,
+      "conv_mac": 10648499200,
+      "matmul_mac": 61440000,
+      "conv": 88,
+      "matmul": 2,
+      "total_mac": 10709939200
+    },
+    "pruned": {
+      "sha256": "668dc6e5bb84f646f39b6d8ae6679452703d52b7f7e066af60dc7efeb9a83e5a",
+      "nodes": 342,
+      "file_bytes": 83773026,
+      "conv_mac": 23999385600,
+      "matmul_mac": 0,
+      "conv": 88,
+      "matmul": 0,
+      "total_mac": 23999385600
+    },
+    "geometry": {
+      "sha256": "b39b8070f35d7a25af1886778658a5367a4236d889a5dd46b455cad0d0634041",
+      "nodes": 342,
+      "file_bytes": 83773026,
+      "conv_mac": 23999385600,
+      "matmul_mac": 0,
+      "conv": 88,
+      "matmul": 0,
+      "total_mac": 23999385600
+    },
+    "temperature": {
+      "sha256": "4d66a446bcac1bd2c939aa32d028986ea9081df0e115d6ba5f7d5fa0e68f7f55",
+      "nodes": 342,
+      "file_bytes": 83773026,
+      "conv_mac": 23999385600,
+      "matmul_mac": 0,
+      "conv": 88,
+      "matmul": 0,
+      "total_mac": 23999385600
+    }
+  },
+  "sha256": {
+    "data/budget/audit_oi.json": "0b4d17f915ba84d7007dc7954f0900498d7f901b228e91372705162333400d6f",
+    "data/budget/audit_ufdd.json": "e49ee011aad8fa2be834f9dcce21addb32ed03cde90816b1d66de1207d25bb56",
+    "data/direction/annotations.zip": "254df3f9e147c25c77a98494f2d7fba35491be282a2c30b31711dbb298853c58",
+    "data/direction/images.zip": "efea985bdc91e121d8305e7eb76cfe39fa3fb6b0cec4946292ef8be6ce45eed9",
+    "data/direction/yolo11m_val.npz": "467294c0e4dea579458c0baf78f54ed5d2f0ee0cff870ba38994b66659844502",
+    "data/direction/yolo5m_val.npz": "b959d6072ed91e54a5554d539f5d2b365885c18e4e564e3f13ca897bbf132c08",
+    "data/frontier/scrfd10_640.npz": "80a8dc3b2226a6c65bd30be2e248539247572af126a7f86c9f4f4c8e3c3e4579",
+    "data/frontier/wider_easy_val.mat": "c2fb672d16f75653eb89fb8bc437a7d060896a71cd7a65c1a5a3e4479024099c",
+    "data/frontier/wider_face_val.mat": "1dfe6a9853950f9dde256b5e8bb75d8f272e6bc02a15ae1968f5a9b883f458cb",
+    "data/frontier/wider_hard_val.mat": "bb1af19dc5bc4dd9517dd8ae8096326c68175f2c3411763bdd4f23fa98638b78",
+    "data/frontier/wider_medium_val.mat": "4a031970bc132cef5cfacd05068aabcf4fe15d4a31a1e9f4f00eb134fdf449c1",
+    "data/robust/wider_arm_motion.npz": "a280a2db9c5a0298d5d882da19cdddd277d2a9a5a5e2a33304d4a266f2ae325f",
+    "data/val.zip": "f9efbd09f28c5d2d884be8c0eaef3967158c866a593fc36ab0413e4b2a58a17a",
+    "dataset.py": "683317a2b0332785064b4fce83e55f43743d6fb30fdbcdd4309baacdd99a1d11",
+    "engine.py": "97e39ece7aa941b2f8d33100e3023ffd56b601fd790fe28c504f2f98c73ffb27",
+    "experiments/budget/cloud.py": "0558bb1366c9e4ba7d58fc4322913b9c6d00fd898506541b961ca5418cc9a952",
+    "experiments/budget/compact.py": "32eaf935f14fba61b2beca417eae389d3dae0461d6c3b74c582c015911f9c611",
+    "experiments/budget/factorial.py": "0dc84b13150236dccc0f03d0ca43dca06d16f2148811be32d9d49d341ecc16c8",
+    "experiments/budget/panels.py": "cea2bfb25d7620e18b1c0d88a41b69dc20b34fc8b16f7e9f6c64d838fe018735",
+    "experiments/budget/protocol.json": "7d2de72024647cdcc36a09bb31367265836efdc47c4aeb6baf204cfd59d8bc27",
+    "experiments/budget/run.py": "7729e134dec14b63b8ac0ea9dfb958cea7baf1d8b10f5ccfcfb2fcad4e33af65",
+    "experiments/budget/study.py": "594eb7bb71952b55e0b1e8fc7c28f0eaeb451033d5dae8e765c9e622dfbb216c",
+    "experiments/colab/benchmark.py": "c933885e9ecd0300cd2e1fdb495b2f062dc6f57cf018772ebecdc0ba5fd2a09a",
+    "experiments/colab/controls.py": "f2b76e2d7d4c3688b7de839fb6a7ad0c1d72c05fc28f0ee398d8ac1a593f14bc",
+    "experiments/direction/metrics.py": "521a8d51bbf8407a3be421d6ab0495a93a5bfb8e1f2407160dfb83405f39084a",
+    "experiments/direction/rivals.py": "789c8db0eb0c44a3172be29a929072c5743d8fa56e9cfd927452a45137778512",
+    "experiments/direction/verify_results.py": "83ae0161ee401b26bfac5474dfe132393c528260012a17359e84751bfb768e15",
+    "experiments/frontier/collect.py": "90b06a0a6b8d77fb089105bd04b523c1b03d62797d05fd3ce7803438818a6c16",
+    "experiments/frontier/paired.py": "541ad99df2b57abb79f42b13a60ebc7ae80641b59e92ea9039b2c9f3886efc14",
+    "experiments/frontier/runtime.py": "5890d3353e0cbe33350e268e4092b0b4c601b24f91d9a279dc17897169f42a9c",
+    "experiments/frontier/wider_ap.py": "b65defa0f94327dc652d9d5142669c592d1a94dcb49400839e8232a9f2e63d41",
+    "experiments/robust/data.py": "e9ef6d5b85176333b0513ef7bca1e6ce21a6e19a731b99896216186a13746057",
+    "experiments/robust/evaluate.py": "c6ac9301fadc9044b1c1cf8a442614666cceae4783914733796eec06565a0bab",
+    "native.py": "cfdc3df0126dc434b88e52bde7b73102d8eac62124ec58e0ad0f910a476c3bf9",
+    "silicon.py": "76c0072840cde9a8bc7672e6bc2b95abaf27b45a3a49518f4916a5e2f4a61935"
+  },
+  "resampling_seed": 482817,
+  "model_parents": {
+    "yolo": "yolo5m",
+    "light": "scrfd10",
+    "other": "yolo11s",
+    "compact": "motion"
+  },
+  "note": "WIDER public predictions may be cached. External capture requires the full lock."
+}

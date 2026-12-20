@@ -1,0 +1,13 @@
+{
+  "source": "https://huggingface.co/mobilint/YOLO12s-face/resolve/07438ef88052879caf9f454666825cae3524c7c7/yolo12s-face.onnx",
+  "budget": {
+    "sha256": "eda67a31b399d663edb490f107ff72927ea56c8af263bccd6c9a432cc3d88b4e",
+    "conv_mac": 10602931200,
+    "matmul_mac": 983040000,
+    "conv": 120,
+    "matmul": 16,
+    "total_mac": 11585971200
+  },
+  "coreml": true,
+  "n_max": 512
+}

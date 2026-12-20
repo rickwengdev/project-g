@@ -1,0 +1,678 @@
+{
+  "original": {
+    "wider": {
+      "overall": 0.8137464330193792,
+      "height50": 0.9843133871343022,
+      "height25": 0.9719616021200879,
+      "height10": 0.8972951106210677,
+      "images": 1024,
+      "empty": 1,
+      "empty_fp50": 1
+    },
+    "ufdd": {
+      "overall": 0.7953752422066704,
+      "height50": 0.8521353782257751,
+      "height25": 0.8891018254746167,
+      "height10": 0.8626248335176794,
+      "images": 628,
+      "empty": 334,
+      "empty_fp50": 19
+    }
+  },
+  "variants": {
+    "pruned": {
+      "scores": {
+        "wider": {
+          "overall": 0.8137460342295939,
+          "height50": 0.9843136250638885,
+          "height25": 0.9719607001268099,
+          "height10": 0.8972946800300767,
+          "images": 1024,
+          "empty": 1,
+          "empty_fp50": 1
+        },
+        "ufdd": {
+          "overall": 0.7953627141438797,
+          "height50": 0.851749378710221,
+          "height25": 0.8890210645608722,
+          "height10": 0.8626036194100523,
+          "images": 628,
+          "empty": 334,
+          "empty_fp50": 19
+        }
+      },
+      "utility": 0.0
+    },
+    "center_0.5": {
+      "scores": {
+        "wider": {
+          "overall": 0.8144539673192381,
+          "height50": 0.9839925278137737,
+          "height25": 0.9714740376362695,
+          "height10": 0.897279718975017,
+          "images": 1024,
+          "empty": 1,
+          "empty_fp50": 1
+        },
+        "ufdd": {
+          "overall": 0.7961540891796597,
+          "height50": 0.8517923400188306,
+          "height25": 0.8920494530006624,
+          "height10": 0.8638491781968051,
+          "images": 628,
+          "empty": 334,
+          "empty_fp50": 19
+        }
+      },
+      "utility": null
+    },
+    "center_1": {
+      "scores": {
+        "wider": {
+          "overall": 0.8158980118860948,
+          "height50": 0.9840716087716418,
+          "height25": 0.9718288114621698,
+          "height10": 0.8985642605424015,
+          "images": 1024,
+          "empty": 1,
+          "empty_fp50": 1
+        },
+        "ufdd": {
+          "overall": 0.7962188316746633,
+          "height50": 0.8518320437579475,
+          "height25": 0.8920859237726073,
+          "height10": 0.8629135932098062,
+          "images": 628,
+          "empty": 334,
+          "empty_fp50": 19
+        }
+      },
+      "utility": null
+    },
+    "size_0.5": {
+      "scores": {
+        "wider": {
+          "overall": 0.8178028120708738,
+          "height50": 0.9851117514970185,
+          "height25": 0.972688361378795,
+          "height10": 0.8987530053387417,
+          "images": 1024,
+          "empty": 1,
+          "empty_fp50": 1
+        },
+        "ufdd": {
+          "overall": 0.7990411093385515,
+          "height50": 0.8535379205676145,
+          "height25": 0.9009072373084533,
+          "height10": 0.8699030811262516,
+          "images": 628,
+          "empty": 334,
+          "empty_fp50": 19
+        }
+      },
+      "utility": 0.22766988603153904
+    },
+    "size_1": {
+      "scores": {
+        "wider": {
+          "overall": 0.8186468240269705,
+          "height50": 0.9850622319367937,
+          "height25": 0.972739734169605,
+          "height10": 0.898174649708532,
+          "images": 1024,
+          "empty": 1,
+          "empty_fp50": 1
+        },
+        "ufdd": {
+          "overall": 0.792100292930098,
+          "height50": 0.8523688040051186,
+          "height25": 0.8999728038082784,
+          "height10": 0.8674640297516105,
+          "images": 628,
+          "empty": 334,
+          "empty_fp50": 19
+        }
+      },
+      "utility": null
+    },
+    "geometry_0.5": {
+      "scores": {
+        "wider": {
+          "overall": 0.8200331214189269,
+          "height50": 0.9851972891903227,
+          "height25": 0.9727246809641322,
+          "height10": 0.8996609929920008,
+          "images": 1024,
+          "empty": 1,
+          "empty_fp50": 1
+        },
+        "ufdd": {
+          "overall": 0.7991927427387667,
+          "height50": 0.8535415117476762,
+          "height25": 0.9009233573731655,
+          "height10": 0.8708210409174634,
+          "images": 628,
+          "empty": 334,
+          "empty_fp50": 19
+        }
+      },
+      "utility": 0.27427377731854913
+    },
+    "geometry_1": {
+      "scores": {
+        "wider": {
+          "overall": 0.8213824334839953,
+          "height50": 0.9851440029851911,
+          "height25": 0.9730874326577971,
+          "height10": 0.8994464503937167,
+          "images": 1024,
+          "empty": 1,
+          "empty_fp50": 1
+        },
+        "ufdd": {
+          "overall": 0.7919747517210104,
+          "height50": 0.8524574400040996,
+          "height25": 0.9000993730662107,
+          "height10": 0.8675556060229765,
+          "images": 628,
+          "empty": 334,
+          "empty_fp50": 19
+        }
+      },
+      "utility": null
+    },
+    "rank_0.25": {
+      "scores": {
+        "wider": {
+          "overall": 0.8155983108128516,
+          "height50": 0.9841796522027462,
+          "height25": 0.9722156589527134,
+          "height10": 0.8990074061989297,
+          "images": 1024,
+          "empty": 1,
+          "empty_fp50": 1
+        },
+        "ufdd": {
+          "overall": 0.7971272735846492,
+          "height50": 0.8515659559643418,
+          "height25": 0.8889290628661011,
+          "height10": 0.8637356470729464,
+          "images": 628,
+          "empty": 334,
+          "empty_fp50": 27
+        }
+      },
+      "utility": null
+    },
+    "geometry_rank_0.25": {
+      "scores": {
+        "wider": {
+          "overall": 0.8240510256911404,
+          "height50": 0.9850973837618189,
+          "height25": 0.9733722565830761,
+          "height10": 0.9020545123210191,
+          "images": 1024,
+          "empty": 1,
+          "empty_fp50": 1
+        },
+        "ufdd": {
+          "overall": 0.7942442253825477,
+          "height50": 0.8522405711485297,
+          "height25": 0.9000129309066535,
+          "height10": 0.8691842288177408,
+          "images": 628,
+          "empty": 334,
+          "empty_fp50": 27
+        }
+      },
+      "utility": null
+    },
+    "half_geometry_rank_0.25": {
+      "scores": {
+        "wider": {
+          "overall": 0.822406205868078,
+          "height50": 0.9851256993478396,
+          "height25": 0.9730476730971195,
+          "height10": 0.9019427650384035,
+          "images": 1024,
+          "empty": 1,
+          "empty_fp50": 1
+        },
+        "ufdd": {
+          "overall": 0.8015506458713495,
+          "height50": 0.8533587195732588,
+          "height25": 0.9008783853627647,
+          "height10": 0.8719500251232576,
+          "images": 628,
+          "empty": 334,
+          "empty_fp50": 27
+        }
+      },
+      "utility": null
+    },
+    "rank_0.5": {
+      "scores": {
+        "wider": {
+          "overall": 0.816766694527661,
+          "height50": 0.9838901222595218,
+          "height25": 0.9721944120485203,
+          "height10": 0.9000768652652396,
+          "images": 1024,
+          "empty": 1,
+          "empty_fp50": 1
+        },
+        "ufdd": {
+          "overall": 0.8001153762934554,
+          "height50": 0.8512546084094419,
+          "height25": 0.8887459261684828,
+          "height10": 0.8647304748578902,
+          "images": 628,
+          "empty": 334,
+          "empty_fp50": 36
+        }
+      },
+      "utility": null
+    },
+    "geometry_rank_0.5": {
+      "scores": {
+        "wider": {
+          "overall": 0.8253912397713936,
+          "height50": 0.9849108055028213,
+          "height25": 0.9734269450675636,
+          "height10": 0.9033884643549943,
+          "images": 1024,
+          "empty": 1,
+          "empty_fp50": 1
+        },
+        "ufdd": {
+          "overall": 0.7976411208469292,
+          "height50": 0.8519588874062567,
+          "height25": 0.8997986097820705,
+          "height10": 0.8701464296855149,
+          "images": 628,
+          "empty": 334,
+          "empty_fp50": 36
+        }
+      },
+      "utility": null
+    },
+    "half_geometry_rank_0.5": {
+      "scores": {
+        "wider": {
+          "overall": 0.8234515365742763,
+          "height50": 0.9848727464435338,
+          "height25": 0.973043373695819,
+          "height10": 0.9029614324427735,
+          "images": 1024,
+          "empty": 1,
+          "empty_fp50": 1
+        },
+        "ufdd": {
+          "overall": 0.8046119934228432,
+          "height50": 0.8530312048924369,
+          "height25": 0.9006646781067521,
+          "height10": 0.8729209136499751,
+          "images": 628,
+          "empty": 334,
+          "empty_fp50": 36
+        }
+      },
+      "utility": null
+    },
+    "rank_1": {
+      "scores": {
+        "wider": {
+          "overall": 0.8175551416063528,
+          "height50": 0.9824340756871741,
+          "height25": 0.9715977546466986,
+          "height10": 0.901176425348523,
+          "images": 1024,
+          "empty": 1,
+          "empty_fp50": 1
+        },
+        "ufdd": {
+          "overall": 0.8055699870973294,
+          "height50": 0.84774626655947,
+          "height25": 0.8874013395569932,
+          "height10": 0.8679564234293008,
+          "images": 628,
+          "empty": 334,
+          "empty_fp50": 54
+        }
+      },
+      "utility": null
+    },
+    "geometry_rank_1": {
+      "scores": {
+        "wider": {
+          "overall": 0.8272509204344904,
+          "height50": 0.9838960813373405,
+          "height25": 0.9732143915667827,
+          "height10": 0.9051329061533381,
+          "images": 1024,
+          "empty": 1,
+          "empty_fp50": 1
+        },
+        "ufdd": {
+          "overall": 0.805721342049366,
+          "height50": 0.8481718254414979,
+          "height25": 0.8984047388305518,
+          "height10": 0.8736951728482543,
+          "images": 628,
+          "empty": 334,
+          "empty_fp50": 54
+        }
+      },
+      "utility": null
+    },
+    "half_geometry_rank_1": {
+      "scores": {
+        "wider": {
+          "overall": 0.8249074085724959,
+          "height50": 0.983703655587,
+          "height25": 0.9726898916974671,
+          "height10": 0.9044164142115136,
+          "images": 1024,
+          "empty": 1,
+          "empty_fp50": 1
+        },
+        "ufdd": {
+          "overall": 0.8117365203475961,
+          "height50": 0.8492757952977891,
+          "height25": 0.899310151888711,
+          "height10": 0.8763104954217377,
+          "images": 628,
+          "empty": 334,
+          "empty_fp50": 54
+        }
+      },
+      "utility": null
+    },
+    "fixed_0.5": {
+      "scores": {
+        "wider": {
+          "overall": 0.8155937223415437,
+          "height50": 0.9838740609933208,
+          "height25": 0.9720462363808685,
+          "height10": 0.8990805227838515,
+          "images": 1024,
+          "empty": 1,
+          "empty_fp50": 1
+        },
+        "ufdd": {
+          "overall": 0.7970865757212812,
+          "height50": 0.8512300375793576,
+          "height25": 0.8886813884088371,
+          "height10": 0.8638217730785694,
+          "images": 628,
+          "empty": 334,
+          "empty_fp50": 19
+        }
+      },
+      "utility": null
+    },
+    "geometry_fixed_0.5": {
+      "scores": {
+        "wider": {
+          "overall": 0.8240794373038152,
+          "height50": 0.984913966825547,
+          "height25": 0.9732967640263867,
+          "height10": 0.9023242491770948,
+          "images": 1024,
+          "empty": 1,
+          "empty_fp50": 1
+        },
+        "ufdd": {
+          "overall": 0.7946558958878477,
+          "height50": 0.8519344041151364,
+          "height25": 0.8997174594456373,
+          "height10": 0.8692273748772426,
+          "images": 628,
+          "empty": 334,
+          "empty_fp50": 19
+        }
+      },
+      "utility": null
+    },
+    "half_geometry_fixed_0.5": {
+      "scores": {
+        "wider": {
+          "overall": 0.8222218896480878,
+          "height50": 0.9848760001408001,
+          "height25": 0.9729141728673797,
+          "height10": 0.9018953521815909,
+          "images": 1024,
+          "empty": 1,
+          "empty_fp50": 1
+        },
+        "ufdd": {
+          "overall": 0.8019612727233112,
+          "height50": 0.8530120854819386,
+          "height25": 0.9005984207066654,
+          "height10": 0.8720036793481497,
+          "images": 628,
+          "empty": 334,
+          "empty_fp50": 19
+        }
+      },
+      "utility": 0.4217898687773941
+    },
+    "fixed_1": {
+      "scores": {
+        "wider": {
+          "overall": 0.8164690495319284,
+          "height50": 0.9822630433053798,
+          "height25": 0.9710537545665004,
+          "height10": 0.9000188404252294,
+          "images": 1024,
+          "empty": 1,
+          "empty_fp50": 1
+        },
+        "ufdd": {
+          "overall": 0.8009034622457872,
+          "height50": 0.8480195952390872,
+          "height25": 0.8874734767323585,
+          "height10": 0.8657640158898169,
+          "images": 628,
+          "empty": 334,
+          "empty_fp50": 19
+        }
+      },
+      "utility": null
+    },
+    "geometry_fixed_1": {
+      "scores": {
+        "wider": {
+          "overall": 0.8257196962529006,
+          "height50": 0.9837465121357525,
+          "height25": 0.9725780525035692,
+          "height10": 0.9036369424060274,
+          "images": 1024,
+          "empty": 1,
+          "empty_fp50": 1
+        },
+        "ufdd": {
+          "overall": 0.7998822879017641,
+          "height50": 0.8484555293238508,
+          "height25": 0.8984830427099557,
+          "height10": 0.8710982889416062,
+          "images": 628,
+          "empty": 334,
+          "empty_fp50": 19
+        }
+      },
+      "utility": null
+    },
+    "half_geometry_fixed_1": {
+      "scores": {
+        "wider": {
+          "overall": 0.8236665275326032,
+          "height50": 0.9835461707041855,
+          "height25": 0.9721017364443711,
+          "height10": 0.9031679754961455,
+          "images": 1024,
+          "empty": 1,
+          "empty_fp50": 1
+        },
+        "ufdd": {
+          "overall": 0.8068496982674459,
+          "height50": 0.8495593464569555,
+          "height25": 0.8993761091042161,
+          "height10": 0.8739100084654376,
+          "images": 628,
+          "empty": 334,
+          "empty_fp50": 19
+        }
+      },
+      "utility": null
+    },
+    "temperature_0.5": {
+      "scores": {
+        "wider": {
+          "overall": 0.8156998404430159,
+          "height50": 0.9843108152586602,
+          "height25": 0.9722608731384579,
+          "height10": 0.899005961106302,
+          "images": 1024,
+          "empty": 1,
+          "empty_fp50": 1
+        },
+        "ufdd": {
+          "overall": 0.79794387805578,
+          "height50": 0.8515636698372876,
+          "height25": 0.8889715739379055,
+          "height10": 0.8636874222263577,
+          "images": 628,
+          "empty": 334,
+          "empty_fp50": 19
+        }
+      },
+      "utility": 0.13982922103892237
+    },
+    "geometry_temperature_0.5": {
+      "scores": {
+        "wider": {
+          "overall": 0.8239248787381982,
+          "height50": 0.9851449866342812,
+          "height25": 0.9734568391095558,
+          "height10": 0.9016156291245464,
+          "images": 1024,
+          "empty": 1,
+          "empty_fp50": 1
+        },
+        "ufdd": {
+          "overall": 0.7949387665253272,
+          "height50": 0.8522718748711353,
+          "height25": 0.9000499841178344,
+          "height10": 0.8691450305145221,
+          "images": 628,
+          "empty": 334,
+          "empty_fp50": 19
+        }
+      },
+      "utility": null
+    },
+    "half_geometry_temperature_0.5": {
+      "scores": {
+        "wider": {
+          "overall": 0.8223586770444098,
+          "height50": 0.9851972121720532,
+          "height25": 0.9730262707564429,
+          "height10": 0.9016332809235854,
+          "images": 1024,
+          "empty": 1,
+          "empty_fp50": 1
+        },
+        "ufdd": {
+          "overall": 0.8017601776513875,
+          "height50": 0.853356540654378,
+          "height25": 0.9008734751842303,
+          "height10": 0.8718953367810869,
+          "images": 628,
+          "empty": 334,
+          "empty_fp50": 19
+        }
+      },
+      "utility": 0.4234200474617722
+    },
+    "temperature_1": {
+      "scores": {
+        "wider": {
+          "overall": 0.816733262800805,
+          "height50": 0.9843925212825987,
+          "height25": 0.9724601060946735,
+          "height10": 0.9000875575022519,
+          "images": 1024,
+          "empty": 1,
+          "empty_fp50": 1
+        },
+        "ufdd": {
+          "overall": 0.801582778910056,
+          "height50": 0.8520974448897517,
+          "height25": 0.8894679058580405,
+          "height10": 0.8657921907546091,
+          "images": 628,
+          "empty": 334,
+          "empty_fp50": 19
+        }
+      },
+      "utility": 0.29836581297132375
+    },
+    "geometry_temperature_1": {
+      "scores": {
+        "wider": {
+          "overall": 0.8250369531978218,
+          "height50": 0.9851436740337355,
+          "height25": 0.9735884520648694,
+          "height10": 0.9026478835246144,
+          "images": 1024,
+          "empty": 1,
+          "empty_fp50": 1
+        },
+        "ufdd": {
+          "overall": 0.7985272662392153,
+          "height50": 0.8527930302072372,
+          "height25": 0.9005716651193679,
+          "height10": 0.8712478940226944,
+          "images": 628,
+          "empty": 334,
+          "empty_fp50": 19
+        }
+      },
+      "utility": 0.3619841000178517
+    },
+    "half_geometry_temperature_1": {
+      "scores": {
+        "wider": {
+          "overall": 0.8235095504327038,
+          "height50": 0.9852766972508549,
+          "height25": 0.9732246456849432,
+          "height10": 0.9027572448042425,
+          "images": 1024,
+          "empty": 1,
+          "empty_fp50": 1
+        },
+        "ufdd": {
+          "overall": 0.8050232545670938,
+          "height50": 0.8538841742138599,
+          "height25": 0.901401715225938,
+          "height10": 0.8740220209927141,
+          "images": 628,
+          "empty": 334,
+          "empty_fp50": 19
+        }
+      },
+      "utility": 0.5707287316466777
+    }
+  },
+  "selected": "half_geometry_temperature_1",
+  "budget": {
+    "nodes": 342,
+    "conv_layers": 88,
+    "conv_mac": 23999385600,
+    "initializer_elements": 20927772,
+    "file_bytes": 83773026
+  },
+  "sha256": "5a3df6d6ffbed995e6cd6be37972da905f395e0a32265e42735937d1930cbb7a",
+  "note": "Dev only. WIDER height masks are proxies. Candidate selection uses cached pre-NMS logits before the final fold."
+}

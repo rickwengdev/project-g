@@ -66,6 +66,21 @@ class DetectionOnly:
 
         if not LOW <= threshold <= 1:
             raise ValueError("偵測分數門檻需在 0.05 到 1 之間。")
+        if variant == "budget" or backbone in ("yolo5m", "yolo11s"):
+            from experiments.budget.run import LOCK, MODELS
+            from experiments.budget.run import detector as budget_detector
+
+            arms = {"yolo5m": "yolo", "scrfd10": "light", "yolo11s": "other", "scrfd34plain": "compact"}
+            if backbone not in arms:
+                raise ValueError("24G 版請指定 --backbone yolo5m、scrfd10、yolo11s 或 scrfd34plain。")
+            if variant not in ("original", "budget"):
+                raise ValueError("YOLO 請指定 --variant budget 或 --variant original。")
+            key = arms[backbone] if variant == "budget" else backbone
+            if not LOCK.is_file() or not MODELS[key].is_file():
+                raise ValueError("找不到已凍結的模型或驗證紀錄。請查看 experiments/budget/README.md。")
+            self.det = budget_detector(key, coreml)
+            self.threshold = threshold
+            return
         if variant in ("fixed", "nodistill", "guard"):
             if backbone != "scrfd34plain":
                 raise ValueError("感受野與權重對照只適用於 --backbone scrfd34plain。")
@@ -364,10 +379,15 @@ def main():
     source.add_argument("photo", nargs="?", type=Path)
     source.add_argument("--camera", type=int, help="開啟指定的相機，按 Esc 離開")
     detect.add_argument("--out", type=Path, help="另存標註照片")
-    detect.add_argument("--backbone", choices=("scrfd34", "scrfd10", "scrfd34plain"), default="scrfd34")
+    detect.add_argument(
+        "--backbone",
+        choices=("scrfd34", "scrfd10", "scrfd34plain", "yolo5m", "yolo11s"),
+        default="scrfd34",
+    )
     detect.add_argument(
         "--variant",
         choices=(
+            "budget",
             "center",
             "original",
             "folded",

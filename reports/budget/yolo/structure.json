@@ -1,0 +1,39 @@
+{
+  "input_sha256": "034013964231fc6d9f14b1a03bab9986747ec8cc1c9c22ea8f50cdbf3455baa2",
+  "folded": {
+    "nodes": 342,
+    "conv_layers": 88,
+    "conv_mac": 24029798400,
+    "initializer_elements": 21003822,
+    "file_bytes": 84077226
+  },
+  "fit_images_per_panel": 96,
+  "removed": [
+    346,
+    369,
+    354,
+    91,
+    102,
+    143,
+    151,
+    289,
+    178,
+    49,
+    259,
+    368,
+    334,
+    106,
+    38,
+    235,
+    173,
+    32
+  ],
+  "reduced": {
+    "nodes": 342,
+    "conv_layers": 88,
+    "conv_mac": 23999385600,
+    "initializer_elements": 20927772,
+    "file_bytes": 83773026
+  },
+  "sha256": "668dc6e5bb84f646f39b6d8ae6679452703d52b7f7e066af60dc7efeb9a83e5a"
+}

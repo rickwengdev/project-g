@@ -1,0 +1,57 @@
+{
+  "scope": "Post-selection diagnostic, pruned model proposal IDs frozen before score transformation and NMS. No new images or model selection.",
+  "dev": {
+    "wider": {
+      "pruned": {
+        "overall": 0.8137460342295939,
+        "height50": 0.9843136250638885,
+        "height25": 0.9719607001268099,
+        "height10": 0.8972946800300767
+      },
+      "temperature": {
+        "overall": 0.8137476773378353,
+        "height50": 0.9843112074704274,
+        "height25": 0.9719630108844424,
+        "height10": 0.8972980232679637
+      },
+      "geometry": {
+        "overall": 0.8200331214189269,
+        "height50": 0.9851972891903227,
+        "height25": 0.9727246809641322,
+        "height10": 0.8996609929920008
+      },
+      "both": {
+        "overall": 0.8200349815867193,
+        "height50": 0.9851955030484275,
+        "height25": 0.9727272681796968,
+        "height10": 0.8996645914010625
+      }
+    },
+    "ufdd": {
+      "pruned": {
+        "overall": 0.7953627141438797,
+        "height50": 0.851749378710221,
+        "height25": 0.8890210645608722,
+        "height10": 0.8626036194100523
+      },
+      "temperature": {
+        "overall": 0.795404097362714,
+        "height50": 0.8519330673864101,
+        "height25": 0.8890644314207621,
+        "height10": 0.862651399591889
+      },
+      "geometry": {
+        "overall": 0.7991927427387667,
+        "height50": 0.8535415117476762,
+        "height25": 0.9009233573731655,
+        "height10": 0.8708210409174634
+      },
+      "both": {
+        "overall": 0.7992218442757595,
+        "height50": 0.8537289693750025,
+        "height25": 0.9009664417647086,
+        "height10": 0.8708484521684188
+      }
+    }
+  }
+}

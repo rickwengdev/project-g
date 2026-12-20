@@ -1,0 +1,41 @@
+{
+  "models": {
+    "original": {
+      "conv_mac": 24101568000,
+      "conv_layers": 91,
+      "sha256": "034013964231fc6d9f14b1a03bab9986747ec8cc1c9c22ea8f50cdbf3455baa2",
+      "excludes": "Nonconvolution work including attention, decoding, resize and NMS"
+    },
+    "pruned": {
+      "conv_mac": 23999385600,
+      "conv_layers": 88,
+      "sha256": "668dc6e5bb84f646f39b6d8ae6679452703d52b7f7e066af60dc7efeb9a83e5a",
+      "excludes": "Nonconvolution work including attention, decoding, resize and NMS"
+    },
+    "candidate": {
+      "conv_mac": 23999385600,
+      "conv_layers": 88,
+      "sha256": "5a3df6d6ffbed995e6cd6be37972da905f395e0a32265e42735937d1930cbb7a",
+      "excludes": "Nonconvolution work including attention, decoding, resize and NMS"
+    }
+  },
+  "cpu_images": 8,
+  "max_abs_raw_logits_P3_P4_P5": {
+    "fusion": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pruning": [
+      0.0,
+      0.0,
+      0.02024555206298828
+    ],
+    "head_fold": [
+      6.67572021484375e-06,
+      5.7220458984375e-06,
+      1.52587890625e-05
+    ]
+  },
+  "cpu_candidate_sparse_decode_bitwise_equal": true
+}
