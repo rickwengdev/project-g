@@ -1,0 +1,29 @@
+{
+  "domain": "FDDB",
+  "method": "supplementary local tight ellipse enclosure, untrimmed continuous pixel xywh, not official FDDB",
+  "seed": 920704,
+  "order": "sha256(seed:FDDB-image-name) ascending",
+  "source": "https://huggingface.co/datasets/tahirishaq10/fddb_dataset/resolve/039e32dbad66518f2d33603eb7a54c9ff9f8ff44/",
+  "upstream_sha256": {
+    "FDDB-folds.tgz": "4f5a2ea975cfa9d47a988c2ad5149fd1c696eb9eaea39f5d4b52572596ca80e6",
+    "originalPics.tar.gz": "db1ba0de162bcbcaa2ac4eddd8befcd6201298c11a456e31a90ed37bf307bd5b",
+    "readme.txt": "d1178769707115720a9c4c6e09a0854ccac12498019ae315714f7455cbb18faa"
+  },
+  "duplicate_archive_entries": 249,
+  "prior_unique_bytes": 72706,
+  "prior_counts": {
+    "WIDER_train_val": 16103,
+    "direction/images.zip": 6424,
+    "direction/WIDER_test.zip": 16088,
+    "cross/195.zip": 1,
+    "openimages": 4528,
+    "agedb.tar.gz": 16331,
+    "frontier/lfw.tgz": 13231
+  },
+  "overlap_prior_full_fddb": 0,
+  "unique_eligible": 2839,
+  "images": 256,
+  "boxes": 457,
+  "partially_outside": 42,
+  "sha256": "293b2c3de173a92967f6399bb21ce7fde3430f4920d636387e94fe475ad52991"
+}

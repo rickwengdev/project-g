@@ -1,5 +1,17 @@
 # Project G｜本機人臉辨識與外觀年齡估計
 
+## 不用目標影像擬合的跨架構偵測實驗
+
+[研究結果](reports/l4/README.md)　[跨架構互動比較](reports/l4/comparison.html)　[單獨使用的轉換工具](output/l4/project-g-transfer.zip)　[方法與重現](experiments/l4/README.md)
+
+把 15 個共同的定位和置信度參數寫進八個架構系列的 21 份既有模型，逐組確認圖結構和卷積算量不變。七個未參與擬合的架構家族在 UFDD、Open Images、附加 FDDB 矩形實驗的平均 AP50 分別變動 +0.314、+0.099、−0.818 個百分點。尚未通過全域驗收。另有停用縮放和分數的中心版，僅供研究比較。下列指令沿用既有權重，不會開啟 Colab。
+
+```sh
+./face --coreml detect ~/Pictures/group.jpg --backbone y7s --variant l4-base
+./face --coreml detect ~/Pictures/group.jpg --backbone y7s --variant l4
+./face --coreml detect ~/Pictures/group.jpg --backbone y7s --variant l4-shift
+```
+
 ## 單骨幹 24G 偵測實驗
 
 [四條路線與統計結果](reports/budget/README.md)　[互動比較](reports/budget/comparison.html)　[模型重建與執行](experiments/budget/README.md)

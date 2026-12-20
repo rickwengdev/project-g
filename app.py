@@ -66,15 +66,15 @@ class DetectionOnly:
 
         if not LOW <= threshold <= 1:
             raise ValueError("偵測分數門檻需在 0.05 到 1 之間。")
-        if variant in ("l4", "l4-base", "l4-16"):
+        if variant in ("l4", "l4-base", "l4-16", "l4-shift"):
             from experiments.l4.deploy import detector as transfer_detector
 
-            arm = {"l4": "zero", "l4-base": "base", "l4-16": "few16"}[variant]
+            arm = {"l4": "zero", "l4-base": "base", "l4-16": "few16", "l4-shift": "shift"}[variant]
             self.det = transfer_detector(backbone, arm, coreml)
             self.threshold = threshold
             return
         if backbone not in ("scrfd34", "scrfd10", "scrfd34plain", "yolo5m", "yolo11s"):
-            raise ValueError("此骨幹請指定 --variant l4、l4-base 或 l4-16。")
+            raise ValueError("此骨幹請指定 --variant l4、l4-base、l4-shift 或 l4-16。")
         if variant == "budget" or backbone in ("yolo5m", "yolo11s"):
             from experiments.budget.run import LOCK, MODELS
             from experiments.budget.run import detector as budget_detector
@@ -403,6 +403,7 @@ def main():
             "l4",
             "l4-base",
             "l4-16",
+            "l4-shift",
             "budget",
             "center",
             "original",

@@ -1,0 +1,10 @@
+{
+  "purpose": "Supplementary transfer to an unseen domain. Initiated after inspection of partial UFDD and Open Images results. Does not modify the primary decision or model selection.",
+  "id": "fddb256",
+  "n": 256,
+  "seed": 920704,
+  "membership": "Fixed before any FDDB inference. Remove known exact byte overlaps. The third-party pretraining set is not auditable.",
+  "geometry": "Tight axis-aligned rectangle enclosing the annotated ellipse, untrimmed. Use the same local inclusive IoU convention. This is not the official FDDB ROC.",
+  "models": "All 21 locked models, with no exceptions based on earlier outcomes. Base and zero using full graphs, same 10 offline controls as primary. Same family averaging, exclude YOLOv5 in the architecture-held-out estimate.",
+  "primary_for_supplement": "Paired 95% interval for the equal-family mean AP50 difference, 4000 image resamples. AP75, alarm volume, and each weight are descriptive only. This panel is never used to select a checkpoint."
+}

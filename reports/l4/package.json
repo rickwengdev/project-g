@@ -1,0 +1,12 @@
+{
+  "isolated_shift_sha256": "1874d30d234bdabb7f85183b52074c2e6db103b2050ede44ae39fc6651b7b610",
+  "bytes": 22140,
+  "sha256": "51d5040e6781a4353d10646f73ed2baf3a28bd85b2b2f2a0911db40bafb6419e",
+  "entry_hashes": {
+    "convert.py": "171a14edf63e95179f5ccd66ff2c9914ee293303d41ea3a82cb0ed7bb1c6c296",
+    "layouts.json": "a0e30e8017ad5f423c8842470b1fb9c6c75390241c621020a29b5012517175d7",
+    "README.md": "2bd548494d14cab8c942735f05a13338a0df7198e607fcbb1268bfa73097d1a5",
+    "requirements.txt": "ef3bda09b1d1caa5a7f232de1901df76542787366d3b1df21e5128c6cc4e5356"
+  },
+  "isolated_yunet_sha256": "320d82ed0a081968b3036e2dd05acc36a47ef76c3c083c1653593bc4257aac44"
+}

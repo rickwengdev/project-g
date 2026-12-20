@@ -14,12 +14,34 @@ from .registry import ADAPTERS, FILES, LOCK, path
 
 
 def resolve(key, arm):
-    if key not in FILES or arm not in ("base", "zero", "few16"):
+    if key not in FILES or arm not in ("base", "zero", "few16", "shift"):
         raise ValueError(f"Unknown key or detector variant: {key}/{arm}")
     if not LOCK.is_file():
         raise ValueError("缺少 L4 實驗鎖定紀錄。")
     state = json.loads(LOCK.read_text())
     entry = state["models"][key]
+    if arm == "shift":
+        from .convert import compile_bytes
+
+        options = json.loads((LOCK.parent / "confirm_lock.json").read_text())["models"]
+        if key not in options:
+            raise ValueError("l4-shift 僅適用於 " + ", ".join(options))
+        model = path(key, "shift")
+        if not model.exists():
+            model.parent.mkdir(exist_ok=True, parents=True)
+            if (
+                not FILES[key].is_file()
+                or digest(FILES[key]) != entry["before"]["sha256"]
+            ):
+                raise ValueError("原始權重與鎖定版本不同。")
+            data, receipt = compile_bytes(FILES[key], "shift")
+            if receipt["sha256"] != options[key]["sha256"]:
+                raise ValueError("轉換結果與附加驗證不符。")
+            with model.open("xb") as f:
+                f.write(data)
+        if digest(model) != options[key]["sha256"]:
+            raise ValueError("只移中心版與鎖定版本不同。")
+        return model
     expected = {
         "base": entry["before"]["sha256"],
         "zero": entry["after"]["sha256"],

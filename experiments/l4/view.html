@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project G · 零校準遷移實驗</title>
+<style>
+:root{--dark:#112e36;--sub:#526770;--line:#ccd6d4;--bg:#f6f6f0;--green:#006b59;--red:#af4422;--tint:#d8eee6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--dark);font:16px/1.62 -apple-system,BlinkMacSystemFont,'PingFang TC',sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1200px;margin:auto;padding:22px clamp(14px,4vw,44px) 64px}header,section{border-top:1px solid var(--line);padding:24px 0}header{border-top:4px solid var(--dark)}
+h1,h2,h3,p{margin:0 0 12px}h1{font-size:clamp(28px,4vw,42px);line-height:1.2;letter-spacing:-.035em;margin-top:23px}h2{font-size:22px}h3{font-size:17px}
+p,small{color:var(--sub);max-width:61em}small{font-size:13px}a{color:var(--green)}
+.label{font:13px ui-monospace,monospace;letter-spacing:.08em;color:var(--sub)}
+.flex,.opts{display:flex;align-items:center;flex-wrap:wrap;gap:9px}.flex{justify-content:space-between}
+button,select{font:inherit;font-size:14px;background:white;color:var(--dark);padding:6px 11px;border-radius:6px;border:1px solid #bfc9c7;cursor:pointer}button[aria-pressed=true]{background:var(--dark);color:white;border-color:var(--dark)}button:hover{border-color:#006b59}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}
+.card{background:white;border-top:3px solid var(--dark);padding:14px 18px}
+.card b{font-size:clamp(25px,3.3vw,39px);font-weight:580;display:block;line-height:1.45}
+.pos{color:var(--green)}.neg{color:var(--red)}
+.scroll{margin:14px 0;overflow:auto}table{border-collapse:collapse;min-width:100%;text-align:right;font-size:14px;white-space:nowrap}th,td{padding:8px 11px;border-bottom:1px solid var(--line)}th{color:var(--sub);font-weight:500}
+td:first-child,th:first-child{position:sticky;left:0;text-align:left;background:var(--bg);padding-left:6px}
+tr.sel td{background:var(--tint)}td.sel{outline:2px solid var(--dark);outline-offset:-3px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:25px;margin-top:14px}
+#plot{border:1px solid var(--line);background:#fff;padding:14px 18px}
+.bar{display:grid;grid-template-columns:118px 1fr 236px;align-items:center;gap:15px;margin:8px 0}
+.axis{background:linear-gradient(90deg,transparent 49.7%,#a5b7b7 49.7% 50.3%,transparent 50.3%);height:24px;position:relative}
+.axis span{background:currentColor;height:3px;position:absolute;top:10px}.axis i{position:absolute;top:6px;width:11px;height:11px;background:currentColor;border-radius:100%;transform:translateX(-50%)}
+.bar em{font-style:normal;text-align:right;font-size:14px}
+#map td{padding:10px 8px;border:2px solid var(--bg)}#map td:first-child{padding-left:0}
+#map td.self{outline:1px dotted #597576;outline-offset:-4px}
+#status{margin-top:12px;margin-bottom:0}
+#panels{position:sticky;top:0;z-index:3;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
+#mobile{display:none}
+@media(max-width:740px){.cards,.grid{gap:6px}.card{padding:9px 6px}.card b{font-size:21px}small{font-size:12px}.card small{display:block}.grid{grid-template-columns:1fr}.bar{grid-template-columns:1fr 1fr;gap:0}.axis{grid-area:2/1/3/3}#plot{padding:9px}.bar em{white-space:nowrap;font-size:13px}.bar strong{font-size:14px}td,th{padding:7px 9px}button,select{font-size:13px;padding:6px 8px}#mobile{display:block}}
+</style>
+<main>
+<header>
+<div class="flex"><span class="label">PROJECT G　/　L4 TRANSFER</span><small>8 個架構系列　·　21 組權重　·　單次 640 × 640</small></div>
+<h1>同一組定位修正，能跨模型使用嗎？</h1>
+<p>只用剪枝版 YOLOv5m-face 擬合 15 個係數，直接寫進目標模型的既有卷積。以下為未參與擬合的七個架構系列，先在系列內平均，再讓每個系列有同樣權重。</p>
+<div id="cards" class="cards"></div>
+<p id="status"></p>
+</header>
+<div class="flex" id="panels"><div class="opts"><button data-s="ufdd">UFDD</button><button data-s="oi">Open Images</button><button data-s="fddb256">FDDB 附加驗證</button></div>
+<label>指標　<select id="metric"><option value="ap50">AP50</option><option value="ap75">AP75</option></select></label></div>
+<section>
+<div class="flex"><h2>逐模型比較</h2><label>權重　<select id="model"></select></label></div>
+<p id="dataset"></p>
+<div id="plot"></div>
+<small>圓點為相對原版的差值，橫線為單項 95% 影像配對區間，單位為百分點。中心為零。AP75 對框位置要求更嚴格。第一組代表新架構平均，第二組代表所選權重。</small>
+<div class="flex" style="margin-top:18px"><label>篩選　<select id="filter"><option value="all">全部 21 組</option><option value="held">未見架構</option><option value="small">卷積 ≤ 24G</option></select></label><small id="mobile">表格可左右捲動</small></div>
+<div id="models" class="scroll"></div>
+<small>各模型原版與修正版的卷積、MatMul 和參數形狀完全相同。G 為十億次卷積乘加。Core ML 延遲為同一組預解碼影像到輸出臉框的中位數。星號標示來源家族，超過 24G 的模型保留做遷移壓力測試。</small>
+</section>
+<section>
+<h2 id="ablTitle"></h2>
+<p>八個組合分別開關中心位移、長寬修正與分數排序，再比較四個控制條件。原版與完整零校準版跑實體 ONNX，其他欄位採用原始偵測頭的離線重放。</p>
+<div class="grid"><div class="scroll" id="arms"></div><div><h3>差異來自哪一步？</h3>
+<p id="detail"></p><div class="scroll" id="path"></div>
+<small>理想變換直接作用在解碼後的框，僅用於解釋誤差。其餘各列沿同一條路徑依次相減。對距離分布和非線性錨框，等算量的折疊修正僅近似這個理想變換。</small></div></div>
+</section>
+<section>
+<h2>換訓練來源後，效果還在嗎？</h2>
+<p>以下為看過部分結果後做的敏感度分析。重新用每個來源的 128 張舊訓練圖擬合，再到每個目標重放。橫列為來源，直欄為目標。色階顯示 AP50 差值，正值為綠，負值為橘。家族表排除剪枝衍生版，虛線格代表同家族。</p>
+<label>矩陣　<select id="resolution"><option value="family">8 × 8 架構</option><option value="weight">21 × 21 權重</option></select></label>
+<div class="scroll" id="map"></div><p id="rot"></p>
+</section>
+<section>
+<h2>第二次確認，停用尺度和分數修正</h2>
+<p>觀察 FDDB 退步後，另取三組各 256 張未用過的圖片。每個未見家族只測卷積量最小的一份原始權重。以下是七個家族平均的 AP50 差值，完整修正是離線重放。這項確認不改變第一次盲測的判定。</p>
+<div class="scroll" id="follow"></div><p id="conclusion"></p>
+</section>
+<section>
+<h2>WIDER FACE 公開驗證</h2>
+<p>3,226 張圖，固定影像尺寸和一次前向。這組結果由 Colab 的 NVIDIA L4 獨立量測，請在同一列比較。未送交官方隱藏測試。專案目標為 Easy 96.50、Medium 95.50、Hard 87.00。</p>
+<div class="scroll" id="public"></div>
+</section>
+<section>
+<h2>實驗邊界</h2>
+<p>零校準指修正係數沒有使用目標模型的照片或預測來擬合。各偵測頭仍需對應的解析轉換。來源家族的訓練中使用過 UFDD 舊圖，Open Images 是既有研究域，FDDB 是追加的未見資料域。已排除已知相同檔案，無法排除第三方預訓練曾看過相似圖片或同一人物。結果只適用於偵測框，不代表年齡估計或身分辨識。</p>
+</section>
+</main>
+<script>
+const D=__DATA__;
+const e=id=>document.getElementById(id),f=(x,n=3)=>Number(x).toFixed(n),p=x=>f(x*100),plus=(x,n=3)=>(x>=0?'+':'')+f(x,n),color=x=>x>0?'pos':x<0?'neg':'';
+const names={ufdd:'UFDD',oi:'Open Images',fddb256:'FDDB',fddb:'FDDB'};
+const td=x=>'<td>'+x+'</td>',df=x=>'<td class="'+color(x)+'">'+plus(x)+'</td>';
+function table(head,rows){return '<table><thead><tr>'+head.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.join('')+'</tbody></table>'}
+const opt=arr=>arr.map(k=>'<option value="'+k+'">'+k+'</option>').join('');
+let split='ufdd';
+const keys=Object.keys(D.info),slist=Object.keys(D.panels);
+e('model').innerHTML=opt(keys);e('model').value='y7s';
+e('cards').innerHTML=slist.map(s=>{const m=D.panels[s].macro.zero;return '<div class="card"><small>'+names[s]+(s==='fddb256'?' · 附加':' · 主測')+'</small><b class="'+color(m.pp)+'">'+plus(m.pp)+' pp</b><small>95% ['+m.ci95.map(v=>plus(v)).join(', ')+']</small></div>'}).join('');
+e('status').textContent='主要門檻'+(D.passed?'通過':'未通過')+'。七個未見家族有 '+D.wins.length+' 個在兩組主測都進步。通過需至少四個，且兩組的校正下界均高於零。';
+function heat(v,same){const q=Math.min(Math.abs(v)/1.4,1),rgb=v>0?'5,117,91':'198,85,40';return '<td class="'+(same?'self':'')+'" style="background:rgba('+rgb+','+(q*.55+.045)+')">'+plus(v,2)+'</td>'}
+function render(){
+ const P=D.panels[split],a=e('model').value,m=e('metric').value,filter=e('filter').value,A=P.models[a],ap=m==='ap50'?'AP50':'AP75';
+ const T=D.sensitivity[split],M=m==='ap50'?P.macro.zero:T.paired_macro_ap75;
+ const F=m==='ap50'?A.zero.vs_base:T.per_weight[a].paired_ap75;
+ const max=Math.max(.05,...M.ci95.map(Math.abs),...F.ci95.map(Math.abs))*1.09,pos=v=>50+50*v/max;
+ e('dataset').textContent=names[split]+' · '+P.count+' 張影像。'+(split==='fddb256'?'以橢圓緊包矩形計分，並非官方 ROC。':'同一批圖片對所有模型共同重抽 4,000 次。');
+ e('plot').innerHTML=[['跨架構 '+ap,M],[a,F]].map(([k,r])=>{const [lo,hi]=r.ci95;return '<div class="bar"><strong>'+k+'</strong><div class="axis '+(lo>0?'pos':hi<0?'neg':'')+'"><span style="left:'+pos(lo)+'%;width:'+(pos(hi)-pos(lo))+'%"></span><i style="left:'+pos(r.pp)+'%"></i></div><em>'+plus(r.pp)+'　['+plus(lo)+', '+plus(hi)+']</em></div>'}).join('');
+ const show=keys.filter(k=>filter==='all'||(filter==='held'?D.info[k].family!=='YOLOv5':D.info[k].mac<=24));
+ e('models').innerHTML=table(['權重','卷積 G','原版 '+ap,'零校準','差值 pp','16 張校準','原版 ms','修正 ms','框數變化'],show.map(k=>{
+  const r=P.models[k],info=D.info[k],delta=r.zero[m]-r.base[m];
+  return '<tr class="'+(k===a?'sel':'')+'">'+td(k+(info.family==='YOLOv5'?' *':''))+td(f(info.mac,4))+td(p(r.base[m]))+td(p(r.zero[m]))+df(delta*100)+td(p(r.few16[m]))+td(f(info.ms[0],2))+td(f(info.ms[1],2))+td(r.zero.proposals-r.base.proposals)+'</tr>'}));
+ e('ablTitle').textContent=a+' · '+names[split]+'　12 組消融與對照';
+ e('arms').innerHTML=table(['條件',ap,'相對原版 pp'],Object.entries(D.arms).map(([k,title])=>'<tr class="'+(k==='zero'?'sel':'')+'">'+td(title)+td(p(A[k][m]))+df((A[k][m]-A.base[m])*100)+'</tr>'));
+ const Y=D.diag[split][a],u=Y[m];
+ e('detail').textContent='所選模型在這組圖片中保留 '+Y.pre_base.toLocaleString()+' 個原始提案。實體修正版在 NMS 前有 '+Y.pre_zero.toLocaleString()+' 個提案。';
+ e('path').innerHTML=table(['步驟','增減 pp'],[['理想幾何','ideal_geometry'],['解碼近似','projection'],['分數與選框','ranking_and_selection'],['重放與實體差','replay_residual']].map(([k,l])=>'<tr>'+td(k)+df(u[l])+'</tr>'));
+ const family=e('resolution').value==='family',R=D.rotation.aggregate[split],N=family?Object.keys(R.family_delta_pp):keys;
+ e('map').innerHTML=table(['來源 ↓ ／ 目標 →',...N],N.map(k=>'<tr>'+td(k)+N.map(j=>heat(family?R.family_delta_pp[k][j]:D.rotation.deltas[split][j][k],D.info[k]?D.info[k].family===D.info[j].family:k===j)).join('')+'</tr>'));
+ e('rot').textContent=names[split]+' 跨家族的 '+R.n+' 個方向中，'+R.positive_pairs+' 個為正，等權平均 '+plus(R.cross_family_pp)+' 個百分點。這些對照共享資料與來源模型，不能當成獨立重複實驗。';
+ e('follow').innerHTML=table(['全新影像','中心修正 − 原版','單項 95% 區間','校正下界','中心修正 − 完整修正'],Object.entries(D.confirm.panels).map(([s,x])=>'<tr>'+td(names[s])+df(x.shift_vs_base.pp)+td(x.shift_vs_base.ci95.map(v=>plus(v)).join(' ～ '))+df(x.shift_vs_base.lower3)+df(x.shift_vs_full_replay.pp)+'</tr>'));
+ e('conclusion').textContent='三組影像分別要求單側下界高於零，按三次比較校正。結果'+(D.confirm.passed?'通過。':'未通過。');
+ e('public').innerHTML=table(['權重','Easy 原版','修正後','差值','Medium 原版','修正後','差值','Hard 原版','修正後','差值'],show.map(k=>{const v=D.public[k];return '<tr class="'+(k===a?'sel':'')+'">'+td(k)+['easy','medium','hard'].map(l=>td(p(v.base[l]))+td(p(v.zero[l]))+df((v.zero[l]-v.base[l])*100)).join('')+'</tr>'}));
+ for(const b of document.querySelectorAll('[data-s]'))b.setAttribute('aria-pressed',String(split===b.dataset.s));
+}
+e('panels').onclick=ev=>{if(ev.target.dataset.s){split=ev.target.dataset.s;render()}};
+for(const k of ['model','metric','filter','resolution'])e(k).onchange=render;
+render();
+</script>
+</html>

@@ -1,0 +1,9 @@
+{
+  "stage":"followup-v2",
+  "trigger":"After seeing FDDB-256 and partial v1 results. Never use these images again to claim a confirmation. The main v1 declaration remains unchanged.",
+  "test":"Freeze the earlier shift arm unchanged without decay or hyperparameter fitting. Keep dx,dy only. No scale or score parameters. Decoder approximations may still change actual sizes. Compare compiled shift vs direct stock. Reconstruct full v1 additionally from cached heads for context.",
+  "weights":"One original checkpoint with smallest convolution MACs per previously unseen family. No weights chosen by performance. All seven included.",
+  "sets":{"ufdd":256,"oi":256,"fddb":256},
+  "seed":930715,
+  "metric":"Paired mean AP50 shift minus stock across seven target families, same image resampled for all families. Also AP75. For success require positive one-sided simultaneous lower bounds on all three panels (alpha 0.05/3, 4000 draws). Exploratory gain vs v1 on FDDB does not count as success vs stock. No further confirmation set selection."
+}
