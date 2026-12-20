@@ -1,0 +1,9 @@
+{
+  "purpose": "Follow-up diagnosed from WIDER public AP only, separate from primary. The training-set search proxy selected [1,2,1] but that model regressed on WIDER. Test the [1,1,1] control trained from the same motion checkpoint. Never substitute this arm for the frozen primary.",
+  "only_training_change": "--fixed-topology",
+  "seed": 240595,
+  "steps": 256,
+  "batch_per_domain": 4,
+  "input": "The identical job.zip and two fit archives. Same teacher, PCGrad, optimizer, gain and step order. No change based on either external panel. Report all regressions.",
+  "evaluation": "Run the merged model through the same WIDER public and external panels as a paired diagnostic. These panels do not constitute a fresh confirmation of the follow-up. Maintain original hypothesis and frozen scores."
+}
