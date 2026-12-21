@@ -1,0 +1,8 @@
+{
+ "id":"bounded-output-repair",
+ "status":"Follow-up on the same 20 UCR tasks whose previous results have already been inspected. All contrasts here are exploratory. The severe cuts have not been evaluated on this panel. Keep training, calibration and archive splits unchanged.",
+ "question":"Can a downstream output solve avoid buying its gains by distorting internal representations? Is its advantage present after adding the identical held-back acceptance rule to the mean and ordinary scalar-clipping controls?",
+ "cuts":"Standard repeats the earlier cuts (16/24 mixer channels, 24/48 FF channels); severe retains 8/24 and 12/48, respectively. No cumulative removal. Verify unchanged seeds, source models, indices, OLS and earlier accepted updates for the standard cut.",
+ "methods":"Full network, no recovery, pooled OLS, mean and joint task-direction updates both with the same witness check. Radial clips the joint step to a 5% layer residual-energy budget before that check. Constrained optimizes the task-level minimax dual over the intersection of three quadratic caps, then applies the same witness check. A final pooled-layer validation uses the exact FP32 update. This budget is relative to OLS layer SSE per observed condition. It is not an out-of-sample guarantee.",
+ "report":"Mean ratio of logit SSE to OLS per test condition; worst test layer SSE relative to OLS; clean accuracy, same decisions as full, direction acceptance, and rate of unseen cap violations. Also give pooled absolute SSE sensitivity. Average three seeds and four interventions per dataset before resampling datasets. All intervals descriptive."
+}

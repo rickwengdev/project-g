@@ -1,0 +1,39 @@
+{
+  "sources": {
+    "plan.json": "ac3d7233f0236de602199244379bbcd42437c02ba815e259b07f0c96498dfed0",
+    "sources.json": "4c7e7bf92e4201c8221a6637000ff75110f3a1a7f5e01ac553b0d8537d63133e",
+    "study.py": "e5298f9f25524fa080cf030164819ee654a815a5696b27c8d42d4be9750c1f72",
+    "solver.py": "d4d0cd76d65fe4edfb71fb69bb52ad11d327cc557a6c4fbf523478c9a3150115",
+    "head.py": "6bd0f68f8a179267576928d422843f2c4704f7cbab82ba093f4e900f0c2b026a",
+    "worker.py": "84a5d2a7b3368083ce2d72ea3b3eb4c1faf26766cbbbf7bd03629181ca16f4dc"
+  },
+  "plan": {
+    "id": "image-calibration-01",
+    "test": "Frozen ImageNet ResNet-50 V2, MobileNetV3-Large V2, ConvNeXt-Tiny V1 and ViT-B/16 V1. CIFAR-10, CIFAR-100, natural replication on CIFAR-10.1 v6 without a second calibration. No finetuning of encoders; all examples resized to 224x224 using bilinear interpolation, normalized with ImageNet mean and std. Colab bfloat16 networks with shared float16 feature archives. Public data only.",
+    "source": "Balanced labelled budget 10 and 100 per class. A disjoint random 4096 additional CIFAR train examples are unlabelled calibration inputs; the query labels are not exported. Ridge on centered frozen features and centered one-hot targets, regularization = mean diagonal. Center each source head across classes per example and normalize its RMS using unlabelled queries; this is an affine operation folded into the original head.",
+    "fit": "Each source is a student in turn. Only the other 3 families provide residual signals. Update subspace from a 96-component unlabelled feature basis plus an intercept; project a correction back into the original linear layer. Shared H with relative ridge .001. Compare mean residual, isotropic ball and maximin over the 3 teacher gradients. A separate class-score-only linear mixing is a control. Reference ensemble (all other encoders used at inference) is a distinct cost point. No target-test images or annotations for fitting.",
+    "selection": "Five pre-specified folds in the labelled training pool only. Each fold re-trains all four heads. Fit corrections from query measurements only. For each held-out labelled fold measure the squared output-distance gain to centered one-hot values scaled to unit RMS, as a function of interpolation alpha from unchanged to corrected. Use the same robust quadratic solver for alpha and cap at 1. No test or query labels select alpha. Include calibrated mean, calibrated hull and the unguarded alternatives. Task selection uses source labels, no wholly label-free claim.",
+    "analysis": "Primary: test accuracy change for cross-fitted hull vs original and vs calibrated mean, equal across the four students for each of the three test datasets at 100 per class. Six paired comparisons at one-sided .05/6; 4000 shared image draws. Separately 10/class, every per-architecture contrast, safety/rejection coverage, fold numerical agreement, all upstream errors and direct costs. Treat CIFAR-10.1 as correlated with CIFAR-10, not as an independent training trial. Exclude exact decoded pixel overlaps with train/query from sensitivity analysis and disclose counts.",
+    "seed": 356711
+  },
+  "students": [
+    "resnet50",
+    "mobilenet_v3_large",
+    "convnext_tiny",
+    "vit_b_16"
+  ],
+  "budgets": [
+    10,
+    100
+  ],
+  "arms": [
+    "base",
+    "mean",
+    "ball",
+    "hull",
+    "score_mix",
+    "guard_mean",
+    "guard_hull",
+    "other_three"
+  ]
+}

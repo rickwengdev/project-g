@@ -1,0 +1,70 @@
+{
+  "files": {
+    "plan.json": "c5165e6fb7d78038c5b684a38114f706ad04ad5e534b7895a15d1576a64a7f9b",
+    "surgery.py": "6e970934b81501bfe2117a782898a5230ee22c19f2a69ba518cd53ac9afa7c5f",
+    "repair.py": "72bd9be2574ef0cdb0879d24750e91c08a6474367a93150e7032388e17891eef",
+    "evaluation.py": "b640a34eed7b4ac16bdedd3e48afd78b1d3e52408fd69492b9a5227d4f8a2ffd",
+    "remote.py": "378ea8d784c78ee89b8586de2eb406a597b5292b391470af7e5dbfdcf20b3b5f",
+    "internal.json": "d3626150813b26057d208feab709f6d8f6df940fcf173fd365216eae3d51c244",
+    "worker.py": "84a5d2a7b3368083ce2d72ea3b3eb4c1faf26766cbbbf7bd03629181ca16f4dc",
+    "solver.py": "d4d0cd76d65fe4edfb71fb69bb52ad11d327cc557a6c4fbf523478c9a3150115",
+    "trust.py": "0485df3adcc0a39c7bc396327c01e3bccf63d222d96fdd490050d75f3244078c",
+    "torch_delta.py": "963194ada803408775f8cd7c92942c3dc1e4006854e446650d0d2d6fcef89cb9"
+  },
+  "report": "b8743bcf08c881e05357223db39564a1dd6c4aa67169aa0c465e25eb5372fc0b",
+  "plan": {
+    "study": "Frozen 1000-class classifier, physical structural pruning at an internal block and correction of an existing affine operator. Local prospective check after the separate low-shot head experiments. No hyperparameter selection on ImageNet-V2.",
+    "sample": "Use only 1024 unlabelled STL10 training images, selected by a fixed permutation, no class column read. Fit on 768, choose step on 128 separate images and allow one final veto on a third disjoint 128. Original, horizontal reflection, and 0.8 times the mean-centered normalized input plus 0.15. Final evaluation is all 10,000 MatchedFrequency ImageNet-V2 images in their original 1000-way ontology. Disclose SHA-256 overlap of preprocessed pixels, include an exclusion sensitivity. No claim about original encoder pretraining overlap.",
+    "preprocess": "RGB, PIL bilinear resize shortest edge to 256 then centered 224 crop. Same ImageNet normalization for all four encoders. One view per test image. Torch FP32 with TF32 off. Do not compare absolute accuracies to source papers with different crops.",
+    "change": "One intervention per encoder, half of one intermediate width or 6/12 heads, retained according to activation energy times corresponding weight energy on the original calibration view, no bias update. ResNet50 final bottleneck conv2 and conv3 with BN reduced. MobileNet V3 large final 1x1 before average pool and first classifier linear. ConvNeXt Tiny final block MLP. ViT-B/16 final self-attention input and output projections, reference on the class token alone because no subsequent token mixing. Verify both original and all narrowed models by real complete forward calls, share exact upstream activations during scoring. Count all conv/affine MACs and both matrix multiplies in attention, excluding nonlinear, normalization and indexing.",
+    "baseline": "OLS matches the original projection on all fit positions. Use a double precision Gram solve with negligible numerical jitter. Also include a conventional 1e-3 ridge and 25 Adam steps from OLS on the same centered output target with the same validation policy. No labels for any repair. Every model is evaluated, including rejected steps.",
+    "repair": "Fit a 12-dimensional block Krylov Gauss-Newton basis on the first 128 fit examples under each of three scenarios. Derivative of centered 1000-way logits. Plain and input-preconditioned bases, the latter uses inverse Cholesky of the pooled input covariance with relative damping .001. Compare averaged quadratic, joint and bounded joint updates. For preconditioned directions also compare bounded mean, uniform radial shrink of joint to the same 5 percent caps, and old ball. Calibration layer SSE constraints apply separately on each of the three fit scenarios. All task-level proposals use .01 damping in projected coordinates. Clip Frobenius norm to 0.20 times the OLS weight. Select from [1,.5,.25,.125,0] by minimizing worst relative centered-logit SSE on the step subset. The independent veto must see positive gain in all three scenarios. A rejected proposal returns OLS.",
+    "analysis": "Four one-sided tests, .05/4 each, 10000 paired image bootstrap draws over the mean across four fixed networks. 1. Preconditioned bounded joint has higher top1 than OLS. 2. Same vs its matched radial control. 3. Same vs preconditioned bounded mean. 4. Same has lower summed-logit-SSE ratio to OLS than plain bounded joint. Report all individual networks and pooled sensitivity. Other contrasts descriptive. No implication for unseen architectures. This measures a single block and fixed static calibration, not training or inference scaling.",
+    "seed": 5304149,
+    "rank": 12
+  },
+  "sources": {
+    "stl": [
+      "https://huggingface.co/datasets/tanganke/stl10/resolve/49ae7f94508f7feae62baf836db284306eab0b0f/data/train-00000-of-00001.parquet",
+      88950094,
+      "b450f19e41454731be0bcddc7093fcf9793fe9b64ea795e6ef18ca77f34c353d"
+    ],
+    "v2": [
+      "https://huggingface.co/datasets/vaishaal/ImageNetV2/resolve/d626240be2538720e83103a0e1178d24aca8b12c/imagenetv2-matched-frequency.tar.gz",
+      1264079360,
+      "f0c37fdf925916b19ea1323cd9a2208cdb6959ba2c32eef2a7fc393835c9ca7c"
+    ],
+    "weights": {
+      "resnet50": [
+        "ResNet50_Weights",
+        "IMAGENET1K_V2",
+        "resnet50-11ad3fa6.pth",
+        2048
+      ],
+      "mobilenet_v3_large": [
+        "MobileNet_V3_Large_Weights",
+        "IMAGENET1K_V2",
+        "mobilenet_v3_large-5c1a4163.pth",
+        1280
+      ],
+      "convnext_tiny": [
+        "ConvNeXt_Tiny_Weights",
+        "IMAGENET1K_V1",
+        "convnext_tiny-983f1562.pth",
+        768
+      ],
+      "vit_b_16": [
+        "ViT_B_16_Weights",
+        "IMAGENET1K_V1",
+        "vit_b_16-c867db91.pth",
+        768
+      ]
+    },
+    "pins": {
+      "convnext_tiny": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d",
+      "mobilenet_v3_large": "5c1a416349c4cf298f2a6a5e2600ed0ee55e604713578f5e74e6bc8bcaef7997",
+      "resnet50": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+      "vit_b_16": "c867db91d3e12c6cbadabb610d73c24a546bf82d8c03a9fea34f43a712ddb0e9"
+    }
+  }
+}

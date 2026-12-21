@@ -1,0 +1,44 @@
+{
+  "stl": [
+    "https://huggingface.co/datasets/tanganke/stl10/resolve/49ae7f94508f7feae62baf836db284306eab0b0f/data/train-00000-of-00001.parquet",
+    88950094,
+    "b450f19e41454731be0bcddc7093fcf9793fe9b64ea795e6ef18ca77f34c353d"
+  ],
+  "v2": [
+    "https://huggingface.co/datasets/vaishaal/ImageNetV2/resolve/d626240be2538720e83103a0e1178d24aca8b12c/imagenetv2-matched-frequency.tar.gz",
+    1264079360,
+    "f0c37fdf925916b19ea1323cd9a2208cdb6959ba2c32eef2a7fc393835c9ca7c"
+  ],
+  "weights": {
+    "resnet50": [
+      "ResNet50_Weights",
+      "IMAGENET1K_V2",
+      "resnet50-11ad3fa6.pth",
+      2048
+    ],
+    "mobilenet_v3_large": [
+      "MobileNet_V3_Large_Weights",
+      "IMAGENET1K_V2",
+      "mobilenet_v3_large-5c1a4163.pth",
+      1280
+    ],
+    "convnext_tiny": [
+      "ConvNeXt_Tiny_Weights",
+      "IMAGENET1K_V1",
+      "convnext_tiny-983f1562.pth",
+      768
+    ],
+    "vit_b_16": [
+      "ViT_B_16_Weights",
+      "IMAGENET1K_V1",
+      "vit_b_16-c867db91.pth",
+      768
+    ]
+  },
+  "pins": {
+    "convnext_tiny": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d",
+    "mobilenet_v3_large": "5c1a416349c4cf298f2a6a5e2600ed0ee55e604713578f5e74e6bc8bcaef7997",
+    "resnet50": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+    "vit_b_16": "c867db91d3e12c6cbadabb610d73c24a546bf82d8c03a9fea34f43a712ddb0e9"
+  }
+}

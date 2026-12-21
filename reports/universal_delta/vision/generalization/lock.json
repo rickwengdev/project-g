@@ -1,0 +1,34 @@
+{
+  "plan": {
+    "study": "Five public image domains after CIFAR exploration. Test labels remain out of the correction code. No ImageNet pretraining disjointness claim, and the unit of resampling is images conditional on five fixed benchmark domains.",
+    "sets": {
+      "stl": 10,
+      "pets": 37,
+      "euro": 10,
+      "dtd": 47,
+      "resisc": 45
+    },
+    "policy": "Use the exact train and test splits in the pinned Hugging Face repositories. Before looking up training labels, uniformly reserve min(4096,n_train/3 rounded down) train indices for unlabelled query features. Three disjoint balanced sets of 10 labels per class, each used for an independent training repetition with identical query and test examples. Full test set remains untouched except evaluation. Resize each source image directly to 224 square, bilinear PIL for all models, same ImageNet normalization. Use the four unmodified feature encoders with the same published weights as in the CIFAR experiment. No target test-time augmentation.",
+    "methods": "Matched source ridge and unlabelled feature subspace from the CIFAR study. The old guarded mean and old guarded common-Hessian hull each fit one interpolation coefficient on five out-of-fold source predictions. New alternatives use three directions, one per teacher, from the exact same feature subspace. Solve jointly on five out-of-fold labelled source objectives and fold back into the same size affine classifier. Clip coefficient L1 to 1. A matched three-direction average least squares solution and a validation-winner single peer are controls. Teacher subset fixed by family, all other backbones. The ensemble uses three networks and is outside fixed-cost comparisons.",
+    "primary": "Compare multi-direction joint to source-only, guarded mean and three-direction pooled on equal-architecture then equal-repetition then equally weighted domain top-1 test percent, one-sided .05/3 correction. 4000 paired image draws shared over methods within each domain. Report source repetitions and dropout of a full domain separately; secondary low-shot 10-class and 100-class results on older CIFAR images must be disclosed as post hoc.",
+    "minimum_gain": "Record the dual bounds on held-out training folds separately from generalization. Ties and negative effects stay in all denominators. No claim of model-free or wholly unlabelled learning.",
+    "seed": 831574
+  },
+  "sources": {
+    "vision/generalization/plan.json": "a7dd7e1804d6e8321fa86a58eabd84577de07cadac52271d6d2601a7986d070f",
+    "vision/generalization/sources.json": "2832028e3c4e017967609a197b79840e5904fdcd77443241fa187ded176ff08a",
+    "vision/generalization/features_remote.py": "b1684dbf5004f4a50f8a66f2534e0e5c4fd7a130da60f10f39a7bd90b0e1cd1d",
+    "vision/generalization/transfer.py": "b4a0883b4a2f5d3342665a25b90eab0febe5f945055207c5ec86389d3e56131f",
+    "vision/generalization/report.py": "ecf8d18774280edeacfdbf27487bb76c5fc663b64b258c283fa27ca554c0622d",
+    "vision/sources.json": "4c7e7bf92e4201c8221a6637000ff75110f3a1a7f5e01ac553b0d8537d63133e",
+    "vision/worker.py": "84a5d2a7b3368083ce2d72ea3b3eb4c1faf26766cbbbf7bd03629181ca16f4dc",
+    "vision/head.py": "6bd0f68f8a179267576928d422843f2c4704f7cbab82ba093f4e900f0c2b026a",
+    "solver.py": "d4d0cd76d65fe4edfb71fb69bb52ad11d327cc557a6c4fbf523478c9a3150115"
+  },
+  "weight_pins": {
+    "convnext_tiny": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d",
+    "mobilenet_v3_large": "5c1a416349c4cf298f2a6a5e2600ed0ee55e604713578f5e74e6bc8bcaef7997",
+    "resnet50": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+    "vit_b_16": "c867db91d3e12c6cbadabb610d73c24a546bf82d8c03a9fea34f43a712ddb0e9"
+  }
+}

@@ -66,6 +66,22 @@ class DetectionOnly:
 
         if not LOW <= threshold <= 1:
             raise ValueError("偵測分數門檻需在 0.05 到 1 之間。")
+        if variant.startswith("delta-"):
+            from experiments.universal_delta.face.deploy import (
+                detector as delta_detector,
+            )
+
+            self.det = delta_detector(backbone, variant.removeprefix("delta-"), coreml)
+            self.threshold = threshold
+            return
+        if variant.startswith("selective-"):
+            from experiments.selective.deploy import detector as selective_detector
+
+            self.det = selective_detector(backbone, variant.removeprefix("selective-"), coreml)
+            self.threshold = threshold
+            return
+        if backbone in ("m6n", "m6s", "ys05", "ys25", "ys10", "yv2", "slim1"):
+            raise ValueError("此骨幹請指定 --variant selective-base、selective-cert、selective-field 或 selective-real。")
         if variant in ("weight-base", "weight-only", "weight-transfer"):
             from experiments.adapt.deploy import detector as adaptive_detector
 
@@ -401,6 +417,7 @@ def main():
         "--backbone",
         choices=(
             "scrfd34", "scrfd10", "scrfd34plain", "yolo5m", "yolo11s",
+            "m6n", "m6s", "ys05", "ys25", "ys10", "yv2", "slim1",
             "scrfd05", "scrfd25", "scrfd1g", "scrfd05plain", "yolo8n", "yolo11n",
             "yolo11m", "yolo12s", "yolo12m", "yolo12l", "y7s", "y7", "y5p", "y5n", "y5s", "yunet", "retina50",
         ),
@@ -410,6 +427,14 @@ def main():
         "--variant",
         choices=(
             "l4",
+            "delta-base",
+            "delta-plain",
+            "delta-minimax",
+            "delta-folded",
+            "selective-base",
+            "selective-cert",
+            "selective-field",
+            "selective-real",
             "weight-base",
             "weight-only",
             "weight-transfer",

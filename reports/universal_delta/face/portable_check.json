@@ -1,0 +1,40 @@
+{
+  "example": "{'before': 0.1632021241027629, 'after': 2.124546849127002e-07, 'bound': 0.12141476687277805, 'gap': 1.3877787807814457e-17}",
+  "pytorch": [
+    "Base 0.0003652648301795125",
+    "mean accepted 5.571496330958325e-06",
+    "joint accepted 5.8237869779986795e-06",
+    "Deliberately conflicting check witness_veto"
+  ],
+  "models": 26,
+  "verified": [
+    "m6n",
+    "m6s",
+    "retina50",
+    "scrfd05",
+    "scrfd05plain",
+    "scrfd10",
+    "scrfd1g",
+    "scrfd25",
+    "scrfd34",
+    "scrfd34plain",
+    "y5n",
+    "y5s",
+    "y7",
+    "y7s",
+    "yolo11m",
+    "yolo11n",
+    "yolo11s",
+    "yolo12l",
+    "yolo12m",
+    "yolo12s",
+    "yolo5m",
+    "yolo8n",
+    "ys05",
+    "ys10",
+    "ys25",
+    "yunet"
+  ],
+  "rejects_repeat_and_overwrite": true,
+  "bundle": "6344073982836a9bbce6d179653601d0443954971a41aa5f86d62e88bf355d5d"
+}

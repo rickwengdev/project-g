@@ -1,0 +1,222 @@
+{
+  "ACSF1": {
+    "source": "d48c43eb08ae6a6615e2ea55f53b54b6f46a5ee31579294c7e4da9235818b464",
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/ACSF1.zip",
+    "train_all": 100,
+    "train_used": 100,
+    "test": 100,
+    "original_length": 1460,
+    "input_length": 256,
+    "classes": 10,
+    "sha256": "1419d6e77bfee0915d06032672d21f3f4ef6c4113c14d7c6dd5ed16dc9c07f29"
+  },
+  "Adiac": {
+    "source": "9c808bcfc77f3cab0a640bfa23e680ccde91da6981962e63c0f4f0737dcf6390",
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/Adiac.zip",
+    "train_all": 390,
+    "train_used": 390,
+    "test": 391,
+    "original_length": 176,
+    "input_length": 176,
+    "classes": 37,
+    "sha256": "19475ab821cf3b0382292bdfaa8b3c9b9374f633949c6cc5bf5214c5c6ea2d24"
+  },
+  "Car": {
+    "source": "d1191fd7041816f1483fba9e8cd40c0cfe839d5f1acf1d26126904a735d81b3d",
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/Car.zip",
+    "train_all": 60,
+    "train_used": 60,
+    "test": 60,
+    "original_length": 577,
+    "input_length": 256,
+    "classes": 4,
+    "sha256": "8b4388ce917530f89e587382634acfefbbcd00e03b055e3d9712397debf4734e"
+  },
+  "ChlorineConcentration": {
+    "source": "185d0239049dc138d0917fa8faea19084cf4e0c31cd963833c659714d113a129",
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/ChlorineConcentration.zip",
+    "train_all": 467,
+    "train_used": 467,
+    "test": 3840,
+    "original_length": 166,
+    "input_length": 168,
+    "classes": 3,
+    "sha256": "ff4aa4ee97f01a74200af5196d2e35a29957a0ab4704a2bf790e11ceea710220"
+  },
+  "Computers": {
+    "source": "482d87ec9dd6d933a7c42a393bce7e53f958d6a366c80dbbf01b5e40af57d6d1",
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/Computers.zip",
+    "train_all": 250,
+    "train_used": 250,
+    "test": 250,
+    "original_length": 720,
+    "input_length": 256,
+    "classes": 2,
+    "sha256": "e0f057ab4256334b28f08d55394d35f30ff08be1706edb1c9e9fa26e50b1dcbf"
+  },
+  "Earthquakes": {
+    "source": "927cfb732988055850a74efa169dfd633bc7f578095c35319bebb83453501bf1",
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/Earthquakes.zip",
+    "train_all": 322,
+    "train_used": 322,
+    "test": 139,
+    "original_length": 512,
+    "input_length": 256,
+    "classes": 2,
+    "sha256": "36c7e4386dcc2778866345ce9182a5e0b878b87174ccbb70b36b71fca26b4601"
+  },
+  "ECG5000": {
+    "source": "41f6de20ac895e9ce31753860995518951f1ed42a405d0e51c909d27e3b3c5a4",
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/ECG5000.zip",
+    "train_all": 500,
+    "train_used": 500,
+    "test": 4500,
+    "original_length": 140,
+    "input_length": 144,
+    "classes": 5,
+    "sha256": "978573460b8d0652ca4c18ee79b9316b9e368632d13d75b55cc37f79834325ba"
+  },
+  "FiftyWords": {
+    "source": "769cfba3cbefb5a1762faa616411672bd66a19b990877c37657a50149d45189a",
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/FiftyWords.zip",
+    "train_all": 450,
+    "train_used": 450,
+    "test": 455,
+    "original_length": 270,
+    "input_length": 256,
+    "classes": 50,
+    "sha256": "5e6d3c896ab357798bf8079395ba04395712a4081784f8b034e34ea3bf942c01"
+  },
+  "FreezerSmallTrain": {
+    "source": "5f9b3d88247c6a4b20e9e701f42d0407b43763897ad8cd603a6eed7dceb8f3f2",
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/FreezerSmallTrain.zip",
+    "train_all": 28,
+    "train_used": 28,
+    "test": 2850,
+    "original_length": 301,
+    "input_length": 256,
+    "classes": 2,
+    "sha256": "b24787d9aebaf27fc8ec5067c678bbcac003dff073b3bddacec59e87697579ca"
+  },
+  "Fungi": {
+    "source": "292da6e5939f9ae233add0682dfaa59dc6270b8b35cb9a7cdd49f498bece9b44",
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/Fungi.zip",
+    "train_all": 18,
+    "train_used": 18,
+    "test": 186,
+    "original_length": 201,
+    "input_length": 200,
+    "classes": 18,
+    "sha256": "9547676b892795372850adf2c1830c6737d7682447106c7f75659793d9c0a172"
+  },
+  "InsectWingbeatSound": {
+    "source": "1267855b9fe399d47af83e5c5c2a29af5b543d3598b5aef220d62f596a01dafc",
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/InsectWingbeatSound.zip",
+    "train_all": 220,
+    "train_used": 220,
+    "test": 1980,
+    "original_length": 256,
+    "input_length": 256,
+    "classes": 11,
+    "sha256": "d0ccdf1d29955405aa210a53d01f54f2076759951b07f638d56b739e0228f73f"
+  },
+  "MedicalImages": {
+    "source": "dd58761619a92eabffc2691f22aa7639040f74a1840238a8512f766a05e2ead4",
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/MedicalImages.zip",
+    "train_all": 381,
+    "train_used": 381,
+    "test": 760,
+    "original_length": 99,
+    "input_length": 96,
+    "classes": 10,
+    "sha256": "00dae750b04fc5040218f29ccee51a6e693d2e1704182f39f64a31e89f697d42"
+  },
+  "PowerCons": {
+    "source": "cd750fb434968606207c2b4e09fe05177c8b6d59d0449b1240bffdac0ffa30d1",
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/PowerCons.zip",
+    "train_all": 180,
+    "train_used": 180,
+    "test": 180,
+    "original_length": 144,
+    "input_length": 144,
+    "classes": 2,
+    "sha256": "f9146ce9296fbe899f53c2be8b1af2e865ab0b714a33eb6a07279a8fea486144"
+  },
+  "Rock": {
+    "source": "44cd0b251ee43974b35edc13bf899c1a9a2202e2fd9a63446fb17db496b1ae43",
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/Rock.zip",
+    "train_all": 20,
+    "train_used": 20,
+    "test": 50,
+    "original_length": 2844,
+    "input_length": 256,
+    "classes": 4,
+    "sha256": "2b46742748d020be8c83539943020b6c3e133ecdc2a0ffb37bb8b4015718fa88"
+  },
+  "SwedishLeaf": {
+    "source": "4b088db4c24c909dfc24ddb9bdaca45a16be1ae7883b1f25bb254567db3d0287",
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/SwedishLeaf.zip",
+    "train_all": 500,
+    "train_used": 500,
+    "test": 625,
+    "original_length": 128,
+    "input_length": 128,
+    "classes": 15,
+    "sha256": "fc5ff0110db23c27fdf70504da89f6c6c693056f9133b5e6abe6f43ffc1bed02"
+  },
+  "TwoPatterns": {
+    "source": "86e59d0d1bfb917335f54c13b5a9632ba8765b8ce3f06ac481de67778516f960",
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/TwoPatterns.zip",
+    "train_all": 1000,
+    "train_used": 1000,
+    "test": 4000,
+    "original_length": 128,
+    "input_length": 128,
+    "classes": 4,
+    "sha256": "be9b567dbdaca82bac116613af6a3f13b0a91e436415a6b01baf2e5751cb68d4"
+  },
+  "UMD": {
+    "source": "cf521fa6472ddc5548e90662bd1e7e4cfecc1a932e12c304056da3b839c8af96",
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/UMD.zip",
+    "train_all": 36,
+    "train_used": 36,
+    "test": 144,
+    "original_length": 150,
+    "input_length": 152,
+    "classes": 3,
+    "sha256": "639f27d208922948cad68193fa7c1962d8e1c3d698c16749dc7ca338d23ca782"
+  },
+  "UWaveGestureLibraryX": {
+    "source": "10f1896bc32a2010778b71ceb1f1451e479fb711dd95bbc5eba820ef04b74133",
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/UWaveGestureLibraryX.zip",
+    "train_all": 896,
+    "train_used": 896,
+    "test": 3582,
+    "original_length": 315,
+    "input_length": 256,
+    "classes": 8,
+    "sha256": "e0c152d6a3246ca9728a98e32c9df47399383af707a7169a5a9bb03ee7b1f27e"
+  },
+  "Wafer": {
+    "source": "06032db83b3f6f3f39ef4b65433061dde9b2593b956caa1ad1ae9ad260a36be4",
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/Wafer.zip",
+    "train_all": 1000,
+    "train_used": 1000,
+    "test": 6164,
+    "original_length": 152,
+    "input_length": 152,
+    "classes": 2,
+    "sha256": "8a3741cd40202f49c17aa89b207a07b335e8b2a531dabbd2216db229733f97bc"
+  },
+  "Yoga": {
+    "source": "0d60db1d03c16e469b80a32705d9bbcadeddbb032d3b728ff2f55827207a2f29",
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/Yoga.zip",
+    "train_all": 300,
+    "train_used": 300,
+    "test": 3000,
+    "original_length": 426,
+    "input_length": 256,
+    "classes": 2,
+    "sha256": "732859ed552e842899afecdd3070c40d5d54b31778072ed5d5ef2d5975bea903"
+  }
+}

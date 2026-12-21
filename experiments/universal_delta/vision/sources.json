@@ -1,0 +1,16 @@
+{
+ "weights":{
+ "resnet50":["ResNet50_Weights","IMAGENET1K_V2","resnet50-11ad3fa6.pth",2048],
+ "mobilenet_v3_large":["MobileNet_V3_Large_Weights","IMAGENET1K_V2","mobilenet_v3_large-5c1a4163.pth",1280],
+ "convnext_tiny":["ConvNeXt_Tiny_Weights","IMAGENET1K_V1","convnext_tiny-983f1562.pth",768],
+ "vit_b_16":["ViT_B_16_Weights","IMAGENET1K_V1","vit_b_16-c867db91.pth",768]
+ },
+ "files":{
+ "c10train":["https://huggingface.co/datasets/uoft-cs/cifar10/resolve/0b2714987fa478483af9968de7c934580d0bb9a2/plain_text/train-00000-of-00001.parquet",119705255,"8428b53a88a11ac374111006708df51469e315a22ac6d66470afd9c78d2ae883"],
+ "c10test":["https://huggingface.co/datasets/uoft-cs/cifar10/resolve/0b2714987fa478483af9968de7c934580d0bb9a2/plain_text/test-00000-of-00001.parquet",23940850,"841389e6f2d64f28bf17310e430aebac20ec3ba611a3c5e231dc93c645ce84de"],
+ "c100train":["https://huggingface.co/datasets/uoft-cs/cifar100/resolve/aadb3af77e9048adbea6b47c21a81e47dd092ae5/cifar100/train-00000-of-00001.parquet",118518617,"694865d6b990e234804f01268586c41e88bcbbb75e20858432c05ad4081aca23"],
+ "c100test":["https://huggingface.co/datasets/uoft-cs/cifar100/resolve/aadb3af77e9048adbea6b47c21a81e47dd092ae5/cifar100/test-00000-of-00001.parquet",23772751,"98776c529bb146a9c791229df74a5cf076be9b43d82dbbd334b6a7788d73dc68"],
+ "v6images":["https://raw.githubusercontent.com/modestyachts/CIFAR-10.1/d9982abb0bfc4846b8d13a11e66b887d946205d0/datasets/cifar10.1_v6_data.npy",6144128,"2997188e5816f5bd545dc77771b6227828c28146049fcecf3fa10775474cacc6"],
+ "v6labels":["https://raw.githubusercontent.com/modestyachts/CIFAR-10.1/d9982abb0bfc4846b8d13a11e66b887d946205d0/datasets/cifar10.1_v6_labels.npy",8128,"ae40beda001693674edc94d925ee8268cfe68905f8f9aff800c8dcdfcd6c9448"]
+ }
+}

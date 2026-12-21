@@ -1,0 +1,36 @@
+{
+  "artifacts": {
+    "stl": {
+      "sha256": "fdc7fae2d7372de04ed48f472ad94cb4aaf10552c1447276b55824a5502b9002",
+      "n": 9966,
+      "overlap": 0
+    },
+    "pets": {
+      "sha256": "7e35fb0d5591e527ee2faabc079bd7b8206b9fa5c75f5e03a50b3e09b9a50885",
+      "n": 6005,
+      "overlap": 0
+    },
+    "euro": {
+      "sha256": "5922f86a83887f8b5d0a3bca62c4e42f3416bdd01fee4b7db76a2d82bc78fe32",
+      "n": 9796,
+      "overlap": 0
+    },
+    "dtd": {
+      "sha256": "b048a2c87cfb05a78e4de3d953e98e2aa07d8a0d707b7b20858f28eb7c0ab170",
+      "n": 4543,
+      "overlap": 7
+    },
+    "resisc": {
+      "sha256": "8eb42ecec81a2eb605c129819321fa1be0b48a7404845d8fd7a17e8bfa533cd1",
+      "n": 11746,
+      "overlap": 0
+    }
+  },
+  "gpu": "NVIDIA L4",
+  "torch": "2.14.1+cu130",
+  "worker": "b1684dbf5004f4a50f8a66f2534e0e5c4fd7a130da60f10f39a7bd90b0e1cd1d",
+  "plan": "a7dd7e1804d6e8321fa86a58eabd84577de07cadac52271d6d2601a7986d070f",
+  "preset": "b0f270a5b9051679a0da4f7b32184acefa090d1fa6594d770a12fe7ba116bce0",
+  "lock": "d1eebafec9ecf27acb9391a1f1ec7fe30558700f5205bbe0c0053d4d8dcf2d14",
+  "packet": "705ec5901e4e037e8c01e1d771a55953e0e58364c520857cde925ca7f7d9747c"
+}

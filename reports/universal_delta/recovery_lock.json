@@ -1,0 +1,26 @@
+{
+  "files": {
+    "recover.py": "be34fa63cc1f20eebe67dee687bf0fba765a8aa4ee9fd62bb4402da1cf89ed1a",
+    "trust.py": "bd44b1be3c384136966cd661cb5ffbd1c5620c3908fb9846caf5a29ff6f35302",
+    "recovery_plan.json": "1c00b6951919e3cba102ec9a2f8cf940fe49d5d8f78dc6f9c8a006c01be7caae",
+    "projection.py": "b36975bcd66290a5afeb644594ef2f430e022e098da41f46fb8903406c94de5e",
+    "solver.py": "d4d0cd76d65fe4edfb71fb69bb52ad11d327cc557a6c4fbf523478c9a3150115",
+    "bench.py": "9f3f49b976dc227ceaf5b947a92154b351f2803b4b539b69ad421c3ab77d964b",
+    "compress.py": "d563e5c16e0f3625efa5c6ace86be3bf38ee4428e25ba844e609d87d1398c645"
+  },
+  "old": "ade01daa95cd1d359edd009518c42578b861d019054860dbb00db5ed33e2d3da",
+  "cuts": [
+    "standard",
+    "severe"
+  ],
+  "budget": 0.05,
+  "methods": [
+    "original",
+    "naive",
+    "ols",
+    "mean_gate",
+    "joint_gate",
+    "radial",
+    "bounded"
+  ]
+}

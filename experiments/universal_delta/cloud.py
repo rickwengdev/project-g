@@ -10,6 +10,7 @@ import json
 import os
 import subprocess
 import sys
+import textwrap
 import time
 from pathlib import Path
 from zipfile import ZipFile
@@ -48,11 +49,116 @@ with (location/"job.zip").open("wb") as pkt:
             raise ValueError("Part mismatch")
         pkt.write(raw)
 """
-    code = prefix + src
+    # The notebook might outlive a disconnected client. A second connection
+    # can safely execute this file again without launching a duplicate fit.
+    mark = "status-" + digest(packet)[:16] + ".txt"
+    code = (
+        prefix
+        + f"""
+status_file=location/{mark!r}
+if not status_file.exists():
+    with status_file.open("x") as flag:
+        flag.write("running")
+    try:
+{textwrap.indent(src, "        ")}
+    except BaseException:
+        status_file.write_text("failed")
+        raise
+    else:
+        status_file.write_text("complete")
+else:
+    print("Already registered",status_file.read_text(),flush=True)
+"""
+    )
     compile(code, "split_remote.py", "exec")
     dest = folder / "split_remote.py"
     dest.write_text(code)
     return parts, dest
+
+
+def execute(folder, tag, script, seconds):
+    """Rejoin a dropped execution using a marker scoped to the pinned packet."""
+    mark = "status-" + digest(folder / "job.zip")[:16] + ".txt"
+    deadline = time.monotonic() + seconds + 620
+
+    def query():
+        try:
+            runtime.cli(
+                "download",
+                "-s",
+                tag,
+                mark,
+                folder / mark,
+                stdout=subprocess.DEVNULL,
+                timeout=70,
+            )
+            return (folder / mark).read_text().strip()
+        except (OSError, subprocess.SubprocessError):
+            return ""
+
+    previously_started = False
+    for attempt in range(4):
+        if time.monotonic() >= deadline:
+            break
+        log = folder / f"progress{attempt}.log"
+        cmd = [
+            "colab",
+            "exec",
+            "-s",
+            tag,
+            "-f",
+            str(script),
+            "--timeout",
+            str(seconds + 480),
+        ]
+        off = 0
+        with (
+            log.open("w") as f,
+            subprocess.Popen(
+                cmd, stdin=subprocess.DEVNULL, stdout=f, stderr=subprocess.STDOUT
+            ) as proc,
+        ):
+            while True:
+                try:
+                    proc.wait(timeout=8)
+                except subprocess.TimeoutExpired:
+                    pass
+                with log.open(errors="replace") as content:
+                    content.seek(off)
+                    raw = content.read()
+                    off = content.tell()
+                for line in raw.splitlines():
+                    if line.startswith('{"'):
+                        print(line[:420], flush=True)
+                if proc.poll() is not None:
+                    break
+                if (
+                    "RuntimeError: Connection was lost." in raw
+                    or time.monotonic() > deadline
+                ):
+                    # Only our failed local CLI child. This does not stop the VM.
+                    proc.terminate()
+                    try:
+                        proc.wait(timeout=12)
+                    except subprocess.TimeoutExpired:
+                        proc.kill()
+                        proc.wait()
+                    break
+        state = query()
+        if state == "complete":
+            return None
+        if state == "failed":
+            return RuntimeError("Remote worker failed")
+        previously_started = previously_started or state == "running"
+        while previously_started and time.monotonic() < deadline:
+            time.sleep(35)
+            state = query()
+            if state == "complete":
+                return None
+            if state == "failed":
+                return RuntimeError("Remote worker failed")
+        print("Reconnecting to", tag, attempt + 1, flush=True)
+    return TimeoutError("No terminal receipt before the bounded worker deadline")
 
 
 def run(folder, tag, outputs, seconds, devices=("L4",)):
@@ -91,19 +197,7 @@ def run(folder, tag, outputs, seconds, devices=("L4",)):
                 raise ValueError("Local buffer changed")
             runtime.retry("upload", "-s", tag, folder / name, name, timeout=360)
             print("sent", i + 1, len(parts), flush=True)
-        try:
-            runtime.cli(
-                "exec",
-                "-s",
-                tag,
-                "-f",
-                script,
-                "--timeout",
-                seconds + 480,
-                timeout=seconds + 550,
-            )
-        except subprocess.SubprocessError as exc:
-            failure = exc
+        failure = execute(folder, tag, script, seconds)
         for item in outputs:
             runtime.retry(
                 "download", "-s", tag, "projectg/" + item, folder / item, timeout=1020

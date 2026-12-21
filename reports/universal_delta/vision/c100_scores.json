@@ -1,0 +1,256 @@
+{
+  "lock": "e6b2a557401a84c5558468bea8be85cb2e801187bb3e62dbe7fd23b0f3913aa0",
+  "study": "Labelled source heads and labelled OOF interpolation; 4096 query examples without training labels; unchanged head shape. Other_three uses three different backbones.",
+  "results": {
+    "10": {
+      "test": {
+        "n": 10000,
+        "mean_pct": {
+          "base": 60.894999999999996,
+          "mean": 61.38250000000001,
+          "ball": 61.4275,
+          "hull": 61.4125,
+          "score_mix": 59.605000000000004,
+          "guard_mean": 61.445,
+          "guard_hull": 61.4925,
+          "other_three": 67.895
+        },
+        "weights": {
+          "resnet50": {
+            "base": 58.39,
+            "mean": 58.75,
+            "ball": 58.74,
+            "hull": 58.79,
+            "score_mix": 57.46,
+            "guard_mean": 58.709999999999994,
+            "guard_hull": 58.8,
+            "other_three": 69.36
+          },
+          "mobilenet_v3_large": {
+            "base": 52.82,
+            "mean": 54.300000000000004,
+            "ball": 54.02,
+            "hull": 54.269999999999996,
+            "score_mix": 52.17,
+            "guard_mean": 54.300000000000004,
+            "guard_hull": 54.269999999999996,
+            "other_three": 70.02000000000001
+          },
+          "convnext_tiny": {
+            "base": 64.36,
+            "mean": 64.61,
+            "ball": 64.64,
+            "hull": 64.68,
+            "score_mix": 62.480000000000004,
+            "guard_mean": 64.61,
+            "guard_hull": 64.68,
+            "other_three": 67.83
+          },
+          "vit_b_16": {
+            "base": 68.01,
+            "mean": 67.86999999999999,
+            "ball": 68.31,
+            "hull": 67.91,
+            "score_mix": 66.31,
+            "guard_mean": 68.16,
+            "guard_hull": 68.22,
+            "other_three": 64.37
+          }
+        },
+        "test_matches_train_or_query": 0,
+        "no_pixel_overlap_mean": {
+          "base": 60.894999999999996,
+          "mean": 61.38250000000001,
+          "ball": 61.4275,
+          "hull": 61.4125,
+          "score_mix": 59.605,
+          "guard_mean": 61.44500000000001,
+          "guard_hull": 61.49250000000001,
+          "other_three": 67.89500000000001
+        },
+        "paired": {
+          "guard_hull_minus_base": {
+            "pp": 0.5975,
+            "ci95": [
+              0.3875,
+              0.815
+            ],
+            "lower6": 0.345,
+            "wins": 4,
+            "students": 4
+          },
+          "guard_hull_minus_guard_mean": {
+            "pp": 0.0475,
+            "ci95": [
+              -0.05506249999999998,
+              0.1475625000000002
+            ],
+            "lower6": -0.0791875,
+            "wins": 3,
+            "students": 4
+          },
+          "hull_minus_mean": {
+            "pp": 0.03,
+            "ci95": [
+              -0.08,
+              0.1375
+            ],
+            "lower6": -0.1,
+            "wins": 3,
+            "students": 4
+          },
+          "mean_minus_base": {
+            "pp": 0.4875,
+            "ci95": [
+              0.265,
+              0.715
+            ],
+            "lower6": 0.21,
+            "wins": 3,
+            "students": 4
+          },
+          "hull_minus_base": {
+            "pp": 0.5175,
+            "ci95": [
+              0.2949375,
+              0.7475
+            ],
+            "lower6": 0.255,
+            "wins": 3,
+            "students": 4
+          }
+        },
+        "overlap_counts_by_split": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "100": {
+      "test": {
+        "n": 10000,
+        "mean_pct": {
+          "base": 68.21000000000001,
+          "mean": 68.3575,
+          "ball": 68.49249999999999,
+          "hull": 68.2375,
+          "score_mix": 66.265,
+          "guard_mean": 68.39000000000001,
+          "guard_hull": 68.255,
+          "other_three": 74.295
+        },
+        "weights": {
+          "resnet50": {
+            "base": 66.51,
+            "mean": 66.57,
+            "ball": 66.67999999999999,
+            "hull": 66.64,
+            "score_mix": 64.82,
+            "guard_mean": 66.57,
+            "guard_hull": 66.64,
+            "other_three": 75.19
+          },
+          "mobilenet_v3_large": {
+            "base": 61.6,
+            "mean": 61.980000000000004,
+            "ball": 62.12,
+            "hull": 61.62,
+            "score_mix": 59.309999999999995,
+            "guard_mean": 61.980000000000004,
+            "guard_hull": 61.62,
+            "other_three": 76.11
+          },
+          "convnext_tiny": {
+            "base": 71.37,
+            "mean": 70.86,
+            "ball": 71.17999999999999,
+            "hull": 70.67999999999999,
+            "score_mix": 68.99,
+            "guard_mean": 70.86,
+            "guard_hull": 70.67999999999999,
+            "other_three": 74.37
+          },
+          "vit_b_16": {
+            "base": 73.36,
+            "mean": 74.02,
+            "ball": 73.99,
+            "hull": 74.00999999999999,
+            "score_mix": 71.94,
+            "guard_mean": 74.15,
+            "guard_hull": 74.08,
+            "other_three": 71.50999999999999
+          }
+        },
+        "test_matches_train_or_query": 0,
+        "no_pixel_overlap_mean": {
+          "base": 68.21,
+          "mean": 68.3575,
+          "ball": 68.4925,
+          "hull": 68.2375,
+          "score_mix": 66.265,
+          "guard_mean": 68.39,
+          "guard_hull": 68.255,
+          "other_three": 74.295
+        },
+        "paired": {
+          "guard_hull_minus_base": {
+            "pp": 0.045,
+            "ci95": [
+              -0.14,
+              0.225
+            ],
+            "lower6": -0.17,
+            "wins": 3,
+            "students": 4
+          },
+          "guard_hull_minus_guard_mean": {
+            "pp": -0.135,
+            "ci95": [
+              -0.2275,
+              -0.04493749999999977
+            ],
+            "lower6": -0.245,
+            "wins": 1,
+            "students": 4
+          },
+          "hull_minus_mean": {
+            "pp": -0.12,
+            "ci95": [
+              -0.215,
+              -0.0225
+            ],
+            "lower6": -0.2325,
+            "wins": 1,
+            "students": 4
+          },
+          "mean_minus_base": {
+            "pp": 0.1475,
+            "ci95": [
+              -0.04,
+              0.33006250000000026
+            ],
+            "lower6": -0.0775,
+            "wins": 3,
+            "students": 4
+          },
+          "hull_minus_base": {
+            "pp": 0.0275,
+            "ci95": [
+              -0.155,
+              0.215
+            ],
+            "lower6": -0.1925,
+            "wins": 3,
+            "students": 4
+          }
+        },
+        "overlap_counts_by_split": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  }
+}

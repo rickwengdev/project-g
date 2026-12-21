@@ -1,0 +1,128 @@
+{
+  "stl": {
+    "repository": "tanganke/stl10",
+    "sha": "49ae7f94508f7feae62baf836db284306eab0b0f",
+    "files": {
+      "test": [
+        "https://huggingface.co/datasets/tanganke/stl10/resolve/49ae7f94508f7feae62baf836db284306eab0b0f/data/test-00000-of-00001.parquet",
+        142037447,
+        "298b23e983c755dfba2c69dec181340221deb1a5ad6651990c7c5c559fb892be"
+      ],
+      "train": [
+        "https://huggingface.co/datasets/tanganke/stl10/resolve/49ae7f94508f7feae62baf836db284306eab0b0f/data/train-00000-of-00001.parquet",
+        88950094,
+        "b450f19e41454731be0bcddc7093fcf9793fe9b64ea795e6ef18ca77f34c353d"
+      ]
+    },
+    "fields": {
+      "image": "image",
+      "label": "{'class_label': {'n"
+    },
+    "sizes": {
+      "train": 5000,
+      "test": 8000
+    }
+  },
+  "pets": {
+    "repository": "timm/oxford-iiit-pet",
+    "sha": "089695c834a7deb60505b7cc506672db1c31a6aa",
+    "files": {
+      "test": [
+        "https://huggingface.co/datasets/timm/oxford-iiit-pet/resolve/089695c834a7deb60505b7cc506672db1c31a6aa/data/test-00000-of-00001.parquet",
+        412654113,
+        "0997d4744ee6740e96f17f56b40b97c70076a4e4dad565bc63d0ffd03906f754"
+      ],
+      "train": [
+        "https://huggingface.co/datasets/timm/oxford-iiit-pet/resolve/089695c834a7deb60505b7cc506672db1c31a6aa/data/train-00000-of-00001.parquet",
+        377611203,
+        "b9ff432b33c77f4b50014684f25686a1cd523090686571743a6b7a257af27422"
+      ]
+    },
+    "fields": {
+      "image": "image",
+      "label": "{'class_label': {'n",
+      "image_id": "string",
+      "label_cat_dog": "{'class_label': {'n"
+    },
+    "sizes": {
+      "train": 3680,
+      "test": 3669
+    }
+  },
+  "euro": {
+    "repository": "timm/eurosat-rgb",
+    "sha": "b4e28552cd5f3932b6abc37eb20d3e84901ad728",
+    "files": {
+      "test": [
+        "https://huggingface.co/datasets/timm/eurosat-rgb/resolve/b4e28552cd5f3932b6abc37eb20d3e84901ad728/data/test-00000-of-00001.parquet",
+        18410700,
+        "6e4eb099d29a06026da2272c209afc5d82af287880199dbc4a78fece7c5939d3"
+      ],
+      "train": [
+        "https://huggingface.co/datasets/timm/eurosat-rgb/resolve/b4e28552cd5f3932b6abc37eb20d3e84901ad728/data/train-00000-of-00001.parquet",
+        55255643,
+        "ae8a233b3d5ffd2c8197ebe1f6841b3ff10e44c25300af9c34bb6c3bf20b40cb"
+      ]
+    },
+    "fields": {
+      "image": "image",
+      "label": "{'class_label': {'n",
+      "image_id": "string"
+    },
+    "sizes": {
+      "train": 16200,
+      "validation": 5400,
+      "test": 5400
+    }
+  },
+  "dtd": {
+    "repository": "tanganke/dtd",
+    "sha": "d2afa97d9f335b1a6b3b09c637aef667f98f966e",
+    "files": {
+      "test": [
+        "https://huggingface.co/datasets/tanganke/dtd/resolve/d2afa97d9f335b1a6b3b09c637aef667f98f966e/data/test-00000-of-00001.parquet",
+        179155504,
+        "3e137d5255ddd649a004f19e6b36f170572e2d6504b047f2f4fdb616180fdce3"
+      ],
+      "train": [
+        "https://huggingface.co/datasets/tanganke/dtd/resolve/d2afa97d9f335b1a6b3b09c637aef667f98f966e/data/train-00000-of-00001.parquet",
+        450344025,
+        "a5d4146bc2770ff237b8c5eae693cc44ddfd1162db35de37e9a89b02fd6094eb"
+      ]
+    },
+    "fields": {
+      "image": "image",
+      "label": "{'class_label': {'n"
+    },
+    "sizes": {
+      "train": 3760,
+      "test": 1880
+    }
+  },
+  "resisc": {
+    "repository": "timm/resisc45",
+    "sha": "fe12fc5f1b7606543b0355eda392f1ddc54625c6",
+    "files": {
+      "test": [
+        "https://huggingface.co/datasets/timm/resisc45/resolve/fe12fc5f1b7606543b0355eda392f1ddc54625c6/data/test-00000-of-00001.parquet",
+        85244575,
+        "55b3bd4bb0005b31a95d53a378a5a371ad4669768fca70502aa5d6d518fe80fe"
+      ],
+      "train": [
+        "https://huggingface.co/datasets/timm/resisc45/resolve/fe12fc5f1b7606543b0355eda392f1ddc54625c6/data/train-00000-of-00001.parquet",
+        255338350,
+        "e770542a7a1e0cef03a6e8d8b8157d13e183f3fc769fb90644fd55997fdb9d81"
+      ]
+    },
+    "fields": {
+      "image": "image",
+      "label": "{'class_label': {'n",
+      "image_id": "string"
+    },
+    "sizes": {
+      "train": 18900,
+      "validation": 6300,
+      "test": 6300
+    }
+  }
+}

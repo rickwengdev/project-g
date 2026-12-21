@@ -1,0 +1,20 @@
+{
+  "files": {
+    "rules.json": "3a716ce630fe3e4a6e5c4a871c58235d5a2af5487e311a7bd75b5fbcd18eb218",
+    "patch.py": "24c3f52f964dd0c8215eee2ee2427c5b058d78fa25d471ac1aa6b631cc13b6be",
+    "solver.py": "d4d0cd76d65fe4edfb71fb69bb52ad11d327cc557a6c4fbf523478c9a3150115",
+    "trust.py": "3e178008973919c144986a124ff0408ce7f77369290712c60a5872fc1d0306a0",
+    "subsets.py": "f1ada49b86ad208d0a878fc3ac710396bb0e499235e08c8d07d934b61f751ba2",
+    "torch_delta.py": "963194ada803408775f8cd7c92942c3dc1e4006854e446650d0d2d6fcef89cb9",
+    "example_torch.py": "144c3bdabfe651360106702e15289414e454c522afe6446b92295764a7ea88e2",
+    "compress.py": "d563e5c16e0f3625efa5c6ace86be3bf38ee4428e25ba844e609d87d1398c645",
+    "xywh.py": "b9a39091a5f224935c78c12b3eb948a05c8484cac440145d7bb99ff57fec4e08",
+    "README.md": "9a3995721582d70e150d697a5f8d85200ed5ace6ce023f5f4a3e2013a8455bb8",
+    "example.py": "f0de7ccd808758e3e5b4a827d44d06ef8cf928aa93799c93318536b32459c600"
+  },
+  "bundle": "6344073982836a9bbce6d179653601d0443954971a41aa5f86d62e88bf355d5d",
+  "bytes": 603278,
+  "head_lock": "ec7820bc5fb795f3b50cff4bb5cff1fd5b2c7e1873d69743656882c6962f0f68",
+  "verified_models": 26,
+  "scope": "Reconstructed from exact FP32 source, all 26 byte-identical to the evaluated compiled models. No model weights in ZIP."
+}

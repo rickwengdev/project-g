@@ -1,0 +1,67 @@
+{
+  "files": {
+    "projection.json": "540341556bd53cc62bf58e053058a2127912f95fb8278a0f825e6e0d4c182fb0",
+    "new_series.json": "646242b7a747b6d6dae7bbdf1c996929a607187ff54376eeb15526a8a7bca795",
+    "projection.py": "b36975bcd66290a5afeb644594ef2f430e022e098da41f46fb8903406c94de5e",
+    "bench.py": "9f3f49b976dc227ceaf5b947a92154b351f2803b4b539b69ad421c3ab77d964b",
+    "solver.py": "d4d0cd76d65fe4edfb71fb69bb52ad11d327cc557a6c4fbf523478c9a3150115",
+    "compress.py": "d563e5c16e0f3625efa5c6ace86be3bf38ee4428e25ba844e609d87d1398c645",
+    "projection_report.py": "11c444d600e2d208d4dbd9c1941efe935e67d598d9010141e9d34057442c53c9",
+    "train.py": "4fdc3738dc7d90ea2c15537dd6decdae7d9130e05b0076c3607112f6e7a0bbc1",
+    "operator.py": "65f398225c93ea6f0fb7cf0116dc09261737eb3a3d63829592d7a316e70361d5"
+  },
+  "conditions": [
+    "clean",
+    "affine",
+    "noise"
+  ],
+  "arms": [
+    "original",
+    "naive",
+    "ols",
+    "mean",
+    "joint",
+    "mean_light",
+    "joint_light",
+    "task_mean",
+    "task_joint",
+    "gated"
+  ],
+  "keys": [
+    "ACSF1",
+    "Adiac",
+    "Car",
+    "ChlorineConcentration",
+    "Computers",
+    "Earthquakes",
+    "ECG5000",
+    "FiftyWords",
+    "FreezerSmallTrain",
+    "Fungi",
+    "InsectWingbeatSound",
+    "MedicalImages",
+    "PowerCons",
+    "Rock",
+    "SwedishLeaf",
+    "TwoPatterns",
+    "UMD",
+    "UWaveGestureLibraryX",
+    "Wafer",
+    "Yoga"
+  ],
+  "networks": [
+    "conv",
+    "attention"
+  ],
+  "seeds": [
+    137,
+    281,
+    523
+  ],
+  "layers": [
+    "mixer",
+    "ff"
+  ],
+  "torch": "2.16.0",
+  "numpy": "2.2.6"
+}

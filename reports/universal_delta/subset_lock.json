@@ -1,0 +1,76 @@
+{
+  "files": {
+    "experiments/universal_delta/robust_plan.json": "cb8938309489fb356175ca7d8057dfe04458e75f010f80c97d925b0137d3e560",
+    "reports/universal_delta/unseen.json": "aed393ca12a4d5c781480a1624c9f8ba4511de0704fe6f4ffb3c738bd003c2c1",
+    "experiments/universal_delta/robust.py": "824df5f7f01de448825d7dfe308d8da735cd1df764480165db62d6bcc8b38c09",
+    "experiments/universal_delta/subsets.py": "f1ada49b86ad208d0a878fc3ac710396bb0e499235e08c8d07d934b61f751ba2",
+    "experiments/universal_delta/trust.py": "bd44b1be3c384136966cd661cb5ffbd1c5620c3908fb9846caf5a29ff6f35302",
+    "experiments/universal_delta/solver.py": "d4d0cd76d65fe4edfb71fb69bb52ad11d327cc557a6c4fbf523478c9a3150115",
+    "experiments/universal_delta/unseen.py": "c463ceed593e2b9dd2cd0e459067bdb6959d817756194417afd2ead6dccafc40",
+    "experiments/universal_delta/fetch_series.py": "e0f9cb293c40ed088e4fb9a1d96d077afc3cbdff1c72d66d8a10c5b15de405e5",
+    "experiments/universal_delta/projection.py": "b36975bcd66290a5afeb644594ef2f430e022e098da41f46fb8903406c94de5e",
+    "experiments/universal_delta/recover.py": "be34fa63cc1f20eebe67dee687bf0fba765a8aa4ee9fd62bb4402da1cf89ed1a",
+    "experiments/universal_delta/bench.py": "9f3f49b976dc227ceaf5b947a92154b351f2803b4b539b69ad421c3ab77d964b",
+    "experiments/universal_delta/compress.py": "d563e5c16e0f3625efa5c6ace86be3bf38ee4428e25ba844e609d87d1398c645",
+    "experiments/universal_delta/robust_report.py": "dc259c7190fdf6437e363044768f2f5c6fd36bace106f11e17554fd9163dec27",
+    "experiments/cvrm/train.py": "4fdc3738dc7d90ea2c15537dd6decdae7d9130e05b0076c3607112f6e7a0bbc1",
+    "experiments/cvrm/operator.py": "65f398225c93ea6f0fb7cf0116dc09261737eb3a3d63829592d7a316e70361d5"
+  },
+  "arms": [
+    "original",
+    "naive",
+    "ols",
+    "mean",
+    "joint",
+    "radial",
+    "bounded_mean",
+    "bounded",
+    "buffer",
+    "subset_radial",
+    "subset_mean",
+    "subset_joint"
+  ],
+  "primary": [
+    [
+      "subset_joint",
+      "ols",
+      "accuracy",
+      1
+    ],
+    [
+      "subset_joint",
+      "bounded",
+      "violation",
+      -1
+    ],
+    [
+      "subset_joint",
+      "subset_radial",
+      "logit",
+      -1
+    ],
+    [
+      "subset_joint",
+      "subset_mean",
+      "worst_logit",
+      -1
+    ]
+  ],
+  "networks": [
+    "conv",
+    "attention"
+  ],
+  "layers": [
+    "mixer",
+    "ff"
+  ],
+  "seeds": [
+    137,
+    281,
+    523
+  ],
+  "budget": 0.05,
+  "keep": 0.85,
+  "torch": "2.16.0",
+  "numpy": "2.2.6"
+}

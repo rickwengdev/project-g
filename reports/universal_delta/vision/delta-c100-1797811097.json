@@ -1,0 +1,40 @@
+{
+  "gpu": "NVIDIA L4",
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130",
+  "config": "4c7e7bf92e4201c8221a6637000ff75110f3a1a7f5e01ac553b0d8537d63133e",
+  "worker": "84a5d2a7b3368083ce2d72ea3b3eb4c1faf26766cbbbf7bd03629181ca16f4dc",
+  "dataset": "c100",
+  "models": {
+    "resnet50": {
+      "pretrained": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+      "sha256": "6166c8b62f94b3940eadd685f1a316dc391c157b715382a97876250f35add49e",
+      "width": 2048,
+      "frames": 24096,
+      "cumulative": 41.543820676999985
+    },
+    "mobilenet_v3_large": {
+      "pretrained": "5c1a416349c4cf298f2a6a5e2600ed0ee55e604713578f5e74e6bc8bcaef7997",
+      "sha256": "44cab0b72fa9753d0eb399ff6e9f6eb494ceb78f409dee82c34bde91df25798f",
+      "width": 1280,
+      "frames": 24096,
+      "cumulative": 58.94298607300004
+    },
+    "convnext_tiny": {
+      "pretrained": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d",
+      "sha256": "52943f360e9b369abb96caa4ace4303ca61fdf234fff3b0b9ac8d11103e06a51",
+      "width": 768,
+      "frames": 24096,
+      "cumulative": 85.58871647500007
+    },
+    "vit_b_16": {
+      "pretrained": "c867db91d3e12c6cbadabb610d73c24a546bf82d8c03a9fea34f43a712ddb0e9",
+      "sha256": "b5a24c44aa79f0b045f1f8d1998c2e1aaab68c9852091fa5ccc4aa90a41b0f85",
+      "width": 768,
+      "frames": 24096,
+      "cumulative": 134.16505337799993
+    }
+  },
+  "labels": "42809eb3595339e2588a759c3a24fa37a7f9f3f84fb25194c8d12e6567a1de36",
+  "job": "delta-c100-1797811097"
+}
