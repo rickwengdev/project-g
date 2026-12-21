@@ -1,5 +1,7 @@
 # Project G｜本機人臉辨識與外觀年齡估計
 
+[研究筆記總索引](research_notes/notebook/README.md)：所有研究線的公式、數據、結論與未完成事項，供人與 AI 接手。
+
 ## 共用 δ 與可驗證的拒絕條件
 
 [中文研究總結](reports/universal_delta/README.md)　[離線互動報告](reports/universal_delta/index.html)　[數學推導](reports/universal_delta/theory.md)　[程式與重現](experiments/universal_delta/README.md)
