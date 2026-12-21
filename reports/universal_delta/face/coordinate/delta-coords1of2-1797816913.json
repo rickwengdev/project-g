@@ -1,0 +1,6210 @@
+{
+  "receipt": {
+    "backend": {
+      "cuda": "13.0",
+      "cudnn": 92400,
+      "gpu": "NVIDIA L4",
+      "numpy": "2.4.6",
+      "onnx": "1.24.0",
+      "ort": "1.32.0",
+      "preprocessing": "4.14.0",
+      "providers": [
+        "TensorrtExecutionProvider",
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "python": "3.13.18",
+      "scipy": "1.16.3",
+      "tf32_override": "0",
+      "torch": "2.14.1+cu130"
+    },
+    "boxes": true,
+    "completed": {
+      "m6n": {
+        "arms": {
+          "average": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9490558300183326,
+                "hard": 0.8052524887172368,
+                "medium": 0.9239604200373941
+              },
+              "AP75": {
+                "easy": 0.7662925494523392,
+                "hard": 0.4521996002806517,
+                "medium": 0.7096968521223734
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1216,
+                  "tp": 6728
+                },
+                "hard": {
+                  "fp": 1216,
+                  "tp": 20786
+                },
+                "medium": {
+                  "fp": 1216,
+                  "tp": 11767
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 7163,
+                  "tp": 5901
+                },
+                "hard": {
+                  "fp": 7163,
+                  "tp": 15026
+                },
+                "medium": {
+                  "fp": 7163,
+                  "tp": 9989
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 289208,
+              "pre_nms": 931376,
+              "score_range": [
+                0.05000010132789612,
+                0.9470133185386658
+              ]
+            },
+            "sha": "54da8980dfe6d93d8a9909d053516073ffe0bab30ed965a74eb51d4f249a2cd8",
+            "trace": "6e1f7563552d3b132b3b50e80c31880b25a4f14588f6c6f1db1c000f92336e9b"
+          },
+          "base": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9490617001836036,
+                "hard": 0.8026433866915008,
+                "medium": 0.9236399885139968
+              },
+              "AP75": {
+                "easy": 0.7630504491855225,
+                "hard": 0.44025612133311454,
+                "medium": 0.7034836406184811
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1251,
+                  "tp": 6730
+                },
+                "hard": {
+                  "fp": 1251,
+                  "tp": 20761
+                },
+                "medium": {
+                  "fp": 1251,
+                  "tp": 11766
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 7470,
+                  "tp": 5909
+                },
+                "hard": {
+                  "fp": 7470,
+                  "tp": 14723
+                },
+                "medium": {
+                  "fp": 7470,
+                  "tp": 9949
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 287931,
+              "pre_nms": 931376,
+              "score_range": [
+                0.05000010132789612,
+                0.9470133185386658
+              ]
+            },
+            "sha": "eb1f5de8cd1242e9a6bca83718fca6dedf002537d9b403b3de45c46daeeb4fd3",
+            "trace": "241fd473e6ab3198307ac30fbbedc394257b33ffdf4f1ff4db3f748ffd67b981"
+          },
+          "canonical": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9490440867910894,
+                "hard": 0.8050123706310809,
+                "medium": 0.9238404661246798
+              },
+              "AP75": {
+                "easy": 0.765975168866965,
+                "hard": 0.4527174822807874,
+                "medium": 0.7098612071442673
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1216,
+                  "tp": 6728
+                },
+                "hard": {
+                  "fp": 1216,
+                  "tp": 20786
+                },
+                "medium": {
+                  "fp": 1216,
+                  "tp": 11767
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 7150,
+                  "tp": 5897
+                },
+                "hard": {
+                  "fp": 7150,
+                  "tp": 15039
+                },
+                "medium": {
+                  "fp": 7150,
+                  "tp": 9989
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 287931,
+              "pre_nms": 931376,
+              "score_range": [
+                0.05000010132789612,
+                0.9470133185386658
+              ]
+            },
+            "sha": "c73d50ef0d4276dde326ea33ab760be0276a074619e5d3c56b18839c8298b00a",
+            "trace": "ffc6b7991aefb4e8328015e0029d45f8bd8a8fab1704c85747262743332eb4de"
+          },
+          "folded": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9490585015269483,
+                "hard": 0.8053455823397548,
+                "medium": 0.9239724487579805
+              },
+              "AP75": {
+                "easy": 0.765511761119896,
+                "hard": 0.452562533384928,
+                "medium": 0.709266051642343
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1216,
+                  "tp": 6728
+                },
+                "hard": {
+                  "fp": 1216,
+                  "tp": 20786
+                },
+                "medium": {
+                  "fp": 1216,
+                  "tp": 11767
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 7155,
+                  "tp": 5895
+                },
+                "hard": {
+                  "fp": 7155,
+                  "tp": 15034
+                },
+                "medium": {
+                  "fp": 7155,
+                  "tp": 9982
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 289348,
+              "pre_nms": 931376,
+              "score_range": [
+                0.05000010132789612,
+                0.9470133185386658
+              ]
+            },
+            "sha": "2b28f5f70c9ed78d4f47244531f81305e59fb4a1d62b4d6305968024c9f9fbb5",
+            "trace": "aee0bc895c4114d6aff758ed03f59e44907683bab90506338905ff1753fe8bb8"
+          },
+          "frozen_members": {
+            "scores": {
+              "AP50": {
+                "easy": 0.949045652512682,
+                "hard": 0.8050945813613422,
+                "medium": 0.9238431027621041
+              },
+              "AP75": {
+                "easy": 0.765511452508705,
+                "hard": 0.4525302162821823,
+                "medium": 0.7092542854513547
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1216,
+                  "tp": 6728
+                },
+                "hard": {
+                  "fp": 1216,
+                  "tp": 20786
+                },
+                "medium": {
+                  "fp": 1216,
+                  "tp": 11767
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 7155,
+                  "tp": 5895
+                },
+                "hard": {
+                  "fp": 7155,
+                  "tp": 15034
+                },
+                "medium": {
+                  "fp": 7155,
+                  "tp": 9982
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 287931,
+              "pre_nms": 931376,
+              "score_range": [
+                0.05000010132789612,
+                0.9470133185386658
+              ]
+            },
+            "sha": "7470463e1c1f5c12248c83b50e642e9f4ce6caf187c2c278b6a985d59177a854",
+            "trace": "d75eb5c6baa67772a9b66f826ade570beb44939741457f4a916df39474934a06"
+          },
+          "ideal_before": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9490574559107122,
+                "hard": 0.805256571876074,
+                "medium": 0.9239620733870251
+              },
+              "AP75": {
+                "easy": 0.7659722049406404,
+                "hard": 0.4527440476289574,
+                "medium": 0.7098637035794434
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1216,
+                  "tp": 6728
+                },
+                "hard": {
+                  "fp": 1216,
+                  "tp": 20786
+                },
+                "medium": {
+                  "fp": 1216,
+                  "tp": 11767
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 7150,
+                  "tp": 5897
+                },
+                "hard": {
+                  "fp": 7150,
+                  "tp": 15039
+                },
+                "medium": {
+                  "fp": 7150,
+                  "tp": 9989
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 289292,
+              "pre_nms": 931376,
+              "score_range": [
+                0.05000010132789612,
+                0.9470133185386658
+              ]
+            },
+            "sha": "4f2757926b48fe15c3ac8d4cfd5ef61cafc962391ce42d594e533c3b87ea3cd8",
+            "trace": "0a0bd62ce54b5830fbf4ddb886164b1e57b47b5a54ad18221b53004253ec3a1a"
+          },
+          "relocated": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9490574561328278,
+                "hard": 0.8052565730912078,
+                "medium": 0.9239620739808068
+              },
+              "AP75": {
+                "easy": 0.7659722049406404,
+                "hard": 0.4527440476912842,
+                "medium": 0.7098637035794434
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1216,
+                  "tp": 6728
+                },
+                "hard": {
+                  "fp": 1216,
+                  "tp": 20786
+                },
+                "medium": {
+                  "fp": 1216,
+                  "tp": 11767
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 7150,
+                  "tp": 5897
+                },
+                "hard": {
+                  "fp": 7150,
+                  "tp": 15039
+                },
+                "medium": {
+                  "fp": 7150,
+                  "tp": 9989
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 289292,
+              "pre_nms": 931376,
+              "score_range": [
+                0.05000010132789612,
+                0.9470133185386658
+              ]
+            },
+            "sha": "499aba0606e41ce9b6541a43c590465dcef85a8874d8d454fd3c1a4ae84c45f3",
+            "trace": "cd5407f738c19dd3d8d20e4479ecb472aedcb16b93cc1c651b886b81973e0c8a"
+          }
+        },
+        "fingerprint": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+        "fixed_error": {
+          "max": 0.0009765625,
+          "rms": 3.664937171890344e-05,
+          "rows": 931376
+        },
+        "fixed_vs_ideal": {
+          "entries": 1,
+          "exits": 1,
+          "images": 1
+        },
+        "fold_error": {
+          "max": 0.7322998046875,
+          "rms": 0.027788907676971515,
+          "rows": 931376
+        },
+        "fold_vs_original": {
+          "entries": 2573,
+          "exits": 1156,
+          "images": 975
+        },
+        "ideal_vs_original": {
+          "entries": 2461,
+          "exits": 1100,
+          "images": 953
+        },
+        "key": "m6n",
+        "weights": {
+          "average": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 931376,
+            "sha": "ac6fe9c314b9621befe1492e33aadfdf57a0c1c3135cf845961136f61138b8b5"
+          },
+          "base": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 931376,
+            "sha": "3378fdbb0c7e8b7057a8f8e2c3be9dfa5c7519b73f9399fc979ca45167f87445"
+          },
+          "folded": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 931376,
+            "sha": "9aaa035a70f9320f5866c4bae577730ab910d936302998884a61ec04c31f92e8"
+          },
+          "relocated": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 931376,
+            "sha": "837ffccf2a8309901994b67309baa16575ad181b3c9b778d6ec1b71564d589fd"
+          }
+        }
+      },
+      "m6s": {
+        "arms": {
+          "average": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9612838217990799,
+                "hard": 0.852387376430637,
+                "medium": 0.9455529684940288
+              },
+              "AP75": {
+                "easy": 0.7826781257977624,
+                "hard": 0.5134126458012499,
+                "medium": 0.7471994535024062
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1352,
+                  "tp": 6865
+                },
+                "hard": {
+                  "fp": 1352,
+                  "tp": 22811
+                },
+                "medium": {
+                  "fp": 1352,
+                  "tp": 12199
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 7523,
+                  "tp": 6038
+                },
+                "hard": {
+                  "fp": 7523,
+                  "tp": 17018
+                },
+                "medium": {
+                  "fp": 7523,
+                  "tp": 10460
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 224592,
+              "pre_nms": 734310,
+              "score_range": [
+                0.050000034272670746,
+                0.9375230073928833
+              ]
+            },
+            "sha": "1ac9ff3c345a851a60ec4618582e3b00ea1685b43b48ecc77441a3b97b6e1e29",
+            "trace": "8426c5e13e3b2837cebeb52ac296773f5ca06689a04cb0f863b0bbdad7d50496"
+          },
+          "base": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9614073369020206,
+                "hard": 0.8506406851662235,
+                "medium": 0.945683084001451
+              },
+              "AP75": {
+                "easy": 0.7832652313229664,
+                "hard": 0.49768631962066406,
+                "medium": 0.7438705542962829
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1376,
+                  "tp": 6866
+                },
+                "hard": {
+                  "fp": 1376,
+                  "tp": 22806
+                },
+                "medium": {
+                  "fp": 1376,
+                  "tp": 12200
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 7953,
+                  "tp": 6067
+                },
+                "hard": {
+                  "fp": 7953,
+                  "tp": 16607
+                },
+                "medium": {
+                  "fp": 7953,
+                  "tp": 10451
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 223160,
+              "pre_nms": 734310,
+              "score_range": [
+                0.050000034272670746,
+                0.9375230073928833
+              ]
+            },
+            "sha": "f21e272f99ac5f2bbb42235d5bfecb352de871405374214ab264f0ae3e7579bb",
+            "trace": "c85474584c180e802ba847136229f679b0d9453af014f69a9a002c07725167cc"
+          },
+          "canonical": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9612844856035115,
+                "hard": 0.8523187059761332,
+                "medium": 0.9455270862809257
+              },
+              "AP75": {
+                "easy": 0.7837617242557468,
+                "hard": 0.5133554057089316,
+                "medium": 0.7479471994585741
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1347,
+                  "tp": 6865
+                },
+                "hard": {
+                  "fp": 1347,
+                  "tp": 22816
+                },
+                "medium": {
+                  "fp": 1347,
+                  "tp": 12199
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 7526,
+                  "tp": 6048
+                },
+                "hard": {
+                  "fp": 7526,
+                  "tp": 17015
+                },
+                "medium": {
+                  "fp": 7526,
+                  "tp": 10471
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 223160,
+              "pre_nms": 734310,
+              "score_range": [
+                0.050000034272670746,
+                0.9375230073928833
+              ]
+            },
+            "sha": "bb8d055e0db76b174d4b6e4edc88d32887108c0001e4cf1c5f1620f4ee133ad2",
+            "trace": "595bf35e8c82a14fe57e9581db3a99195f9dce0ba196617414006ce37d3b8312"
+          },
+          "folded": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9613073812218534,
+                "hard": 0.8526391313066368,
+                "medium": 0.9455991808662715
+              },
+              "AP75": {
+                "easy": 0.7829106588501218,
+                "hard": 0.5129807450456549,
+                "medium": 0.7473183240814177
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1348,
+                  "tp": 6865
+                },
+                "hard": {
+                  "fp": 1348,
+                  "tp": 22816
+                },
+                "medium": {
+                  "fp": 1348,
+                  "tp": 12199
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 7536,
+                  "tp": 6043
+                },
+                "hard": {
+                  "fp": 7536,
+                  "tp": 17006
+                },
+                "medium": {
+                  "fp": 7536,
+                  "tp": 10464
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 224511,
+              "pre_nms": 734310,
+              "score_range": [
+                0.050000034272670746,
+                0.9375230073928833
+              ]
+            },
+            "sha": "fcbe20fe9f4df21fc479a1d9e9fd7dea819aa22a288d52cd0e432a9929338cef",
+            "trace": "5b02bd21db06dd8d4d10db7df00772552e4f2fe947a0f33a7ddeee0e2080bb93"
+          },
+          "frozen_members": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9612841064036022,
+                "hard": 0.8523777595973336,
+                "medium": 0.9454561883166216
+              },
+              "AP75": {
+                "easy": 0.7829114951327668,
+                "hard": 0.5129482748082596,
+                "medium": 0.747342044768334
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1348,
+                  "tp": 6865
+                },
+                "hard": {
+                  "fp": 1348,
+                  "tp": 22815
+                },
+                "medium": {
+                  "fp": 1348,
+                  "tp": 12198
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 7535,
+                  "tp": 6043
+                },
+                "hard": {
+                  "fp": 7535,
+                  "tp": 17006
+                },
+                "medium": {
+                  "fp": 7535,
+                  "tp": 10464
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 223160,
+              "pre_nms": 734310,
+              "score_range": [
+                0.050000034272670746,
+                0.9375230073928833
+              ]
+            },
+            "sha": "309ba7f249067baecdced68b8adb57ba606cc39b0c3bc10f27a722d7ccfaf511",
+            "trace": "32da21f266b3cd3df6e0a9df3c2d0f67587791dc33def2359f18423f230113c5"
+          },
+          "ideal_before": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9613082922592999,
+                "hard": 0.8525833111977704,
+                "medium": 0.9456711615395995
+              },
+              "AP75": {
+                "easy": 0.7837608986650179,
+                "hard": 0.5133882165345318,
+                "medium": 0.7479235749343193
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1347,
+                  "tp": 6865
+                },
+                "hard": {
+                  "fp": 1347,
+                  "tp": 22817
+                },
+                "medium": {
+                  "fp": 1347,
+                  "tp": 12200
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 7527,
+                  "tp": 6048
+                },
+                "hard": {
+                  "fp": 7527,
+                  "tp": 17015
+                },
+                "medium": {
+                  "fp": 7527,
+                  "tp": 10471
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 224466,
+              "pre_nms": 734310,
+              "score_range": [
+                0.050000034272670746,
+                0.9375230073928833
+              ]
+            },
+            "sha": "68741b9514661cd2a8a5f7835da0d88be98e6e5eb5ebff1a8d8eb3987052a40d",
+            "trace": "1b78fe9a72385f61de2d9a60472648ff359f1e9d2e5e788deb0ba54aabe3ce2e"
+          },
+          "relocated": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9613082922592999,
+                "hard": 0.8525833111977704,
+                "medium": 0.9456711615395995
+              },
+              "AP75": {
+                "easy": 0.7837610026626646,
+                "hard": 0.5134096300057915,
+                "medium": 0.7479237733982025
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1347,
+                  "tp": 6865
+                },
+                "hard": {
+                  "fp": 1347,
+                  "tp": 22817
+                },
+                "medium": {
+                  "fp": 1347,
+                  "tp": 12200
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 7527,
+                  "tp": 6048
+                },
+                "hard": {
+                  "fp": 7527,
+                  "tp": 17015
+                },
+                "medium": {
+                  "fp": 7527,
+                  "tp": 10471
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 224466,
+              "pre_nms": 734310,
+              "score_range": [
+                0.050000034272670746,
+                0.9375230073928833
+              ]
+            },
+            "sha": "813f82708d0e1432282a566af7dfaf38eb85d2ef6e48ffc1a57ea86c2e87e130",
+            "trace": "51c4fd3c3084ab323ac04eb003b97ba01f51a921cfe6c7056b61a78264a6ed69"
+          }
+        },
+        "fingerprint": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+        "fixed_error": {
+          "max": 0.0009765625,
+          "rms": 2.9265858226749638e-05,
+          "rows": 734310
+        },
+        "fixed_vs_ideal": {
+          "entries": 0,
+          "exits": 0,
+          "images": 0
+        },
+        "fold_error": {
+          "max": 1.35076904296875,
+          "rms": 0.04697194490070321,
+          "rows": 734310
+        },
+        "fold_vs_original": {
+          "entries": 2290,
+          "exits": 939,
+          "images": 904
+        },
+        "ideal_vs_original": {
+          "entries": 2215,
+          "exits": 909,
+          "images": 886
+        },
+        "key": "m6s",
+        "weights": {
+          "average": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 734310,
+            "sha": "5dfbd8902e08a07e6966be0c80a02b09cbcdc90cc095b311cec680dc7afd7fb4"
+          },
+          "base": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 734310,
+            "sha": "6d062e273bb411f6f5d169a4bb1d47bb6df897a380af63c0839f155b58e54660"
+          },
+          "folded": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 734310,
+            "sha": "7a9193ab2fb11d056470ec19ff6f51646dd208039c22ef1d768ee0da670eddf8"
+          },
+          "relocated": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 734310,
+            "sha": "f957425d3f268742c993367b059abb520bb8255878707022cf00342841f6a821"
+          }
+        }
+      },
+      "y5n": {
+        "arms": {
+          "average": {
+            "scores": {
+              "AP50": {
+                "easy": 0.939656879744288,
+                "hard": 0.8171108983446661,
+                "medium": 0.9177598244154727
+              },
+              "AP75": {
+                "easy": 0.7428862191961122,
+                "hard": 0.45973345510456104,
+                "medium": 0.6890148775895771
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1223,
+                  "tp": 6669
+                },
+                "hard": {
+                  "fp": 1223,
+                  "tp": 22172
+                },
+                "medium": {
+                  "fp": 1223,
+                  "tp": 11740
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 8238,
+                  "tp": 5756
+                },
+                "hard": {
+                  "fp": 8238,
+                  "tp": 15598
+                },
+                "medium": {
+                  "fp": 8238,
+                  "tp": 9749
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 56254,
+              "pre_nms": 678533,
+              "score_range": [
+                0.05000561475753784,
+                0.9136216640472412
+              ]
+            },
+            "sha": "dbbb253bcba2b2c89d394ec1d4373832c81354ac9c5aff773c89e5d7ae14f3d2",
+            "trace": "afa6b5222a4e8a5e3ef62c786b6f3f3fb9f63be14f98fdf8dce84d99829eb463"
+          },
+          "base": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9378800472021215,
+                "hard": 0.8047118202426049,
+                "medium": 0.9148209250320852
+              },
+              "AP75": {
+                "easy": 0.6257928260956113,
+                "hard": 0.3637969681112561,
+                "medium": 0.5787310866281958
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1443,
+                  "tp": 6667
+                },
+                "hard": {
+                  "fp": 1443,
+                  "tp": 22000
+                },
+                "medium": {
+                  "fp": 1443,
+                  "tp": 11725
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 10369,
+                  "tp": 5344
+                },
+                "hard": {
+                  "fp": 10369,
+                  "tp": 13525
+                },
+                "medium": {
+                  "fp": 10369,
+                  "tp": 8925
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 55341,
+              "pre_nms": 678533,
+              "score_range": [
+                0.05000561475753784,
+                0.9136216640472412
+              ]
+            },
+            "sha": "926be40039b68f832501ccba554c002e3bc515c89a952a5300defefb94df77ec",
+            "trace": "40495ba52414151700c03b94a4a29579981d050b9f7cf0a63871950eaa0d1205"
+          },
+          "canonical": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9392835701993727,
+                "hard": 0.8165191397019675,
+                "medium": 0.917356888645851
+              },
+              "AP75": {
+                "easy": 0.7454747017658341,
+                "hard": 0.46100252930958374,
+                "medium": 0.6901530109531416
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1222,
+                  "tp": 6666
+                },
+                "hard": {
+                  "fp": 1222,
+                  "tp": 22166
+                },
+                "medium": {
+                  "fp": 1222,
+                  "tp": 11736
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 8211,
+                  "tp": 5764
+                },
+                "hard": {
+                  "fp": 8211,
+                  "tp": 15615
+                },
+                "medium": {
+                  "fp": 8211,
+                  "tp": 9749
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 55341,
+              "pre_nms": 678533,
+              "score_range": [
+                0.05000561475753784,
+                0.9136216640472412
+              ]
+            },
+            "sha": "9dabc25dafa14c6f8a4f58313636eaf5018daa22f6e3d07a7b8e67789e1002d5",
+            "trace": "7cf396200b75f55f1456e91318f2af2f67b83f0393e97d4ae245d7be40aa2902"
+          },
+          "folded": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9396406912019802,
+                "hard": 0.8169073492341211,
+                "medium": 0.9177933731655351
+              },
+              "AP75": {
+                "easy": 0.7432368305617281,
+                "hard": 0.45997320303867284,
+                "medium": 0.6899287424157992
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1227,
+                  "tp": 6669
+                },
+                "hard": {
+                  "fp": 1227,
+                  "tp": 22169
+                },
+                "medium": {
+                  "fp": 1227,
+                  "tp": 11740
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 8235,
+                  "tp": 5755
+                },
+                "hard": {
+                  "fp": 8235,
+                  "tp": 15600
+                },
+                "medium": {
+                  "fp": 8235,
+                  "tp": 9758
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 56245,
+              "pre_nms": 678533,
+              "score_range": [
+                0.05000561475753784,
+                0.9136216640472412
+              ]
+            },
+            "sha": "6735b412f577586f1bb72a6b6c2c5de5a3ba9fa639112ab2697c86021c097a8a",
+            "trace": "6f20c15d4a69fc224d427fb8122456a9eae7dda0c73a52ad72587d5cb6d87b5f"
+          },
+          "frozen_members": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9395685797927636,
+                "hard": 0.8164723363990188,
+                "medium": 0.9176523916273726
+              },
+              "AP75": {
+                "easy": 0.743271900518845,
+                "hard": 0.45995435082254627,
+                "medium": 0.6899286565983667
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1227,
+                  "tp": 6668
+                },
+                "hard": {
+                  "fp": 1227,
+                  "tp": 22167
+                },
+                "medium": {
+                  "fp": 1227,
+                  "tp": 11738
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 8233,
+                  "tp": 5755
+                },
+                "hard": {
+                  "fp": 8233,
+                  "tp": 15600
+                },
+                "medium": {
+                  "fp": 8233,
+                  "tp": 9758
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 55341,
+              "pre_nms": 678533,
+              "score_range": [
+                0.05000561475753784,
+                0.9136216640472412
+              ]
+            },
+            "sha": "d8b41c52a1aa6bf082702a4b46295a230219a63d927bb4b66b8ad4bb38b4a77d",
+            "trace": "d35436b9071bc47a5c68a0d8e95d2be9330736a6f7ccbcd7f048033b4bc723cb"
+          },
+          "ideal_before": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9393558214004926,
+                "hard": 0.8169946586787864,
+                "medium": 0.9174805576731812
+              },
+              "AP75": {
+                "easy": 0.7454398448306983,
+                "hard": 0.46106101269645594,
+                "medium": 0.6901852058283775
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1222,
+                  "tp": 6667
+                },
+                "hard": {
+                  "fp": 1222,
+                  "tp": 22168
+                },
+                "medium": {
+                  "fp": 1222,
+                  "tp": 11738
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 8213,
+                  "tp": 5764
+                },
+                "hard": {
+                  "fp": 8213,
+                  "tp": 15615
+                },
+                "medium": {
+                  "fp": 8213,
+                  "tp": 9749
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 56243,
+              "pre_nms": 678533,
+              "score_range": [
+                0.05000561475753784,
+                0.9136216640472412
+              ]
+            },
+            "sha": "bd9fc55ceaaf48f12b909d77eb254a0645e7951a65c46f114b32951cc15fd9bb",
+            "trace": "504067325fa5be7b3f9ccaf52e81287ced0bbfeaec02b1e556cf6bd0a9656d21"
+          },
+          "relocated": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9393558214004926,
+                "hard": 0.8169946586787864,
+                "medium": 0.9174805576731812
+              },
+              "AP75": {
+                "easy": 0.7454398448306983,
+                "hard": 0.46106101269645594,
+                "medium": 0.6901852058283775
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1222,
+                  "tp": 6667
+                },
+                "hard": {
+                  "fp": 1222,
+                  "tp": 22168
+                },
+                "medium": {
+                  "fp": 1222,
+                  "tp": 11738
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 8213,
+                  "tp": 5764
+                },
+                "hard": {
+                  "fp": 8213,
+                  "tp": 15615
+                },
+                "medium": {
+                  "fp": 8213,
+                  "tp": 9749
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 56243,
+              "pre_nms": 678533,
+              "score_range": [
+                0.05000561475753784,
+                0.9136216640472412
+              ]
+            },
+            "sha": "d91d6e3ff844314d8951505ebb6bd315a954cbfb7d7560f4de255b6d7d8c6680",
+            "trace": "a2abd2c55b5d43e6155df62da815e84e07cb3f7e46787a2b62dcbdf845237ab0"
+          }
+        },
+        "fingerprint": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+        "fixed_error": {
+          "max": 0.00048828125,
+          "rms": 2.216762646562045e-05,
+          "rows": 678533
+        },
+        "fixed_vs_ideal": {
+          "entries": 0,
+          "exits": 0,
+          "images": 0
+        },
+        "fold_error": {
+          "max": 71.04962158203125,
+          "rms": 1.1550629606857845,
+          "rows": 678533
+        },
+        "fold_vs_original": {
+          "entries": 1257,
+          "exits": 353,
+          "images": 459
+        },
+        "ideal_vs_original": {
+          "entries": 1245,
+          "exits": 343,
+          "images": 462
+        },
+        "key": "y5n",
+        "weights": {
+          "average": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 678533,
+            "sha": "b516fdf9268eb3fac269371d0e7261c56017093315f46054ba200f82ca9fcf36"
+          },
+          "base": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 678533,
+            "sha": "c42beee6b9c3d3081de6545c0f18bae3dff0604638a63bee3eefe5f3813a2f7c"
+          },
+          "folded": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 678533,
+            "sha": "3d3cb9bbd085b4375297e98b48a7b33d1d09edf0987397ea529b38ed31dc8080"
+          },
+          "relocated": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 678533,
+            "sha": "c42beee6b9c3d3081de6545c0f18bae3dff0604638a63bee3eefe5f3813a2f7c"
+          }
+        }
+      },
+      "y5s": {
+        "arms": {
+          "average": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9442849848694721,
+                "hard": 0.8422184389339787,
+                "medium": 0.9257323275367014
+              },
+              "AP75": {
+                "easy": 0.7508064223923121,
+                "hard": 0.49350600776324915,
+                "medium": 0.7079219389822193
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1499,
+                  "tp": 6726
+                },
+                "hard": {
+                  "fp": 1499,
+                  "tp": 23527
+                },
+                "medium": {
+                  "fp": 1499,
+                  "tp": 11937
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 9067,
+                  "tp": 5814
+                },
+                "hard": {
+                  "fp": 9067,
+                  "tp": 16819
+                },
+                "medium": {
+                  "fp": 9067,
+                  "tp": 10005
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 60431,
+              "pre_nms": 698124,
+              "score_range": [
+                0.050000835210084915,
+                0.9191817045211792
+              ]
+            },
+            "sha": "dce0b3549b3b454520d44254c85e387fd9fe49f90008e320c1f818f342b4acfb",
+            "trace": "dfe0a2f0eedbef63504204b337d08d2b6711763761c9652dcc04a390c28af670"
+          },
+          "base": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9439462215289512,
+                "hard": 0.8341615322844823,
+                "medium": 0.9255374523531107
+              },
+              "AP75": {
+                "easy": 0.6773044135854112,
+                "hard": 0.4141565582693429,
+                "medium": 0.6324335499777001
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1676,
+                  "tp": 6729
+                },
+                "hard": {
+                  "fp": 1676,
+                  "tp": 23429
+                },
+                "medium": {
+                  "fp": 1676,
+                  "tp": 11941
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 10947,
+                  "tp": 5588
+                },
+                "hard": {
+                  "fp": 10947,
+                  "tp": 15028
+                },
+                "medium": {
+                  "fp": 10947,
+                  "tp": 9444
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 59627,
+              "pre_nms": 698124,
+              "score_range": [
+                0.050000835210084915,
+                0.9191817045211792
+              ]
+            },
+            "sha": "8eab76d9c2fd93fb1ba74d74ee43d8ff8d9fa127a18522a5046614cbd1b23226",
+            "trace": "e4a8cbc0745811828c61a8aa9c1b3f60d99705d70c241e3cce2095bb50cda35c"
+          },
+          "canonical": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9440583156139144,
+                "hard": 0.8415784366323483,
+                "medium": 0.925463141373455
+              },
+              "AP75": {
+                "easy": 0.7522946538173585,
+                "hard": 0.4945335266784394,
+                "medium": 0.7094702352749381
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1514,
+                  "tp": 6725
+                },
+                "hard": {
+                  "fp": 1514,
+                  "tp": 23512
+                },
+                "medium": {
+                  "fp": 1514,
+                  "tp": 11935
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 9045,
+                  "tp": 5817
+                },
+                "hard": {
+                  "fp": 9045,
+                  "tp": 16840
+                },
+                "medium": {
+                  "fp": 9045,
+                  "tp": 10016
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 59627,
+              "pre_nms": 698124,
+              "score_range": [
+                0.050000835210084915,
+                0.9191817045211792
+              ]
+            },
+            "sha": "9489ecd33a85697e9aabac1afef0a0cf9ddf8be05295abb8fec560f4e65c3926",
+            "trace": "af9cca869c66ff50aad6b8f2e98bf68a602478bc883be066069037b9f41ab3f8"
+          },
+          "folded": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9442335563527768,
+                "hard": 0.8419620865694918,
+                "medium": 0.9256778738069584
+              },
+              "AP75": {
+                "easy": 0.7518289945926465,
+                "hard": 0.4932887040467257,
+                "medium": 0.708555947816772
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1508,
+                  "tp": 6726
+                },
+                "hard": {
+                  "fp": 1508,
+                  "tp": 23519
+                },
+                "medium": {
+                  "fp": 1508,
+                  "tp": 11937
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 9080,
+                  "tp": 5823
+                },
+                "hard": {
+                  "fp": 9080,
+                  "tp": 16813
+                },
+                "medium": {
+                  "fp": 9080,
+                  "tp": 10016
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 60405,
+              "pre_nms": 698124,
+              "score_range": [
+                0.050000835210084915,
+                0.9191817045211792
+              ]
+            },
+            "sha": "d0dd338b5bdcc8a154ce8cda91ee8e10865a41f242b7f857211afb12a60cc0f8",
+            "trace": "862fd3dd5e5c5b0ea8cad2c7494cbf308c3157dda8ffad717b45dfdb6c1403df"
+          },
+          "frozen_members": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9442034819746641,
+                "hard": 0.8416189297615543,
+                "medium": 0.9255171778692872
+              },
+              "AP75": {
+                "easy": 0.7518120863099662,
+                "hard": 0.4932212448739193,
+                "medium": 0.7085043726838086
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1508,
+                  "tp": 6726
+                },
+                "hard": {
+                  "fp": 1508,
+                  "tp": 23519
+                },
+                "medium": {
+                  "fp": 1508,
+                  "tp": 11937
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 9080,
+                  "tp": 5823
+                },
+                "hard": {
+                  "fp": 9080,
+                  "tp": 16813
+                },
+                "medium": {
+                  "fp": 9080,
+                  "tp": 10016
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 59627,
+              "pre_nms": 698124,
+              "score_range": [
+                0.050000835210084915,
+                0.9191817045211792
+              ]
+            },
+            "sha": "bfb40058fb61cfe91b98823da7e1239a84e6ba88850a6e97eace4e3311ddde18",
+            "trace": "2a8a65a96aee463a8c11b5d5b712e7cac2af09283dd01b4ade694f86f7a1c7d3"
+          },
+          "ideal_before": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9441634704724287,
+                "hard": 0.8419421580866935,
+                "medium": 0.9256717137904894
+              },
+              "AP75": {
+                "easy": 0.7523289525904707,
+                "hard": 0.49461897124029575,
+                "medium": 0.7095335930583432
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1514,
+                  "tp": 6725
+                },
+                "hard": {
+                  "fp": 1514,
+                  "tp": 23512
+                },
+                "medium": {
+                  "fp": 1514,
+                  "tp": 11935
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 9045,
+                  "tp": 5817
+                },
+                "hard": {
+                  "fp": 9045,
+                  "tp": 16840
+                },
+                "medium": {
+                  "fp": 9045,
+                  "tp": 10016
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 60385,
+              "pre_nms": 698124,
+              "score_range": [
+                0.050000835210084915,
+                0.9191817045211792
+              ]
+            },
+            "sha": "6cc2b56bade49ccd3c5941c60b725edddc4f34a64d22695819eafa696f41a2f5",
+            "trace": "f41cbdbf5fc2ef4cbed47f9e485819b911ff7aa0ffb359e1b9d72268110cf676"
+          },
+          "relocated": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9441634704724287,
+                "hard": 0.8419421580866935,
+                "medium": 0.9256717137904894
+              },
+              "AP75": {
+                "easy": 0.7523289525904707,
+                "hard": 0.49461897124029575,
+                "medium": 0.7095335930583432
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1514,
+                  "tp": 6725
+                },
+                "hard": {
+                  "fp": 1514,
+                  "tp": 23512
+                },
+                "medium": {
+                  "fp": 1514,
+                  "tp": 11935
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 9045,
+                  "tp": 5817
+                },
+                "hard": {
+                  "fp": 9045,
+                  "tp": 16840
+                },
+                "medium": {
+                  "fp": 9045,
+                  "tp": 10016
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 60385,
+              "pre_nms": 698124,
+              "score_range": [
+                0.050000835210084915,
+                0.9191817045211792
+              ]
+            },
+            "sha": "36a2d859188ca084eeaa39a0fec4394781503642774a9dbede9eb02113db27d8",
+            "trace": "60900062e9226dc495aff9beee322e397855a6bf20f141565f717e60e60fe06f"
+          }
+        },
+        "fingerprint": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+        "fixed_error": {
+          "max": 0.00048828125,
+          "rms": 2.071263516071376e-05,
+          "rows": 698124
+        },
+        "fixed_vs_ideal": {
+          "entries": 0,
+          "exits": 0,
+          "images": 0
+        },
+        "fold_error": {
+          "max": 60.38427734375,
+          "rms": 0.9833373761160673,
+          "rows": 698124
+        },
+        "fold_vs_original": {
+          "entries": 1142,
+          "exits": 364,
+          "images": 409
+        },
+        "ideal_vs_original": {
+          "entries": 1111,
+          "exits": 353,
+          "images": 399
+        },
+        "key": "y5s",
+        "weights": {
+          "average": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 698124,
+            "sha": "858c56fb0dfbb43f1907d367f40830b68dc70a704c752eca8136ae584f5a03cb"
+          },
+          "base": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 698124,
+            "sha": "9d8f8755b1fd6e5716d44fea7ae36b5fc252cc5309f81531ce766417dcf11719"
+          },
+          "folded": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 698124,
+            "sha": "7d29926ea711ae4ae3f9299a5ffad1df0fa6536b7d28ec59b6139998631b5acb"
+          },
+          "relocated": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 698124,
+            "sha": "9d8f8755b1fd6e5716d44fea7ae36b5fc252cc5309f81531ce766417dcf11719"
+          }
+        }
+      },
+      "y7s": {
+        "arms": {
+          "average": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9470963642257829,
+                "hard": 0.8535769187136363,
+                "medium": 0.9294373124202523
+              },
+              "AP75": {
+                "easy": 0.7738595399428314,
+                "hard": 0.5092082615993687,
+                "medium": 0.7158336618819832
+              },
+              "display50": {
+                "easy": {
+                  "fp": 584,
+                  "tp": 6665
+                },
+                "hard": {
+                  "fp": 584,
+                  "tp": 21709
+                },
+                "medium": {
+                  "fp": 584,
+                  "tp": 11763
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6009,
+                  "tp": 5835
+                },
+                "hard": {
+                  "fp": 6009,
+                  "tp": 16488
+                },
+                "medium": {
+                  "fp": 6009,
+                  "tp": 9990
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 50228,
+              "pre_nms": 658540,
+              "score_range": [
+                0.05000205338001251,
+                0.9294866323471069
+              ]
+            },
+            "sha": "a1e66b88b998c516a1be96e8f6634f315d305e489be5c3bf83cdb6bd77c96216",
+            "trace": "d3934b69526325c66b642f183bc345a2d41893542e5b6a3aa917041a10478652"
+          },
+          "base": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9472272798907626,
+                "hard": 0.845994498116581,
+                "medium": 0.9289717982700626
+              },
+              "AP75": {
+                "easy": 0.7623442365395461,
+                "hard": 0.46074981159365336,
+                "medium": 0.69989808117617
+              },
+              "display50": {
+                "easy": {
+                  "fp": 644,
+                  "tp": 6670
+                },
+                "hard": {
+                  "fp": 644,
+                  "tp": 21664
+                },
+                "medium": {
+                  "fp": 644,
+                  "tp": 11766
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 7159,
+                  "tp": 5804
+                },
+                "hard": {
+                  "fp": 7159,
+                  "tp": 15371
+                },
+                "medium": {
+                  "fp": 7159,
+                  "tp": 9882
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 49866,
+              "pre_nms": 658540,
+              "score_range": [
+                0.05000205338001251,
+                0.9294866323471069
+              ]
+            },
+            "sha": "5b9e4eaf0b45c86da19517c06403a91195c87a8d5e65e2230be7ffb3209efa1c",
+            "trace": "c1aa9a47f03f3960ae66094e87b7e37469ea79e54df83527760f4a0253b4f950"
+          },
+          "canonical": {
+            "scores": {
+              "AP50": {
+                "easy": 0.946865031754007,
+                "hard": 0.8535459951321517,
+                "medium": 0.9293694303000946
+              },
+              "AP75": {
+                "easy": 0.7732494565747192,
+                "hard": 0.5110322020475445,
+                "medium": 0.7173558189802086
+              },
+              "display50": {
+                "easy": {
+                  "fp": 585,
+                  "tp": 6666
+                },
+                "hard": {
+                  "fp": 585,
+                  "tp": 21710
+                },
+                "medium": {
+                  "fp": 585,
+                  "tp": 11764
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5965,
+                  "tp": 5837
+                },
+                "hard": {
+                  "fp": 5965,
+                  "tp": 16533
+                },
+                "medium": {
+                  "fp": 5965,
+                  "tp": 10017
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 49866,
+              "pre_nms": 658540,
+              "score_range": [
+                0.05000205338001251,
+                0.9294866323471069
+              ]
+            },
+            "sha": "7c9f5d520ebc354b4f6c4fb593dba173cd76b0e6401594d47023c3778fccbf61",
+            "trace": "dc2accf8131e496baed2574eea418707cc40d96ee137067aa86939588f9b5099"
+          },
+          "folded": {
+            "scores": {
+              "AP50": {
+                "easy": 0.947147946941735,
+                "hard": 0.8535430629133863,
+                "medium": 0.9294291929007704
+              },
+              "AP75": {
+                "easy": 0.7728993452339283,
+                "hard": 0.5088853074176029,
+                "medium": 0.7154775075293763
+              },
+              "display50": {
+                "easy": {
+                  "fp": 583,
+                  "tp": 6666
+                },
+                "hard": {
+                  "fp": 583,
+                  "tp": 21710
+                },
+                "medium": {
+                  "fp": 583,
+                  "tp": 11764
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6012,
+                  "tp": 5832
+                },
+                "hard": {
+                  "fp": 6012,
+                  "tp": 16485
+                },
+                "medium": {
+                  "fp": 6012,
+                  "tp": 9990
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 50201,
+              "pre_nms": 658540,
+              "score_range": [
+                0.05000205338001251,
+                0.9294866323471069
+              ]
+            },
+            "sha": "9c5abb16bd988f0eaaa3975cc8f405378a1767c81e91866f5f715958548b08fd",
+            "trace": "c853186518d26027bb17eed81e712ec5e6fe5cb36ab660cc271817952359570c"
+          },
+          "frozen_members": {
+            "scores": {
+              "AP50": {
+                "easy": 0.94714312436686,
+                "hard": 0.8535401669947574,
+                "medium": 0.9294483742732065
+              },
+              "AP75": {
+                "easy": 0.7729015723236399,
+                "hard": 0.508868989123726,
+                "medium": 0.7154817048329419
+              },
+              "display50": {
+                "easy": {
+                  "fp": 583,
+                  "tp": 6666
+                },
+                "hard": {
+                  "fp": 583,
+                  "tp": 21710
+                },
+                "medium": {
+                  "fp": 583,
+                  "tp": 11764
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6012,
+                  "tp": 5832
+                },
+                "hard": {
+                  "fp": 6012,
+                  "tp": 16485
+                },
+                "medium": {
+                  "fp": 6012,
+                  "tp": 9990
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 49866,
+              "pre_nms": 658540,
+              "score_range": [
+                0.05000205338001251,
+                0.9294866323471069
+              ]
+            },
+            "sha": "ea657ba1e349c92ec0c9771185a71912edd950d7d1a44e5f22b61f9cf4d3c876",
+            "trace": "b28799a3d6b062f8404817f01f1cb8fab5c9721d9064162625b2d2b5b6562eaa"
+          },
+          "ideal_before": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9468558065565503,
+                "hard": 0.8536337443107282,
+                "medium": 0.9293544579952028
+              },
+              "AP75": {
+                "easy": 0.7732483677225376,
+                "hard": 0.5110443928930014,
+                "medium": 0.717353795109594
+              },
+              "display50": {
+                "easy": {
+                  "fp": 585,
+                  "tp": 6666
+                },
+                "hard": {
+                  "fp": 585,
+                  "tp": 21710
+                },
+                "medium": {
+                  "fp": 585,
+                  "tp": 11764
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5965,
+                  "tp": 5837
+                },
+                "hard": {
+                  "fp": 5965,
+                  "tp": 16533
+                },
+                "medium": {
+                  "fp": 5965,
+                  "tp": 10017
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 50007,
+              "pre_nms": 658540,
+              "score_range": [
+                0.05000205338001251,
+                0.9294866323471069
+              ]
+            },
+            "sha": "dc2bb9157182a120c6bad8476bbc5c8713301d5d55c20694af3e58bac3577574",
+            "trace": "61eb6969903d6dcf6f2c32fa64582c114653b4f76ef52d792ba1c003b55aef30"
+          },
+          "relocated": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9468558065565503,
+                "hard": 0.8536337443107282,
+                "medium": 0.9293544579952028
+              },
+              "AP75": {
+                "easy": 0.7732483677225376,
+                "hard": 0.5110443928930014,
+                "medium": 0.717353795109594
+              },
+              "display50": {
+                "easy": {
+                  "fp": 585,
+                  "tp": 6666
+                },
+                "hard": {
+                  "fp": 585,
+                  "tp": 21710
+                },
+                "medium": {
+                  "fp": 585,
+                  "tp": 11764
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5965,
+                  "tp": 5837
+                },
+                "hard": {
+                  "fp": 5965,
+                  "tp": 16533
+                },
+                "medium": {
+                  "fp": 5965,
+                  "tp": 10017
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 50007,
+              "pre_nms": 658540,
+              "score_range": [
+                0.05000205338001251,
+                0.9294866323471069
+              ]
+            },
+            "sha": "c5fae90873280e72dc4e6818c3c13d5d3dbfffcd097814fdedc5c0e9dae51ba4",
+            "trace": "02456eec6f8d216a6818556e115622dce63a74e714152b39988d270a82b60757"
+          }
+        },
+        "fingerprint": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+        "fixed_error": {
+          "max": 0.00048828125,
+          "rms": 2.1672550945673606e-05,
+          "rows": 658540
+        },
+        "fixed_vs_ideal": {
+          "entries": 0,
+          "exits": 0,
+          "images": 0
+        },
+        "fold_error": {
+          "max": 15.003662109375,
+          "rms": 0.27509819458324325,
+          "rows": 658540
+        },
+        "fold_vs_original": {
+          "entries": 491,
+          "exits": 156,
+          "images": 219
+        },
+        "ideal_vs_original": {
+          "entries": 165,
+          "exits": 24,
+          "images": 124
+        },
+        "key": "y7s",
+        "weights": {
+          "average": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 658540,
+            "sha": "f83d2a417fcf298245b48a2f98115cab19fe99537034e5f5d023d27e057ef7bf"
+          },
+          "base": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 658540,
+            "sha": "df058f9346d534403dfc0e64360be99f5e7afe8b408c6707c98c78f70babbf65"
+          },
+          "folded": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 658540,
+            "sha": "5bea2dde52cfc9fcb2ef469f76e950ba15dd25e4c1aa691b2604eb32cbe7e353"
+          },
+          "relocated": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 658540,
+            "sha": "df058f9346d534403dfc0e64360be99f5e7afe8b408c6707c98c78f70babbf65"
+          }
+        }
+      },
+      "yolo11m": {
+        "arms": {
+          "average": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9569378569509032,
+                "hard": 0.8566038703484904,
+                "medium": 0.9447797561671295
+              },
+              "AP75": {
+                "easy": 0.7847134639017398,
+                "hard": 0.5435865997995543,
+                "medium": 0.7538329242068655
+              },
+              "display50": {
+                "easy": {
+                  "fp": 808,
+                  "tp": 6809
+                },
+                "hard": {
+                  "fp": 808,
+                  "tp": 22389
+                },
+                "medium": {
+                  "fp": 808,
+                  "tp": 12158
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6017,
+                  "tp": 5991
+                },
+                "hard": {
+                  "fp": 6017,
+                  "tp": 17486
+                },
+                "medium": {
+                  "fp": 6017,
+                  "tp": 10493
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 47919,
+              "pre_nms": 210427,
+              "score_range": [
+                0.050017356872558594,
+                0.9265943765640259
+              ]
+            },
+            "sha": "7bebb9be4b134310b88df8e5e022fb82e9c21f97d25834065dafcbeb54e61dc5",
+            "trace": "844f63499968c02517d194bcea9a7daff676d1892073f54ac985aee37b0d7134"
+          },
+          "base": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9575685064610672,
+                "hard": 0.8549562577442879,
+                "medium": 0.9455064833127419
+              },
+              "AP75": {
+                "easy": 0.7856869262943251,
+                "hard": 0.5265834884972181,
+                "medium": 0.7496901839367074
+              },
+              "display50": {
+                "easy": {
+                  "fp": 832,
+                  "tp": 6813
+                },
+                "hard": {
+                  "fp": 832,
+                  "tp": 22377
+                },
+                "medium": {
+                  "fp": 832,
+                  "tp": 12163
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6437,
+                  "tp": 6021
+                },
+                "hard": {
+                  "fp": 6437,
+                  "tp": 17092
+                },
+                "medium": {
+                  "fp": 6437,
+                  "tp": 10477
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 47848,
+              "pre_nms": 210427,
+              "score_range": [
+                0.050017356872558594,
+                0.9265943765640259
+              ]
+            },
+            "sha": "d640e5852941b9698a11026df2476a99b012d41cbd8b08c553f6f4d25351e596",
+            "trace": "6d89db3393ef725e59d0be88e6ed3cdb89fbb6d775f09d1ceefc8e76b67ee314"
+          },
+          "canonical": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9570768326424077,
+                "hard": 0.8566090068890042,
+                "medium": 0.9447767143932065
+              },
+              "AP75": {
+                "easy": 0.7833990735685337,
+                "hard": 0.5441893156425249,
+                "medium": 0.7524536603867994
+              },
+              "display50": {
+                "easy": {
+                  "fp": 808,
+                  "tp": 6809
+                },
+                "hard": {
+                  "fp": 808,
+                  "tp": 22390
+                },
+                "medium": {
+                  "fp": 808,
+                  "tp": 12158
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6014,
+                  "tp": 5987
+                },
+                "hard": {
+                  "fp": 6014,
+                  "tp": 17489
+                },
+                "medium": {
+                  "fp": 6014,
+                  "tp": 10482
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 47848,
+              "pre_nms": 210427,
+              "score_range": [
+                0.050017356872558594,
+                0.9265943765640259
+              ]
+            },
+            "sha": "8d4204d510447ff3d8c13bafcf7bcc489680715856afde29f2f97e92674f8ff0",
+            "trace": "e7e326cd90fa46d543c89446f17a626627b22e67aa9e1b38809ffcc483d5bde9"
+          },
+          "folded": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9569688982359585,
+                "hard": 0.8565012711269192,
+                "medium": 0.9448643485353275
+              },
+              "AP75": {
+                "easy": 0.7851070525898184,
+                "hard": 0.5431334178428076,
+                "medium": 0.7539310059192876
+              },
+              "display50": {
+                "easy": {
+                  "fp": 810,
+                  "tp": 6809
+                },
+                "hard": {
+                  "fp": 810,
+                  "tp": 22388
+                },
+                "medium": {
+                  "fp": 810,
+                  "tp": 12158
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6035,
+                  "tp": 5997
+                },
+                "hard": {
+                  "fp": 6035,
+                  "tp": 17473
+                },
+                "medium": {
+                  "fp": 6035,
+                  "tp": 10501
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 47920,
+              "pre_nms": 210427,
+              "score_range": [
+                0.050017356872558594,
+                0.9265943765640259
+              ]
+            },
+            "sha": "b702ef1dfc01c384bbcaaffd88a348277f88e93ca1a311d7f8afcd335f9fc327",
+            "trace": "2be30622edb3ef95a179743cede11c0c69665fbd287fec212aaded6a89d22241"
+          },
+          "frozen_members": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9569379306824487,
+                "hard": 0.8563479244432294,
+                "medium": 0.9448515544853713
+              },
+              "AP75": {
+                "easy": 0.7851075854235785,
+                "hard": 0.543108850630715,
+                "medium": 0.7539320660631479
+              },
+              "display50": {
+                "easy": {
+                  "fp": 810,
+                  "tp": 6809
+                },
+                "hard": {
+                  "fp": 810,
+                  "tp": 22388
+                },
+                "medium": {
+                  "fp": 810,
+                  "tp": 12158
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6035,
+                  "tp": 5997
+                },
+                "hard": {
+                  "fp": 6035,
+                  "tp": 17473
+                },
+                "medium": {
+                  "fp": 6035,
+                  "tp": 10501
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 47848,
+              "pre_nms": 210427,
+              "score_range": [
+                0.050017356872558594,
+                0.9265943765640259
+              ]
+            },
+            "sha": "e8e22fb9c76b4e9b8d984f99559e130dc2cd9704742d4158f837fa5db21bfac8",
+            "trace": "244398518ebe249aa8bc31c41ef4f7e452b28527a910370d459d514cbd73aec8"
+          },
+          "ideal_before": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9571071793763211,
+                "hard": 0.8567401517453035,
+                "medium": 0.9447905510051906
+              },
+              "AP75": {
+                "easy": 0.7833986293443987,
+                "hard": 0.5441997341657535,
+                "medium": 0.7524528076918235
+              },
+              "display50": {
+                "easy": {
+                  "fp": 808,
+                  "tp": 6809
+                },
+                "hard": {
+                  "fp": 808,
+                  "tp": 22390
+                },
+                "medium": {
+                  "fp": 808,
+                  "tp": 12158
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6014,
+                  "tp": 5987
+                },
+                "hard": {
+                  "fp": 6014,
+                  "tp": 17489
+                },
+                "medium": {
+                  "fp": 6014,
+                  "tp": 10482
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 47899,
+              "pre_nms": 210427,
+              "score_range": [
+                0.050017356872558594,
+                0.9265943765640259
+              ]
+            },
+            "sha": "dbce4910ae7aedd5e95f2c0b5bb2870f7b386114a0f4466dc03b31b642da4604",
+            "trace": "216513309efea664bcc1eb46308082b2512fd9b0ef94811b48f10ff363de47af"
+          },
+          "relocated": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9571071793763211,
+                "hard": 0.8567401517453035,
+                "medium": 0.9447905510051906
+              },
+              "AP75": {
+                "easy": 0.7833986293443987,
+                "hard": 0.5441997341657535,
+                "medium": 0.7524528076918235
+              },
+              "display50": {
+                "easy": {
+                  "fp": 808,
+                  "tp": 6809
+                },
+                "hard": {
+                  "fp": 808,
+                  "tp": 22390
+                },
+                "medium": {
+                  "fp": 808,
+                  "tp": 12158
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6014,
+                  "tp": 5987
+                },
+                "hard": {
+                  "fp": 6014,
+                  "tp": 17489
+                },
+                "medium": {
+                  "fp": 6014,
+                  "tp": 10482
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 47899,
+              "pre_nms": 210427,
+              "score_range": [
+                0.050017356872558594,
+                0.9265943765640259
+              ]
+            },
+            "sha": "690be7f7679d1df99faef8deba9dba5bfe528e3223afa5bc158726529778254b",
+            "trace": "4bf4f68ddb7602ff74d651295cd60101543f08b3e7da31920f0004813e6b30c0"
+          }
+        },
+        "fingerprint": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+        "fixed_error": {
+          "max": 0.00048828125,
+          "rms": 2.5431820128795982e-05,
+          "rows": 210427
+        },
+        "fixed_vs_ideal": {
+          "entries": 0,
+          "exits": 0,
+          "images": 0
+        },
+        "fold_error": {
+          "max": 39.922607421875,
+          "rms": 0.8578680990878903,
+          "rows": 210427
+        },
+        "fold_vs_original": {
+          "entries": 90,
+          "exits": 18,
+          "images": 82
+        },
+        "ideal_vs_original": {
+          "entries": 58,
+          "exits": 7,
+          "images": 52
+        },
+        "key": "yolo11m",
+        "weights": {
+          "average": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 210427,
+            "sha": "d15ea1ae7486a4c9f34b4beb0ac97e00666ed1dcd3a6bfa7f47cf15728bf1edb"
+          },
+          "base": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 210427,
+            "sha": "0c8d44c97d890fb3f199a818abf510c48fc0a937f0c3daec26c221ec802123f5"
+          },
+          "folded": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 210427,
+            "sha": "427546e718146a6d9f4c10a0ecbc67723f29a7517a729b2a2b0d36246c8b8de3"
+          },
+          "relocated": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 210427,
+            "sha": "9ca2cbadfd8d994bbdd837211338a780db4aa0a0244141bd5b81d0668d388ab6"
+          }
+        }
+      },
+      "yolo11n": {
+        "arms": {
+          "average": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9366808481731158,
+                "hard": 0.790060776537715,
+                "medium": 0.9119507346156431
+              },
+              "AP75": {
+                "easy": 0.7504194367245695,
+                "hard": 0.455323802080934,
+                "medium": 0.7008120462309391
+              },
+              "display50": {
+                "easy": {
+                  "fp": 631,
+                  "tp": 6552
+                },
+                "hard": {
+                  "fp": 631,
+                  "tp": 18896
+                },
+                "medium": {
+                  "fp": 631,
+                  "tp": 11374
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5305,
+                  "tp": 5721
+                },
+                "hard": {
+                  "fp": 5305,
+                  "tp": 14353
+                },
+                "medium": {
+                  "fp": 5305,
+                  "tp": 9712
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 51216,
+              "pre_nms": 219085,
+              "score_range": [
+                0.05000115931034088,
+                0.9290176033973694
+              ]
+            },
+            "sha": "db7702cb8963c3f18d13edb60d9d1d002b56f4339248dd0ebc96ac967a9dffaf",
+            "trace": "971edc61b75f25da68fef86c7e5331b0a0d51f9dda081506be29f96d249382a9"
+          },
+          "base": {
+            "scores": {
+              "AP50": {
+                "easy": 0.93764965441823,
+                "hard": 0.7876685802163778,
+                "medium": 0.9123168534951286
+              },
+              "AP75": {
+                "easy": 0.7504832885302998,
+                "hard": 0.44559918615749083,
+                "medium": 0.6973632717051934
+              },
+              "display50": {
+                "easy": {
+                  "fp": 643,
+                  "tp": 6559
+                },
+                "hard": {
+                  "fp": 643,
+                  "tp": 18887
+                },
+                "medium": {
+                  "fp": 643,
+                  "tp": 11380
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5523,
+                  "tp": 5738
+                },
+                "hard": {
+                  "fp": 5523,
+                  "tp": 14135
+                },
+                "medium": {
+                  "fp": 5523,
+                  "tp": 9689
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 51084,
+              "pre_nms": 219085,
+              "score_range": [
+                0.05000115931034088,
+                0.9290176033973694
+              ]
+            },
+            "sha": "dde62ae4d975173d3d8dacbf474c46a638ca9f117f141677f22fed890f77dc06",
+            "trace": "d1b5dbd5c2b230c4882286ca6ee7fd1b661c997218ece0d5e645b4681b14c5ec"
+          },
+          "canonical": {
+            "scores": {
+              "AP50": {
+                "easy": 0.937028368865781,
+                "hard": 0.7903019044462429,
+                "medium": 0.9122923013585137
+              },
+              "AP75": {
+                "easy": 0.7500542131010935,
+                "hard": 0.4560426809878809,
+                "medium": 0.7005344866889476
+              },
+              "display50": {
+                "easy": {
+                  "fp": 630,
+                  "tp": 6554
+                },
+                "hard": {
+                  "fp": 630,
+                  "tp": 18897
+                },
+                "medium": {
+                  "fp": 630,
+                  "tp": 11376
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5297,
+                  "tp": 5713
+                },
+                "hard": {
+                  "fp": 5297,
+                  "tp": 14360
+                },
+                "medium": {
+                  "fp": 5297,
+                  "tp": 9698
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 51084,
+              "pre_nms": 219085,
+              "score_range": [
+                0.05000115931034088,
+                0.9290176033973694
+              ]
+            },
+            "sha": "0d6fef00ce6ef6f8e275509c2ace88ad66f97141d1713449c1be9bf5a7be5737",
+            "trace": "67051fa572cf829f27bb1f79782d11c93880ad62c7977af4af634191e95f8a76"
+          },
+          "folded": {
+            "scores": {
+              "AP50": {
+                "easy": 0.936938287606447,
+                "hard": 0.7900856964256172,
+                "medium": 0.9120806957113645
+              },
+              "AP75": {
+                "easy": 0.7502728641318188,
+                "hard": 0.4551909457049094,
+                "medium": 0.700781855229501
+              },
+              "display50": {
+                "easy": {
+                  "fp": 632,
+                  "tp": 6554
+                },
+                "hard": {
+                  "fp": 632,
+                  "tp": 18895
+                },
+                "medium": {
+                  "fp": 632,
+                  "tp": 11375
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5309,
+                  "tp": 5721
+                },
+                "hard": {
+                  "fp": 5309,
+                  "tp": 14349
+                },
+                "medium": {
+                  "fp": 5309,
+                  "tp": 9712
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 51209,
+              "pre_nms": 219085,
+              "score_range": [
+                0.05000115931034088,
+                0.9290176033973694
+              ]
+            },
+            "sha": "ee00258e8b64596bad6071843339617ca8d71e2985553136adbb0be9173860e1",
+            "trace": "15ce7dd9c01a57b29b0e7b9332c2378cb5f57bf8599ec2414b857f093507d115"
+          },
+          "frozen_members": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9369073475959768,
+                "hard": 0.7898782149738321,
+                "medium": 0.9120131919931144
+              },
+              "AP75": {
+                "easy": 0.7502480866248744,
+                "hard": 0.45519771481830906,
+                "medium": 0.7008251188375132
+              },
+              "display50": {
+                "easy": {
+                  "fp": 632,
+                  "tp": 6554
+                },
+                "hard": {
+                  "fp": 632,
+                  "tp": 18895
+                },
+                "medium": {
+                  "fp": 632,
+                  "tp": 11375
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5309,
+                  "tp": 5721
+                },
+                "hard": {
+                  "fp": 5309,
+                  "tp": 14349
+                },
+                "medium": {
+                  "fp": 5309,
+                  "tp": 9712
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 51084,
+              "pre_nms": 219085,
+              "score_range": [
+                0.05000115931034088,
+                0.9290176033973694
+              ]
+            },
+            "sha": "bb1201c10c61c5716db94c682af88bd13ff66e219b73af51ed42731ad75460eb",
+            "trace": "89447a84e607f2daa9d2ded6bfdf31f1c331d579538608f39f6241182b1700ef"
+          },
+          "ideal_before": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9370203939713984,
+                "hard": 0.7904407295038988,
+                "medium": 0.9123161806680681
+              },
+              "AP75": {
+                "easy": 0.7500791723496847,
+                "hard": 0.45605382067122796,
+                "medium": 0.7005197754903304
+              },
+              "display50": {
+                "easy": {
+                  "fp": 630,
+                  "tp": 6554
+                },
+                "hard": {
+                  "fp": 630,
+                  "tp": 18897
+                },
+                "medium": {
+                  "fp": 630,
+                  "tp": 11376
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5297,
+                  "tp": 5713
+                },
+                "hard": {
+                  "fp": 5297,
+                  "tp": 14360
+                },
+                "medium": {
+                  "fp": 5297,
+                  "tp": 9698
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 51186,
+              "pre_nms": 219085,
+              "score_range": [
+                0.05000115931034088,
+                0.9290176033973694
+              ]
+            },
+            "sha": "25a5fd311533612376d248baa7b580526a1b74318f6c95b6e24794bf70570239",
+            "trace": "09d7180b06de074fedcc89adbed475259783165fe2db377c2172a6a414d5ccd7"
+          },
+          "relocated": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9370203939713984,
+                "hard": 0.7904407295038988,
+                "medium": 0.9123161806680681
+              },
+              "AP75": {
+                "easy": 0.7500791723496847,
+                "hard": 0.45605382067122796,
+                "medium": 0.7005197754903304
+              },
+              "display50": {
+                "easy": {
+                  "fp": 630,
+                  "tp": 6554
+                },
+                "hard": {
+                  "fp": 630,
+                  "tp": 18897
+                },
+                "medium": {
+                  "fp": 630,
+                  "tp": 11376
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5297,
+                  "tp": 5713
+                },
+                "hard": {
+                  "fp": 5297,
+                  "tp": 14360
+                },
+                "medium": {
+                  "fp": 5297,
+                  "tp": 9698
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 51186,
+              "pre_nms": 219085,
+              "score_range": [
+                0.05000115931034088,
+                0.9290176033973694
+              ]
+            },
+            "sha": "866447a935a8b0efe86498fdbf2f9754ae2c4a3ae74c977ca5d14b576821830e",
+            "trace": "807455a5d02e756f22348a2f71be5a06e0750a79752162e4fc4edbf943e85747"
+          }
+        },
+        "fingerprint": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+        "fixed_error": {
+          "max": 0.00048828125,
+          "rms": 2.4422271845810247e-05,
+          "rows": 219085
+        },
+        "fixed_vs_ideal": {
+          "entries": 0,
+          "exits": 0,
+          "images": 0
+        },
+        "fold_error": {
+          "max": 66.83837890625,
+          "rms": 0.5140190574330343,
+          "rows": 219085
+        },
+        "fold_vs_original": {
+          "entries": 162,
+          "exits": 37,
+          "images": 125
+        },
+        "ideal_vs_original": {
+          "entries": 125,
+          "exits": 23,
+          "images": 96
+        },
+        "key": "yolo11n",
+        "weights": {
+          "average": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 219085,
+            "sha": "693551d0fd69723bbc3351274e4fa8044f350a5713b0bca9c7552888858269d5"
+          },
+          "base": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 219085,
+            "sha": "50a7bd72ef7eede3f0948eab1ea4b8dc0f8fc9dae01774e41bf437cf611204a5"
+          },
+          "folded": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 219085,
+            "sha": "30d5674255fb3292c7e41446a12315a459aef3cee29625e9a7fd3991088a0ca2"
+          },
+          "relocated": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 219085,
+            "sha": "535bb711d98b3559fc748717fea44cd9e16b1dfb86695f11e09282c946546984"
+          }
+        }
+      },
+      "yolo11s": {
+        "arms": {
+          "average": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9524626479932837,
+                "hard": 0.8310190384899313,
+                "medium": 0.9344664865622169
+              },
+              "AP75": {
+                "easy": 0.7745710222782051,
+                "hard": 0.5074977030030392,
+                "medium": 0.7350988665327716
+              },
+              "display50": {
+                "easy": {
+                  "fp": 747,
+                  "tp": 6741
+                },
+                "hard": {
+                  "fp": 747,
+                  "tp": 21154
+                },
+                "medium": {
+                  "fp": 747,
+                  "tp": 11912
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5809,
+                  "tp": 5905
+                },
+                "hard": {
+                  "fp": 5809,
+                  "tp": 16269
+                },
+                "medium": {
+                  "fp": 5809,
+                  "tp": 10225
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 48533,
+              "pre_nms": 212368,
+              "score_range": [
+                0.05000405013561249,
+                0.922135055065155
+              ]
+            },
+            "sha": "9495bb44b00e369312debfc9cf77f4b7544bc7b567a5b7a9c6ade4ceaf1506f0",
+            "trace": "417954b5755cfaae9d80620ecf8b5648fc3fd29ea6f3a9112f76a0025d52e55d"
+          },
+          "base": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9525983728715728,
+                "hard": 0.828436093733073,
+                "medium": 0.9344823805737907
+              },
+              "AP75": {
+                "easy": 0.7714520730452895,
+                "hard": 0.49278570418884393,
+                "medium": 0.7303297247010414
+              },
+              "display50": {
+                "easy": {
+                  "fp": 766,
+                  "tp": 6743
+                },
+                "hard": {
+                  "fp": 766,
+                  "tp": 21146
+                },
+                "medium": {
+                  "fp": 766,
+                  "tp": 11914
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6177,
+                  "tp": 5917
+                },
+                "hard": {
+                  "fp": 6177,
+                  "tp": 15922
+                },
+                "medium": {
+                  "fp": 6177,
+                  "tp": 10217
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 48427,
+              "pre_nms": 212368,
+              "score_range": [
+                0.05000405013561249,
+                0.922135055065155
+              ]
+            },
+            "sha": "f6d8583bc619c76050c056a6290b2feec7a38e6e0a7d321267172ee3c1c6463c",
+            "trace": "b57bc96e134fb54597a8351d1632e769f49a242c7f186aa1829e06ba3f4b56f3"
+          },
+          "canonical": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9522692410123722,
+                "hard": 0.8311792086042228,
+                "medium": 0.9340550615406364
+              },
+              "AP75": {
+                "easy": 0.7740209335634426,
+                "hard": 0.5083849874397427,
+                "medium": 0.7351772197367215
+              },
+              "display50": {
+                "easy": {
+                  "fp": 741,
+                  "tp": 6742
+                },
+                "hard": {
+                  "fp": 741,
+                  "tp": 21157
+                },
+                "medium": {
+                  "fp": 741,
+                  "tp": 11911
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5786,
+                  "tp": 5897
+                },
+                "hard": {
+                  "fp": 5786,
+                  "tp": 16286
+                },
+                "medium": {
+                  "fp": 5786,
+                  "tp": 10222
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 48427,
+              "pre_nms": 212368,
+              "score_range": [
+                0.05000405013561249,
+                0.922135055065155
+              ]
+            },
+            "sha": "f138f93d199a5d0290a6045d3d9ad2955427d58ef9b518e12df7179ac7e8730b",
+            "trace": "76e33ff586faf8095a30038b38faf9af542901e873e5e3869090547e5a567740"
+          },
+          "folded": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9524631955317702,
+                "hard": 0.8309541694690984,
+                "medium": 0.9345271951092893
+              },
+              "AP75": {
+                "easy": 0.7749000889190415,
+                "hard": 0.5075413715502758,
+                "medium": 0.7353361139920859
+              },
+              "display50": {
+                "easy": {
+                  "fp": 746,
+                  "tp": 6741
+                },
+                "hard": {
+                  "fp": 746,
+                  "tp": 21155
+                },
+                "medium": {
+                  "fp": 746,
+                  "tp": 11912
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5810,
+                  "tp": 5908
+                },
+                "hard": {
+                  "fp": 5810,
+                  "tp": 16268
+                },
+                "medium": {
+                  "fp": 5810,
+                  "tp": 10229
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 48534,
+              "pre_nms": 212368,
+              "score_range": [
+                0.05000405013561249,
+                0.922135055065155
+              ]
+            },
+            "sha": "4ebe98bf63073d35ce1dba0c8d3a23f8b80d639299393511cdc7d47b036b56fa",
+            "trace": "c8659d6bedfdd795f2b0f323ce5d34afd57ac1f8e324e98b1d3efdf3691310fc"
+          },
+          "frozen_members": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9523534272144795,
+                "hard": 0.8307835543061721,
+                "medium": 0.9343533496896622
+              },
+              "AP75": {
+                "easy": 0.7749485899779175,
+                "hard": 0.5075658122400407,
+                "medium": 0.7353738369020834
+              },
+              "display50": {
+                "easy": {
+                  "fp": 746,
+                  "tp": 6741
+                },
+                "hard": {
+                  "fp": 746,
+                  "tp": 21155
+                },
+                "medium": {
+                  "fp": 746,
+                  "tp": 11912
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5810,
+                  "tp": 5908
+                },
+                "hard": {
+                  "fp": 5810,
+                  "tp": 16268
+                },
+                "medium": {
+                  "fp": 5810,
+                  "tp": 10229
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 48427,
+              "pre_nms": 212368,
+              "score_range": [
+                0.05000405013561249,
+                0.922135055065155
+              ]
+            },
+            "sha": "a1add2acc5506588df9197f20d6536b7c29269f6e153dd1365ad1336246d6474",
+            "trace": "6384d4e06b575c5dcf131678245e77d845da0481fa8920da41bf9a911d5fe0a7"
+          },
+          "ideal_before": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9523100773326098,
+                "hard": 0.8312319240285928,
+                "medium": 0.9340818092049384
+              },
+              "AP75": {
+                "easy": 0.7740204740962309,
+                "hard": 0.5083804875227838,
+                "medium": 0.7351758540528972
+              },
+              "display50": {
+                "easy": {
+                  "fp": 741,
+                  "tp": 6742
+                },
+                "hard": {
+                  "fp": 741,
+                  "tp": 21157
+                },
+                "medium": {
+                  "fp": 741,
+                  "tp": 11911
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5786,
+                  "tp": 5897
+                },
+                "hard": {
+                  "fp": 5786,
+                  "tp": 16286
+                },
+                "medium": {
+                  "fp": 5786,
+                  "tp": 10222
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 48505,
+              "pre_nms": 212368,
+              "score_range": [
+                0.05000405013561249,
+                0.922135055065155
+              ]
+            },
+            "sha": "399f102cc1da34f49edfa11d6e947c1bff184dc598bac5ea43564623fd209223",
+            "trace": "2a955b9bcd9cd3f6e0112d9c92783cd3e4bdc9b6686db7aa2505956e0aeaa2c6"
+          },
+          "relocated": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9523100773326098,
+                "hard": 0.8312319240285928,
+                "medium": 0.9340818092049384
+              },
+              "AP75": {
+                "easy": 0.7740204740962309,
+                "hard": 0.5083804875227838,
+                "medium": 0.7351758540528972
+              },
+              "display50": {
+                "easy": {
+                  "fp": 741,
+                  "tp": 6742
+                },
+                "hard": {
+                  "fp": 741,
+                  "tp": 21157
+                },
+                "medium": {
+                  "fp": 741,
+                  "tp": 11911
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5786,
+                  "tp": 5897
+                },
+                "hard": {
+                  "fp": 5786,
+                  "tp": 16286
+                },
+                "medium": {
+                  "fp": 5786,
+                  "tp": 10222
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 48505,
+              "pre_nms": 212368,
+              "score_range": [
+                0.05000405013561249,
+                0.922135055065155
+              ]
+            },
+            "sha": "21eeaea69275656fef377c4d1936eead817b7c4a646b06fd8614417436104983",
+            "trace": "0854d05cd5c7eb7d8564d25c0c11f1eea9109534bacbe65356a97fb4eee84777"
+          }
+        },
+        "fingerprint": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+        "fixed_error": {
+          "max": 0.00054931640625,
+          "rms": 2.9931228434483276e-05,
+          "rows": 212368
+        },
+        "fixed_vs_ideal": {
+          "entries": 0,
+          "exits": 0,
+          "images": 0
+        },
+        "fold_error": {
+          "max": 164.79637145996094,
+          "rms": 0.8109737788018433,
+          "rows": 212368
+        },
+        "fold_vs_original": {
+          "entries": 130,
+          "exits": 23,
+          "images": 103
+        },
+        "ideal_vs_original": {
+          "entries": 94,
+          "exits": 16,
+          "images": 75
+        },
+        "key": "yolo11s",
+        "weights": {
+          "average": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 212368,
+            "sha": "7f544835983c045511c745628a6d75ee1a4ea6b6d9db902a4aee4e157080270f"
+          },
+          "base": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 212368,
+            "sha": "f32d722e99d818c35d04a650a27f98e7f42a7010290542eb263fd79ae4bb148e"
+          },
+          "folded": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 212368,
+            "sha": "93caa880f5333b34a619ed95f7d44bebabdb5695970bd9489986671bfaf474c9"
+          },
+          "relocated": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 212368,
+            "sha": "519a9e944448662c03ed29267baf03a788b4ab8fe85bad7a7c6c5cdf8620ce0f"
+          }
+        }
+      },
+      "yolo12l": {
+        "arms": {
+          "average": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9597314210397608,
+                "hard": 0.8578782298644664,
+                "medium": 0.9471086685448358
+              },
+              "AP75": {
+                "easy": 0.78849390987836,
+                "hard": 0.5420844169878828,
+                "medium": 0.7525858720948535
+              },
+              "display50": {
+                "easy": {
+                  "fp": 888,
+                  "tp": 6827
+                },
+                "hard": {
+                  "fp": 888,
+                  "tp": 22530
+                },
+                "medium": {
+                  "fp": 888,
+                  "tp": 12200
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6212,
+                  "tp": 6005
+                },
+                "hard": {
+                  "fp": 6212,
+                  "tp": 17508
+                },
+                "medium": {
+                  "fp": 6212,
+                  "tp": 10489
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 47374,
+              "pre_nms": 206582,
+              "score_range": [
+                0.050001632422208786,
+                0.9346849918365479
+              ]
+            },
+            "sha": "178df7643edd445ed2fb99f4c0c376d8de002833fd379fbbe1d34bbbf17a8494",
+            "trace": "44a0213488ce7234e8bb6e98449e57b60f0d9bdce63401360bcc3a7b6be785d3"
+          },
+          "base": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9594220312212943,
+                "hard": 0.8551347654779511,
+                "medium": 0.9467259968039649
+              },
+              "AP75": {
+                "easy": 0.7888314321269664,
+                "hard": 0.5249839951992263,
+                "medium": 0.7506239170132928
+              },
+              "display50": {
+                "easy": {
+                  "fp": 916,
+                  "tp": 6826
+                },
+                "hard": {
+                  "fp": 916,
+                  "tp": 22518
+                },
+                "medium": {
+                  "fp": 916,
+                  "tp": 12198
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6654,
+                  "tp": 6024
+                },
+                "hard": {
+                  "fp": 6654,
+                  "tp": 17100
+                },
+                "medium": {
+                  "fp": 6654,
+                  "tp": 10497
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 47316,
+              "pre_nms": 206582,
+              "score_range": [
+                0.050001632422208786,
+                0.9346849918365479
+              ]
+            },
+            "sha": "c0a8618e551bda406263ea5fe8d6e9b7bda33bbfdc095c1e0db68abc730eb9b6",
+            "trace": "7457c95dc1b1d34be775dfde6beb0ebb35d2fe7ba8406b4b0f42414168de7387"
+          },
+          "canonical": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9598812138475357,
+                "hard": 0.8582579758600822,
+                "medium": 0.9471606023211241
+              },
+              "AP75": {
+                "easy": 0.786567001514973,
+                "hard": 0.5424821742185411,
+                "medium": 0.7518033293236326
+              },
+              "display50": {
+                "easy": {
+                  "fp": 879,
+                  "tp": 6828
+                },
+                "hard": {
+                  "fp": 879,
+                  "tp": 22536
+                },
+                "medium": {
+                  "fp": 879,
+                  "tp": 12201
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6195,
+                  "tp": 5993
+                },
+                "hard": {
+                  "fp": 6195,
+                  "tp": 17524
+                },
+                "medium": {
+                  "fp": 6195,
+                  "tp": 10480
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 47316,
+              "pre_nms": 206582,
+              "score_range": [
+                0.050001632422208786,
+                0.9346849918365479
+              ]
+            },
+            "sha": "fdf5170d0982e99e5744283ac6238755eab04318b76307e3b0a7906169da3927",
+            "trace": "6f66c12961076d3d7aa291e782d164a7b35f6ceede10319ff6222819bd097c3d"
+          },
+          "folded": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9597387059063864,
+                "hard": 0.8579136681470539,
+                "medium": 0.9471158888638147
+              },
+              "AP75": {
+                "easy": 0.7885605401695872,
+                "hard": 0.5425238749549482,
+                "medium": 0.7527495284850716
+              },
+              "display50": {
+                "easy": {
+                  "fp": 885,
+                  "tp": 6827
+                },
+                "hard": {
+                  "fp": 885,
+                  "tp": 22532
+                },
+                "medium": {
+                  "fp": 885,
+                  "tp": 12200
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6191,
+                  "tp": 6006
+                },
+                "hard": {
+                  "fp": 6191,
+                  "tp": 17529
+                },
+                "medium": {
+                  "fp": 6191,
+                  "tp": 10493
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 47374,
+              "pre_nms": 206582,
+              "score_range": [
+                0.050001632422208786,
+                0.9346849918365479
+              ]
+            },
+            "sha": "9282c74a6439f25d82219ed4008b8dad3de5166edc888f351bd6e64cb1336edb",
+            "trace": "7e93820ba01f2f895204cdc0baa5ea8389226e5710bf3da3fbd2bd418854b263"
+          },
+          "frozen_members": {
+            "scores": {
+              "AP50": {
+                "easy": 0.959674827530337,
+                "hard": 0.8577297184920779,
+                "medium": 0.9470728378990003
+              },
+              "AP75": {
+                "easy": 0.788561060286513,
+                "hard": 0.5425103947251423,
+                "medium": 0.7527503522780228
+              },
+              "display50": {
+                "easy": {
+                  "fp": 885,
+                  "tp": 6827
+                },
+                "hard": {
+                  "fp": 885,
+                  "tp": 22532
+                },
+                "medium": {
+                  "fp": 885,
+                  "tp": 12200
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6191,
+                  "tp": 6006
+                },
+                "hard": {
+                  "fp": 6191,
+                  "tp": 17529
+                },
+                "medium": {
+                  "fp": 6191,
+                  "tp": 10493
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 47316,
+              "pre_nms": 206582,
+              "score_range": [
+                0.050001632422208786,
+                0.9346849918365479
+              ]
+            },
+            "sha": "46c210ece385a5b8f4353b02542095dbaa3efa716f6ffaf72a0377986fbcf0b6",
+            "trace": "8fd4e070c2198016d783257ac2e9cdeb02a73812907ee2d810ea024c24c1af88"
+          },
+          "ideal_before": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9598794262693091,
+                "hard": 0.8584784372870475,
+                "medium": 0.9471579469205276
+              },
+              "AP75": {
+                "easy": 0.7865663430518863,
+                "hard": 0.5424945278655284,
+                "medium": 0.7518021838302144
+              },
+              "display50": {
+                "easy": {
+                  "fp": 879,
+                  "tp": 6828
+                },
+                "hard": {
+                  "fp": 879,
+                  "tp": 22537
+                },
+                "medium": {
+                  "fp": 879,
+                  "tp": 12201
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6196,
+                  "tp": 5993
+                },
+                "hard": {
+                  "fp": 6196,
+                  "tp": 17524
+                },
+                "medium": {
+                  "fp": 6196,
+                  "tp": 10480
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 47357,
+              "pre_nms": 206582,
+              "score_range": [
+                0.050001632422208786,
+                0.9346849918365479
+              ]
+            },
+            "sha": "e8119572b154882588cb06b2e4394ce48385521eec07acf63865308b8354a114",
+            "trace": "22c794aa7e5c9c8393e5ffa3bb6b874f4e955596b15f408a49fde0c5b8428a05"
+          },
+          "relocated": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9598794262693091,
+                "hard": 0.8584784372870475,
+                "medium": 0.9471579469205276
+              },
+              "AP75": {
+                "easy": 0.7865663430518863,
+                "hard": 0.5424945278655284,
+                "medium": 0.7518021838302144
+              },
+              "display50": {
+                "easy": {
+                  "fp": 879,
+                  "tp": 6828
+                },
+                "hard": {
+                  "fp": 879,
+                  "tp": 22537
+                },
+                "medium": {
+                  "fp": 879,
+                  "tp": 12201
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6196,
+                  "tp": 5993
+                },
+                "hard": {
+                  "fp": 6196,
+                  "tp": 17524
+                },
+                "medium": {
+                  "fp": 6196,
+                  "tp": 10480
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 47357,
+              "pre_nms": 206582,
+              "score_range": [
+                0.050001632422208786,
+                0.9346849918365479
+              ]
+            },
+            "sha": "63adc3a0a66b2925e312767dae225d2808fd771adff930f8b16a0b6051b29b81",
+            "trace": "2049515927021fe2cc334fd8666868df980704b307a4bc955401ee6c606c677a"
+          }
+        },
+        "fingerprint": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+        "fixed_error": {
+          "max": 0.000732421875,
+          "rms": 3.0746781655304644e-05,
+          "rows": 206582
+        },
+        "fixed_vs_ideal": {
+          "entries": 0,
+          "exits": 0,
+          "images": 0
+        },
+        "fold_error": {
+          "max": 53.5045166015625,
+          "rms": 0.8753888658283967,
+          "rows": 206582
+        },
+        "fold_vs_original": {
+          "entries": 71,
+          "exits": 13,
+          "images": 59
+        },
+        "ideal_vs_original": {
+          "entries": 50,
+          "exits": 9,
+          "images": 40
+        },
+        "key": "yolo12l",
+        "weights": {
+          "average": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 206582,
+            "sha": "65955567b35f8a5654a74872c4926ce12a830c8d188066bfc0a891f93f9fbe0c"
+          },
+          "base": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 206582,
+            "sha": "de1959f477fa21471ec36173f3e0b4e3c9dee179aa20d0e461645bb963f51c1b"
+          },
+          "folded": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 206582,
+            "sha": "e143350c2a63a73f2d9061c0e2933538297f6b4b8d6a666c5bd9c4d092603c68"
+          },
+          "relocated": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 206582,
+            "sha": "530f5a43f16bc59ae87399c7b30cc61a9d9a1ef5c0727f47cbabc68db2c75750"
+          }
+        }
+      },
+      "yolo12m": {
+        "arms": {
+          "average": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9595712921350517,
+                "hard": 0.855491587394455,
+                "medium": 0.9449204663872073
+              },
+              "AP75": {
+                "easy": 0.7819414609377855,
+                "hard": 0.5357457497705782,
+                "medium": 0.7443728078668548
+              },
+              "display50": {
+                "easy": {
+                  "fp": 902,
+                  "tp": 6842
+                },
+                "hard": {
+                  "fp": 902,
+                  "tp": 22487
+                },
+                "medium": {
+                  "fp": 902,
+                  "tp": 12203
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6318,
+                  "tp": 5979
+                },
+                "hard": {
+                  "fp": 6318,
+                  "tp": 17398
+                },
+                "medium": {
+                  "fp": 6318,
+                  "tp": 10416
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 47453,
+              "pre_nms": 205531,
+              "score_range": [
+                0.05000387132167816,
+                0.9380164742469788
+              ]
+            },
+            "sha": "10cce5b6243497c26843e038565c0b7644e2c92f64c09390ee4ada71c0cb5c8e",
+            "trace": "b89a71a4fb169dfb5052702a1627bee2a54b971ba3ad630df49821d899c25bc4"
+          },
+          "base": {
+            "scores": {
+              "AP50": {
+                "easy": 0.959356162180503,
+                "hard": 0.8535061004488342,
+                "medium": 0.9449468515014385
+              },
+              "AP75": {
+                "easy": 0.7807704549309771,
+                "hard": 0.5162770589124437,
+                "medium": 0.7397609741021719
+              },
+              "display50": {
+                "easy": {
+                  "fp": 933,
+                  "tp": 6840
+                },
+                "hard": {
+                  "fp": 933,
+                  "tp": 22469
+                },
+                "medium": {
+                  "fp": 933,
+                  "tp": 12202
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6796,
+                  "tp": 6007
+                },
+                "hard": {
+                  "fp": 6796,
+                  "tp": 16941
+                },
+                "medium": {
+                  "fp": 6796,
+                  "tp": 10411
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 47404,
+              "pre_nms": 205531,
+              "score_range": [
+                0.05000387132167816,
+                0.9380164742469788
+              ]
+            },
+            "sha": "6374fa5ecfcb312abadd6f71f638b30148dfe9ed48228de33a60cab502a7ea02",
+            "trace": "4c83968dfd29b11a7207a1aa921bae459e32baf8a25452d35fba4fae9049f976"
+          },
+          "canonical": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9597343075962919,
+                "hard": 0.85570168326703,
+                "medium": 0.9449363665646527
+              },
+              "AP75": {
+                "easy": 0.7809523136177808,
+                "hard": 0.5361815687325042,
+                "medium": 0.7436104358086874
+              },
+              "display50": {
+                "easy": {
+                  "fp": 898,
+                  "tp": 6841
+                },
+                "hard": {
+                  "fp": 898,
+                  "tp": 22486
+                },
+                "medium": {
+                  "fp": 898,
+                  "tp": 12202
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6298,
+                  "tp": 5970
+                },
+                "hard": {
+                  "fp": 6298,
+                  "tp": 17407
+                },
+                "medium": {
+                  "fp": 6298,
+                  "tp": 10404
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 47404,
+              "pre_nms": 205531,
+              "score_range": [
+                0.05000387132167816,
+                0.9380164742469788
+              ]
+            },
+            "sha": "020750d96abf21a9cee28df94fc69d72bfd05771d45110e2ba648c49e4ba7a96",
+            "trace": "0073866628e33d2c1504340cfc7a8b76f2e51b099053dc7ffb06f703fac85c41"
+          },
+          "folded": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9595669290975486,
+                "hard": 0.8555726251452156,
+                "medium": 0.9449152513941659
+              },
+              "AP75": {
+                "easy": 0.7820183960896129,
+                "hard": 0.535544306127438,
+                "medium": 0.7446330703088699
+              },
+              "display50": {
+                "easy": {
+                  "fp": 904,
+                  "tp": 6842
+                },
+                "hard": {
+                  "fp": 904,
+                  "tp": 22487
+                },
+                "medium": {
+                  "fp": 904,
+                  "tp": 12203
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6321,
+                  "tp": 5980
+                },
+                "hard": {
+                  "fp": 6321,
+                  "tp": 17394
+                },
+                "medium": {
+                  "fp": 6321,
+                  "tp": 10420
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 47454,
+              "pre_nms": 205531,
+              "score_range": [
+                0.05000387132167816,
+                0.9380164742469788
+              ]
+            },
+            "sha": "c5ec8500577cad52477ee9ce2cd30a54dd112720c2276f58ce7f5bd191232f5e",
+            "trace": "e137f59d9a5973e29921048813410737a622e2a7b41920d028f548635fe40a49"
+          },
+          "frozen_members": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9595649353125029,
+                "hard": 0.8555096415265128,
+                "medium": 0.9449180074121247
+              },
+              "AP75": {
+                "easy": 0.7819480344100879,
+                "hard": 0.5355216705163055,
+                "medium": 0.744585214328923
+              },
+              "display50": {
+                "easy": {
+                  "fp": 904,
+                  "tp": 6841
+                },
+                "hard": {
+                  "fp": 904,
+                  "tp": 22486
+                },
+                "medium": {
+                  "fp": 904,
+                  "tp": 12202
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6321,
+                  "tp": 5979
+                },
+                "hard": {
+                  "fp": 6321,
+                  "tp": 17393
+                },
+                "medium": {
+                  "fp": 6321,
+                  "tp": 10419
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 47404,
+              "pre_nms": 205531,
+              "score_range": [
+                0.05000387132167816,
+                0.9380164742469788
+              ]
+            },
+            "sha": "b3355079fa4e3b8ff17d044d650b08ec0c89ecf6e8ea394b1b5b225fc02c0629",
+            "trace": "fd2ad021cf775ee0c798aadc3f4dede9359036f77fc1491369fcc49bef6d746a"
+          },
+          "ideal_before": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9597363660526677,
+                "hard": 0.8558322810710347,
+                "medium": 0.9449338812782885
+              },
+              "AP75": {
+                "easy": 0.7810228312071098,
+                "hard": 0.5362187534914967,
+                "medium": 0.7436584989672077
+              },
+              "display50": {
+                "easy": {
+                  "fp": 898,
+                  "tp": 6842
+                },
+                "hard": {
+                  "fp": 898,
+                  "tp": 22487
+                },
+                "medium": {
+                  "fp": 898,
+                  "tp": 12203
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6298,
+                  "tp": 5971
+                },
+                "hard": {
+                  "fp": 6298,
+                  "tp": 17408
+                },
+                "medium": {
+                  "fp": 6298,
+                  "tp": 10405
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 47454,
+              "pre_nms": 205531,
+              "score_range": [
+                0.05000387132167816,
+                0.9380164742469788
+              ]
+            },
+            "sha": "8b3fa703faa077443a6201e3b73b9e3cc1c810e8ec71b4adc3c88103c661e68d",
+            "trace": "36e888665ebb11f2cde1edb1ee2426de52aa47006d153089955e8eca70572d6f"
+          },
+          "relocated": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9597363660526677,
+                "hard": 0.8558322810710347,
+                "medium": 0.9449338812782885
+              },
+              "AP75": {
+                "easy": 0.7810236561026478,
+                "hard": 0.5362492382536977,
+                "medium": 0.7436597443205629
+              },
+              "display50": {
+                "easy": {
+                  "fp": 898,
+                  "tp": 6842
+                },
+                "hard": {
+                  "fp": 898,
+                  "tp": 22487
+                },
+                "medium": {
+                  "fp": 898,
+                  "tp": 12203
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6297,
+                  "tp": 5971
+                },
+                "hard": {
+                  "fp": 6297,
+                  "tp": 17409
+                },
+                "medium": {
+                  "fp": 6297,
+                  "tp": 10405
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 47454,
+              "pre_nms": 205531,
+              "score_range": [
+                0.05000387132167816,
+                0.9380164742469788
+              ]
+            },
+            "sha": "c36b6d7a8fc47532f86ef47a21c9845a8e9d4438adcf16a9393f8ff1e3919495",
+            "trace": "508cedeed0cd693fc1a98f4d8e3057f832145f332319fc2dad16571382766100"
+          }
+        },
+        "fingerprint": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+        "fixed_error": {
+          "max": 0.000732421875,
+          "rms": 2.334595619332921e-05,
+          "rows": 205531
+        },
+        "fixed_vs_ideal": {
+          "entries": 0,
+          "exits": 0,
+          "images": 0
+        },
+        "fold_error": {
+          "max": 63.6690673828125,
+          "rms": 0.8080537919413201,
+          "rows": 205531
+        },
+        "fold_vs_original": {
+          "entries": 61,
+          "exits": 11,
+          "images": 54
+        },
+        "ideal_vs_original": {
+          "entries": 53,
+          "exits": 3,
+          "images": 47
+        },
+        "key": "yolo12m",
+        "weights": {
+          "average": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 205531,
+            "sha": "cd95e92049ca9c2f4f72c392c3d209254b0163a918a285b7238833f64b4c4cc1"
+          },
+          "base": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 205531,
+            "sha": "293aaf9fd1498ff82fc3e3e166aecd152647c63669f1736c4d40879dda3b9cbd"
+          },
+          "folded": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 205531,
+            "sha": "f4649525d3e3867d5b516be7934c04d180b7a5284812a70b178571fd9811cc1d"
+          },
+          "relocated": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 205531,
+            "sha": "2a7d6026f20b4fda2ce27f190654c0c7a11b086d0de24efb81cd07416cf160a9"
+          }
+        }
+      },
+      "yolo12s": {
+        "arms": {
+          "average": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9514337137319318,
+                "hard": 0.8320730474838751,
+                "medium": 0.9333649663049531
+              },
+              "AP75": {
+                "easy": 0.7720338418952467,
+                "hard": 0.5046284216859467,
+                "medium": 0.7300176025398821
+              },
+              "display50": {
+                "easy": {
+                  "fp": 767,
+                  "tp": 6731
+                },
+                "hard": {
+                  "fp": 767,
+                  "tp": 21164
+                },
+                "medium": {
+                  "fp": 767,
+                  "tp": 11866
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5970,
+                  "tp": 5901
+                },
+                "hard": {
+                  "fp": 5970,
+                  "tp": 16191
+                },
+                "medium": {
+                  "fp": 5970,
+                  "tp": 10161
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 48417,
+              "pre_nms": 212976,
+              "score_range": [
+                0.050000082701444626,
+                0.9352270364761353
+              ]
+            },
+            "sha": "fdfb7af0cb65920fc7431205344e9a7e6bfc7e168b73f9c74fa5bf34a038a76f",
+            "trace": "30f87d174f0ee94bc9a1c1c256187ddf5558bd0f66fe32ce49d06475e706c549"
+          },
+          "base": {
+            "scores": {
+              "AP50": {
+                "easy": 0.951355775233673,
+                "hard": 0.8291327050769487,
+                "medium": 0.9334287437536912
+              },
+              "AP75": {
+                "easy": 0.7760939056866278,
+                "hard": 0.49280483759334714,
+                "medium": 0.7310910943759074
+              },
+              "display50": {
+                "easy": {
+                  "fp": 788,
+                  "tp": 6733
+                },
+                "hard": {
+                  "fp": 788,
+                  "tp": 21156
+                },
+                "medium": {
+                  "fp": 788,
+                  "tp": 11866
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6273,
+                  "tp": 5941
+                },
+                "hard": {
+                  "fp": 6273,
+                  "tp": 15908
+                },
+                "medium": {
+                  "fp": 6273,
+                  "tp": 10190
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 48351,
+              "pre_nms": 212976,
+              "score_range": [
+                0.050000082701444626,
+                0.9352270364761353
+              ]
+            },
+            "sha": "135db0d4e4dd245ec2ddc621c5c0ecb51e5f59b424dce65c61c5a9b21f8739ee",
+            "trace": "aef10e84729f4c629a7b6802bf1cbb729da249645a1f91147913d9d0316f5a72"
+          },
+          "canonical": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9512550865357168,
+                "hard": 0.8320039099515381,
+                "medium": 0.9332810173233294
+              },
+              "AP75": {
+                "easy": 0.7713811103269365,
+                "hard": 0.5052485244332606,
+                "medium": 0.7299982531988612
+              },
+              "display50": {
+                "easy": {
+                  "fp": 763,
+                  "tp": 6731
+                },
+                "hard": {
+                  "fp": 763,
+                  "tp": 21166
+                },
+                "medium": {
+                  "fp": 763,
+                  "tp": 11867
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5956,
+                  "tp": 5895
+                },
+                "hard": {
+                  "fp": 5956,
+                  "tp": 16206
+                },
+                "medium": {
+                  "fp": 5956,
+                  "tp": 10161
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 48351,
+              "pre_nms": 212976,
+              "score_range": [
+                0.050000082701444626,
+                0.9352270364761353
+              ]
+            },
+            "sha": "af67ac38bdc4c4f82e4812185ee7836e8312cfa03395c603ead21014c855e9a9",
+            "trace": "7f0f84023b2582e58fda742c7306e28deb110863aff6040d26c7e437ea879ade"
+          },
+          "folded": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9514395457029101,
+                "hard": 0.8320786100186434,
+                "medium": 0.9335176158735482
+              },
+              "AP75": {
+                "easy": 0.7728705580533454,
+                "hard": 0.5043932656850647,
+                "medium": 0.7302761148859352
+              },
+              "display50": {
+                "easy": {
+                  "fp": 765,
+                  "tp": 6731
+                },
+                "hard": {
+                  "fp": 765,
+                  "tp": 21166
+                },
+                "medium": {
+                  "fp": 765,
+                  "tp": 11867
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5977,
+                  "tp": 5906
+                },
+                "hard": {
+                  "fp": 5977,
+                  "tp": 16183
+                },
+                "medium": {
+                  "fp": 5977,
+                  "tp": 10163
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 48417,
+              "pre_nms": 212976,
+              "score_range": [
+                0.050000082701444626,
+                0.9352270364761353
+              ]
+            },
+            "sha": "eda170b306e96aa50589c3e7a51cf3fca2dd6db8f0853d32f00c422483a09525",
+            "trace": "3db9275bfefbbfd933605478c26120b20a0bd7653bf5174dcb391d1e2ab72db0"
+          },
+          "frozen_members": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9514420284097316,
+                "hard": 0.8319565781047087,
+                "medium": 0.933414624605127
+              },
+              "AP75": {
+                "easy": 0.7728717608340036,
+                "hard": 0.504383097654966,
+                "medium": 0.7302495121502293
+              },
+              "display50": {
+                "easy": {
+                  "fp": 765,
+                  "tp": 6731
+                },
+                "hard": {
+                  "fp": 765,
+                  "tp": 21166
+                },
+                "medium": {
+                  "fp": 765,
+                  "tp": 11867
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5977,
+                  "tp": 5906
+                },
+                "hard": {
+                  "fp": 5977,
+                  "tp": 16183
+                },
+                "medium": {
+                  "fp": 5977,
+                  "tp": 10163
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 48351,
+              "pre_nms": 212976,
+              "score_range": [
+                0.050000082701444626,
+                0.9352270364761353
+              ]
+            },
+            "sha": "ceaa0775523fe688cee5a7b4d6332fced9a16669ca0fcd61cfe8f18fc3d214bd",
+            "trace": "20852e52070675814a102fe0e1251dfa6a0ecdc1799070944b7854a9b725d6df"
+          },
+          "ideal_before": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9512505228121798,
+                "hard": 0.8320267387407518,
+                "medium": 0.9332791665628056
+              },
+              "AP75": {
+                "easy": 0.7713806535915854,
+                "hard": 0.5052596183428412,
+                "medium": 0.7300002928703774
+              },
+              "display50": {
+                "easy": {
+                  "fp": 763,
+                  "tp": 6731
+                },
+                "hard": {
+                  "fp": 763,
+                  "tp": 21166
+                },
+                "medium": {
+                  "fp": 763,
+                  "tp": 11867
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5956,
+                  "tp": 5895
+                },
+                "hard": {
+                  "fp": 5956,
+                  "tp": 16206
+                },
+                "medium": {
+                  "fp": 5956,
+                  "tp": 10161
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 48404,
+              "pre_nms": 212976,
+              "score_range": [
+                0.050000082701444626,
+                0.9352270364761353
+              ]
+            },
+            "sha": "3357e2e810bb3e302148c02ee0929814603daa0014c166b66a8ecbb021db96ee",
+            "trace": "9427982893808f64387ebd5171191a3cd1ebedba71eaff6837873c3375d43e7a"
+          },
+          "relocated": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9512505228121798,
+                "hard": 0.8320267387407518,
+                "medium": 0.9332791665628056
+              },
+              "AP75": {
+                "easy": 0.7713806535915854,
+                "hard": 0.5052596183428412,
+                "medium": 0.7300002928703774
+              },
+              "display50": {
+                "easy": {
+                  "fp": 763,
+                  "tp": 6731
+                },
+                "hard": {
+                  "fp": 763,
+                  "tp": 21166
+                },
+                "medium": {
+                  "fp": 763,
+                  "tp": 11867
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5956,
+                  "tp": 5895
+                },
+                "hard": {
+                  "fp": 5956,
+                  "tp": 16206
+                },
+                "medium": {
+                  "fp": 5956,
+                  "tp": 10161
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 48404,
+              "pre_nms": 212976,
+              "score_range": [
+                0.050000082701444626,
+                0.9352270364761353
+              ]
+            },
+            "sha": "f96a4ce43b452bff73a1d96688b654587166baccf775e33248027c62ea2093d6",
+            "trace": "956a8dbf8598770831b23959b5353de1d5e98f33b0ae15584e2e0714f80fda34"
+          }
+        },
+        "fingerprint": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+        "fixed_error": {
+          "max": 0.00048828125,
+          "rms": 2.1978091482591927e-05,
+          "rows": 212976
+        },
+        "fixed_vs_ideal": {
+          "entries": 0,
+          "exits": 0,
+          "images": 0
+        },
+        "fold_error": {
+          "max": 43.96649169921875,
+          "rms": 0.5831000433607136,
+          "rows": 212976
+        },
+        "fold_vs_original": {
+          "entries": 86,
+          "exits": 20,
+          "images": 76
+        },
+        "ideal_vs_original": {
+          "entries": 63,
+          "exits": 10,
+          "images": 57
+        },
+        "key": "yolo12s",
+        "weights": {
+          "average": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 212976,
+            "sha": "182e519f2a71ad562d9ce3ec245cd9e38940a5893bf3dc13da43d3c261876e60"
+          },
+          "base": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 212976,
+            "sha": "eda67a31b399d663edb490f107ff72927ea56c8af263bccd6c9a432cc3d88b4e"
+          },
+          "folded": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 212976,
+            "sha": "0dcc69fa649a212df41fbd3c5f57492900ed18c75faf78d339c24b42f69b19dd"
+          },
+          "relocated": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 212976,
+            "sha": "a38ef5f4b7c1ada3d3f4f2b9f34bc5f5636e83963d054749dfa0d705c8e46b7b"
+          }
+        }
+      },
+      "yolo5m": {
+        "arms": {
+          "average": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9533930986751015,
+                "hard": 0.8612838099471916,
+                "medium": 0.9371476724603259
+              },
+              "AP75": {
+                "easy": 0.7674197959153907,
+                "hard": 0.5250900859082551,
+                "medium": 0.7310268569894912
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1859,
+                  "tp": 6828
+                },
+                "hard": {
+                  "fp": 1860,
+                  "tp": 24940
+                },
+                "medium": {
+                  "fp": 1859,
+                  "tp": 12227
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 9898,
+                  "tp": 5915
+                },
+                "hard": {
+                  "fp": 9898,
+                  "tp": 18000
+                },
+                "medium": {
+                  "fp": 9898,
+                  "tp": 10300
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 56691,
+              "pre_nms": 676509,
+              "score_range": [
+                0.05000058934092522,
+                0.9256705045700073
+              ]
+            },
+            "sha": "0c4521bd801034a42a90d3fa6fc0ef25f92d88910d0d29b526e1e093ad0a5b30",
+            "trace": "9135a77e4fa2389e8a56865e317bcf23bd2501c3bf9dfd62e3be0c0245e5dacc"
+          },
+          "base": {
+            "scores": {
+              "AP50": {
+                "easy": 0.953356005821068,
+                "hard": 0.8556785523969991,
+                "medium": 0.9371187698006055
+              },
+              "AP75": {
+                "easy": 0.6954465070426261,
+                "hard": 0.4451707450448618,
+                "medium": 0.6559306605975155
+              },
+              "display50": {
+                "easy": {
+                  "fp": 2031,
+                  "tp": 6831
+                },
+                "hard": {
+                  "fp": 2032,
+                  "tp": 24862
+                },
+                "medium": {
+                  "fp": 2031,
+                  "tp": 12233
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 11859,
+                  "tp": 5704
+                },
+                "hard": {
+                  "fp": 11859,
+                  "tp": 16211
+                },
+                "medium": {
+                  "fp": 11859,
+                  "tp": 9767
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 56067,
+              "pre_nms": 676509,
+              "score_range": [
+                0.05000058934092522,
+                0.9256705045700073
+              ]
+            },
+            "sha": "038c0e368d01aeebfb1ba66b82aac66662ee6f79fb10e273c8e5838b0f25a9cb",
+            "trace": "a4ce324e626d8ac8fad8e4b6cce194e179e1c2006c155aee49b198ececa62226"
+          },
+          "canonical": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9531465696505794,
+                "hard": 0.860713877216925,
+                "medium": 0.9372147931110185
+              },
+              "AP75": {
+                "easy": 0.764099945698744,
+                "hard": 0.5240268002645299,
+                "medium": 0.7292569810849088
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1862,
+                  "tp": 6826
+                },
+                "hard": {
+                  "fp": 1863,
+                  "tp": 24939
+                },
+                "medium": {
+                  "fp": 1862,
+                  "tp": 12229
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 9905,
+                  "tp": 5899
+                },
+                "hard": {
+                  "fp": 9905,
+                  "tp": 17990
+                },
+                "medium": {
+                  "fp": 9905,
+                  "tp": 10289
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 56067,
+              "pre_nms": 676509,
+              "score_range": [
+                0.05000058934092522,
+                0.9256705045700073
+              ]
+            },
+            "sha": "6f3693a87e19dd80acaf38604437878ff2d57d67a437bfe0860c7f881f8944ed",
+            "trace": "78f7ac1292065438dd33a0f58186b30403eee08dcb779cbe09c4915059f21999"
+          },
+          "folded": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9532482903872302,
+                "hard": 0.8611611225630209,
+                "medium": 0.9371204534852611
+              },
+              "AP75": {
+                "easy": 0.7673347047388037,
+                "hard": 0.5246348751713478,
+                "medium": 0.7314804191367268
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1867,
+                  "tp": 6827
+                },
+                "hard": {
+                  "fp": 1868,
+                  "tp": 24939
+                },
+                "medium": {
+                  "fp": 1867,
+                  "tp": 12226
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 9915,
+                  "tp": 5915
+                },
+                "hard": {
+                  "fp": 9915,
+                  "tp": 17988
+                },
+                "medium": {
+                  "fp": 9915,
+                  "tp": 10308
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 56684,
+              "pre_nms": 676509,
+              "score_range": [
+                0.05000058934092522,
+                0.9256705045700073
+              ]
+            },
+            "sha": "ab663996196d206d6ae217d3e22864a93739289bcbdca045e9bf1888e252eba1",
+            "trace": "4e570fcaa25c55b7222ca5a34fb4750caa76805127ff15e71132d9049e769cd4"
+          },
+          "frozen_members": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9532912330766858,
+                "hard": 0.8608537188626834,
+                "medium": 0.937060233160963
+              },
+              "AP75": {
+                "easy": 0.7673405748053574,
+                "hard": 0.524625762527848,
+                "medium": 0.7314906683214129
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1866,
+                  "tp": 6827
+                },
+                "hard": {
+                  "fp": 1867,
+                  "tp": 24939
+                },
+                "medium": {
+                  "fp": 1866,
+                  "tp": 12226
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 9914,
+                  "tp": 5915
+                },
+                "hard": {
+                  "fp": 9914,
+                  "tp": 17988
+                },
+                "medium": {
+                  "fp": 9914,
+                  "tp": 10308
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 56067,
+              "pre_nms": 676509,
+              "score_range": [
+                0.05000058934092522,
+                0.9256705045700073
+              ]
+            },
+            "sha": "77ec4103162a9a8aac6bf1b40b97c745d517a2fddc8302206074e09e144c6476",
+            "trace": "25d94d7439677a78ac39ae857fd198684617b50bb981f4f124ef5f5cf03d30e2"
+          },
+          "ideal_before": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9531405153993543,
+                "hard": 0.8610350902748569,
+                "medium": 0.9373072536835872
+              },
+              "AP75": {
+                "easy": 0.7641209454646523,
+                "hard": 0.5240645243146544,
+                "medium": 0.7292693362294177
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1863,
+                  "tp": 6826
+                },
+                "hard": {
+                  "fp": 1864,
+                  "tp": 24939
+                },
+                "medium": {
+                  "fp": 1863,
+                  "tp": 12229
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 9906,
+                  "tp": 5899
+                },
+                "hard": {
+                  "fp": 9906,
+                  "tp": 17990
+                },
+                "medium": {
+                  "fp": 9906,
+                  "tp": 10289
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 56650,
+              "pre_nms": 676509,
+              "score_range": [
+                0.05000058934092522,
+                0.9256705045700073
+              ]
+            },
+            "sha": "6b76c3d8600353702658242d6cf871ce9382bec7d06c4e6f05d076c823431c1b",
+            "trace": "0ad232c8f8fd90ad8cd73aacf5e2998f97e71ffdeccfb795d63e70e2dc588aee"
+          },
+          "relocated": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9531405153993543,
+                "hard": 0.8610350902748569,
+                "medium": 0.9373072536835872
+              },
+              "AP75": {
+                "easy": 0.7641209454646523,
+                "hard": 0.5240645243146544,
+                "medium": 0.7292693362294177
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1863,
+                  "tp": 6826
+                },
+                "hard": {
+                  "fp": 1864,
+                  "tp": 24939
+                },
+                "medium": {
+                  "fp": 1863,
+                  "tp": 12229
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 9906,
+                  "tp": 5899
+                },
+                "hard": {
+                  "fp": 9906,
+                  "tp": 17990
+                },
+                "medium": {
+                  "fp": 9906,
+                  "tp": 10289
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 56650,
+              "pre_nms": 676509,
+              "score_range": [
+                0.05000058934092522,
+                0.9256705045700073
+              ]
+            },
+            "sha": "c501146b3174d38ef3ae854d18741121cb5559ae69f5f6c1ffe688d53f0970a0",
+            "trace": "37a6f4b76ac900981ceb926f9675557bce65952d356d3318d96601f857528f09"
+          }
+        },
+        "fingerprint": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+        "fixed_error": {
+          "max": 0.00048828125,
+          "rms": 2.1467458775278336e-05,
+          "rows": 676509
+        },
+        "fixed_vs_ideal": {
+          "entries": 0,
+          "exits": 0,
+          "images": 0
+        },
+        "fold_error": {
+          "max": 61.837646484375,
+          "rms": 1.0301740848077396,
+          "rows": 676509
+        },
+        "fold_vs_original": {
+          "entries": 902,
+          "exits": 285,
+          "images": 375
+        },
+        "ideal_vs_original": {
+          "entries": 838,
+          "exits": 255,
+          "images": 366
+        },
+        "key": "yolo5m",
+        "weights": {
+          "average": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 676509,
+            "sha": "433254c9b89bf8f013aa6940d4de7f979ed1258b7da5684dd04340868aff18d1"
+          },
+          "base": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 676509,
+            "sha": "034013964231fc6d9f14b1a03bab9986747ec8cc1c9c22ea8f50cdbf3455baa2"
+          },
+          "folded": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 676509,
+            "sha": "9e599c5c5175632f6c8205c6d3ebffdabea91f5cd93cdf8b0c8f9ed2d778df40"
+          },
+          "relocated": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 676509,
+            "sha": "034013964231fc6d9f14b1a03bab9986747ec8cc1c9c22ea8f50cdbf3455baa2"
+          }
+        }
+      },
+      "yolo8n": {
+        "arms": {
+          "average": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9432089808305073,
+                "hard": 0.7833544372610585,
+                "medium": 0.9188889642883781
+              },
+              "AP75": {
+                "easy": 0.7664451819153199,
+                "hard": 0.43871170263951986,
+                "medium": 0.7074871300870837
+              },
+              "display50": {
+                "easy": {
+                  "fp": 286,
+                  "tp": 6549
+                },
+                "hard": {
+                  "fp": 286,
+                  "tp": 17009
+                },
+                "medium": {
+                  "fp": 286,
+                  "tp": 11272
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 3955,
+                  "tp": 5766
+                },
+                "hard": {
+                  "fp": 3955,
+                  "tp": 13368
+                },
+                "medium": {
+                  "fp": 3955,
+                  "tp": 9708
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 45511,
+              "pre_nms": 208956,
+              "score_range": [
+                0.050001464784145355,
+                0.9035724997520447
+              ]
+            },
+            "sha": "6f4b8302395346289890b56c88de3982d6f9a106fb2cb73c29b72e1edc44a733",
+            "trace": "20b5250ff9c5087e661c3ef6e7b8875872476e4a25c3de6657f9f3dbdbf931d1"
+          },
+          "base": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9432422777233039,
+                "hard": 0.7777928440149814,
+                "medium": 0.9182226010153066
+              },
+              "AP75": {
+                "easy": 0.7627889453647727,
+                "hard": 0.41692691479210753,
+                "medium": 0.6955921318606892
+              },
+              "display50": {
+                "easy": {
+                  "fp": 303,
+                  "tp": 6551
+                },
+                "hard": {
+                  "fp": 303,
+                  "tp": 16995
+                },
+                "medium": {
+                  "fp": 303,
+                  "tp": 11274
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 4398,
+                  "tp": 5766
+                },
+                "hard": {
+                  "fp": 4398,
+                  "tp": 12925
+                },
+                "medium": {
+                  "fp": 4398,
+                  "tp": 9599
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 45411,
+              "pre_nms": 208956,
+              "score_range": [
+                0.050001464784145355,
+                0.9035724997520447
+              ]
+            },
+            "sha": "9032a1d2134e0ff3cacc38657467acca81c2c1f50fdf00f563881d9fae89000e",
+            "trace": "d5a0d734dd8baeec78dbc530f9f8bd168d2a8c54deedc3ec88e8c12afc214fe4"
+          },
+          "canonical": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9440027757840491,
+                "hard": 0.785810660635494,
+                "medium": 0.9192978650442362
+              },
+              "AP75": {
+                "easy": 0.7681432338153203,
+                "hard": 0.44791015749349167,
+                "medium": 0.7113193211683849
+              },
+              "display50": {
+                "easy": {
+                  "fp": 273,
+                  "tp": 6550
+                },
+                "hard": {
+                  "fp": 273,
+                  "tp": 17020
+                },
+                "medium": {
+                  "fp": 273,
+                  "tp": 11273
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 3783,
+                  "tp": 5764
+                },
+                "hard": {
+                  "fp": 3783,
+                  "tp": 13539
+                },
+                "medium": {
+                  "fp": 3783,
+                  "tp": 9733
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 45411,
+              "pre_nms": 208956,
+              "score_range": [
+                0.050001464784145355,
+                0.9035724997520447
+              ]
+            },
+            "sha": "f3ba1ea813d314282a9df64eb1b1a3850b1a9ea794b89ffaa8c4ba66a56ffdeb",
+            "trace": "b6e4f6594acbbe8aa2e0f821eb04b4c633394940f2ca81c9c5936d2b5019c733"
+          },
+          "folded": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9433419608604923,
+                "hard": 0.7833523920297567,
+                "medium": 0.9189590915815007
+              },
+              "AP75": {
+                "easy": 0.7666255577166633,
+                "hard": 0.4385162394230223,
+                "medium": 0.7076789758427605
+              },
+              "display50": {
+                "easy": {
+                  "fp": 286,
+                  "tp": 6550
+                },
+                "hard": {
+                  "fp": 286,
+                  "tp": 17009
+                },
+                "medium": {
+                  "fp": 286,
+                  "tp": 11273
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 3958,
+                  "tp": 5767
+                },
+                "hard": {
+                  "fp": 3958,
+                  "tp": 13365
+                },
+                "medium": {
+                  "fp": 3958,
+                  "tp": 9710
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 45495,
+              "pre_nms": 208956,
+              "score_range": [
+                0.050001464784145355,
+                0.9035724997520447
+              ]
+            },
+            "sha": "133aa8ba9379882bc4ae1e492b860066fdc02eb5ea823e0b43f140c40f22108e",
+            "trace": "40569d8abb167d6a812171d4f8bb4cbc36040f789a258d83526f95c6ef8ca99b"
+          },
+          "frozen_members": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9433505280890531,
+                "hard": 0.78308485606486,
+                "medium": 0.918884621519989
+              },
+              "AP75": {
+                "easy": 0.7666265293834176,
+                "hard": 0.4384576382058132,
+                "medium": 0.7076498500599495
+              },
+              "display50": {
+                "easy": {
+                  "fp": 286,
+                  "tp": 6550
+                },
+                "hard": {
+                  "fp": 286,
+                  "tp": 17009
+                },
+                "medium": {
+                  "fp": 286,
+                  "tp": 11273
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 3958,
+                  "tp": 5767
+                },
+                "hard": {
+                  "fp": 3958,
+                  "tp": 13365
+                },
+                "medium": {
+                  "fp": 3958,
+                  "tp": 9710
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 45411,
+              "pre_nms": 208956,
+              "score_range": [
+                0.050001464784145355,
+                0.9035724997520447
+              ]
+            },
+            "sha": "9438f5d9fb5b85b3a86e9b770623c74bcfe7d0851b0213649a039602c6ab8ead",
+            "trace": "23fb76ef61f8209d1288354ef6c3793c2cf14f3118f8ddcb7d4780ac4471f041"
+          },
+          "ideal_before": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9439934948835615,
+                "hard": 0.7859768405701997,
+                "medium": 0.9193157823485361
+              },
+              "AP75": {
+                "easy": 0.7681420488469428,
+                "hard": 0.4479211600037545,
+                "medium": 0.7113170143258081
+              },
+              "display50": {
+                "easy": {
+                  "fp": 273,
+                  "tp": 6550
+                },
+                "hard": {
+                  "fp": 273,
+                  "tp": 17020
+                },
+                "medium": {
+                  "fp": 273,
+                  "tp": 11273
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 3783,
+                  "tp": 5764
+                },
+                "hard": {
+                  "fp": 3783,
+                  "tp": 13539
+                },
+                "medium": {
+                  "fp": 3783,
+                  "tp": 9733
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 45489,
+              "pre_nms": 208956,
+              "score_range": [
+                0.050001464784145355,
+                0.9035724997520447
+              ]
+            },
+            "sha": "ecde1a8d521dab1938068c00f79f7d9cf947b868d3bf50d7c4af926cbae44d48",
+            "trace": "fa9a0671cf317379e3436fb847cf6ff2eea2b7867bb73d6b7f9e94a4fd6dbd36"
+          },
+          "relocated": {
+            "scores": {
+              "AP50": {
+                "easy": 0.9439934948835615,
+                "hard": 0.7859768405701997,
+                "medium": 0.9193157823485361
+              },
+              "AP75": {
+                "easy": 0.7681420488469428,
+                "hard": 0.4479211600037545,
+                "medium": 0.7113170143258081
+              },
+              "display50": {
+                "easy": {
+                  "fp": 273,
+                  "tp": 6550
+                },
+                "hard": {
+                  "fp": 273,
+                  "tp": 17020
+                },
+                "medium": {
+                  "fp": 273,
+                  "tp": 11273
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 3783,
+                  "tp": 5764
+                },
+                "hard": {
+                  "fp": 3783,
+                  "tp": 13539
+                },
+                "medium": {
+                  "fp": 3783,
+                  "tp": 9733
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 45489,
+              "pre_nms": 208956,
+              "score_range": [
+                0.050001464784145355,
+                0.9035724997520447
+              ]
+            },
+            "sha": "16da383459856c293eadf2cfa7c04bc8419761c2444f10bd04793e1df6cc6e23",
+            "trace": "e5700cd79fa04b93c3806ed582eff2903ac957839cbcf342cd32c9fd8e3ae61f"
+          }
+        },
+        "fingerprint": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+        "fixed_error": {
+          "max": 0.000640869140625,
+          "rms": 2.7364373681118357e-05,
+          "rows": 208956
+        },
+        "fixed_vs_ideal": {
+          "entries": 0,
+          "exits": 0,
+          "images": 0
+        },
+        "fold_error": {
+          "max": 26.712020874023438,
+          "rms": 0.7267558682009171,
+          "rows": 208956
+        },
+        "fold_vs_original": {
+          "entries": 165,
+          "exits": 81,
+          "images": 127
+        },
+        "ideal_vs_original": {
+          "entries": 94,
+          "exits": 16,
+          "images": 72
+        },
+        "key": "yolo8n",
+        "weights": {
+          "average": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 208956,
+            "sha": "3d0979a01fc78235dafbe9ebd2adeac7730290fe1d88a5263a7e5757bcc1b625"
+          },
+          "base": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 208956,
+            "sha": "821cdbb1e65fbbabdde7dd0933f754797a343e56fd962729c61ffcefcd135929"
+          },
+          "folded": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 208956,
+            "sha": "b72619ff91cad4c3cc8f09c1d9b55843196a13f59d20c5c2326625cae5525137"
+          },
+          "relocated": {
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "images": 3226,
+            "rows": 208956,
+            "sha": "cd757a663d07e7eee215d9bc00e7971558676958912b0e3d270e99589c08a507"
+          }
+        }
+      }
+    },
+    "failed": {},
+    "manifest_sha256": "e46000d255f075311b02e4920c983b7b7d73f1d94ef03d148104f9876a79d4e0",
+    "order_sha256": "96c7c726c21f3b274a84ee947ff88d135ceac30f5cccb18154f0a0a2e2dea854",
+    "protocol_sha256": "d741c19c697c23d50787aefb979a5a5673605c2758d7cadb5d67e2dc951473c3",
+    "reference_sha256": "2053a262bddd5a867bb55240662e5d7155656ed093e7e98e6967b374751f9bfa",
+    "requested": [
+      "y5n",
+      "yolo11n",
+      "yolo8n",
+      "m6n",
+      "y5s",
+      "y7s",
+      "yolo11s",
+      "yolo12s",
+      "m6s",
+      "yolo5m",
+      "yolo11m",
+      "yolo12m",
+      "yolo12l"
+    ],
+    "status": "complete"
+  },
+  "packet": "e8986282a71f862ec7b52a21aec2b38287a8645b0cdccb7dbfff0aaf98aea672",
+  "archive": "4ea15844fa0a4c02d3bf027c708db3ad9f5b237d602e6ed70e4595e227326ef7"
+}

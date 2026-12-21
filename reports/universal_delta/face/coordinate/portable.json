@@ -1,0 +1,13 @@
+{
+  "lock": "bd9787181d725b46a9db01e19443c7ce2f8207f2e9fd3d527d5e5645bb66c259",
+  "archive": "aac99d359b87aee0ee6dd9be6eac1a7fd8f39fe4ad0ffacbded805a577cdf6e1",
+  "files": {
+    "coordinates.json": "f60179e85147ba06843550da3e793a938328eaa520a0cda8478220c9cea75546",
+    "coordinate.py": "45e102c98beb517356d0a8b99b4b6dc2e923f9e4fb5c5ac02066bb39cb338cc0",
+    "pg_local.py": "c3dbfa76240f5790b45ee5ce8917d077e3ec958fb25caa9a44319f3ab02b9724",
+    "layout.py": "e82ee11fa80046a7a04a71707742f9958d8b6e2242ea22a98e6af23469b09625",
+    "patch.py": "24c3f52f964dd0c8215eee2ee2427c5b058d78fa25d471ac1aa6b631cc13b6be",
+    "README.md": "910c52e75a7f760459dfc862dc9eb9cc30a3cc5de0ff7c8199735e02ffa12b62"
+  },
+  "bytes": 16008
+}

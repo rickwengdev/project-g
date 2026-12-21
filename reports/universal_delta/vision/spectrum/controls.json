@@ -1,0 +1,80 @@
+{
+  "scope": "Reuse of seen V2 MatchedFrequency. No target images used in reconstruction. UDFC denotes our adaptation of the linear reconstruction equation to the fixed mask, not the authors' complete method or pruning schedule.",
+  "controls": "b49803cc25f991abdb85762bd469acbeb973ac39540b8d9fe2c1ea6977fdaa05",
+  "scores": {
+    "neighbor": {
+      "top1": 49.919999999999995,
+      "agreement": 63.949999999999996,
+      "mse": 0.40015062059752743
+    },
+    "udfc": {
+      "top1": 53.09,
+      "agreement": 70.02000000000001,
+      "mse": 0.3407866487815718
+    },
+    "udfc_ridge": {
+      "top1": 53.080000000000005,
+      "agreement": 70.04,
+      "mse": 0.34065304904919
+    },
+    "linear": {
+      "top1": 52.78,
+      "agreement": 68.69,
+      "mse": 0.35974717355880714
+    },
+    "quadratic": {
+      "top1": 52.72,
+      "agreement": 69.11,
+      "mse": 0.3177850321157156
+    },
+    "analytic": {
+      "top1": 52.09,
+      "agreement": 68.07,
+      "mse": 0.32408742362706633
+    },
+    "mean": {
+      "top1": 52.629999999999995,
+      "agreement": 68.96,
+      "mse": 0.3189550729775324
+    },
+    "joint": {
+      "top1": 52.09,
+      "agreement": 68.07,
+      "mse": 0.32408714495267615
+    },
+    "uncertain": {
+      "top1": 51.970000000000006,
+      "agreement": 67.83,
+      "mse": 0.32583741756241624
+    }
+  },
+  "details": {
+    "input_type": "batchnorm",
+    "coefficients": {
+      "mean": [
+        0.10795372501397246,
+        0.7539484206131114,
+        0.13992294392645913
+      ],
+      "joint": [
+        -2.5913643125641955e-06,
+        3.6330537072733474e-05,
+        0.9999656586305883
+      ],
+      "uncertain": [
+        0.002817471364924578,
+        0.05304157247433597,
+        0.8845312962999589
+      ]
+    },
+    "lower": 0.3703216198909692,
+    "upper": 0.3703216198909692,
+    "radius": 0.04809965866806215,
+    "threshold": [
+      0.8265728003046954,
+      0.8265728003046954
+    ],
+    "robust_status": "accepted",
+    "robust_lower": 0.32831087842072926
+  }
+}

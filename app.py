@@ -66,6 +66,12 @@ class DetectionOnly:
 
         if not LOW <= threshold <= 1:
             raise ValueError("偵測分數門檻需在 0.05 到 1 之間。")
+        if variant == "delta-grid":
+            from experiments.universal_delta.face.coordinate.transfer import detector as coordinate_detector
+
+            self.det = coordinate_detector(backbone, coreml)
+            self.threshold = threshold
+            return
         if variant.startswith("delta-"):
             from experiments.universal_delta.face.deploy import (
                 detector as delta_detector,
@@ -433,6 +439,7 @@ def main():
             "delta-plain",
             "delta-minimax",
             "delta-folded",
+            "delta-grid",
             "selective-base",
             "selective-cert",
             "selective-field",

@@ -1,0 +1,20 @@
+{
+  "plan": {
+    "scope": "Third, separately hashed extension. The 0.9 covariance weight and 0.5 fusion weight were picked after multiple MatchedFrequency MobileNetV3-Large probes, so that example is not confirmatory. The other two precommitted programs and output archives are never overwritten. All methods use the identical gamma-selected half-width mask. A separate third pass over the cached pixels prevents the added methods from changing either previous evaluation.",
+    "method": "Use the analytic centered covariance C. For each centered class gradient j, form C j / sqrt(j^T C j). The mean outer product of these directions is trace-matched to C and combined with C using weight 0.9. Restore the same mean term as the analytic prior and solve the normal equations with relative ridge 0.001. For MobileNet use the average Hardswish derivative under the prior followed by the centered classifier. For EfficientNet use the linear readout. For ResNet ignore the unknown common ReLU gate and use the BN affine slope and final classifier. For ConvNeXt use the final channel scale, remove the common offset, apply the normalization scale and ignore the unknown state-dependent radial term.",
+    "tests": "Equal model and panel weights, paired class bootstrap as in the parent. Three one-sided primary comparisons at .05/3, on the six BN-weighted networks. Test the 50/50 average of this update and the matched UDFC equation against (a) UDFC alone, (b) the same 50/50 mix of UDFC and the original degree-eight prior, (c) the same 50/50 mix with the degree-two prior. All eight-model metrics and individual networks are descriptive. Report wins and losses. Do not count three different model passes on the same images as three independent cohorts.",
+    "seed": 8319143
+  },
+  "prior": "808888f4f27d19ec980d8b8a19f385bee2e24b1eba552dd3f47997fe00755af1",
+  "main": "9d2ea89233a1a420bba84e84a456df09a661222971e51acc037c6481f7e42a39",
+  "inputs": {
+    "semantic.py": "ce0610e51cb29b160a86f6e25b90b12ba460763ee4635e3f2104421347f2a432",
+    "directed_remote.py": "f801fb08c70967847e666743ad893f56064145014fe091611606ac6a5c076d2f"
+  },
+  "host": "5657934261e61d1992b0f5a55781cb7af5f1254ca0de686940cda102fc0a4446",
+  "control": [
+    "udfc",
+    "naive_half",
+    "quadratic_half"
+  ]
+}

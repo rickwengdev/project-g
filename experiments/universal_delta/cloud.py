@@ -22,7 +22,7 @@ DATA = ROOT.parent / "universal_delta"
 HERE = Path(__file__).resolve().parent
 
 
-def prepare(folder, chunk=262144):
+def prepare(folder, chunk=262144, prefix_name=""):
     packet = folder / "job.zip"
     remote = folder / "remote.py"
     content = packet.read_bytes()
@@ -35,7 +35,7 @@ def prepare(folder, chunk=262144):
     parts = []
     for i in range(0, len(content), chunk):
         blob = content[i : i + chunk]
-        name = f"block-{len(parts):03d}.bin"
+        name = f"{prefix_name}block-{len(parts):03d}.bin"
         (folder / name).write_bytes(blob)
         parts.append((name, hashlib.sha256(blob).hexdigest()))
     prefix = f"""from pathlib import Path
@@ -161,7 +161,7 @@ def execute(folder, tag, script, seconds):
     return TimeoutError("No terminal receipt before the bounded worker deadline")
 
 
-def run(folder, tag, outputs, seconds, devices=("L4",)):
+def run(folder, tag, outputs, seconds, devices=("L4",), *, continuation=None):
     folder = Path(folder).resolve()
     if not folder.is_relative_to(ROOT.resolve()) and not folder.is_relative_to(
         DATA.resolve()
@@ -171,8 +171,22 @@ def run(folder, tag, outputs, seconds, devices=("L4",)):
         raise ValueError("Session name must be the enclosing study directory")
     if any((folder / o).exists() or Path(o).name != o for o in outputs):
         raise ValueError("A file already exists or a path is invalid")
-    parts, script = prepare(folder)
-    os.environ.update(COLAB_CLI_ASSIGN_RETRIES="0", COLAB_CLI_REQUEST_TIMEOUT="240")
+    stages = [(folder, outputs, seconds, *prepare(folder))]
+    if continuation is not None:
+        # The primary outputs are downloaded before a second, disjoint,
+        # pinned study may read the existing benchmark images.
+        second = folder / "substudy"
+        names, budget = continuation
+        if second.resolve().parent != folder or any(
+            Path(f).name != f or f in outputs or (second / f).exists() for f in names
+        ):
+            raise ValueError("Unrecognized companion output")
+        with ZipFile(folder / "job.zip") as a, ZipFile(second / "job.zip") as b:
+            if set(a.namelist()) & set(b.namelist()):
+                raise ValueError("Companion cannot modify the primary programs")
+        stages.append((second, names, budget, *prepare(second, prefix_name="next-")))
+
+    os.environ.update(COLAB_CLI_REQUEST_TIMEOUT="240")
 
     def usage(name):
         p = folder / ("lease_" + name + ".txt")
@@ -192,16 +206,19 @@ def run(folder, tag, outputs, seconds, devices=("L4",)):
             usage("fallback" + str(i))
     failure = None
     try:
-        for i, (name, h) in enumerate(parts):
-            if digest(folder / name) != h:
-                raise ValueError("Local buffer changed")
-            runtime.retry("upload", "-s", tag, folder / name, name, timeout=360)
-            print("sent", i + 1, len(parts), flush=True)
-        failure = execute(folder, tag, script, seconds)
-        for item in outputs:
-            runtime.retry(
-                "download", "-s", tag, "projectg/" + item, folder / item, timeout=1020
-            )
+        for root, expected, time_limit, parts, script in stages:
+            if failure is not None:
+                break
+            for i, (name, h) in enumerate(parts):
+                if digest(root / name) != h:
+                    raise ValueError("Local buffer changed")
+                runtime.retry("upload", "-s", tag, root / name, name, timeout=360)
+                print("sent", i + 1, len(parts), flush=True)
+            failure = execute(root, tag, script, time_limit)
+            for item in expected:
+                runtime.retry(
+                    "download", "-s", tag, "projectg/" + item, root / item, timeout=1020
+                )
     finally:
         runtime.retry("stop", "-s", tag)
         usage("end")

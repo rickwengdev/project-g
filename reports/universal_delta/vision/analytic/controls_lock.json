@@ -1,0 +1,35 @@
+{
+  "plan": {
+    "study": "Additional predeclared linear reconstruction controls for the same prospective transfer panels. Triggered by the published UDFC method and an exploratory test on the already-used MatchedFrequency split. These controls do not change the primary four tests.",
+    "reference": "Bai et al., ICCV 2023, Unified Data-Free Compression, pruning terms of Eqs. 17 and 20, https://arxiv.org/abs/2308.07209. Reproduce the equation for a single simultaneous channel removal with the common structured mask. Include the BN intercept, alpha1=.01, and use the minimum-norm solution when underdetermined. Separately add .001 relative damping after scaling by the lost channel's gamma/sigma squared. This is a matched equation-level adaptation, not their pruning schedule, original architecture or quantization experiment.",
+    "scope": "Only the six BN networks vote for comparisons to the UDFC equation. For ConvNeXt there are no BN running statistics; explicitly separate the first-order affine LayerNorm adaptation. A one-neighbor positive cosine projection, the same linear and degree-eight Hermite projections, a degree-two projection, the mean and worst normalized gains over these three priors, and the common-error-ball sensitivity with radius half the median whitened donor spread are controls. The three-way solver projects onto the span of their three full weight updates. No validation labels used in selection. Always report the full reference model.",
+    "protocol": "First execute the original complete run_remote.py as a child process with the exact same precommitted files and arguments. Only after this succeeds, use a second process and reuse its exact cropped image arrays. An independent physical replay verifies the shared probes and recomputes top-1 for full, linear and analytic. Additional arm code cannot replace an original file. One-sided .05/3 corrected lower limits for (1) analytic over the equation-level UDFC on six BN models, (2) analytic over its damped variant on six BN models, and (3) joint over the equal mixture on all eight models. Same category-paired sampling and equal domain weights as the parent.",
+    "seed": 8319143
+  },
+  "parent": "9d2ea89233a1a420bba84e84a456df09a661222971e51acc037c6481f7e42a39",
+  "primary": [
+    [
+      "analytic",
+      "udfc",
+      6
+    ],
+    [
+      "analytic",
+      "udfc_ridge",
+      6
+    ],
+    [
+      "joint",
+      "mean",
+      8
+    ]
+  ],
+  "files": {
+    "sidecar.py": "6fc56b4a0470119733a2a7d99c919cbfc74fa5eafaf74ea1f10f4ce66420b81b",
+    "both.py": "fe28d367ce09f84e74eb03050509a8e017f24fc75e7a19410cb9d1b2b1da7062",
+    "controls.py": "b49803cc25f991abdb85762bd469acbeb973ac39540b8d9fe2c1ea6977fdaa05",
+    "ambiguity.py": "7ad69de2cdec5233f0524725b0194d8caed5a1cf5eb39b0564153f270637bd18"
+  },
+  "host": "16dcba57c94654678589ea8b3ca646bf98a038882e58c32b0d28e8bbdc65f9bc",
+  "decoder": "8df9e55013ee74a484b1bb72aed3fc969405aca27112e493e71169b7f03a74a0"
+}

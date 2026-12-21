@@ -68,13 +68,17 @@ def check():
         raise ValueError("Analytic protocol changed")
 
 
-def extract(folder):
+def extract(folder, *, companion=None):
     check()
     folder = Path(folder).resolve()
     if not folder.is_relative_to(cloud.DATA.resolve()):
         raise ValueError("Unrecognized job")
     with ZipFile(folder / "job.zip") as z:
         filemap = files()
+        if companion is not None:
+            if set(filemap) & set(companion):
+                raise ValueError("Companion cannot replace original files")
+            filemap.update(companion)
         if set(z.namelist()) != set(filemap) or any(
             z.read(n) != blob for n, blob in filemap.items()
         ):

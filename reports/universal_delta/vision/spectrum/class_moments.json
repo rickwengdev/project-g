@@ -1,0 +1,130 @@
+{
+  "scope": "Exploratory weight-only controls on previously read test outcomes. Fixed mask and half averaging coefficient. No confirmation claim.",
+  "code": "356eee8226a019b2b22ce0b75bfeafa32f951590494502ae887c18205491bda4",
+  "audit": {
+    "relative_rmse_before": 0.25540186057501707,
+    "relative_rmse_after": 0.005861055081738917,
+    "scale": 22.2323861086207,
+    "gap": 1.4345201865793281e-09,
+    "primal": 6.534786781900179,
+    "lower": 6.534786780465646,
+    "steps": 6
+  },
+  "data": {
+    "baseline": {
+      "top1": 53.09,
+      "agreement": 70.02000000000001,
+      "mse": 0.3407866487815718
+    },
+    "mid_quadratic": {
+      "top1": 53.21,
+      "agreement": 69.75,
+      "mse": 0.3140391325468451
+    },
+    "mid_mean": {
+      "top1": 53.22,
+      "agreement": 69.73,
+      "mse": 0.31571211329177407
+    },
+    "mid_analytic": {
+      "top1": 52.980000000000004,
+      "agreement": 69.37,
+      "mse": 0.3158993830912543
+    },
+    "mid_linear": {
+      "top1": 53.12,
+      "agreement": 69.67,
+      "mse": 0.33713393047702905
+    },
+    "identity0.0": {
+      "top1": 52.09,
+      "agreement": 68.07,
+      "mse": 0.3240874236270455
+    },
+    "identity0.0_mid": {
+      "top1": 52.980000000000004,
+      "agreement": 69.37,
+      "mse": 0.31589938308946497
+    },
+    "identity0.5": {
+      "top1": 52.61,
+      "agreement": 68.87,
+      "mse": 0.3258436417898324
+    },
+    "identity0.5_mid": {
+      "top1": 53.23,
+      "agreement": 69.65,
+      "mse": 0.3161050905403844
+    },
+    "identity0.9": {
+      "top1": 52.980000000000004,
+      "agreement": 69.3,
+      "mse": 0.3324302235317973
+    },
+    "identity0.9_mid": {
+      "top1": 53.559999999999995,
+      "agreement": 70.21,
+      "mse": 0.31576800204004624
+    },
+    "identity_tilt2.0": {
+      "top1": 52.09,
+      "agreement": 68.08999999999999,
+      "mse": 0.32502999346384925
+    },
+    "identity_tilt5.0": {
+      "top1": 52.21,
+      "agreement": 68.24,
+      "mse": 0.3264149863862875
+    },
+    "identity_tilt10.0": {
+      "top1": 52.42,
+      "agreement": 68.66,
+      "mse": 0.32645691898134255
+    },
+    "completion0.0": {
+      "top1": 52.400000000000006,
+      "agreement": 68.37,
+      "mse": 0.3210072166668083
+    },
+    "completion0.0_mid": {
+      "top1": 52.94,
+      "agreement": 69.49,
+      "mse": 0.31399961788591946
+    },
+    "completion0.5": {
+      "top1": 52.66,
+      "agreement": 68.72,
+      "mse": 0.32107799838939316
+    },
+    "completion0.5_mid": {
+      "top1": 53.04,
+      "agreement": 69.69,
+      "mse": 0.3136793331798969
+    },
+    "completion0.9": {
+      "top1": 53.25,
+      "agreement": 69.57,
+      "mse": 0.3241419232999219
+    },
+    "completion0.9_mid": {
+      "top1": 53.49,
+      "agreement": 70.12,
+      "mse": 0.31309216775293935
+    },
+    "completion_tilt2.0": {
+      "top1": 52.410000000000004,
+      "agreement": 68.36,
+      "mse": 0.321472323929541
+    },
+    "completion_tilt5.0": {
+      "top1": 52.42,
+      "agreement": 68.43,
+      "mse": 0.32175966914416465
+    },
+    "completion_tilt10.0": {
+      "top1": 52.580000000000005,
+      "agreement": 68.65,
+      "mse": 0.3212327125724366
+    }
+  }
+}

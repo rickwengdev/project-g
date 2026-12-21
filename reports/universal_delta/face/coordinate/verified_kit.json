@@ -1,0 +1,114 @@
+{
+  "bundle": "aac99d359b87aee0ee6dd9be6eac1a7fd8f39fe4ad0ffacbded805a577cdf6e1",
+  "models": {
+    "m6n": {
+      "sha256": "837ffccf2a8309901994b67309baa16575ad181b3c9b778d6ec1b71564d589fd",
+      "rows": 506
+    },
+    "m6s": {
+      "sha256": "f957425d3f268742c993367b059abb520bb8255878707022cf00342841f6a821",
+      "rows": 404
+    },
+    "retina50": {
+      "sha256": "20e76ef9c5e25a89812c3c55e3e8ee1693580cc7c97c54502e84e74b3353ef78",
+      "rows": 501
+    },
+    "scrfd05": {
+      "sha256": "5507faacde215e1a3b136b4176fc7811518ffd756763f75494d81a16e9707856",
+      "rows": 753,
+      "cli": 30
+    },
+    "scrfd05plain": {
+      "sha256": "4974b07ad4d7ccf51750c594173d1e8fbf414bb7042bbd15a4d5fb74e829f0e1",
+      "rows": 1038
+    },
+    "scrfd10": {
+      "sha256": "4fe9884868da4a95822135d04a8374b2f67ef94c29d81ed3d3cd01941dc5fc90",
+      "rows": 518
+    },
+    "scrfd1g": {
+      "sha256": "71b775c9d8d353d5a7219955178a5babc347f515bddc4e62c3e0580fe6d7df7c",
+      "rows": 818
+    },
+    "scrfd25": {
+      "sha256": "939684d8b3871aec23bbda87ea3ac3d066754ce65123f8e3ba60b10124d8ffa6",
+      "rows": 653
+    },
+    "scrfd34": {
+      "sha256": "40abf1bc2f518f430cadbc11fe791faec1ec47fb0c3d9c80947709d5ccf4b9b6",
+      "rows": 546
+    },
+    "scrfd34plain": {
+      "sha256": "9a28484ee6adbb1e53847b12c448658de2b4a63c28aafb56ce39a40cd785ead7",
+      "rows": 511
+    },
+    "y5n": {
+      "sha256": "c42beee6b9c3d3081de6545c0f18bae3dff0604638a63bee3eefe5f3813a2f7c",
+      "rows": 547
+    },
+    "y5s": {
+      "sha256": "9d8f8755b1fd6e5716d44fea7ae36b5fc252cc5309f81531ce766417dcf11719",
+      "rows": 529
+    },
+    "y7": {
+      "sha256": "dfc48fa65e6b8f1ce645f2dc9080bfd993b5df1d5c0708cad057cf632190061d",
+      "rows": 540,
+      "cli": 25
+    },
+    "y7s": {
+      "sha256": "df058f9346d534403dfc0e64360be99f5e7afe8b408c6707c98c78f70babbf65",
+      "rows": 544
+    },
+    "yolo11m": {
+      "sha256": "9ca2cbadfd8d994bbdd837211338a780db4aa0a0244141bd5b81d0668d388ab6",
+      "rows": 266
+    },
+    "yolo11n": {
+      "sha256": "535bb711d98b3559fc748717fea44cd9e16b1dfb86695f11e09282c946546984",
+      "rows": 278
+    },
+    "yolo11s": {
+      "sha256": "519a9e944448662c03ed29267baf03a788b4ab8fe85bad7a7c6c5cdf8620ce0f",
+      "rows": 267
+    },
+    "yolo12l": {
+      "sha256": "530f5a43f16bc59ae87399c7b30cc61a9d9a1ef5c0727f47cbabc68db2c75750",
+      "rows": 260
+    },
+    "yolo12m": {
+      "sha256": "2a7d6026f20b4fda2ce27f190654c0c7a11b086d0de24efb81cd07416cf160a9",
+      "rows": 266
+    },
+    "yolo12s": {
+      "sha256": "a38ef5f4b7c1ada3d3f4f2b9f34bc5f5636e83963d054749dfa0d705c8e46b7b",
+      "rows": 262
+    },
+    "yolo5m": {
+      "sha256": "034013964231fc6d9f14b1a03bab9986747ec8cc1c9c22ea8f50cdbf3455baa2",
+      "rows": 541
+    },
+    "yolo8n": {
+      "sha256": "cd757a663d07e7eee215d9bc00e7971558676958912b0e3d270e99589c08a507",
+      "rows": 273,
+      "cli": 25
+    },
+    "ys05": {
+      "sha256": "9eab7187a41a82f93b575458294fa829f549e42a6f4b2135791d41cc8803a3ae",
+      "rows": 850
+    },
+    "ys10": {
+      "sha256": "5fb07b9ad4fa0ccc8a532d2cf80cb98200d45ef92c905236363b0d45ab365aff",
+      "rows": 499
+    },
+    "ys25": {
+      "sha256": "6958c531559ab4a09dbf38f4a5a0ab7e4a2df0278eb10e32c353b33053ee890e",
+      "rows": 631
+    },
+    "yunet": {
+      "sha256": "ac88fcfdcdf4406491c1b43f7649b5b33ff98df297f4aa4ed61d7d8817cf4e1f",
+      "rows": 340,
+      "cli": 29
+    }
+  },
+  "code": "00c7441794c3c82e5abe1953956c06d49a33cacc2688a294a98aff9954006ebd"
+}

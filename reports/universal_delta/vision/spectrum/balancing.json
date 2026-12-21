@@ -1,0 +1,204 @@
+{
+  "code": "d231051fd1e83d3ebe0b4cbd631c024bbf998e3954b5496bc816e1f751f20032",
+  "scores": {
+    "gamma": {
+      "naive": {
+        "top1": 48.82,
+        "agreement": 61.919999999999995,
+        "mse": 0.41442976846780405
+      },
+      "udfc": {
+        "top1": 53.09,
+        "agreement": 70.02000000000001,
+        "mse": 0.3407866487815718
+      },
+      "semantic": {
+        "top1": 52.980000000000004,
+        "agreement": 69.3,
+        "mse": 0.3324302235317973
+      },
+      "average": {
+        "top1": 53.559999999999995,
+        "agreement": 70.21,
+        "mse": 0.3157680022194272
+      }
+    },
+    "mass": {
+      "naive": {
+        "top1": 48.29,
+        "agreement": 61.519999999999996,
+        "mse": 0.4360261154322884
+      },
+      "udfc": {
+        "top1": 52.92,
+        "agreement": 69.89999999999999,
+        "mse": 0.34941085110663445
+      },
+      "semantic": {
+        "top1": 52.35999999999999,
+        "agreement": 68.5,
+        "mse": 0.3310175890606294
+      },
+      "average": {
+        "top1": 52.93,
+        "agreement": 69.53,
+        "mse": 0.32053477178939044
+      }
+    },
+    "total": {
+      "naive": {
+        "top1": 48.230000000000004,
+        "agreement": 61.49,
+        "mse": 0.43399746347492985
+      },
+      "udfc": {
+        "top1": 52.6,
+        "agreement": 69.84,
+        "mse": 0.34859514289424504
+      },
+      "semantic": {
+        "top1": 52.339999999999996,
+        "agreement": 68.39,
+        "mse": 0.32922717645826205
+      },
+      "average": {
+        "top1": 52.62,
+        "agreement": 69.42,
+        "mse": 0.319191571322064
+      }
+    },
+    "physical": {
+      "naive": {
+        "top1": 47.589999999999996,
+        "agreement": 60.12,
+        "mse": 0.42768252320342925
+      },
+      "udfc": {
+        "top1": 52.459999999999994,
+        "agreement": 68.72,
+        "mse": 0.35265249318163316
+      },
+      "semantic": {
+        "top1": 53.03,
+        "agreement": 68.83,
+        "mse": 0.36050975704992755
+      },
+      "average": {
+        "top1": 53.04,
+        "agreement": 69.39,
+        "mse": 0.3342764492836259
+      }
+    },
+    "fair": {
+      "naive": {
+        "top1": 48.04,
+        "agreement": 61.08,
+        "mse": 0.43522588861628175
+      },
+      "udfc": {
+        "top1": 52.62,
+        "agreement": 69.56,
+        "mse": 0.3495670745016419
+      },
+      "semantic": {
+        "top1": 52.32,
+        "agreement": 68.14,
+        "mse": 0.32938608633591027
+      },
+      "average": {
+        "top1": 52.6,
+        "agreement": 69.21000000000001,
+        "mse": 0.31973450603962184
+      }
+    },
+    "fair_physical": {
+      "naive": {
+        "top1": 48.010000000000005,
+        "agreement": 61.01,
+        "mse": 0.41771696117487517
+      },
+      "udfc": {
+        "top1": 52.94,
+        "agreement": 69.58,
+        "mse": 0.3426624960151479
+      },
+      "semantic": {
+        "top1": 53.16,
+        "agreement": 69.21000000000001,
+        "mse": 0.34486421836928355
+      },
+      "average": {
+        "top1": 53.480000000000004,
+        "agreement": 70.15,
+        "mse": 0.32183148757711355
+      }
+    },
+    "selective": {
+      "naive": {
+        "top1": 45.64,
+        "agreement": 59.760000000000005,
+        "mse": 0.4640885933574127
+      },
+      "udfc": {
+        "top1": 50.839999999999996,
+        "agreement": 68.31,
+        "mse": 0.3940860920007069
+      },
+      "semantic": {
+        "top1": 49.89,
+        "agreement": 66.51,
+        "mse": 0.3304878816077291
+      },
+      "average": {
+        "top1": 50.82,
+        "agreement": 67.96,
+        "mse": 0.3329179867589336
+      }
+    },
+    "obs": {
+      "naive": {
+        "top1": 47.54,
+        "agreement": 61.4,
+        "mse": 0.4372711849038753
+      },
+      "udfc": {
+        "top1": 52.349999999999994,
+        "agreement": 69.75,
+        "mse": 0.3493834487782303
+      },
+      "semantic": {
+        "top1": 51.459999999999994,
+        "agreement": 68.17999999999999,
+        "mse": 0.31602307597576207
+      },
+      "average": {
+        "top1": 52.42,
+        "agreement": 69.55,
+        "mse": 0.31071170028198686
+      }
+    },
+    "balanced": {
+      "naive": {
+        "top1": 48.559999999999995,
+        "agreement": 61.650000000000006,
+        "mse": 0.4244743869123511
+      },
+      "udfc": {
+        "top1": 52.71,
+        "agreement": 69.67,
+        "mse": 0.3428872119525493
+      },
+      "semantic": {
+        "top1": 52.449999999999996,
+        "agreement": 68.64,
+        "mse": 0.3301390593149888
+      },
+      "average": {
+        "top1": 52.89,
+        "agreement": 69.52000000000001,
+        "mse": 0.31631613904152556
+      }
+    }
+  },
+  "scope": "Both earlier class-direction probes and UDFC comparison were examined on the same images. Exploratory only; percentages are top-1, not a claim of better accuracy than the unpruned release."
+}

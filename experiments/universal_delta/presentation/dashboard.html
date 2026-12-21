@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project G · δ 算子實驗室</title>
+<style>
+:root{--fg:#172a2c;--muted:#596968;--p:#006d62;--n:#af412d;--blue:#396c9a;--line:#d5dcd6;--paper:#f5f5ef;--white:#fffefa;--serif:Georgia,'Songti TC','Noto Serif TC',serif}
+*{box-sizing:border-box}html{background:var(--paper);color:var(--fg);font:16px/1.66 -apple-system,'PingFang TC','Noto Sans TC',Arial,sans-serif;font-variant-numeric:tabular-nums}body{margin:0}button,select,input{font:inherit;accent-color:var(--p)}button,select{color:inherit;cursor:pointer;background:var(--white);border:1px solid var(--line);border-radius:6px;min-height:42px;padding:6px 14px}button:hover,select:hover,button:focus-visible{border-color:var(--p)}:focus-visible{outline:3px solid #6bc4af;outline-offset:3px}a{color:var(--p);text-underline-offset:3px}main,header,footer,nav{width:min(1200px,92%);margin:auto}header,.row,nav,.meta,.toolbox,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,footer,.between{justify-content:space-between}header{padding:23px 0 16px;border-bottom:1px solid var(--line)}.brand{font:bold 19px/1.15 var(--serif);letter-spacing:.04em;display:flex;align-items:center;gap:15px}.logo{font:italic 38px/.95 Georgia;color:var(--p);border-right:1px solid var(--line);padding-right:15px}.tag{font:600 11px/1.5 ui-monospace,Menlo,monospace;color:var(--muted);letter-spacing:.12em}.code{font:12px/1.5 ui-monospace,Menlo,monospace}nav{margin-top:14px;gap:2px;overflow:auto;flex-wrap:nowrap;scrollbar-width:thin}nav button{white-space:nowrap;background:none;border:none;border-radius:0;border-bottom:2.5px solid transparent;color:var(--muted);padding:12px 18px}nav button[aria-pressed=true]{font-weight:600;color:var(--p);border-color:var(--p)}.head{max-width:930px;margin:38px 0 30px}.head h1{font:600 clamp(29px,3.45vw,45px)/1.3 var(--serif);margin:10px 0 14px;letter-spacing:-.025em}.head p{margin:0;font-size:17px;color:var(--muted);max-width:820px}.head .tag{color:var(--p)}h2{font:600 21px/1.5 var(--serif);margin:0 0 6px}p{margin:8px 0 12px}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:24px}.stat{padding:22px 16px 22px 22px;border-left:1px solid var(--line)}.stat:first-child{padding-left:0;border:0}.stat b{display:block;font:500 clamp(28px,3.5vw,47px)/1.15 Georgia,serif;letter-spacing:-.03em;margin:3px 0 9px}.stat small,.fine,.legend{font-size:13px;color:var(--muted);line-height:1.6}.stat span{display:block;font-size:14px;font-weight:600}.grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(285px,1fr);gap:20px}.panel{padding:24px;background:var(--white);border:1px solid var(--line);border-radius:10px;min-width:0;margin:0 0 21px}.grid>.panel{margin:0}.grid{margin-bottom:21px}.toolbox{gap:18px;justify-content:flex-start;margin-bottom:22px}.toolbox label{display:flex;flex-wrap:wrap;gap:9px;align-items:center;font-size:14px}select{font-size:14px;max-width:100%}.table{width:100%;overflow:auto;margin:12px 0 0}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px;text-align:right}th{color:var(--muted);font-size:12px;letter-spacing:.025em;font-weight:600}td,th{padding:10px 12px;border-bottom:1px solid #e6e9e5}tr:last-child td{border-bottom:0}tr.selected{background:#e3f1eb;font-weight:600}td:first-child,th:first-child{text-align:left;padding-left:8px}td:last-child,th:last-child{padding-right:8px}tbody tr:hover{background:#f0f5ef}.pick{padding:0;min-height:20px;background:none;border:0;color:var(--p);text-decoration:underline;text-underline-offset:4px}b.up,.up{color:var(--p)}b.down,.down{color:var(--n)}.note{padding:15px 18px;border-left:3px solid var(--p);background:#e6efea;font-size:14px;color:#194841;margin:16px 0 0}.note.warn{border-color:#c16247;background:#f9eee7;color:#793927}.graphic{display:block;width:100%;margin:10px 0 0;overflow:visible}.graphic text{font:13px -apple-system,'PingFang TC',sans-serif;fill:var(--muted)}.legend{display:flex;flex-wrap:wrap;gap:15px;margin:12px 0}.sw{display:inline-block;width:12px;height:10px;margin-right:7px;border-radius:2px}.range{display:grid;grid-template-columns:auto minmax(110px,1fr) auto;gap:16px;align-items:center;margin:16px 0;font-size:13px}.range input{width:100%}output{font-family:ui-monospace,monospace}details{margin-top:14px;font-size:14px}summary{cursor:pointer;font-weight:600;color:var(--p)}footer{font-size:12px;border-top:1px solid var(--line);padding:20px 0 36px;color:var(--muted);margin-top:26px}.foot{font-size:13px;color:var(--muted);max-width:880px}.eq{font:italic 20px/1.6 var(--serif);color:var(--p);overflow-wrap:anywhere}.smallgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}.stat b{font-size:35px}.panel{padding:18px}.head{margin:23px 0}.head p{font-size:15px}}@media(max-width:600px){html{font-size:15px}.stats{grid-template-columns:1fr}.stat,.stat:first-child{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:12px 0;border:0}.stat:not(:last-child){border-bottom:1px solid var(--line)}.stat b{grid-column:2;grid-row:1/3;text-align:right;font-size:30px;margin:0}.stat small{font-size:11px}.stat span{font-size:13px}nav button{padding:8px 11px}.head h1{font-size:27px;text-wrap:balance}nav{display:grid;grid-template-columns:repeat(3,1fr);gap:0;overflow:visible}nav button{padding:6px 0!important;font-size:14px}header .tag{font-size:10px}.brand{font-size:17px}.panel{padding:14px}.toolbox{gap:10px}.toolbox label{justify-content:space-between;width:100%}table{font-size:13px}td,th{padding:9px 10px}h2{font-size:19px}.graphic text{font-size:16px}footer{gap:8px}}@media print{nav,header .tag,.pick:before{display:none}.panel,.stats{break-inside:avoid}.grid{display:block}.grid .panel{margin-bottom:18px}html{background:white}main{width:100%}}
+</style>
+</head>
+<body>
+<header><div class="brand"><span class="logo">δ</span> PROJECT G</div><div class="tag">RESEARCH NOTE　/　2026.12</div></header>
+<nav aria-label="研究主題"></nav>
+<main id="main"></main>
+<footer><span>離線報告　·　只含彙總數據，不含原始影像</span><a href="README.md">判讀與證據索引</a><a href="../../output/pdf/delta-study-zh.pdf">中文研究報告</a><a href="../../output/universal_delta/project-g-delta.zip">離線實驗套件</a></footer>
+<script>
+const D=DATA_OBJECT;
+const T=['人臉偵測','外部盲測','標註敏感度','結構剪枝','影像分類','數學界限'];
+const ids=['face','transfer','drift','risk','vision','math'];
+const option=(k,t,v)=>'<option value="'+k+'" '+(k===v?'selected':'')+'>'+t+'</option>';
+const sel=(title,key,values,value)=>'<label>'+title+'<select aria-label="'+title+'" id="'+key+'">'+Object.entries(values).map(([k,v])=>option(k,v,value)).join('')+'</select></label>';
+const fmt=(n,p=3)=>Number(n).toFixed(p), signed=(x,p=3)=>(x>0?'+':'')+fmt(x,p);
+const cls=x=>x>1e-8?'up':x<-1e-8?'down':'';
+const diff=(x,p=3)=>'<span class="'+cls(x)+'">'+signed(x,p)+'</span>';
+const stat=(label,z,note,c='')=>'<div class="stat"><span>'+label+'</span><b class="'+c+'">'+z+'</b><small>'+note+'</small></div>';
+const stats=(...s)=>'<div class="stats">'+s.join('')+'</div>';
+const head=(a,b,c)=>'<section class="head"><div class="tag">'+a+'</div><h1>'+b+'</h1><p>'+c+'</p></section>';
+const note=(s,w=false)=>'<div class="note '+(w?'warn':'')+'">'+s+'</div>';
+const card=(h,t,s)=>'<section class="panel"><h2>'+h+'</h2><div class="fine">'+t+'</div>'+s+'</section>';
+const table=(headers,rows,at=-1)=>'<div class="table"><table><thead><tr>'+headers.map(x=>'<th scope="col">'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map((x,i)=>'<tr class="'+(i===at?'selected':'')+'">'+x.map(t=>'<td>'+t+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+const box=a=>'<div class="toolbox">'+a.join('')+'</div>';
+const wrap=(a,b)=>'<div class="grid">'+a+b+'</div>';
+const id=k=>document.getElementById(k), setMain=x=>id('main').innerHTML=x;
+const color=x=>x>0?'#00786b':'#bd583c';
+const col={base:'原版',folded:'寫入權重',constant4:'固定四參數',worst4:'多情境四參數',mean4:'平均四參數',canvas4:'固定畫布座標',canonical:'固定畫布座標',frozen_members:'寫入權重，沿用原名單',ideal_before:'抑制前修正',average:'平均解寫入權重',relocated:'改寫座標常數',affine4:'分段線性',worst_affine:'多情境線性',direct16:'直接標註 16 張',direct64:'直接標註 64 張',peers_after16:'跨家族轉移 16 張',peers_after64:'跨家族轉移 64 張',joint64:'條件式跨家族 64 張',mean64:'條件式平均解 64 張',median1:'再配對 1 張',median4:'再配對 4 張',median16:'再配對 16 張',median64:'再配對 64 張',joint16:'條件式跨家族 16 張',robust64:'不確定性縮減 64 張'};
+const name=k=>D.netnames[k]||k;
+const view=(w,h,inside,title)=>'<svg class="graphic" role="img" aria-label="'+title+'" viewBox="0 0 '+w+' '+h+'">'+inside+'</svg>';
+function rowChart(list,title){
+ const w=640,l=142,r=58,m=(l+w-r)/2,row=51,M=Math.max(.001,...list.map(t=>Math.abs(t[1])))*1.13,h=row*list.length+20;
+ let html='<path stroke="#bbcac0" d="M'+m+',4 V'+(h-4)+'"/>';
+ list.forEach(([k,x],i)=>{let y=(i+.5)*row+9,x2=m+x*(w-r-l)/2/M;
+ html+='<text x="2" y="'+(y+5)+'">'+k+'</text><rect x="'+Math.min(m,x2)+'" y="'+(y-9)+'" width="'+Math.abs(x2-m)+'" height="18" rx="2" fill="'+color(x)+'"/><text x="'+(x2+(x<0?-7:7))+'" y="'+(y+5)+'" text-anchor="'+(x<0?'end':'start')+'" style="fill:'+color(x)+';font-weight:600">'+signed(x)+'</text>'});
+ return view(w,h,html,title)
+}
+function line(data,lo,hi,xname,title,focus,band=0){
+ const x=t=>56+(t-data[0][0])*550/(data.at(-1)[0]-data[0][0]),y=t=>258-(t-lo)*228/(hi-lo);
+ let s='',path=data.map(([i,v],j)=>(j?'L':'M')+x(i)+','+y(v)).join(' ');
+ for(let i=0;i<=4;i++){let q=lo+i*(hi-lo)/4; s+='<path stroke="#e3e7e1" d="M56,'+y(q)+' H606"/><text x="47" y="'+(y(q)+5)+'" text-anchor="end">'+fmt(q,1)+'</text>'}
+ for(let i=0;i<=4;i++){let v=data[0][0]+(data.at(-1)[0]-data[0][0])*i/4;s+='<text x="'+x(v)+'" y="279" text-anchor="middle">'+fmt(v,1)+'</text>'}
+ if(band){let a=data.map(([i,v])=>x(i)+','+y(v+band)).join(' '),b=[...data].reverse().map(([i,v])=>x(i)+','+y(v-band)).join(' ');s+='<polygon points="'+a+' '+b+'" fill="#c6e5da" opacity=".82"/>'}
+ if(lo<0&&hi>0)s+='<path stroke="#a94a3d" stroke-dasharray="5 4" d="M56,'+y(0)+' H606"/>';
+ s+='<path d="'+path+'" stroke="#006d62" fill="none" stroke-width="2.6" stroke-linejoin="round"/>';
+ let [a,b]=data[focus];s+='<path stroke="#6c8479" stroke-dasharray="3 4" d="M'+x(a)+',28 V258"/><circle cx="'+x(a)+'" cy="'+y(b)+'" r="6.5" stroke="white" stroke-width="2" fill="#132f32"/><text x="330" y="310" text-anchor="middle">'+xname+'</text>';
+ return view(650,320,s,title)
+}
+let tab=Math.max(0,ids.indexOf(location.hash.slice(1)));
+let model='all',metric=0,arm='folded',stage=D.external.confirm?'confirm':'primary',externalArm='folded',axis='x',cut=75,risk=5,slot=100;
+function face(){
+ const pool=D.rows[model],p=pool.base[metric];
+ const opts=Object.fromEntries(['folded','average','relocated','constant4','worst4','mean4','canvas4','frozen_members','ideal_before'].filter(k=>pool[k]).map(k=>[k,col[k]]));
+ if(!opts[arm])arm='folded';
+ const label=model==='all'?'九家族等權平均':model+' · '+D.meta[model].family+' · '+fmt(D.meta[model].cost,2)+' G MAC';
+ const q=pool[arm][metric],d=q.map((v,i)=>v-p[i]);
+ const list=Object.keys(D.meta).sort((i,j)=>(D.rows[j][arm]?.[metric][2]??-1)-(D.rows[i][arm]?.[metric][2]??-1)||i.localeCompare(j));
+ const bounds=model==='all'?D.paired[arm+'-base']:null;
+ const footer=bounds?table(['95% 配對區間','下界','上界','上升模型'],['Easy','Medium','Hard'].map((k,i)=>[k,signed(bounds.lower95[metric][i]),signed(bounds.upper95[metric][i]),bounds.model_wins[metric][i]+' / 26'])):'';
+ const rows=list.map(k=>{let t=D.rows[k],a=t[arm]?.[metric],b=t.base[metric];
+ return ['<button class="pick" data-model="'+k+'">'+k+'</button>',D.meta[k].family,fmt(D.meta[k].cost,2),...b.map((v,i)=>a?fmt(a[i]):'—'),a?diff(a[2]-b[2]):'—']});
+ setMain(head('01　/　WIDER FACE','28 份權重的定位修正','主要實驗涵蓋 26 份權重、9 個架構家族。兩份較重的 YOLOv6 獨立列出。單骨幹、640 方形輸入、每張一次推論。WIDER 驗證集反覆用於開發，不能視為官方測試榜。')+
+ box([sel('模型','model',{all:'26 份權重平均',...Object.fromEntries(Object.keys(D.meta).map(k=>[k,k]))},model),sel('指標','metric',{0:'AP50',1:'AP75'},String(metric)),sel('方法','arm',opts,arm)])+
+ stats(...d.map((x,i)=>stat(['Easy','Medium','Hard'][i]+' · '+fmt(q[i])+'%',signed(x),'原版 '+fmt(p[i])+'%　·　差值為百分點',cls(x))))+
+ wrap(card(label,'色條表示相對原版的百分點變化。',rowChart(d.map((x,i)=>[['Easy','Medium','Hard'][i],x]),'各難度 AP 差值')+footer+note('外部盲測初測的平均 AP50 下降 1.267 點，AP75 差值區間含零。請同時查看「外部盲測」分頁。',true)),
+ card('與固定修正比較','同一份權重的 Hard 分數',table(['方法','AP50','AP75'],['base',...Object.keys(opts)].map(k=>[col[k],...pool[k].map(v=>fmt(v[2]))]),1+Object.keys(opts).indexOf(arm))))+
+ card('逐模型結果','點選模型代號查看細項。表中顯示 '+col[arm]+' 的 AP'+(metric?75:50)+'，末欄為相對原版的百分點差。',table(['模型','家族','G MAC','Easy','Medium','Hard','Δ Hard'],rows,list.indexOf(model))+note('只有 Hard 兩項在主要 26 份權重中均比原版提高。改寫權重相對固定四參數修正的 Hard AP75 仍低 0.153 點，95% 配對區間為 -0.226 至 -0.041。',true))+
+ '<div class="foot">G MAC 是單次神經網路乘加量，十億次為一單位。數字沒有計入解碼、資料搬移及離線校準。缺少的補充組對照以橫線表示。</div>');
+ bind('model',v=>model=v);bind('metric',v=>metric=+v);bind('arm',v=>arm=v);
+ document.querySelectorAll('[data-model]').forEach(b=>b.onclick=()=>{model=b.dataset.model;face();scrollTo(0,0);id('model').focus()})
+}
+function transfer(){
+ const d=D.external[stage],orig=d.averages.base;
+ if(!d.averages[externalArm])externalArm='folded';
+ const keys=Object.keys(col).filter(k=>d.averages[k]),q=d.averages[externalArm],active=keys.filter(k=>['base','constant4','worst4','folded','direct16','direct64','peers_after16','peers_after64','joint64','median4','median16','robust64',externalArm].includes(k));
+ const tableRows=active.map(k=>[col[k],fmt(d.averages[k][0]),fmt(d.averages[k][1]),diff(d.averages[k][1]-orig[1])]);
+ const names=Object.keys(D.domains),changes=j=>names.map(k=>[D.domains[k],d.panels[k].averages[externalArm][j]-d.panels[k].averages.base[j]]);
+ setMain(head('02　/　外部驗證','換一套人臉框定義，收益還在嗎？','影像依場景分組。四個來源等權，來源內先平均各家族。數字標註的方案使用第一批每個資料來源的標註影像，只在第二批評估。')+
+ box([sel('批次','stage',Object.fromEntries(Object.keys(D.external).map(k=>[k,k==='primary'?'初測 · 3,827 張':'複驗 · 1,640 張'])),stage),sel('方法','externalArm',Object.fromEntries(keys.map(k=>[k,col[k]])),externalArm)])+
+ stats(stat('AP50 差值',signed(q[0]-orig[0]),fmt(orig[0])+'% → '+fmt(q[0])+'%',cls(q[0]-orig[0])),stat('AP75 差值',signed(q[1]-orig[1]),fmt(orig[1])+'% → '+fmt(q[1])+'%',cls(q[1]-orig[1])),stat('原始預設檢驗',Object.values(d.decision).filter(v=>v.pass).length+' / 4','僅計四組零目標標註假設'))+
+ wrap(card('各資料來源的 AP75 變化','百分點，右側為正收益',rowChart(changes(1),'不同來源 AP75')+note('同一張臉可有不同的標註範圍。分數量出框與標註的一致性，無法證明框在生理上更精確。')),
+ card('各資料來源的 AP50 變化','百分點，各圖橫軸獨立縮放',rowChart(changes(0),'不同來源 AP50')))+
+ card('整體平均','下表保留所有拒絕更新，沒有只看勝出的模型。',table(['候選','AP50','AP75','Δ AP75'],tableRows,active.indexOf(externalArm))+note('只讀模型權重、使用無標註照片、借用其他模型的來源標註、讀取目標域標註，代表不同資訊預算。這裡的 WIDER 修正用過其他家族的來源標註。',true)));
+ bind('stage',v=>stage=v);bind('externalArm',v=>externalArm=v)
+}
+function drift(){
+ const v=D.sweep[axis][cut],data=v.plot,band=v.bonferroni_sup95;
+ const lower=Math.floor((v.minimum-band)*2)/2,upper=Math.ceil((v.maximum+band)*2)/2;
+ const r=v.inverted_radius_limits.map(q=>q===null?'超過 1':fmt(q));
+ const caption=v.radius===null?'±1 像素內未反轉':'首次失去領先的距離下界';
+ setMain(head('03　/　標註敏感度','同一批預測，移動標註會發生什麼？','固定兩套四路融合的影像、候選、分數和配對規則。只移動所有真值框，兩方法共享同一次位移。以下比較 V2 減動態版的 WIDER Hard 分數。')+
+ box([sel('方向','axis',{x:'水平 · 正值向右',y:'垂直 · 正值向下'},axis),sel('指標','cut',{50:'AP50',75:'AP75'},String(cut))])+
+ '<div id="driftStats" aria-live="polite"></div>'+
+ wrap(card('共同位移下的 AP 差','百分點。綠色線顯示觀察值，色帶為校正四組比較後的探索性同時帶。','<div id="sweepChart"></div><div class="range"><label for="bias">位移</label><input id="bias" type="range" min="0" max="200" value="'+slot+'"><output id="biasText"></output></div><button id="reset">回到原始標註</button>'),
+ card('界限如何判讀','以完整事件序列計算，互動圖每 0.01 像素取一點。',table(['項目','估計'],[['事件狀態',v.observed_states.toLocaleString()],['原始差值',signed(v.nominal)],['最壞差值',signed(v.minimum)],['最佳差值',signed(v.maximum)],['同時帶半寬',fmt(band)],['翻轉距離範圍',r[0]+' 至 '+r[1]]])+note('這項壓力測試沒有量測真實標註誤差。範圍按 61 個事件類別配對重抽 4,000 次，對完整曲線取最大絕對偏差。',true)))+
+ card('用相同方法直接求位移','在 160 張訓練圖上，要求共同標註位移不超過半像素時，任何位置都要有正收益。', '<p>52 組單軸校準只有 3 組能證明存在改善方向，全部是垂直修正。搬到 WIDER 驗證集後，這三組在整段垂直位移的 Hard AP75 差值仍全為正。跨資料集時，這條保證不再成立。</p><div class="eq">max<sub>d</sub> min<sub>|b| ≤ 0.5</sub> [ AP(b − d) − AP(b) ]</div>'));
+ function render(){
+  const [x,q]=data[slot];
+  id('sweepChart').innerHTML=line(data,lower,upper,'共同標註位移（像素）','V2 相對動態版的 AP 點差',slot,band);
+  id('biasText').textContent=signed(x,2)+' px';
+  id('driftStats').innerHTML=stats(stat('目前差值',signed(q),'V2 相對動態版，百分點',cls(q)),stat('原始差值',signed(v.nominal),'共同位移為零時',cls(v.nominal)),stat('失去領先',v.radius===null?'> 1 px':fmt(v.radius)+' px',caption));
+ }
+ id('bias').oninput=e=>{slot=+e.target.value;render()};id('reset').onclick=()=>{slot=100;id('bias').value=slot;render()};render();
+ bind('axis',v=>axis=v);bind('cut',v=>cut=+v);
+}
+let layer='all';
+function pruning(){
+ const d=D.prune[layer].arms,f=d.subset_joint,t=d.ols,mean=d.subset_mean;
+ const keys=Object.keys(D.risk).filter(k=>k.startsWith('budget_')).sort((a,b)=>+a.split('_')[1]-b.split('_')[1]);
+ const rows={original:'完整模型',naive:'直接剪枝',ols:'普通最小平方法',mean:'無限制平均解',joint:'無限制多情境解',radial:'單一方向縮步',bounded:'只保護各組總量',buffer:'上限改成 3%',subset_radial:'子集限制下縮步',subset_mean:'子集限制下平均解',subset_joint:'子集限制下多情境解'};
+ const data=keys.map(k=>[D.risk[k].violation,D.risk[k].accuracy]);
+ setMain(head('04　/　保留原模型行為','限制剪枝後的失真，能保留多少準確率？','24 個新時序任務、兩種骨幹、三個種子。獨立剪掉三分之二的混合通道或注意力頭，也分開剪掉四分之三的前饋隱藏寬度。各種修復使用同樣大小的窄模型。')+
+ box([sel('切分','layer',{all:'全部 288 次剪枝',UCR:'12 個單變量任務',UEA:'12 個多變量任務',conv_mixer:'卷積通道',attention_mixer:'注意力頭',conv_ff:'卷積模型的前饋層',attention_ff:'注意力模型的前饋層'},layer)])+
+ stats(stat('相對普通最小平方法',signed(f.accuracy-t.accuracy),'乾淨測試集準確率差，百分點',cls(f.accuracy-t.accuracy)),stat('中間層失真超標率',fmt(f.violation,2)+'%','只保護各組總量時為 '+fmt(d.bounded.violation,2)+'%'),stat('最差視角輸出誤差比',fmt(f.worst_logit,4),'同樣限制下的平均解為 '+fmt(mean.worst_logit,4)))+
+ card('相同窄模型的消融','準確率、同意率、超標率為百分比。輸出誤差是中心化 logits 的平方誤差，以普通最小平方法為 1，越小越好。',table(['方法','準確率','同意原模型','平均誤差比','最差誤差比','超標率'],Object.keys(rows).map(k=>[rows[k],fmt(d[k].accuracy),fmt(d[k].agreement),fmt(d[k].logit,4),fmt(d[k].worst_logit,4),fmt(d[k].violation,2)]),10)+note('5% 限制只約束校準資料。測試超標即三個條件中任何一個中間層的平方誤差高於普通最小平方法的 1.05 倍。輸出誤差下降不保證分類變好。'))+
+ wrap(card('同一批 24 任務的事後風險分析','下圖固定使用全部任務。橫軸是測試超標率，縱軸是準確率。','<div id="riskChart"></div><div class="range"><label for="limit">校準上限</label><input id="limit" type="range" min="0" max="'+(keys.length-1)+'" value="'+risk+'"><output id="limitText"></output></div>'),
+ card('直接縮小額度的對照','只改各整組校準額度，其餘流程相同。','<div id="riskNumbers"></div>'+note('相同測試風險下的插值是事後機制分析。這項比較不能用來選擇新產品的部署參數。',true))));
+ function render(){
+  const k=keys[risk],r=D.risk[k],s=D.risk.subset;
+  id('riskChart').innerHTML=line(data,65.7,65.9,'失真超標率（%）','誤差額度與準確率',risk);
+  id('limitText').textContent=fmt(+k.split('_')[1]/100,2)+'%';
+  id('riskNumbers').innerHTML=table(['指標','整組額度','保護子集'],[['準確率 %',fmt(r.accuracy),fmt(s.accuracy)],['超標率 %',fmt(r.violation,2),fmt(s.violation,2)],['平均誤差比',fmt(r.logit,4),fmt(s.logit,4)],['最差誤差比',fmt(r.worst_logit,4),fmt(s.worst_logit,4)]]);
+ }
+ id('limit').oninput=e=>{risk=+e.target.value;render()};render();bind('layer',v=>layer=v)
+}
+let img='macro',dataset='all',analyticNet='all';
+function vision(){
+ const t=D.early,items=img==='macro'?t.macro:t.networks[img];
+ const lab={original:'未剪枝',naive:'直接剪枝',ols:'普通最小平方法',ridge:'嶺迴歸',adam:'Adam',plain_bound:'受限解',white_bound_mean:'預條件化平均解',white_bound:'預條件化多情境解'};
+ const g=D.mobile.stl_energy,m=D.mobile.stl_gamma;
+ const analytical=D.analytic;
+ let added='';
+ if(analytical){
+  const selection={'all':'八模型平均',...Object.fromEntries(analytical.models.map(k=>[k,name(k)]))};
+  let get=(ds,k)=>analyticNet==='all'?analytical.panels[ds].mean[k]:analytical.panels[ds].models[analyticNet][k].accuracy;
+  added=card('只讀權重的獨立跨域檢驗','以下三批分開取樣，ImageNet-V2 Threshold 排除了和 MatchedFrequency 像素相同的影像。準確率使用全部 1,000 類。',box([sel('模型','analyticNet',selection,analyticNet)])+
+  table(['測試集','影像數','完整模型','直接剪枝','普通最小平方法','一階近似','八階近似','八階減一階'],Object.entries(D.testsets).map(([ds,n])=>[n,analytical.panels[ds].summary.retained.toLocaleString(),...['original','naive','ols','linear','analytic'].map(k=>fmt(get(ds,k),2)),diff(get(ds,'analytic')-get(ds,'linear'))]))+
+  note('所有同遮罩方法保留相同通道。普通最小平方法使用未標註的 STL-10 校準影像。兩種解析近似只讀預訓練模型的濾波器與正規化統計。'));
+ }
+ const choices={all:'五組等權平均',...D.datasets},q=D.low[dataset];
+ setMain(head('05　/　影像分類','修復內部算子，還是校準最後一層？','兩組測試使用不同模型輸出和資料預算。先看保留原本 1,000 個類別的實體剪枝，再看每類僅 10 筆標籤的分類器轉移。')+
+ added+
+ card('ImageNet-V2 MatchedFrequency · 10,000 張','每個骨幹各剪一個內部算子，保留局部寬度的一半。下表的訊號來自未剪枝模型。',box([sel('骨幹','img',{macro:'四模型平均',...Object.fromEntries(Object.keys(t.networks).map(k=>[k,name(k)]))},img)])+
+ table(['方法','Top-1 %','Top-5 %','同意原模型 %','輸出誤差比'],Object.keys(lab).map(k=>[lab[k],fmt(items[k].top1,3),fmt(items[k].top5,3),fmt(items[k].agreement),fmt(items[k].logit_ratio,4)]),7)+note('原先的預條件化方案沒有可靠地超過普通最小平方法。這組結果保留作為後續提出通道統計假設的原因。',true))+
+ wrap(card('MobileNetV3-L · 事後診斷','相同的 480 個通道內，直接對比兩種修復。兩列之間則改變了保留通道。',table(['選擇通道','直接剪枝','普通最小平方法','解析修復'],[['激活能量',g],['正規化尺度',m]].map(([k,r])=>[k,...['naive','ols','pooled_gaussian'].map(a=>fmt(r[a].accuracy,2))]))+note('此處重用已看過的 MatchedFrequency。完整模型 Top-1 為 63.06%，不能把結果當作新一輪盲測。')),
+ card('低標註分類','四種骨幹、三輪不重複的每類 10 筆標籤。',box([sel('資料集','dataset',choices,dataset)])+table(['方法','準確率 %','相對基準'],[['原始讀出','base'],['單一平均方向','guard_mean'],['三方向平均解','pooled_multi'],['三方向多情境解','joint_multi'],['三網路集成','three']].map(([k,a])=>[k,fmt(q[a]),diff(q[a]-q.base)]),3)+note('前三種調整仍只部署一個分類器。末列集成需要三個網路，算力不同。'))));
+ bind('img',v=>img=v);bind('dataset',v=>dataset=v);if(analytical)bind('analyticNet',v=>analyticNet=v)
+}
+function math(){
+ setMain(head('06　/　可辨識性','何時應拒絕修改權重？','參照模型之間的共識無法排除共同偏差。想判斷更新值不值得，先說清楚能觀察到什麼，再給出對應的條件界限。')+
+ wrap(card('連續算子','把 δ 寫回既有參數，保留原輸入與輸出形狀。','<p class="eq">qᵢ(δ) = gᵢᵀ δ − ½ δᵀ Hᵢ δ</p><p>每個情境提供殘差、敏感度及局部曲率。求最大的最差二次收益，並用對偶問題檢查解的上界。若所有情境曲率相同，可把各梯度放在同一度量下比較。</p><p class="eq">δ = (Σ αᵢ Hᵢ)⁻¹ Σ αᵢ gᵢ</p><p>係數 α 非負、和為 1，由有限情境的對偶最小化決定。若下界不為正，或真實輸出檢查失敗，保留原值。</p>'),
+ card('共同偏差下的臨界半徑','假設未知梯度誤差受逆度量範數限制。','<p class="eq">ρ* = min<sub>α</sub> ‖Σ αᵢ gᵢ‖<sub>M⁻¹</sub></p><p>如果誤差可以大到 ρ*，就存在一個共同偏差把加權梯度完全抵消，任何非零修正都無法保證正收益。若誤差嚴格小於 ρ*，正定二次情境中至少存在一個共同上升方向。</p>'+note('估計 ρ* 不等於知道真實偏差大小。需要外部資訊才能把條件式結論變成部署判斷。',true)))+
+ card('資訊預算','資料不同，研究問題也不同。',table(['實驗','校準訊號','推論情形'],[['原始偵測權重改寫','其他家族的來源標註與未標註影像','改寫單一偵測頭'],['跨域標註慣例','少量新資料來源的標註','額外逐框校準'],['時序剪枝','完整模型在訓練輸入上的輸出','實體窄模型'],['解析通道修復','權重和正規化統計','實體窄模型'],['低標註讀出','少量標籤、未標註輸入與其他骨幹','單一仿射讀出']]))+
+ '<p class="foot">模型分數、測試風險與吞吐量必須分開判讀。沒有任何一條局部界限直接保證新圖的 AP、分類準確率或真實延遲。所有結果均為研究用途。</p>')
+}
+function bind(k,set){id(k).onchange=e=>{set(e.target.value);render();id(k)?.focus({preventScroll:true})}}
+function render(){
+ document.querySelectorAll('nav button').forEach((b,i)=>b.setAttribute('aria-pressed',i===tab));
+ [face,transfer,drift,pruning,vision,math][tab]();
+}
+document.querySelector('nav').innerHTML=T.map((v,i)=>'<button type="button" data-page="'+i+'">'+v+'</button>').join('');
+document.querySelectorAll('nav button').forEach((b,i)=>b.onclick=()=>{tab=i;history.replaceState(null,'','#'+ids[i]);render()});
+render();
+</script></body></html>

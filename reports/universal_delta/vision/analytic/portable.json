@@ -1,0 +1,65 @@
+{
+  "bundle": "48575dbff258e366070cda563b71da0d5679e5a4935f02fa8046f50a126aafa1",
+  "checkpoints": [
+    {
+      "key": "mobilenet_v3_large",
+      "method": "analytic",
+      "parameters_before": 5483032,
+      "parameters_after": 4790872,
+      "shape": [
+        1,
+        1000
+      ],
+      "params": 4790872
+    },
+    {
+      "key": "mobilenet_v3_large",
+      "method": "half",
+      "parameters_before": 5483032,
+      "parameters_after": 4790872,
+      "shape": [
+        1,
+        1000
+      ],
+      "params": 4790872
+    },
+    {
+      "key": "mobilenet_v3_small",
+      "method": "udfc",
+      "parameters_before": 2542856,
+      "parameters_after": 2219720,
+      "shape": [
+        1,
+        1000
+      ],
+      "params": 2219720
+    },
+    {
+      "key": "mobilenet_v3_small",
+      "method": "analytic",
+      "parameters_before": 2542856,
+      "parameters_after": 2219720,
+      "shape": [
+        1,
+        1000
+      ],
+      "params": 2219720
+    }
+  ],
+  "files": {
+    "ambiguity.py": "7ad69de2cdec5233f0524725b0194d8caed5a1cf5eb39b0564153f270637bd18",
+    "solver.py": "d4d0cd76d65fe4edfb71fb69bb52ad11d327cc557a6c4fbf523478c9a3150115",
+    "prior.py": "bfaf989e80a6091cbc38780f49f3ed6bd314960d2a234a14e5592c15b9546ade",
+    "semantic.py": "ce0610e51cb29b160a86f6e25b90b12ba460763ee4635e3f2104421347f2a432",
+    "analytic_op.py": "17ba32750feba1ea78eb89479b074ba59e7181b166819927b3460aa5228d6feb",
+    "controls.py": "b49803cc25f991abdb85762bd469acbeb973ac39540b8d9fe2c1ea6977fdaa05",
+    "compress.py": "d59b740a0d20f5fb4e87658b00c2cc53a9c4a9659e47cbf36a4c9617574bf8cf",
+    "surgery.py": "6e970934b81501bfe2117a782898a5230ee22c19f2a69ba518cd53ac9afa7c5f",
+    "README.md": "f1b4753c1be7acb7bad0c30ba10291855a4186b329e97c56b2bcfa52bd3dac3a",
+    "sources.json": "dff53800e706acea176ced3457453c50f0e659fbade4cf8ab8e4fe607af159cf",
+    "checkpoints.json": "3b4d76d4684b545141858f1da802cd68d39d90014f2a142dc609df26a8905aa3"
+  },
+  "bytes": 23077,
+  "protect_original": true,
+  "scope": "Separate Python processes. Real pinned release weights, reload and evaluate on a single zero input. This is an integration test, not the task evaluation."
+}

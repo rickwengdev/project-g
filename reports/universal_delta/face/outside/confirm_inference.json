@@ -1,0 +1,6 @@
+{
+  "gate": "c02912fe40cc5fab283f6e54c0e303534f83310c71a1eb12ba0c3fb461e93e4e",
+  "backend": "Core ML with CPU fallback",
+  "archives": 232,
+  "sha256": "3b0178e05cc802e9ff36c4029e5b5c3ee9a929271ec3a83d65bd644cf96ecd99"
+}

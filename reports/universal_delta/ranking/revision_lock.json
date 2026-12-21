@@ -1,0 +1,19 @@
+{
+  "plan": "034183b88fa66232a4f3b278dc118d15894fcccbb0e6841af12f1ac9254078fc",
+  "program": "1b378281684dafe47045af49f4b579c1869bcc9e06234c03a249a70da122a13d",
+  "heads": "ec7820bc5fb795f3b50cff4bb5cff1fd5b2c7e1873d69743656882c6962f0f68",
+  "sources": {
+    "afw": [
+      "anno2.mat",
+      "1f93161048031ca062e7fd3c82d89702f3b25ecad0ee0980d0e8e43067b0cb66"
+    ],
+    "pascal": [
+      "Annotations_Face_PASCALLayout_large.mat",
+      "ffa6cac910cfc6b6c7afb2cd213d9174185a5478f82616889980e61becebd656"
+    ]
+  },
+  "external": {
+    "primary": "447ccfdd812e7fbceb4de58c86da0897f88cfe95ec88426735df0c7b90208b5b",
+    "confirm": "c02912fe40cc5fab283f6e54c0e303534f83310c71a1eb12ba0c3fb461e93e4e"
+  }
+}

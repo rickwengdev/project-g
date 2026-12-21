@@ -1,0 +1,152 @@
+{
+  "scope": "Post-hoc after the distribution of flip counts had been inspected. Same reversal requires same two models and sign in each policy and both disjoint splits. Descriptive, not independent pairwise tests.",
+  "previous": "a5968c08b3de94df0d303f10735d3df95f9329b256e32d0c940638ce6b7fa576",
+  "code": "4f8ba80d933aad82a3773b5c4182b499499837d20f0496b4b7e710fca8a749bd",
+  "csv": "cae8865378611844d14ef0160d41ecffe5f69fcb2dd7bbe71afe5428f652aa41",
+  "pairs": 325,
+  "comparisons": 5200,
+  "critical": 5.376500800786487,
+  "results": {
+    "afw": {
+      "50": {
+        "geometry": {
+          "both_changed": 0,
+          "same_reversal": 0,
+          "same_reversal_material": 0,
+          "joint_band_primary": 0,
+          "joint_band_confirm": 0,
+          "verified_both": 0,
+          "descriptive_pairs": []
+        },
+        "rounded": {
+          "both_changed": 0,
+          "same_reversal": 0,
+          "same_reversal_material": 0
+        },
+        "minus1": {
+          "both_changed": 0,
+          "same_reversal": 0,
+          "same_reversal_material": 0
+        },
+        "plus1": {
+          "both_changed": 0,
+          "same_reversal": 0,
+          "same_reversal_material": 0
+        },
+        "old_all": {
+          "both_changed": 39,
+          "same_reversal": 30,
+          "same_reversal_material": 0
+        }
+      },
+      "75": {
+        "geometry": {
+          "both_changed": 1,
+          "same_reversal": 1,
+          "same_reversal_material": 0,
+          "joint_band_primary": 0,
+          "joint_band_confirm": 0,
+          "verified_both": 0,
+          "descriptive_pairs": []
+        },
+        "rounded": {
+          "both_changed": 0,
+          "same_reversal": 0,
+          "same_reversal_material": 0
+        },
+        "minus1": {
+          "both_changed": 7,
+          "same_reversal": 3,
+          "same_reversal_material": 0
+        },
+        "plus1": {
+          "both_changed": 5,
+          "same_reversal": 3,
+          "same_reversal_material": 0
+        },
+        "old_all": {
+          "both_changed": 2,
+          "same_reversal": 2,
+          "same_reversal_material": 0
+        }
+      }
+    },
+    "pascal": {
+      "50": {
+        "geometry": {
+          "both_changed": 29,
+          "same_reversal": 29,
+          "same_reversal_material": 0,
+          "joint_band_primary": 0,
+          "joint_band_confirm": 0,
+          "verified_both": 0,
+          "descriptive_pairs": []
+        },
+        "rounded": {
+          "both_changed": 29,
+          "same_reversal": 29,
+          "same_reversal_material": 0
+        },
+        "minus1": {
+          "both_changed": 26,
+          "same_reversal": 25,
+          "same_reversal_material": 0
+        },
+        "plus1": {
+          "both_changed": 33,
+          "same_reversal": 31,
+          "same_reversal_material": 0
+        },
+        "old_all": {
+          "both_changed": 63,
+          "same_reversal": 61,
+          "same_reversal_material": 9
+        }
+      },
+      "75": {
+        "geometry": {
+          "both_changed": 43,
+          "same_reversal": 42,
+          "same_reversal_material": 12,
+          "joint_band_primary": 0,
+          "joint_band_confirm": 0,
+          "verified_both": 0,
+          "descriptive_pairs": [
+            "retina50 / yunet",
+            "scrfd05plain / yolo5m",
+            "scrfd10 / y5s",
+            "scrfd10 / yolo5m",
+            "scrfd25 / yolo5m",
+            "scrfd34 / yolo5m",
+            "scrfd34plain / yolo5m",
+            "y5s / yolo12l",
+            "yolo11s / yolo5m",
+            "yolo12l / yolo5m",
+            "yolo5m / yolo8n",
+            "yolo5m / ys10"
+          ]
+        },
+        "rounded": {
+          "both_changed": 43,
+          "same_reversal": 42,
+          "same_reversal_material": 12
+        },
+        "minus1": {
+          "both_changed": 43,
+          "same_reversal": 33,
+          "same_reversal_material": 5
+        },
+        "plus1": {
+          "both_changed": 55,
+          "same_reversal": 53,
+          "same_reversal_material": 12
+        },
+        "old_all": {
+          "both_changed": 74,
+          "same_reversal": 73,
+          "same_reversal_material": 26
+        }
+      }
+    }
+  }
+}

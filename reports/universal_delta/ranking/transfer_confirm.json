@@ -1,0 +1,2949 @@
+{
+  "lock": "67f90216f1b3ce33864fdc56e6053dd968718ab814b3ed2d94bcf9b4a447f8f3",
+  "macro": {
+    "50": {
+      "robust": {
+        "pp": 0.0042876422264493085,
+        "ci95": [
+          -0.009783337529252282,
+          0.022340564756969206
+        ]
+      },
+      "same_grid": {
+        "pp": -0.002462869631231138,
+        "ci95": [
+          -0.019133709372968197,
+          0.017392960234456523
+        ]
+      },
+      "same_nominal": {
+        "pp": -0.003543781780925454,
+        "ci95": [
+          -0.020393276542784312,
+          0.01656384284712291
+        ]
+      },
+      "same_median": {
+        "pp": -0.001957178646176061,
+        "ci95": [
+          -0.018281828795200277,
+          0.01733985014664145
+        ]
+      },
+      "robust-same_grid": {
+        "pp": 0.0067505118576804465,
+        "ci95": [
+          0.001314484625823125,
+          0.014288591093717787
+        ]
+      },
+      "robust-same_nominal": {
+        "pp": 0.007831424007374762,
+        "ci95": [
+          0.0018027021743016974,
+          0.015401999915978529
+        ]
+      },
+      "robust-same_median": {
+        "pp": 0.006244820872625369,
+        "ci95": [
+          0.0011025892028061325,
+          0.013433615173736153
+        ]
+      }
+    },
+    "75": {
+      "robust": {
+        "pp": 0.16021918803768367,
+        "ci95": [
+          0.10782581629285289,
+          0.23580519869716654
+        ]
+      },
+      "same_grid": {
+        "pp": 0.2963801401100243,
+        "ci95": [
+          0.21692854333922018,
+          0.40528735169222035
+        ]
+      },
+      "same_nominal": {
+        "pp": 0.29553363611601835,
+        "ci95": [
+          0.2158377876029228,
+          0.4046321796182736
+        ]
+      },
+      "same_median": {
+        "pp": 0.28955237616015733,
+        "ci95": [
+          0.21150850884330177,
+          0.39929312200049716
+        ]
+      },
+      "robust-same_grid": {
+        "pp": -0.1361609520723406,
+        "ci95": [
+          -0.2001378094729653,
+          -0.08745562054972512
+        ]
+      },
+      "robust-same_nominal": {
+        "pp": -0.13531444807833468,
+        "ci95": [
+          -0.19932336102723736,
+          -0.08660895078535154
+        ]
+      },
+      "robust-same_median": {
+        "pp": -0.12933318812247366,
+        "ci95": [
+          -0.1904711822418173,
+          -0.08182568585683063
+        ]
+      }
+    }
+  },
+  "domains": {
+    "afw": {
+      "50": {
+        "median": {
+          "pp": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "y7s": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            }
+          }
+        },
+        "grid": {
+          "pp": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "y7s": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            }
+          }
+        },
+        "nominal": {
+          "pp": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "y7s": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            }
+          }
+        },
+        "robust": {
+          "pp": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "y7s": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            }
+          },
+          "paired": {
+            "pp": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "same_median": {
+          "pp": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "y7s": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            }
+          },
+          "paired": {
+            "pp": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "same_grid": {
+          "pp": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "y7s": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            }
+          },
+          "paired": {
+            "pp": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "same_nominal": {
+          "pp": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "y7s": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            }
+          },
+          "paired": {
+            "pp": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "75": {
+        "median": {
+          "pp": 0.612502758542137,
+          "minimum": 0.4383678261730136,
+          "maximum": 0.737297633677483,
+          "positive": 11,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 1.6335363121032698,
+              "minimum": 0.7124276839702377,
+              "maximum": 2.32206497805237,
+              "min_witness": "-1/2",
+              "max_witness": "254815103717/703556288512",
+              "states": 19,
+              "strict": true,
+              "radius": null
+            },
+            "y7s": {
+              "nominal": 0.5504493122931864,
+              "minimum": 0.0,
+              "maximum": 1.647920770313351,
+              "min_witness": "-89773783069062011/461591724733497344",
+              "max_witness": "-1/2",
+              "states": 19,
+              "strict": true,
+              "radius": 0.11723231383082078,
+              "boundary": "98591756675/840994717696",
+              "attained": true,
+              "witness": "-98591756675/840994717696",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 1.5100036131490153,
+              "minimum": 0.9166037399754803,
+              "maximum": 2.025360954834021,
+              "min_witness": "-41577301473117635/95861599872483328",
+              "max_witness": "33453931149/71354859520",
+              "states": 29,
+              "strict": true,
+              "radius": null
+            }
+          }
+        },
+        "grid": {
+          "pp": 0.47554122675486865,
+          "minimum": 0.353494589035036,
+          "maximum": 0.6357506153980005,
+          "positive": 10,
+          "negative": 4,
+          "active_predictions": {
+            "y7": {
+              "nominal": 1.8224256976447206,
+              "minimum": 0.7124276839702377,
+              "maximum": 2.5694403788896896,
+              "min_witness": "-1/2",
+              "max_witness": "42817235275938181/1412620680068562944",
+              "states": 19,
+              "strict": true,
+              "radius": null
+            },
+            "y7s": {
+              "nominal": 0.5504493122931864,
+              "minimum": 0.0,
+              "maximum": 1.258486409273126,
+              "min_witness": "-126286409732551547/461591724733497344",
+              "max_witness": "311099417553/686277263360",
+              "states": 15,
+              "strict": true,
+              "radius": 0.11723231383082078,
+              "boundary": "98591756675/840994717696",
+              "attained": true,
+              "witness": "-98591756675/840994717696",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 1.5100036131490153,
+              "minimum": 1.3171047535564142,
+              "maximum": 2.025360954834021,
+              "min_witness": "-10143025012588236749/26023653648171827200",
+              "max_witness": "33453931149/71354859520",
+              "states": 29,
+              "strict": true,
+              "radius": null
+            }
+          }
+        },
+        "nominal": {
+          "pp": 0.7092173655364195,
+          "minimum": 0.4068615298033007,
+          "maximum": 0.8337541400988786,
+          "positive": 11,
+          "negative": 5,
+          "active_predictions": {
+            "y7": {
+              "nominal": 1.8224256976447206,
+              "minimum": 0.7124276839702377,
+              "maximum": 2.7583297644311404,
+              "min_witness": "-1/2",
+              "max_witness": "28003309207771929/355416000254443520",
+              "states": 19,
+              "strict": true,
+              "radius": null
+            },
+            "y7s": {
+              "nominal": 0.5504493122931864,
+              "minimum": 0.0,
+              "maximum": 1.258486409273126,
+              "min_witness": "-1/2",
+              "max_witness": "311099417553/686277263360",
+              "states": 13,
+              "strict": true,
+              "radius": 0.11723231383082078,
+              "boundary": "98591756675/840994717696",
+              "attained": true,
+              "witness": "-98591756675/840994717696",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 1.5100036131490153,
+              "minimum": 1.3171047535564142,
+              "maximum": 2.025360954834021,
+              "min_witness": "-9761819148601344749/26023653648171827200",
+              "max_witness": "33453931149/71354859520",
+              "states": 29,
+              "strict": true,
+              "radius": null
+            }
+          }
+        },
+        "robust": {
+          "pp": 0.19784136084177195,
+          "minimum": 0.1017632078380023,
+          "maximum": 0.28004178526741363,
+          "positive": 3,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 1.109998013674483,
+              "minimum": 0.15197568389057903,
+              "maximum": 2.32206497805237,
+              "min_witness": "-3198393481987800295/9740060845863993344",
+              "max_witness": "262424194411406943/982886427514765312",
+              "states": 23,
+              "strict": true,
+              "radius": null
+            },
+            "y7s": {
+              "nominal": 0.5504493122931864,
+              "minimum": 0.0,
+              "maximum": 0.7781782194399582,
+              "min_witness": "-1/2",
+              "max_witness": "1022361336633853661/11542115945747709952",
+              "states": 17,
+              "strict": true,
+              "radius": 0.11723231383082078,
+              "boundary": "98591756675/840994717696",
+              "attained": true,
+              "witness": "-98591756675/840994717696",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.9503485845921134,
+              "minimum": 0.1579873328641792,
+              "maximum": 1.2729015289662726,
+              "min_witness": "463415870870055851/1295496587106713600",
+              "max_witness": "-374150967074081599/2781898194033049600",
+              "states": 31,
+              "strict": true,
+              "radius": null
+            }
+          },
+          "paired": {
+            "pp": 0.19784136084177198,
+            "ci95": [
+              0.06142758216220279,
+              0.4217166905089399
+            ]
+          }
+        },
+        "same_median": {
+          "pp": 0.28911071392747145,
+          "minimum": 0.20796036400313986,
+          "maximum": 0.423959627610752,
+          "positive": 3,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 1.6335363121032698,
+              "minimum": 0.7124276839702377,
+              "maximum": 2.32206497805237,
+              "min_witness": "-1/2",
+              "max_witness": "254815103717/703556288512",
+              "states": 19,
+              "strict": true,
+              "radius": null
+            },
+            "y7s": {
+              "nominal": 0.5504493122931864,
+              "minimum": 0.0,
+              "maximum": 1.647920770313351,
+              "min_witness": "-89773783069062011/461591724733497344",
+              "max_witness": "-1/2",
+              "states": 19,
+              "strict": true,
+              "radius": 0.11723231383082078,
+              "boundary": "98591756675/840994717696",
+              "attained": true,
+              "witness": "-98591756675/840994717696",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 1.5100036131490153,
+              "minimum": 0.9166037399754803,
+              "maximum": 2.025360954834021,
+              "min_witness": "-41577301473117635/95861599872483328",
+              "max_witness": "33453931149/71354859520",
+              "states": 29,
+              "strict": true,
+              "radius": null
+            }
+          },
+          "paired": {
+            "pp": 0.28911071392747145,
+            "ci95": [
+              0.11058354570833061,
+              0.5703777680924881
+            ]
+          }
+        },
+        "same_grid": {
+          "pp": 0.29960456867977425,
+          "minimum": 0.18592428839350364,
+          "maximum": 0.423959627610752,
+          "positive": 3,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 1.8224256976447206,
+              "minimum": 0.7124276839702377,
+              "maximum": 2.5694403788896896,
+              "min_witness": "-1/2",
+              "max_witness": "42817235275938181/1412620680068562944",
+              "states": 19,
+              "strict": true,
+              "radius": null
+            },
+            "y7s": {
+              "nominal": 0.5504493122931864,
+              "minimum": 0.0,
+              "maximum": 1.258486409273126,
+              "min_witness": "-126286409732551547/461591724733497344",
+              "max_witness": "311099417553/686277263360",
+              "states": 15,
+              "strict": true,
+              "radius": 0.11723231383082078,
+              "boundary": "98591756675/840994717696",
+              "attained": true,
+              "witness": "-98591756675/840994717696",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 1.5100036131490153,
+              "minimum": 1.3171047535564142,
+              "maximum": 2.025360954834021,
+              "min_witness": "-10143025012588236749/26023653648171827200",
+              "max_witness": "33453931149/71354859520",
+              "states": 29,
+              "strict": true,
+              "radius": null
+            }
+          },
+          "paired": {
+            "pp": 0.2996045686797743,
+            "ci95": [
+              0.11781976071348077,
+              0.5924370444114192
+            ]
+          }
+        },
+        "same_nominal": {
+          "pp": 0.29960456867977425,
+          "minimum": 0.18592428839350364,
+          "maximum": 0.423959627610752,
+          "positive": 3,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 1.8224256976447206,
+              "minimum": 0.7124276839702377,
+              "maximum": 2.7583297644311404,
+              "min_witness": "-1/2",
+              "max_witness": "28003309207771929/355416000254443520",
+              "states": 19,
+              "strict": true,
+              "radius": null
+            },
+            "y7s": {
+              "nominal": 0.5504493122931864,
+              "minimum": 0.0,
+              "maximum": 1.258486409273126,
+              "min_witness": "-1/2",
+              "max_witness": "311099417553/686277263360",
+              "states": 13,
+              "strict": true,
+              "radius": 0.11723231383082078,
+              "boundary": "98591756675/840994717696",
+              "attained": true,
+              "witness": "-98591756675/840994717696",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 1.5100036131490153,
+              "minimum": 1.3171047535564142,
+              "maximum": 2.025360954834021,
+              "min_witness": "-9761819148601344749/26023653648171827200",
+              "max_witness": "33453931149/71354859520",
+              "states": 29,
+              "strict": true,
+              "radius": null
+            }
+          },
+          "paired": {
+            "pp": 0.2996045686797743,
+            "ci95": [
+              0.11781976071348077,
+              0.5924370444114192
+            ]
+          }
+        }
+      }
+    },
+    "pascal": {
+      "50": {
+        "median": {
+          "pp": 0.058870444036185646,
+          "minimum": 0.009150117659973804,
+          "maximum": 0.09823545233300436,
+          "positive": 3,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.20528455469302287,
+              "min_witness": "-1/2",
+              "max_witness": "784723221757/1684308492288",
+              "states": 5,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "-57431024387/1684308492288",
+              "value": 0.0
+            },
+            "y7s": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.1975122261115132,
+              "min_witness": "-1/2",
+              "max_witness": "348307823061/851389972480",
+              "states": 5,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "-77387163179/851389972480",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.3991712981491986,
+              "minimum": 0.013965955710929734,
+              "maximum": 0.41313725386012834,
+              "min_witness": "-1/2",
+              "max_witness": "-89830332172618757/549294979026518016",
+              "states": 9,
+              "strict": true,
+              "radius": null
+            }
+          }
+        },
+        "grid": {
+          "pp": 0.06141654701516662,
+          "minimum": 0.019248237943544508,
+          "maximum": 0.09574784043142207,
+          "positive": 4,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.20528455469302287,
+              "min_witness": "-1/2",
+              "max_witness": "784723221757/1684308492288",
+              "states": 5,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "-57431024387/1684308492288",
+              "value": 0.0
+            },
+            "y7s": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.1975122261115132,
+              "min_witness": "-1/2",
+              "max_witness": "348307823061/851389972480",
+              "states": 5,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "-77387163179/851389972480",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.41313725386012834,
+              "minimum": 0.013965955710929734,
+              "maximum": 0.41313725386012834,
+              "min_witness": "-1/2",
+              "max_witness": "-72128443200084485/549294979026518016",
+              "states": 9,
+              "strict": true,
+              "radius": null
+            }
+          }
+        },
+        "nominal": {
+          "pp": 0.06802056169615946,
+          "minimum": 0.020563236661928812,
+          "maximum": 0.0931441915756194,
+          "positive": 4,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.20528455469302287,
+              "min_witness": "-1/2",
+              "max_witness": "784723221757/1684308492288",
+              "states": 5,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "-57431024387/1684308492288",
+              "value": 0.0
+            },
+            "y7s": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.1975122261115132,
+              "min_witness": "-1/2",
+              "max_witness": "348307823061/851389972480",
+              "states": 5,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "-77387163179/851389972480",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.41313725386012834,
+              "minimum": 0.013965955710929734,
+              "maximum": 0.41313725386012834,
+              "min_witness": "-1/2",
+              "max_witness": "-64082130030750725/549294979026518016",
+              "states": 9,
+              "strict": true,
+              "radius": null
+            }
+          }
+        },
+        "robust": {
+          "pp": 0.044352366461022065,
+          "minimum": 0.0,
+          "maximum": 0.044352366461022065,
+          "positive": 1,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.20528455469302287,
+              "min_witness": "-1/2",
+              "max_witness": "784723221757/1684308492288",
+              "states": 5,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "-57431024387/1684308492288",
+              "value": 0.0
+            },
+            "y7s": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.1975122261115132,
+              "min_witness": "-1/2",
+              "max_witness": "348307823061/851389972480",
+              "states": 5,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "-77387163179/851389972480",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.3991712981491986,
+              "minimum": 0.0,
+              "maximum": 0.3991712981491986,
+              "min_witness": "-677295513965278197/1692395888955097088",
+              "max_witness": "-403151005863558509/11245517856105824256",
+              "states": 13,
+              "strict": true,
+              "radius": 0.2730774082703775,
+              "boundary": "188878401697/691666157568",
+              "attained": false,
+              "witness": "534711480481/1383332315136",
+              "value": 0.0
+            }
+          },
+          "paired": {
+            "pp": 0.044352366461022065,
+            "ci95": [
+              0.0,
+              0.11314101680425769
+            ]
+          }
+        },
+        "same_median": {
+          "pp": 0.04435236646102207,
+          "minimum": 0.0015517728567699704,
+          "maximum": 0.0667299653946074,
+          "positive": 1,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.20528455469302287,
+              "min_witness": "-1/2",
+              "max_witness": "784723221757/1684308492288",
+              "states": 5,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "-57431024387/1684308492288",
+              "value": 0.0
+            },
+            "y7s": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.1975122261115132,
+              "min_witness": "-1/2",
+              "max_witness": "348307823061/851389972480",
+              "states": 5,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "-77387163179/851389972480",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.3991712981491986,
+              "minimum": 0.013965955710929734,
+              "maximum": 0.41313725386012834,
+              "min_witness": "-1/2",
+              "max_witness": "-89830332172618757/549294979026518016",
+              "states": 9,
+              "strict": true,
+              "radius": null
+            }
+          },
+          "paired": {
+            "pp": 0.044352366461022065,
+            "ci95": [
+              0.0,
+              0.11314101680425769
+            ]
+          }
+        },
+        "same_grid": {
+          "pp": 0.04590413931779204,
+          "minimum": 0.0015517728567699704,
+          "maximum": 0.0667299653946074,
+          "positive": 1,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.20528455469302287,
+              "min_witness": "-1/2",
+              "max_witness": "784723221757/1684308492288",
+              "states": 5,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "-57431024387/1684308492288",
+              "value": 0.0
+            },
+            "y7s": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.1975122261115132,
+              "min_witness": "-1/2",
+              "max_witness": "348307823061/851389972480",
+              "states": 5,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "-77387163179/851389972480",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.41313725386012834,
+              "minimum": 0.013965955710929734,
+              "maximum": 0.41313725386012834,
+              "min_witness": "-1/2",
+              "max_witness": "-72128443200084485/549294979026518016",
+              "states": 9,
+              "strict": true,
+              "radius": null
+            }
+          },
+          "paired": {
+            "pp": 0.04590413931779203,
+            "ci95": [
+              0.0,
+              0.11743296363781183
+            ]
+          }
+        },
+        "same_nominal": {
+          "pp": 0.04590413931779204,
+          "minimum": 0.0015517728567699704,
+          "maximum": 0.0667299653946074,
+          "positive": 1,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.20528455469302287,
+              "min_witness": "-1/2",
+              "max_witness": "784723221757/1684308492288",
+              "states": 5,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "-57431024387/1684308492288",
+              "value": 0.0
+            },
+            "y7s": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.1975122261115132,
+              "min_witness": "-1/2",
+              "max_witness": "348307823061/851389972480",
+              "states": 5,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "-77387163179/851389972480",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.41313725386012834,
+              "minimum": 0.013965955710929734,
+              "maximum": 0.41313725386012834,
+              "min_witness": "-1/2",
+              "max_witness": "-64082130030750725/549294979026518016",
+              "states": 9,
+              "strict": true,
+              "radius": null
+            }
+          },
+          "paired": {
+            "pp": 0.04590413931779203,
+            "ci95": [
+              0.0,
+              0.11743296363781183
+            ]
+          }
+        }
+      },
+      "75": {
+        "median": {
+          "pp": 1.851643846141711,
+          "minimum": 1.6975531987949293,
+          "maximum": 2.0835389388714844,
+          "positive": 24,
+          "negative": 1,
+          "active_predictions": {
+            "y7": {
+              "nominal": 3.1471085487024757,
+              "minimum": 2.4453959151507503,
+              "maximum": 3.803076369461948,
+              "min_witness": "-2887155733395181315/14338675825244110848",
+              "max_witness": "9342386327550663307/28754360440914182144",
+              "states": 133,
+              "strict": true,
+              "radius": null
+            },
+            "y7s": {
+              "nominal": 2.957139748376439,
+              "minimum": 2.5525897180033956,
+              "maximum": 3.391251120256129,
+              "min_witness": "-6364357926163055703/22894423187451805696",
+              "max_witness": "124085654927620720357/454079195217323884544",
+              "states": 125,
+              "strict": true,
+              "radius": null
+            },
+            "yolo8n": {
+              "nominal": 4.746396699353523,
+              "minimum": 3.6047569005178204,
+              "maximum": 5.208618372111417,
+              "min_witness": "156040555211582519/443624938620846080",
+              "max_witness": "-47480542396544945/114002008707170304",
+              "states": 153,
+              "strict": true,
+              "radius": null
+            }
+          }
+        },
+        "grid": {
+          "pp": 1.683630245971123,
+          "minimum": 1.4525593116944713,
+          "maximum": 1.907315039192047,
+          "positive": 13,
+          "negative": 4,
+          "active_predictions": {
+            "y7": {
+              "nominal": 3.2761619280289365,
+              "minimum": 2.5710385968649305,
+              "maximum": 3.8502554464013574,
+              "min_witness": "-853499514198952759/4883704390025216000",
+              "max_witness": "10087743735507747915/28918297133047349248",
+              "states": 129,
+              "strict": true,
+              "radius": null
+            },
+            "y7s": {
+              "nominal": 2.4120818668643667,
+              "minimum": 1.9851703995885188,
+              "maximum": 3.0269260751960596,
+              "min_witness": "-63919996116864814417/189652937928535703552",
+              "max_witness": "35731693860632249761/181801515219262898176",
+              "states": 125,
+              "strict": true,
+              "radius": null
+            },
+            "yolo8n": {
+              "nominal": 5.1198634399858935,
+              "minimum": 3.9444424393889737,
+              "maximum": 5.911659239354359,
+              "min_witness": "76126337771561509/220935419808710656",
+              "max_witness": "-1/2",
+              "states": 159,
+              "strict": true,
+              "radius": null
+            }
+          }
+        },
+        "nominal": {
+          "pp": 2.0618001308568825,
+          "minimum": 1.8357162164395329,
+          "maximum": 2.4149269480334876,
+          "positive": 17,
+          "negative": 7,
+          "active_predictions": {
+            "y7": {
+              "nominal": 3.2761619280289365,
+              "minimum": 3.0069602888620537,
+              "maximum": 4.092439807565433,
+              "min_witness": "-1/2",
+              "max_witness": "25742801932712096621/55278224944113123328",
+              "states": 121,
+              "strict": true,
+              "radius": null
+            },
+            "y7s": {
+              "nominal": 2.3511335792959427,
+              "minimum": 1.6318120454166065,
+              "maximum": 2.876790654533564,
+              "min_witness": "-26732667892878593099/135863536708010639360",
+              "max_witness": "764571908093411269/5580250424130142208",
+              "states": 121,
+              "strict": true,
+              "radius": null
+            },
+            "yolo8n": {
+              "nominal": 5.1198634399858935,
+              "minimum": 4.03074757432271,
+              "maximum": 6.160634658117521,
+              "min_witness": "451271600616832649/1284765558801170432",
+              "max_witness": "-14778529891834093141/31033674935371300864",
+              "states": 157,
+              "strict": true,
+              "radius": null
+            }
+          }
+        },
+        "robust": {
+          "pp": 0.4396669997966885,
+          "minimum": 0.3846606546663419,
+          "maximum": 0.515222788370008,
+          "positive": 3,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 2.6142101821716137,
+              "minimum": 1.2892345201574926,
+              "maximum": 2.8045434586636215,
+              "min_witness": "-1/2",
+              "max_witness": "-9179675321242172049/113772939598209482752",
+              "states": 139,
+              "strict": true,
+              "radius": null
+            },
+            "y7s": {
+              "nominal": 1.017870947878663,
+              "minimum": 0.5116725921629657,
+              "maximum": 1.310316421751085,
+              "min_witness": "233320295202810761/572811456030965760",
+              "max_witness": "34432487459158357/548186576045244416",
+              "states": 131,
+              "strict": true,
+              "radius": null
+            },
+            "yolo8n": {
+              "nominal": 2.140962433145063,
+              "minimum": 1.8339135332807626,
+              "maximum": 3.309031552964351,
+              "min_witness": "-1807588767770449815/25574881955953770496",
+              "max_witness": "-106458969075216455/280046590847090688",
+              "states": 153,
+              "strict": true,
+              "radius": null
+            }
+          },
+          "paired": {
+            "pp": 0.439666999796689,
+            "ci95": [
+              0.2955106529393465,
+              0.6351266983222983
+            ]
+          }
+        },
+        "same_median": {
+          "pp": 0.8665023164325534,
+          "minimum": 0.7653590252437179,
+          "maximum": 0.925767942168843,
+          "positive": 3,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 3.1471085487024757,
+              "minimum": 2.4453959151507503,
+              "maximum": 3.803076369461948,
+              "min_witness": "-2887155733395181315/14338675825244110848",
+              "max_witness": "9342386327550663307/28754360440914182144",
+              "states": 133,
+              "strict": true,
+              "radius": null
+            },
+            "y7s": {
+              "nominal": 2.957139748376439,
+              "minimum": 2.5525897180033956,
+              "maximum": 3.391251120256129,
+              "min_witness": "-6364357926163055703/22894423187451805696",
+              "max_witness": "124085654927620720357/454079195217323884544",
+              "states": 125,
+              "strict": true,
+              "radius": null
+            },
+            "yolo8n": {
+              "nominal": 4.746396699353523,
+              "minimum": 3.6047569005178204,
+              "maximum": 5.208618372111417,
+              "min_witness": "156040555211582519/443624938620846080",
+              "max_witness": "-47480542396544945/114002008707170304",
+              "states": 153,
+              "strict": true,
+              "radius": null
+            }
+          },
+          "paired": {
+            "pp": 0.8665023164325534,
+            "ci95": [
+              0.6189839408585474,
+              1.1821585850340703
+            ]
+          }
+        },
+        "same_grid": {
+          "pp": 0.8848872597147271,
+          "minimum": 0.783085220516396,
+          "maximum": 0.9560800384206788,
+          "positive": 3,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 3.2761619280289365,
+              "minimum": 2.5710385968649305,
+              "maximum": 3.8502554464013574,
+              "min_witness": "-853499514198952759/4883704390025216000",
+              "max_witness": "10087743735507747915/28918297133047349248",
+              "states": 129,
+              "strict": true,
+              "radius": null
+            },
+            "y7s": {
+              "nominal": 2.4120818668643667,
+              "minimum": 1.9851703995885188,
+              "maximum": 3.0269260751960596,
+              "min_witness": "-63919996116864814417/189652937928535703552",
+              "max_witness": "35731693860632249761/181801515219262898176",
+              "states": 125,
+              "strict": true,
+              "radius": null
+            },
+            "yolo8n": {
+              "nominal": 5.1198634399858935,
+              "minimum": 3.9444424393889737,
+              "maximum": 5.911659239354359,
+              "min_witness": "76126337771561509/220935419808710656",
+              "max_witness": "-1/2",
+              "states": 159,
+              "strict": true,
+              "radius": null
+            }
+          },
+          "paired": {
+            "pp": 0.8848872597147273,
+            "ci95": [
+              0.6357572621420557,
+              1.201517381907065
+            ]
+          }
+        },
+        "same_nominal": {
+          "pp": 0.8815012437387038,
+          "minimum": 0.8034809521451871,
+          "maximum": 0.9753477816718833,
+          "positive": 3,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 3.2761619280289365,
+              "minimum": 3.0069602888620537,
+              "maximum": 4.092439807565433,
+              "min_witness": "-1/2",
+              "max_witness": "25742801932712096621/55278224944113123328",
+              "states": 121,
+              "strict": true,
+              "radius": null
+            },
+            "y7s": {
+              "nominal": 2.3511335792959427,
+              "minimum": 1.6318120454166065,
+              "maximum": 2.876790654533564,
+              "min_witness": "-26732667892878593099/135863536708010639360",
+              "max_witness": "764571908093411269/5580250424130142208",
+              "states": 121,
+              "strict": true,
+              "radius": null
+            },
+            "yolo8n": {
+              "nominal": 5.1198634399858935,
+              "minimum": 4.03074757432271,
+              "maximum": 6.160634658117521,
+              "min_witness": "451271600616832649/1284765558801170432",
+              "max_witness": "-14778529891834093141/31033674935371300864",
+              "states": 157,
+              "strict": true,
+              "radius": null
+            }
+          },
+          "paired": {
+            "pp": 0.8815012437387036,
+            "ci95": [
+              0.630999056966954,
+              1.1978708788673238
+            ]
+          }
+        }
+      }
+    },
+    "mmd": {
+      "50": {
+        "median": {
+          "pp": -0.09877549202728596,
+          "minimum": -0.17968914484360343,
+          "maximum": -0.054289791604567234,
+          "positive": 1,
+          "negative": 12,
+          "active_predictions": {
+            "y7": {
+              "nominal": -0.15631990728451228,
+              "minimum": -0.46993820163418576,
+              "maximum": -0.05964674806822501,
+              "min_witness": "-1/2",
+              "max_witness": "1205608678705/9723101577216",
+              "states": 25,
+              "strict": true,
+              "radius": null
+            },
+            "y7s": {
+              "nominal": -0.16753412056257844,
+              "minimum": -0.22738667887200847,
+              "maximum": -0.07650539168430015,
+              "min_witness": "-1/2",
+              "max_witness": "4558793963/26657193984",
+              "states": 29,
+              "strict": true,
+              "radius": null
+            },
+            "yolo8n": {
+              "nominal": -0.30770271548799144,
+              "minimum": -0.33987354666090397,
+              "maximum": -0.17845794519691083,
+              "min_witness": "-66608928441/314500710400",
+              "max_witness": "60199016929/240143695872",
+              "states": 27,
+              "strict": true,
+              "radius": null
+            }
+          }
+        },
+        "grid": {
+          "pp": -0.08099165765938865,
+          "minimum": -0.15948769283030204,
+          "maximum": -0.05226633396477007,
+          "positive": 5,
+          "negative": 9,
+          "active_predictions": {
+            "y7": {
+              "nominal": -0.15631990728451228,
+              "minimum": -0.46993820163418576,
+              "maximum": -0.05964674806822501,
+              "min_witness": "-1/2",
+              "max_witness": "1452484304689/9723101577216",
+              "states": 25,
+              "strict": true,
+              "radius": null
+            },
+            "y7s": {
+              "nominal": -0.16753412056257844,
+              "minimum": -0.19541597829535817,
+              "maximum": -0.07650539168430015,
+              "min_witness": "-642233446673/4098998009856",
+              "max_witness": "341542571/26657193984",
+              "states": 31,
+              "strict": true,
+              "radius": null
+            },
+            "yolo8n": {
+              "nominal": -0.33987354666090397,
+              "minimum": -0.3939635123393117,
+              "maximum": -0.17845794519691083,
+              "min_witness": "-1/2",
+              "max_witness": "75677028577/240143695872",
+              "states": 29,
+              "strict": true,
+              "radius": null
+            }
+          }
+        },
+        "nominal": {
+          "pp": -0.10459658143774893,
+          "minimum": -0.22382054454829048,
+          "maximum": -0.058564207089427264,
+          "positive": 4,
+          "negative": 11,
+          "active_predictions": {
+            "y7": {
+              "nominal": -0.3251743109407812,
+              "minimum": -0.533959739437222,
+              "maximum": -0.15631990728451228,
+              "min_witness": "-1/2",
+              "max_witness": "34336735623/291553280000",
+              "states": 25,
+              "strict": true,
+              "radius": null
+            },
+            "y7s": {
+              "nominal": -0.07650539168430015,
+              "minimum": -0.19541597829535817,
+              "maximum": -0.07650539168430015,
+              "min_witness": "-642233446673/4098998009856",
+              "max_witness": "-1584856213/26657193984",
+              "states": 33,
+              "strict": true,
+              "radius": null
+            },
+            "yolo8n": {
+              "nominal": -0.33987354666090397,
+              "minimum": -0.39732991588382305,
+              "maximum": -0.17845794519691083,
+              "min_witness": "-5861352777/14413266944",
+              "max_witness": "82712488417/240143695872",
+              "states": 29,
+              "strict": true,
+              "radius": null
+            }
+          }
+        },
+        "robust": {
+          "pp": -0.027201797555224838,
+          "minimum": -0.03963316665898336,
+          "maximum": -0.009153540200733255,
+          "positive": 0,
+          "negative": 3,
+          "active_predictions": {
+            "y7": {
+              "nominal": -0.05964674806822501,
+              "minimum": -0.2995370680554359,
+              "maximum": -0.0256372428853453,
+              "min_witness": "-1/2",
+              "max_witness": "20529131345/218425229312",
+              "states": 19,
+              "strict": true,
+              "radius": null
+            },
+            "y7s": {
+              "nominal": -0.07306971753200031,
+              "minimum": -0.10438724941707989,
+              "maximum": 0.027881857732779736,
+              "min_witness": "-642233446673/4098998009856",
+              "max_witness": "418542405487/4098998009856",
+              "states": 37,
+              "strict": true,
+              "radius": 0.10210846760125741,
+              "boundary": "418542405487/4098998009856",
+              "attained": true,
+              "witness": "418542405487/4098998009856",
+              "value": 0.027881857732779736
+            },
+            "yolo8n": {
+              "nominal": -0.17845794519691083,
+              "minimum": -0.22885290096824207,
+              "maximum": 0.0,
+              "min_witness": "-1408249751/4550344704",
+              "max_witness": "103233740359/314500710400",
+              "states": 27,
+              "strict": true,
+              "radius": 0.32824644570023837,
+              "boundary": "103233740359/314500710400",
+              "attained": true,
+              "witness": "103233740359/314500710400",
+              "value": 0.0
+            }
+          },
+          "paired": {
+            "pp": -0.02720179755522483,
+            "ci95": [
+              -0.05299288250619917,
+              -0.007087613330549102
+            ]
+          }
+        },
+        "same_median": {
+          "pp": -0.0521810810457263,
+          "minimum": -0.0760545561063404,
+          "maximum": -0.035659146457554816,
+          "positive": 0,
+          "negative": 3,
+          "active_predictions": {
+            "y7": {
+              "nominal": -0.15631990728451228,
+              "minimum": -0.46993820163418576,
+              "maximum": -0.05964674806822501,
+              "min_witness": "-1/2",
+              "max_witness": "1205608678705/9723101577216",
+              "states": 25,
+              "strict": true,
+              "radius": null
+            },
+            "y7s": {
+              "nominal": -0.16753412056257844,
+              "minimum": -0.22738667887200847,
+              "maximum": -0.07650539168430015,
+              "min_witness": "-1/2",
+              "max_witness": "4558793963/26657193984",
+              "states": 29,
+              "strict": true,
+              "radius": null
+            },
+            "yolo8n": {
+              "nominal": -0.30770271548799144,
+              "minimum": -0.33987354666090397,
+              "maximum": -0.17845794519691083,
+              "min_witness": "-66608928441/314500710400",
+              "max_witness": "60199016929/240143695872",
+              "states": 27,
+              "strict": true,
+              "radius": null
+            }
+          },
+          "paired": {
+            "pp": -0.05218108104572631,
+            "ci95": [
+              -0.09205316741531135,
+              -0.019813885963749087
+            ]
+          }
+        },
+        "same_grid": {
+          "pp": -0.055755617842716605,
+          "minimum": -0.07887598889632604,
+          "maximum": -0.03545016748479236,
+          "positive": 0,
+          "negative": 3,
+          "active_predictions": {
+            "y7": {
+              "nominal": -0.15631990728451228,
+              "minimum": -0.46993820163418576,
+              "maximum": -0.05964674806822501,
+              "min_witness": "-1/2",
+              "max_witness": "1452484304689/9723101577216",
+              "states": 25,
+              "strict": true,
+              "radius": null
+            },
+            "y7s": {
+              "nominal": -0.16753412056257844,
+              "minimum": -0.19541597829535817,
+              "maximum": -0.07650539168430015,
+              "min_witness": "-642233446673/4098998009856",
+              "max_witness": "341542571/26657193984",
+              "states": 31,
+              "strict": true,
+              "radius": null
+            },
+            "yolo8n": {
+              "nominal": -0.33987354666090397,
+              "minimum": -0.3939635123393117,
+              "maximum": -0.17845794519691083,
+              "min_witness": "-1/2",
+              "max_witness": "75677028577/240143695872",
+              "states": 29,
+              "strict": true,
+              "radius": null
+            }
+          },
+          "paired": {
+            "pp": -0.055755617842716584,
+            "ci95": [
+              -0.09713144465967337,
+              -0.022196903983928724
+            ]
+          }
+        },
+        "same_nominal": {
+          "pp": -0.060079266441493875,
+          "minimum": -0.08243274099649472,
+          "maximum": -0.03545016748479237,
+          "positive": 0,
+          "negative": 3,
+          "active_predictions": {
+            "y7": {
+              "nominal": -0.3251743109407812,
+              "minimum": -0.533959739437222,
+              "maximum": -0.15631990728451228,
+              "min_witness": "-1/2",
+              "max_witness": "34336735623/291553280000",
+              "states": 25,
+              "strict": true,
+              "radius": null
+            },
+            "y7s": {
+              "nominal": -0.07650539168430015,
+              "minimum": -0.19541597829535817,
+              "maximum": -0.07650539168430015,
+              "min_witness": "-642233446673/4098998009856",
+              "max_witness": "-1584856213/26657193984",
+              "states": 33,
+              "strict": true,
+              "radius": null
+            },
+            "yolo8n": {
+              "nominal": -0.33987354666090397,
+              "minimum": -0.39732991588382305,
+              "maximum": -0.17845794519691083,
+              "min_witness": "-5861352777/14413266944",
+              "max_witness": "82712488417/240143695872",
+              "states": 29,
+              "strict": true,
+              "radius": null
+            }
+          },
+          "paired": {
+            "pp": -0.06007926644149385,
+            "ci95": [
+              -0.10162402069617622,
+              -0.025424585267661556
+            ]
+          }
+        }
+      },
+      "75": {
+        "median": {
+          "pp": 0.0011343889891065986,
+          "minimum": -0.006801541445391854,
+          "maximum": 0.0038335369187828556,
+          "positive": 4,
+          "negative": 8,
+          "active_predictions": {
+            "y7": {
+              "nominal": -0.029767067277514714,
+              "minimum": -0.029767067277514714,
+              "maximum": -0.006369328305674882,
+              "min_witness": "-161299794009/451324116992",
+              "max_witness": "-27082151579729/65544164704256",
+              "states": 13,
+              "strict": true,
+              "radius": null
+            },
+            "y7s": {
+              "nominal": 0.0209232939226624,
+              "minimum": -0.007296066307497684,
+              "maximum": 0.0209232939226624,
+              "min_witness": "184984221279303029/801616922068910080",
+              "max_witness": "-6967101990287/65353933324288",
+              "states": 21,
+              "strict": true,
+              "radius": 0.15597215160864442,
+              "boundary": "64396710425/412873129984",
+              "attained": false,
+              "witness": "184984221279303029/801616922068910080",
+              "value": -0.007296066307497684
+            },
+            "yolo8n": {
+              "nominal": 0.02779015520286543,
+              "minimum": -0.026792665475531385,
+              "maximum": 0.049802524654317115,
+              "min_witness": "-68305416264790020237/185470295487023153152",
+              "max_witness": "759136755833/1532688596992",
+              "states": 23,
+              "strict": true,
+              "radius": 0.2203319900463806,
+              "boundary": "56466864970829/256280828575744",
+              "attained": true,
+              "witness": "-56466864970829/256280828575744",
+              "value": -0.019512707113793604
+            }
+          }
+        },
+        "grid": {
+          "pp": -0.0012089200602461677,
+          "minimum": -0.008337415620416158,
+          "maximum": 0.004258268931484305,
+          "positive": 3,
+          "negative": 7,
+          "active_predictions": {
+            "y7": {
+              "nominal": -0.029767067277514714,
+              "minimum": -0.029767067277514714,
+              "maximum": -0.006369328305674882,
+              "min_witness": "-2057928325307618859/20729936716605423616",
+              "max_witness": "-25417944272785/65544164704256",
+              "states": 13,
+              "strict": true,
+              "radius": null
+            },
+            "y7s": {
+              "nominal": -0.007296066307497684,
+              "minimum": -0.007296066307497684,
+              "maximum": 0.0209232939226624,
+              "min_witness": "121575070217211509/801616922068910080",
+              "max_witness": "-17306298473231/65353933324288",
+              "states": 23,
+              "strict": true,
+              "radius": 0.0022309733913555858,
+              "boundary": "921108967/412873129984",
+              "attained": true,
+              "witness": "-921108967/412873129984",
+              "value": 0.0209232939226624
+            },
+            "yolo8n": {
+              "nominal": 0.02779015520286543,
+              "minimum": -0.024296794541997735,
+              "maximum": 0.042658480030183465,
+              "min_witness": "-674765271431/1532688596992",
+              "max_witness": "22859339273/72806465536",
+              "states": 21,
+              "strict": true,
+              "radius": 0.2203319900463806,
+              "boundary": "56466864970829/256280828575744",
+              "attained": true,
+              "witness": "-56466864970829/256280828575744",
+              "value": -0.019512707113793604
+            }
+          }
+        },
+        "nominal": {
+          "pp": -0.0007239836401963342,
+          "minimum": -0.003974327009352718,
+          "maximum": 0.005186032105956696,
+          "positive": 6,
+          "negative": 8,
+          "active_predictions": {
+            "y7": {
+              "nominal": -0.029767067277514714,
+              "minimum": -0.029767067277514714,
+              "maximum": -0.010947793226598335,
+              "min_witness": "492825606618439125/20729936716605423616",
+              "max_witness": "-1/2",
+              "states": 11,
+              "strict": true,
+              "radius": null
+            },
+            "y7s": {
+              "nominal": -0.007296066307497684,
+              "minimum": -0.007296066307497684,
+              "maximum": 0.025379581503184145,
+              "min_witness": "10766310212279221/98649900294602752",
+              "max_witness": "-22029141311119/65353933324288",
+              "states": 21,
+              "strict": true,
+              "radius": 0.07449659839135558,
+              "boundary": "30757643751/412873129984",
+              "attained": true,
+              "witness": "-30757643751/412873129984",
+              "value": 0.0209232939226624
+            },
+            "yolo8n": {
+              "nominal": 0.02779015520286543,
+              "minimum": -0.024296794541997735,
+              "maximum": 0.042658480030183465,
+              "min_witness": "-674765271431/1532688596992",
+              "max_witness": "24992341193/72806465536",
+              "states": 21,
+              "strict": true,
+              "radius": 0.2203319900463806,
+              "boundary": "56466864970829/256280828575744",
+              "attained": true,
+              "witness": "-56466864970829/256280828575744",
+              "value": -0.019512707113793604
+            }
+          }
+        },
+        "robust": {
+          "pp": 0.003368391512273774,
+          "minimum": -0.0042573102726330015,
+          "maximum": 0.005450541532764908,
+          "positive": 1,
+          "negative": 1,
+          "active_predictions": {
+            "y7": {
+              "nominal": -0.024685912839438995,
+              "minimum": -0.029767067277514714,
+              "maximum": 0.0,
+              "min_witness": "-161299794009/451324116992",
+              "max_witness": "119896286695/451324116992",
+              "states": 11,
+              "strict": true,
+              "radius": 0.2656545089903211,
+              "boundary": "119896286695/451324116992",
+              "attained": true,
+              "witness": "119896286695/451324116992",
+              "value": 0.0
+            },
+            "y7s": {
+              "nominal": 0.0,
+              "minimum": -0.007296066307497684,
+              "maximum": 0.028219360230160084,
+              "min_witness": "-1271306114751/4178862800896",
+              "max_witness": "-1/2",
+              "states": 15,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "16883981806922062281/129816038600810168320",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.042658480030183465,
+              "minimum": -0.022012369451451685,
+              "maximum": 0.049802524654317115,
+              "min_witness": "-674765271431/1532688596992",
+              "max_witness": "152946441593/1532688596992",
+              "states": 23,
+              "strict": true,
+              "radius": 0.2203319900463806,
+              "boundary": "56466864970829/256280828575744",
+              "attained": true,
+              "witness": "-56466864970829/256280828575744",
+              "value": -0.010320188602835123
+            }
+          },
+          "paired": {
+            "pp": 0.003368391512273774,
+            "ci95": [
+              -0.0034294960959896817,
+              0.015446825132071393
+            ]
+          }
+        },
+        "same_median": {
+          "pp": 0.002596474280604364,
+          "minimum": -0.0032856988093416186,
+          "maximum": 0.004487441907171033,
+          "positive": 2,
+          "negative": 1,
+          "active_predictions": {
+            "y7": {
+              "nominal": -0.029767067277514714,
+              "minimum": -0.029767067277514714,
+              "maximum": -0.006369328305674882,
+              "min_witness": "-161299794009/451324116992",
+              "max_witness": "-27082151579729/65544164704256",
+              "states": 13,
+              "strict": true,
+              "radius": null
+            },
+            "y7s": {
+              "nominal": 0.0209232939226624,
+              "minimum": -0.007296066307497684,
+              "maximum": 0.0209232939226624,
+              "min_witness": "184984221279303029/801616922068910080",
+              "max_witness": "-6967101990287/65353933324288",
+              "states": 21,
+              "strict": true,
+              "radius": 0.15597215160864442,
+              "boundary": "64396710425/412873129984",
+              "attained": false,
+              "witness": "184984221279303029/801616922068910080",
+              "value": -0.007296066307497684
+            },
+            "yolo8n": {
+              "nominal": 0.02779015520286543,
+              "minimum": -0.026792665475531385,
+              "maximum": 0.049802524654317115,
+              "min_witness": "-68305416264790020237/185470295487023153152",
+              "max_witness": "759136755833/1532688596992",
+              "states": 23,
+              "strict": true,
+              "radius": 0.2203319900463806,
+              "boundary": "56466864970829/256280828575744",
+              "attained": true,
+              "witness": "-56466864970829/256280828575744",
+              "value": -0.019512707113793604
+            }
+          },
+          "paired": {
+            "pp": 0.002596474280604363,
+            "ci95": [
+              -0.007783645648232529,
+              0.021901538772663737
+            ]
+          }
+        },
+        "same_grid": {
+          "pp": 0.00102873204559547,
+          "minimum": -0.0034726063601058788,
+          "maximum": 0.0040989961882393865,
+          "positive": 1,
+          "negative": 2,
+          "active_predictions": {
+            "y7": {
+              "nominal": -0.029767067277514714,
+              "minimum": -0.029767067277514714,
+              "maximum": -0.006369328305674882,
+              "min_witness": "-2057928325307618859/20729936716605423616",
+              "max_witness": "-25417944272785/65544164704256",
+              "states": 13,
+              "strict": true,
+              "radius": null
+            },
+            "y7s": {
+              "nominal": -0.007296066307497684,
+              "minimum": -0.007296066307497684,
+              "maximum": 0.0209232939226624,
+              "min_witness": "121575070217211509/801616922068910080",
+              "max_witness": "-17306298473231/65353933324288",
+              "states": 23,
+              "strict": true,
+              "radius": 0.0022309733913555858,
+              "boundary": "921108967/412873129984",
+              "attained": true,
+              "witness": "-921108967/412873129984",
+              "value": 0.0209232939226624
+            },
+            "yolo8n": {
+              "nominal": 0.02779015520286543,
+              "minimum": -0.024296794541997735,
+              "maximum": 0.042658480030183465,
+              "min_witness": "-674765271431/1532688596992",
+              "max_witness": "22859339273/72806465536",
+              "states": 21,
+              "strict": true,
+              "radius": 0.2203319900463806,
+              "boundary": "56466864970829/256280828575744",
+              "attained": true,
+              "witness": "-56466864970829/256280828575744",
+              "value": -0.019512707113793604
+            }
+          },
+          "paired": {
+            "pp": 0.0010287320455954702,
+            "ci95": [
+              -0.008039101250909715,
+              0.013825098273382548
+            ]
+          }
+        },
+        "same_nominal": {
+          "pp": 0.0010287320455954708,
+          "minimum": -0.0030154437381791567,
+          "maximum": 0.0035630594542987912,
+          "positive": 1,
+          "negative": 2,
+          "active_predictions": {
+            "y7": {
+              "nominal": -0.029767067277514714,
+              "minimum": -0.029767067277514714,
+              "maximum": -0.010947793226598335,
+              "min_witness": "492825606618439125/20729936716605423616",
+              "max_witness": "-1/2",
+              "states": 11,
+              "strict": true,
+              "radius": null
+            },
+            "y7s": {
+              "nominal": -0.007296066307497684,
+              "minimum": -0.007296066307497684,
+              "maximum": 0.025379581503184145,
+              "min_witness": "10766310212279221/98649900294602752",
+              "max_witness": "-22029141311119/65353933324288",
+              "states": 21,
+              "strict": true,
+              "radius": 0.07449659839135558,
+              "boundary": "30757643751/412873129984",
+              "attained": true,
+              "witness": "-30757643751/412873129984",
+              "value": 0.0209232939226624
+            },
+            "yolo8n": {
+              "nominal": 0.02779015520286543,
+              "minimum": -0.024296794541997735,
+              "maximum": 0.042658480030183465,
+              "min_witness": "-674765271431/1532688596992",
+              "max_witness": "24992341193/72806465536",
+              "states": 21,
+              "strict": true,
+              "radius": 0.2203319900463806,
+              "boundary": "56466864970829/256280828575744",
+              "attained": true,
+              "witness": "-56466864970829/256280828575744",
+              "value": -0.019512707113793604
+            }
+          },
+          "paired": {
+            "pp": 0.0010287320455954702,
+            "ci95": [
+              -0.008039101250909715,
+              0.013825098273382548
+            ]
+          }
+        }
+      }
+    },
+    "oi": {
+      "50": {
+        "median": {
+          "pp": -0.16864690729602375,
+          "minimum": -0.19354182349518,
+          "maximum": 0.0037338364186613004,
+          "positive": 0,
+          "negative": 1,
+          "active_predictions": {
+            "y7": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "y7s": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            }
+          }
+        },
+        "grid": {
+          "pp": -0.16568777261298684,
+          "minimum": -0.1903201455262798,
+          "maximum": 0.024632372913292958,
+          "positive": 1,
+          "negative": 1,
+          "active_predictions": {
+            "y7": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "y7s": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            }
+          }
+        },
+        "nominal": {
+          "pp": -0.14079285641383057,
+          "minimum": -0.1903201455262798,
+          "maximum": 0.0,
+          "positive": 2,
+          "negative": 1,
+          "active_predictions": {
+            "y7": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "y7s": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            }
+          }
+        },
+        "robust": {
+          "pp": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "y7s": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            }
+          },
+          "paired": {
+            "pp": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "same_median": {
+          "pp": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "y7s": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            }
+          },
+          "paired": {
+            "pp": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "same_grid": {
+          "pp": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "y7s": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            }
+          },
+          "paired": {
+            "pp": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "same_nominal": {
+          "pp": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "y7s": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            }
+          },
+          "paired": {
+            "pp": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "75": {
+        "median": {
+          "pp": 0.05875808018096483,
+          "minimum": -0.07232411837674978,
+          "maximum": 0.524577099713051,
+          "positive": 2,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "y7s": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 1.549586776859499,
+              "min_witness": "-1/2",
+              "max_witness": "136559835608009810496278588777/305181151784248627641557450752",
+              "states": 5,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "-16030740284114503324500136599/305181151784248627641557450752",
+              "value": 0.0
+            }
+          }
+        },
+        "grid": {
+          "pp": 2.42861286636753e-17,
+          "minimum": -0.1302822891320748,
+          "maximum": 0.5110401709714436,
+          "positive": 0,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "y7s": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 1.549586776859499,
+              "min_witness": "-1/2",
+              "max_witness": "136559835608009810496278588777/305181151784248627641557450752",
+              "states": 5,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "-16030740284114503324500136599/305181151784248627641557450752",
+              "value": 0.0
+            }
+          }
+        },
+        "nominal": {
+          "pp": 0.4401898629428516,
+          "minimum": -0.037155053956129246,
+          "maximum": 0.68636326737969,
+          "positive": 2,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "y7s": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 1.549586776859499,
+              "min_witness": "-1/2",
+              "max_witness": "136559835608009810496278588777/305181151784248627641557450752",
+              "states": 5,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "-16030740284114503324500136599/305181151784248627641557450752",
+              "value": 0.0
+            }
+          }
+        },
+        "robust": {
+          "pp": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.17217630853994434,
+          "positive": 0,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "y7s": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 1.549586776859499,
+              "min_witness": "-1/2",
+              "max_witness": "136559835608009810496278588777/305181151784248627641557450752",
+              "states": 5,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "-16030740284114503324500136599/305181151784248627641557450752",
+              "value": 0.0
+            }
+          },
+          "paired": {
+            "pp": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "same_median": {
+          "pp": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.17217630853994434,
+          "positive": 0,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "y7s": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 1.549586776859499,
+              "min_witness": "-1/2",
+              "max_witness": "136559835608009810496278588777/305181151784248627641557450752",
+              "states": 5,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "-16030740284114503324500136599/305181151784248627641557450752",
+              "value": 0.0
+            }
+          },
+          "paired": {
+            "pp": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "same_grid": {
+          "pp": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.17217630853994434,
+          "positive": 0,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "y7s": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 1.549586776859499,
+              "min_witness": "-1/2",
+              "max_witness": "136559835608009810496278588777/305181151784248627641557450752",
+              "states": 5,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "-16030740284114503324500136599/305181151784248627641557450752",
+              "value": 0.0
+            }
+          },
+          "paired": {
+            "pp": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "same_nominal": {
+          "pp": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.17217630853994434,
+          "positive": 0,
+          "negative": 0,
+          "active_predictions": {
+            "y7": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "y7s": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "min_witness": "-1/2",
+              "max_witness": "-1/2",
+              "states": 3,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "0",
+              "value": 0.0
+            },
+            "yolo8n": {
+              "nominal": 0.0,
+              "minimum": 0.0,
+              "maximum": 1.549586776859499,
+              "min_witness": "-1/2",
+              "max_witness": "136559835608009810496278588777/305181151784248627641557450752",
+              "states": 5,
+              "strict": false,
+              "radius": 0.0,
+              "boundary": "0",
+              "attained": true,
+              "witness": "-16030740284114503324500136599/305181151784248627641557450752",
+              "value": 0.0
+            }
+          },
+          "paired": {
+            "pp": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    }
+  }
+}
