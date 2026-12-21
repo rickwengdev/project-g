@@ -1,0 +1,145 @@
+{
+  "projection": "9687c46b5c600abcd240df11b44ce22769899fc8b14216b0cc122ab4daa7b636",
+  "audit": "4703899d5ff1369937198cba7c61f24b36992e1ef0eb4526c747c95bd80c7c54",
+  "scope": "Transfer control after earlier checks on V2 MatchedFrequency. Same gamma-selected 480 channels. The analytic update only sees the checkpoint. A lower variance residual is not a task-level guarantee.",
+  "certificates": {
+    "variance1": {
+      "relative_rmse_before": 0.25540186057501707,
+      "relative_rmse_after": 0.1259591338348152,
+      "scale": 22.2323861086207,
+      "gap": 7.509010292262227e-12,
+      "primal": 2.6480021686345534,
+      "lower": 2.648002168627065,
+      "steps": 5
+    },
+    "variance10": {
+      "relative_rmse_before": 0.25540186057501707,
+      "relative_rmse_after": 0.033037669290481644,
+      "scale": 22.2323861086207,
+      "gap": 4.434292326604721e-09,
+      "primal": 5.250345899398361,
+      "lower": 5.250345894964079,
+      "steps": 6
+    },
+    "variance100": {
+      "relative_rmse_before": 0.25540186057501707,
+      "relative_rmse_after": 0.005861055081738917,
+      "scale": 22.2323861086207,
+      "gap": 1.4345201865793281e-09,
+      "primal": 6.534786781900179,
+      "lower": 6.534786780465646,
+      "steps": 6
+    },
+    "variance1000": {
+      "relative_rmse_before": 0.25540186057501707,
+      "relative_rmse_after": 0.0006928679678448053,
+      "scale": 22.2323861086207,
+      "gap": 1.6324990511133956e-16,
+      "primal": 6.824510854426013,
+      "lower": 6.82451085442602,
+      "steps": 7
+    }
+  },
+  "scores": {
+    "isotropic": {
+      "top1": 52.09,
+      "agreement": 68.07,
+      "logit_mse": 0.32408742362706633,
+      "vs_isotropic_pp": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "variance1": {
+      "top1": 52.239999999999995,
+      "agreement": 68.28999999999999,
+      "logit_mse": 0.3218177046110752,
+      "vs_isotropic_pp": 0.15,
+      "ci95": [
+        -0.03,
+        0.33
+      ]
+    },
+    "variance10": {
+      "top1": 52.339999999999996,
+      "agreement": 68.24,
+      "logit_mse": 0.32125544356461117,
+      "vs_isotropic_pp": 0.25,
+      "ci95": [
+        0.04,
+        0.46
+      ]
+    },
+    "variance100": {
+      "top1": 52.400000000000006,
+      "agreement": 68.37,
+      "logit_mse": 0.32100721666610477,
+      "vs_isotropic_pp": 0.31,
+      "ci95": [
+        0.08,
+        0.54
+      ]
+    },
+    "variance1000": {
+      "top1": 52.43,
+      "agreement": 68.37,
+      "logit_mse": 0.32097089558801234,
+      "vs_isotropic_pp": 0.33999999999999997,
+      "ci95": [
+        0.12,
+        0.5702499999999963
+      ]
+    },
+    "constant": {
+      "top1": 49.03,
+      "agreement": 62.25000000000001,
+      "logit_mse": 0.4090206121284601,
+      "vs_isotropic_pp": -3.06,
+      "ci95": [
+        -3.54,
+        -2.58
+      ]
+    },
+    "linear": {
+      "top1": 52.78,
+      "agreement": 68.69,
+      "logit_mse": 0.35974717355880714,
+      "vs_isotropic_pp": 0.69,
+      "ci95": [
+        0.33,
+        1.06
+      ]
+    },
+    "quadratic": {
+      "top1": 52.72,
+      "agreement": 69.11,
+      "logit_mse": 0.3177850321157156,
+      "vs_isotropic_pp": 0.63,
+      "ci95": [
+        0.41,
+        0.85
+      ]
+    },
+    "cubic": {
+      "top1": 52.28,
+      "agreement": 68.45,
+      "logit_mse": 0.32213356339264504,
+      "vs_isotropic_pp": 0.19,
+      "ci95": [
+        0.08,
+        0.31
+      ]
+    },
+    "naive": {
+      "top1": 48.82,
+      "agreement": 61.919999999999995,
+      "logit_mse": 0.41442976846780405,
+      "vs_isotropic_pp": -3.27,
+      "ci95": [
+        -3.76,
+        -2.78
+      ]
+    }
+  }
+}
