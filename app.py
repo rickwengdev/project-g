@@ -74,6 +74,8 @@ class DetectionOnly:
             self.det = delta_detector(backbone, variant.removeprefix("delta-"), coreml)
             self.threshold = threshold
             return
+        if backbone in ("m6m", "m6l"):
+            raise ValueError("此骨幹請指定 --variant delta-base、delta-plain、delta-minimax 或 delta-folded。")
         if variant.startswith("selective-"):
             from experiments.selective.deploy import detector as selective_detector
 
@@ -417,7 +419,7 @@ def main():
         "--backbone",
         choices=(
             "scrfd34", "scrfd10", "scrfd34plain", "yolo5m", "yolo11s",
-            "m6n", "m6s", "ys05", "ys25", "ys10", "yv2", "slim1",
+            "m6n", "m6s", "m6m", "m6l", "ys05", "ys25", "ys10", "yv2", "slim1",
             "scrfd05", "scrfd25", "scrfd1g", "scrfd05plain", "yolo8n", "yolo11n",
             "yolo11m", "yolo12s", "yolo12m", "yolo12l", "y7s", "y7", "y5p", "y5n", "y5s", "yunet", "retina50",
         ),

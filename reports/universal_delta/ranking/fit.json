@@ -1,0 +1,2899 @@
+{
+  "heads": "ec7820bc5fb795f3b50cff4bb5cff1fd5b2c7e1873d69743656882c6962f0f68",
+  "pins": {
+    "study.py": "eaf3e79b1a96f0591d6202c90599e23b89dbee6748ebd6d6057a40386eb57b73",
+    "curve.py": "2f95fdbaade098eaf4ee6b93b46d9a59233b42f2770ed86aff3a41d923fefc8b",
+    "events.py": "c184bca08551d62843ff92c1a9067d381b427b7ff32e65eb917bb5811978d7ea",
+    "optimize.py": "2f12dba4a3aa1c66a00dab941d1a27d8e84f13207c84a2b8c3ee29e9245bc767",
+    "plan.json": "e54a8ecbe20b4b60a8f414ddf3d29e174bcf4efe6fc7690914cc05abb348c134"
+  },
+  "models": {
+    "m6n": {
+      "x": {
+        "sweep": {
+          "predictions": 1306,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 930,
+          "multiple": 0,
+          "transitions": 1165,
+          "event_locations": 628,
+          "vertices": 628
+        },
+        "proof": {
+          "nominal": "-70383558799448593697/158678559099504295936",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.443359375
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": -0.4365234375,
+          "grid": -0.5,
+          "nominal": -0.443359375,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 48.82640350182359,
+          "median": 50.40224010367772,
+          "grid": 50.226063272284584,
+          "nominal": 50.40224010367772,
+          "robust": 48.82640350182359
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -1.6273319161075221,
+          "grid": -2.107663150153016,
+          "nominal": -1.8258791025221441,
+          "robust": 0.0
+        }
+      },
+      "y": {
+        "sweep": {
+          "predictions": 1306,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 920,
+          "multiple": 0,
+          "transitions": 1193,
+          "event_locations": 496,
+          "vertices": 496
+        },
+        "proof": {
+          "nominal": "341517224156877/973617546395648",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": 0.3505859375
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": 0.1357421875,
+          "grid": 0.25,
+          "nominal": 0.3505859375,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 48.82640350182359,
+          "median": 49.07099536020743,
+          "grid": 49.212980944665155,
+          "nominal": 49.53013834918386,
+          "robust": 48.82640350182359
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.4060362791869139,
+          "grid": -1.072167404132614,
+          "nominal": -1.5757223550953299,
+          "robust": 0.0
+        }
+      }
+    },
+    "m6s": {
+      "x": {
+        "sweep": {
+          "predictions": 1414,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 1055,
+          "multiple": 0,
+          "transitions": 1333,
+          "event_locations": 719,
+          "vertices": 719
+        },
+        "proof": {
+          "nominal": "-101276575733055377737/249800153378708258816",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.4052734375
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": -0.43359375,
+          "grid": -0.5,
+          "nominal": -0.4052734375,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 59.275872872368105,
+          "median": 60.191924554722256,
+          "grid": 60.288240741968046,
+          "nominal": 60.40271854754241,
+          "robust": 59.275872872368105
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -2.0477085093514873,
+          "grid": -2.5380995215061333,
+          "nominal": -1.9334026657173098,
+          "robust": 0.0
+        }
+      },
+      "y": {
+        "sweep": {
+          "predictions": 1414,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 1054,
+          "multiple": 0,
+          "transitions": 1364,
+          "event_locations": 578,
+          "vertices": 578
+        },
+        "proof": {
+          "nominal": "6317401356536967035/13592661455842574336",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": 0.46484375
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": 0.087890625,
+          "grid": 0.5,
+          "nominal": 0.46484375,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 59.275872872368105,
+          "median": 59.27519698626368,
+          "grid": 59.75196210666466,
+          "nominal": 59.86226509951339,
+          "robust": 59.275872872368105
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.7971362997847109,
+          "grid": -2.793052578174425,
+          "nominal": -2.682749585325695,
+          "robust": 0.0
+        }
+      }
+    },
+    "retina50": {
+      "x": {
+        "sweep": {
+          "predictions": 1029,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 714,
+          "multiple": 0,
+          "transitions": 912,
+          "event_locations": 440,
+          "vertices": 440
+        },
+        "proof": {
+          "nominal": "-247142017351079750639/532986697212073345024",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [
+            [
+              "-449428507240967207/14667389381745049600",
+              "4432641225/23545544704",
+              -0.21895337205294396,
+              0.005221780280841415
+            ]
+          ],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.4638671875
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": -0.240234375,
+          "grid": -0.5,
+          "nominal": -0.4638671875,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 36.6663202642741,
+          "median": 36.82395455142041,
+          "grid": 37.11605510856069,
+          "nominal": 37.29912195175619,
+          "robust": 36.6663202642741
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.5442013375487491,
+          "grid": -2.3218320576554135,
+          "nominal": -2.2681519354440596,
+          "robust": 0.0
+        }
+      },
+      "y": {
+        "sweep": {
+          "predictions": 1029,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 744,
+          "multiple": 0,
+          "transitions": 1001,
+          "event_locations": 390,
+          "vertices": 390
+        },
+        "proof": {
+          "nominal": "19510564730041842081/34148635846318751744",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [
+            [
+              "2436246806882466209/34148635846318751744",
+              "347614054402806134427235158671925/1681604404856293208141662756274176",
+              -0.2227258499558502,
+              0.2037995454126289
+            ],
+            [
+              "17386057339139752940366108975218534321/315467785205037137066512974746495221760",
+              "420643761523546848167723159807224288727/2208274496435259959465590823225466552320",
+              -0.2978781991182444,
+              0.07912318496131121
+            ],
+            [
+              "4466431187384445715031698356301344089272888607/40823889211758427983969214050169737001031434240",
+              "9992894943253007402898645050316902415611079967/40823889211758427983969214050169737001031434240",
+              -0.10754567788198699,
+              0.05150603533500231
+            ],
+            [
+              "370743353101480198350836024984657158109/8833097985741039837862363292901866209280",
+              "1566508793699754508691477612907435352029/8833097985741039837862363292901866209280",
+              -0.24426630158905738,
+              0.0074220077609155055
+            ]
+          ],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": 0.5712890625
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": 0.7265625,
+          "grid": 0.5,
+          "nominal": 0.5712890625,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 36.6663202642741,
+          "median": 37.958804555907236,
+          "grid": 38.06693598319066,
+          "nominal": 38.27073552860329,
+          "robust": 36.6663202642741
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.7236451509730344,
+          "grid": -0.6361313710731906,
+          "nominal": -0.6001100613716375,
+          "robust": 0.0
+        }
+      }
+    },
+    "scrfd05": {
+      "x": {
+        "sweep": {
+          "predictions": 1081,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 791,
+          "multiple": 0,
+          "transitions": 988,
+          "event_locations": 515,
+          "vertices": 515
+        },
+        "proof": {
+          "nominal": "-4255672573492817671/29975116827383037952",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [
+            [
+              "-86140299433720025/1783277616191504384",
+              "112137209051302260353672464515/257077180629132859310807711744",
+              -0.3503088636799916,
+              0.14009381710960866
+            ]
+          ],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.1416015625
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": -0.3623046875,
+          "grid": -0.25,
+          "nominal": -0.1416015625,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 41.22780703514097,
+          "median": 41.22058651813991,
+          "grid": 41.62883311141463,
+          "nominal": 41.784125381557956,
+          "robust": 41.22780703514097
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.9419706455115175,
+          "grid": -0.9098880733318353,
+          "nominal": -0.6268264202934404,
+          "robust": 0.0
+        }
+      },
+      "y": {
+        "sweep": {
+          "predictions": 1081,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 778,
+          "multiple": 0,
+          "transitions": 982,
+          "event_locations": 397,
+          "vertices": 397
+        },
+        "proof": {
+          "nominal": "-3047494715409238271/42603228908201443328",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.0712890625
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": 0.05859375,
+          "grid": 0.0,
+          "nominal": -0.0712890625,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 41.22780703514097,
+          "median": 41.09234336533329,
+          "grid": 41.22780703514097,
+          "nominal": 41.67072757125926,
+          "robust": 41.22780703514097
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.4664091317640384,
+          "grid": 0.0,
+          "nominal": -0.5336088630303024,
+          "robust": 0.0
+        }
+      }
+    },
+    "scrfd05plain": {
+      "x": {
+        "sweep": {
+          "predictions": 1063,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 768,
+          "multiple": 0,
+          "transitions": 979,
+          "event_locations": 514,
+          "vertices": 514
+        },
+        "proof": {
+          "nominal": "-42720186911380758495/154208011557558812672",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [
+            [
+              "-1801921105174559483/29770209430848667648",
+              "12487698377719062952665819568231/42812457994836775644436662059008",
+              -0.6207927067736705,
+              0.10379576117817635
+            ]
+          ],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.27734375
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": -0.349609375,
+          "grid": -0.25,
+          "nominal": -0.27734375,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 39.750454318586016,
+          "median": 39.68377111833662,
+          "grid": 40.157865726314455,
+          "nominal": 40.29139539516902,
+          "robust": 39.750454318586016
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -1.195437724433063,
+          "grid": -0.8512140771226413,
+          "nominal": -0.8416535230830178,
+          "robust": 0.0
+        }
+      },
+      "y": {
+        "sweep": {
+          "predictions": 1063,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 763,
+          "multiple": 0,
+          "transitions": 969,
+          "event_locations": 388,
+          "vertices": 388
+        },
+        "proof": {
+          "nominal": "-143177654436332907/888156630737223680",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.1611328125
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": 0.158203125,
+          "grid": -0.25,
+          "nominal": -0.1611328125,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 39.750454318586016,
+          "median": 39.23827399482053,
+          "grid": 39.84246764177012,
+          "nominal": 40.0846267011383,
+          "robust": 39.750454318586016
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.7566642239914287,
+          "grid": -1.3689672743319647,
+          "nominal": -0.8237188795815271,
+          "robust": 0.0
+        }
+      }
+    },
+    "scrfd10": {
+      "x": {
+        "sweep": {
+          "predictions": 1293,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 1030,
+          "multiple": 0,
+          "transitions": 1284,
+          "event_locations": 677,
+          "vertices": 677
+        },
+        "proof": {
+          "nominal": "-263800464012329697/542243659530108928",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.486328125
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": -0.412109375,
+          "grid": -0.5,
+          "nominal": -0.486328125,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 58.633574896381056,
+          "median": 59.27886613245662,
+          "grid": 59.468963582623104,
+          "nominal": 59.468963582623104,
+          "robust": 58.633574896381056
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -1.6205402943902811,
+          "grid": -2.119533335707551,
+          "nominal": -2.0560967065032543,
+          "robust": 0.0
+        }
+      },
+      "y": {
+        "sweep": {
+          "predictions": 1293,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 1015,
+          "multiple": 0,
+          "transitions": 1248,
+          "event_locations": 511,
+          "vertices": 511
+        },
+        "proof": {
+          "nominal": "-9092188931594973675/156293337750085566464",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [
+            [
+              "-2742759405370099267/45688586299475230720",
+              "617884081661302804712271718133/1506665325958976263572359741440",
+              -0.3909671141324793,
+              0.19918683007460203
+            ]
+          ],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.05859375
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": -0.0732421875,
+          "grid": 0.0,
+          "nominal": -0.05859375,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 58.633574896381056,
+          "median": 58.73535550228362,
+          "grid": 58.633574896381056,
+          "nominal": 58.85326027572536,
+          "robust": 58.633574896381056
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.41394870277022733,
+          "grid": 0.0,
+          "nominal": -0.3909671141324793,
+          "robust": 0.0
+        }
+      }
+    },
+    "scrfd1g": {
+      "x": {
+        "sweep": {
+          "predictions": 1180,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 882,
+          "multiple": 0,
+          "transitions": 1085,
+          "event_locations": 587,
+          "vertices": 587
+        },
+        "proof": {
+          "nominal": "-43627098024064430373/106944780486568837120",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [
+            [
+              "-5703235279605/107752139522048",
+              "2294457290649/5644124487680",
+              -0.4341412973091465,
+              0.07702590239558305
+            ]
+          ],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.408203125
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": -0.484375,
+          "grid": -0.25,
+          "nominal": -0.408203125,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 47.58640104402254,
+          "median": 47.71447430624032,
+          "grid": 47.809576067927644,
+          "nominal": 48.323778503413735,
+          "robust": 47.58640104402254
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -1.855331067673248,
+          "grid": -0.7964991879015031,
+          "nominal": -1.5265223893001263,
+          "robust": 0.0
+        }
+      },
+      "y": {
+        "sweep": {
+          "predictions": 1180,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 855,
+          "multiple": 0,
+          "transitions": 1110,
+          "event_locations": 461,
+          "vertices": 461
+        },
+        "proof": {
+          "nominal": "-6857385585455758653/51802109577118351360",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [
+            [
+              "517035800599/25013889531904",
+              "-88145115605/962072674304",
+              -0.261929730897954,
+              0.05172620762254354
+            ]
+          ],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.1328125
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": 0.1787109375,
+          "grid": 0.0,
+          "nominal": -0.1328125,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 47.58640104402254,
+          "median": 46.84973439780657,
+          "grid": 47.58640104402254,
+          "nominal": 47.894139587377076,
+          "robust": 47.58640104402254
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.8966623120499122,
+          "grid": 0.0,
+          "nominal": -1.388151445637071,
+          "robust": 0.0
+        }
+      }
+    },
+    "scrfd25": {
+      "x": {
+        "sweep": {
+          "predictions": 1167,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 901,
+          "multiple": 0,
+          "transitions": 1115,
+          "event_locations": 597,
+          "vertices": 597
+        },
+        "proof": {
+          "nominal": "-18407016904369940711/72625275840165314560",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [
+            [
+              "-2618614725385490917/32231710084835573760",
+              "677505159917/2696567848960",
+              -0.4400756505122132,
+              0.2929310837068684
+            ]
+          ],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.25390625
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": -0.4541015625,
+          "grid": -0.25,
+          "nominal": -0.25390625,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 49.75024696706953,
+          "median": 49.844469999252475,
+          "grid": 50.315146156425996,
+          "nominal": 50.36542317123208,
+          "robust": 49.75024696706953
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -1.5287754381565577,
+          "grid": -0.6159927924957103,
+          "nominal": -0.6159927924957103,
+          "robust": 0.0
+        }
+      },
+      "y": {
+        "sweep": {
+          "predictions": 1167,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 890,
+          "multiple": 0,
+          "transitions": 1130,
+          "event_locations": 478,
+          "vertices": 478
+        },
+        "proof": {
+          "nominal": "-17747796799647/55800215109632",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [
+            [
+              "-6808599776750407201/44293521351502725120",
+              "3860604118012656056248366134671/12347008627489700760397943930880",
+              -0.6664964788508456,
+              0.20231397435460252
+            ]
+          ],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.318359375
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": 0.0751953125,
+          "grid": 0.0,
+          "nominal": -0.318359375,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 49.75024696706953,
+          "median": 49.602929389569454,
+          "grid": 49.75024696706953,
+          "nominal": 50.02033985081027,
+          "robust": 49.75024696706953
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.7897884636587662,
+          "grid": 0.0,
+          "nominal": -1.3052449777455308,
+          "robust": 0.0
+        }
+      }
+    },
+    "scrfd34": {
+      "x": {
+        "sweep": {
+          "predictions": 1337,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 1050,
+          "multiple": 0,
+          "transitions": 1300,
+          "event_locations": 726,
+          "vertices": 726
+        },
+        "proof": {
+          "nominal": "-46169316581649939763/437531641717414952960",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [
+            [
+              "-501122352554699597/12732718524201697280",
+              "31258853145669049024824597643/333890724071071648057980354560",
+              -0.301451065689605,
+              0.2374442645578725
+            ],
+            [
+              "-144585269260941439122651334242886545/12147752290145259292880307164966551552",
+              "495613737785/2184615559168",
+              -0.2963219851203007,
+              0.018430716242939127
+            ]
+          ],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.10546875
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": -0.455078125,
+          "grid": -0.5,
+          "nominal": -0.10546875,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 58.77061083872391,
+          "median": 59.153183450047884,
+          "grid": 59.079409033802655,
+          "nominal": 59.41249136352399,
+          "robust": 58.77061083872391
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -1.2525988458654496,
+          "grid": -1.4639002807400132,
+          "nominal": -0.3035568058660232,
+          "robust": 0.0
+        }
+      },
+      "y": {
+        "sweep": {
+          "predictions": 1337,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 1036,
+          "multiple": 0,
+          "transitions": 1341,
+          "event_locations": 583,
+          "vertices": 583
+        },
+        "proof": {
+          "nominal": "6927386302665676591/32877708019310264320",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": 0.2109375
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": 0.0732421875,
+          "grid": 0.25,
+          "nominal": 0.2109375,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 58.77061083872391,
+          "median": 58.99573863808575,
+          "grid": 59.25795067529896,
+          "nominal": 59.41866725581206,
+          "robust": 58.77061083872391
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.7938780163356398,
+          "grid": -1.6910011484983798,
+          "nominal": -1.505221572807315,
+          "robust": 0.0
+        }
+      }
+    },
+    "scrfd34plain": {
+      "x": {
+        "sweep": {
+          "predictions": 1304,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 1094,
+          "multiple": 0,
+          "transitions": 1344,
+          "event_locations": 727,
+          "vertices": 727
+        },
+        "proof": {
+          "nominal": "-149998652280315507/388781264267640832",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [
+            [
+              "-32445697592523766121/758144655114478026752",
+              "286007860599/741541412864",
+              -0.3446731835358037,
+              0.11590671953314313
+            ]
+          ],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.3857421875
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": -0.4375,
+          "grid": -0.5,
+          "nominal": -0.3857421875,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 63.67463705161399,
+          "median": 64.44302944389703,
+          "grid": 64.38796870424717,
+          "nominal": 64.78770262743284,
+          "robust": 63.67463705161399
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -1.7816951302945725,
+          "grid": -2.436013253329925,
+          "nominal": -1.5943050105145389,
+          "robust": 0.0
+        }
+      },
+      "y": {
+        "sweep": {
+          "predictions": 1304,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 1078,
+          "multiple": 0,
+          "transitions": 1405,
+          "event_locations": 563,
+          "vertices": 563
+        },
+        "proof": {
+          "nominal": "-60524690295180557/1876357274729971712",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.0322265625
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": 0.21484375,
+          "grid": 0.0,
+          "nominal": -0.0322265625,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 63.67463705161399,
+          "median": 63.23938118056071,
+          "grid": 63.67463705161399,
+          "nominal": 63.74815685035623,
+          "robust": 63.67463705161399
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.9335364824527872,
+          "grid": 0.0,
+          "nominal": -0.49954589956071516,
+          "robust": 0.0
+        }
+      }
+    },
+    "y5n": {
+      "x": {
+        "sweep": {
+          "predictions": 1351,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 842,
+          "multiple": 0,
+          "transitions": 1056,
+          "event_locations": 593,
+          "vertices": 593
+        },
+        "proof": {
+          "nominal": "-7969568233715644177/17990814809699909632",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.443359375
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": -0.4111328125,
+          "grid": -0.5,
+          "nominal": -0.443359375,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 41.02245696976254,
+          "median": 41.418563046051936,
+          "grid": 41.556469430132466,
+          "nominal": 41.57352211187861,
+          "robust": 41.02245696976254
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.9678916221732266,
+          "grid": -1.4065215130930895,
+          "nominal": -1.156749964119001,
+          "robust": 0.0
+        }
+      },
+      "y": {
+        "sweep": {
+          "predictions": 1351,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 853,
+          "multiple": 0,
+          "transitions": 1116,
+          "event_locations": 510,
+          "vertices": 510
+        },
+        "proof": {
+          "nominal": "264290145911381/1308418837053440",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": 0.2021484375
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": 0.17578125,
+          "grid": 0.25,
+          "nominal": 0.2021484375,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 41.02245696976254,
+          "median": 41.73095515400365,
+          "grid": 41.57494583665194,
+          "nominal": 41.82358010188165,
+          "robust": 41.02245696976254
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.9499334671675967,
+          "grid": -1.3042760872327364,
+          "nominal": -1.177685942853877,
+          "robust": 0.0
+        }
+      }
+    },
+    "y5s": {
+      "x": {
+        "sweep": {
+          "predictions": 1416,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 942,
+          "multiple": 0,
+          "transitions": 1202,
+          "event_locations": 676,
+          "vertices": 676
+        },
+        "proof": {
+          "nominal": "-146031169987898891565/397631431427866230784",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.3671875
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": -0.439453125,
+          "grid": -0.5,
+          "nominal": -0.3671875,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 49.26846692115385,
+          "median": 49.81828344604191,
+          "grid": 49.68477320203324,
+          "nominal": 49.821215791548475,
+          "robust": 49.26846692115385
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -2.1604804070802572,
+          "grid": -2.5465327662745807,
+          "nominal": -1.6887988103144167,
+          "robust": 0.0
+        }
+      },
+      "y": {
+        "sweep": {
+          "predictions": 1416,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 937,
+          "multiple": 0,
+          "transitions": 1233,
+          "event_locations": 570,
+          "vertices": 570
+        },
+        "proof": {
+          "nominal": "33575372517090023/3386541993038446592",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": 0.009765625
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": 0.0927734375,
+          "grid": 0.0,
+          "nominal": 0.009765625,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 49.26846692115385,
+          "median": 48.94319682047634,
+          "grid": 49.26846692115385,
+          "nominal": 49.4245111025771,
+          "robust": 49.26846692115385
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.6459971903457742,
+          "grid": 0.0,
+          "nominal": -0.31517916207805996,
+          "robust": 0.0
+        }
+      }
+    },
+    "y7": {
+      "x": {
+        "sweep": {
+          "predictions": 1400,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 1076,
+          "multiple": 0,
+          "transitions": 1403,
+          "event_locations": 823,
+          "vertices": 823
+        },
+        "proof": {
+          "nominal": "-376246144441654147/1206644336721395712",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.3115234375
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": -0.337890625,
+          "grid": -0.25,
+          "nominal": -0.3115234375,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 59.3565553923618,
+          "median": 59.68755094250909,
+          "grid": 59.62312955790816,
+          "nominal": 59.99427220723991,
+          "robust": 59.3565553923618
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -2.184093195129236,
+          "grid": -1.844892604541947,
+          "nominal": -2.12069872087266,
+          "robust": 0.0
+        }
+      },
+      "y": {
+        "sweep": {
+          "predictions": 1400,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 1104,
+          "multiple": 0,
+          "transitions": 1604,
+          "event_locations": 646,
+          "vertices": 646
+        },
+        "proof": {
+          "nominal": "320266117304140223/285119857756733440",
+          "continuous": "177706188425773503/285119857756733440",
+          "adversary": "-1/2",
+          "lower": 1.1130572927875875,
+          "upper": 1.1130572927875875,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [
+            [
+              "177706188425773503/285119857756733440",
+              "-1/2",
+              1.1130572927875875,
+              1.1130572927875875
+            ]
+          ],
+          "deploy": 0.623046875,
+          "deploy_min": 1.1130572927875875,
+          "deploy_gap": 0.0,
+          "nominal_deploy": 1.123046875
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": 0.974609375,
+          "grid": 1.0,
+          "nominal": 1.123046875,
+          "robust": 0.623046875
+        },
+        "nominal": {
+          "zero": 59.3565553923618,
+          "median": 64.02108636941745,
+          "grid": 64.05652609615412,
+          "nominal": 64.16411939871739,
+          "robust": 63.61179855784781
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.4609544075696448,
+          "grid": -0.4609544075696448,
+          "nominal": -1.4516861126095506,
+          "robust": 1.1130572927875875
+        }
+      }
+    },
+    "y7s": {
+      "x": {
+        "sweep": {
+          "predictions": 1299,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 1053,
+          "multiple": 0,
+          "transitions": 1378,
+          "event_locations": 802,
+          "vertices": 802
+        },
+        "proof": {
+          "nominal": "-565137993417031861321/1512345610500775608320",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.3740234375
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": -0.3837890625,
+          "grid": -0.5,
+          "nominal": -0.3740234375,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 56.971063237072336,
+          "median": 57.3483646301406,
+          "grid": 57.127341636857295,
+          "nominal": 57.50401356647611,
+          "robust": 56.971063237072336
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -2.345577664760775,
+          "grid": -3.2865855651482434,
+          "nominal": -2.2977876041345695,
+          "robust": 0.0
+        }
+      },
+      "y": {
+        "sweep": {
+          "predictions": 1299,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 1045,
+          "multiple": 0,
+          "transitions": 1484,
+          "event_locations": 581,
+          "vertices": 581
+        },
+        "proof": {
+          "nominal": "51096527211777406901/75403467569756110848",
+          "continuous": "15891533217253070945697803/61361749312086449670062080",
+          "adversary": "-572778691353/1209865601024",
+          "lower": 0.8050728651183618,
+          "upper": 0.8050728651183618,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [
+            [
+              "2758596180447/15393162788864",
+              "-36906996976112227202363987/275036030675143961555763200",
+              0.3133788406930407,
+              0.9192178886912501
+            ],
+            [
+              "142711901514806381/555347792587915264",
+              "-3778533903785156446450243/7670218664010806208757760",
+              0.7421307693361356,
+              0.8666659668165906
+            ],
+            [
+              "571539485618726269657223783886865179/2718372396874160359240371201585971200",
+              "-145693505667654525155777783109042767305344161/1645567157232239282709335107618346314917478400",
+              0.5072868151164229,
+              0.8402765924839315
+            ],
+            [
+              "15891533217253070945697803/61361749312086449670062080",
+              "-572778691353/1209865601024",
+              0.8050728651183618,
+              0.8068522715772559
+            ]
+          ],
+          "deploy": 0.2587890625,
+          "deploy_min": 0.8050728651183618,
+          "deploy_gap": 0.0,
+          "nominal_deploy": 0.677734375
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": 0.908203125,
+          "grid": 0.75,
+          "nominal": 0.677734375,
+          "robust": 0.2587890625
+        },
+        "nominal": {
+          "zero": 56.971063237072336,
+          "median": 59.805682670832574,
+          "grid": 60.03275382223643,
+          "nominal": 60.20616175822548,
+          "robust": 58.177977137580626
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -1.0511055698519982,
+          "grid": -0.7832717958748106,
+          "nominal": -0.733427566282522,
+          "robust": 0.8050728651183618
+        }
+      }
+    },
+    "yolo11m": {
+      "x": {
+        "sweep": {
+          "predictions": 1321,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 1113,
+          "multiple": 0,
+          "transitions": 1375,
+          "event_locations": 726,
+          "vertices": 726
+        },
+        "proof": {
+          "nominal": "-142881633291430597469/257643211685939380224",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.5546875
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": -0.37890625,
+          "grid": -0.5,
+          "nominal": -0.5546875,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 65.38536421468886,
+          "median": 65.85802201845452,
+          "grid": 66.13386236894159,
+          "nominal": 66.20387992699993,
+          "robust": 65.38536421468886
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -1.3326078636231813,
+          "grid": -2.154564062975602,
+          "nominal": -2.6387989012530895,
+          "robust": 0.0
+        }
+      },
+      "y": {
+        "sweep": {
+          "predictions": 1321,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 1100,
+          "multiple": 0,
+          "transitions": 1407,
+          "event_locations": 591,
+          "vertices": 591
+        },
+        "proof": {
+          "nominal": "72467407413006415/20162800662008037376",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": 0.00390625
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": 0.0283203125,
+          "grid": 0.0,
+          "nominal": 0.00390625,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 65.38536421468886,
+          "median": 65.20201568491551,
+          "grid": 65.38536421468886,
+          "nominal": 65.46044802467051,
+          "robust": 65.38536421468886
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.29611797466615997,
+          "grid": 0.0,
+          "nominal": -0.1504026969610095,
+          "robust": 0.0
+        }
+      }
+    },
+    "yolo11n": {
+      "x": {
+        "sweep": {
+          "predictions": 1190,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 957,
+          "multiple": 0,
+          "transitions": 1219,
+          "event_locations": 661,
+          "vertices": 661
+        },
+        "proof": {
+          "nominal": "-12355670038853451411/42968517662291787776",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [
+            [
+              "-5646256706197181653/36847298763447861248",
+              "-3019091029/19166744576",
+              -0.47349850278899197,
+              0.36235349718565146
+            ],
+            [
+              "-223514035084859623561/1015941969126133661696",
+              "398535327631838265223269433249019/1381759691698643189165410868002816",
+              -0.46475112860064627,
+              0.032738102214224796
+            ]
+          ],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.287109375
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": -0.392578125,
+          "grid": -0.25,
+          "nominal": -0.287109375,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 52.26751467350004,
+          "median": 52.9272962885465,
+          "grid": 52.996906738747064,
+          "nominal": 53.12675814266549,
+          "robust": 52.26751467350004
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.891313302052346,
+          "grid": -0.4137681365348769,
+          "nominal": -0.41046509024863553,
+          "robust": 0.0
+        }
+      },
+      "y": {
+        "sweep": {
+          "predictions": 1190,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 933,
+          "multiple": 0,
+          "transitions": 1210,
+          "event_locations": 499,
+          "vertices": 499
+        },
+        "proof": {
+          "nominal": "67080072940709849/322686871542956032",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [
+            [
+              "7664915366459/96833795784704",
+              "-1644804480019/7696581394432",
+              -0.35792427982530484,
+              0.14118022530514907
+            ]
+          ],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": 0.2080078125
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": 0.1005859375,
+          "grid": 0.25,
+          "nominal": 0.2080078125,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 52.26751467350004,
+          "median": 52.41712714565625,
+          "grid": 52.32389211665377,
+          "nominal": 52.59097323101501,
+          "robust": 52.26751467350004
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.48361994910431605,
+          "grid": -0.6124042818383231,
+          "nominal": -0.5280135136042645,
+          "robust": 0.0
+        }
+      }
+    },
+    "yolo11s": {
+      "x": {
+        "sweep": {
+          "predictions": 1259,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 1044,
+          "multiple": 0,
+          "transitions": 1305,
+          "event_locations": 671,
+          "vertices": 671
+        },
+        "proof": {
+          "nominal": "-54802620021005107/147241510756286464",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.3720703125
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": -0.33203125,
+          "grid": -0.5,
+          "nominal": -0.3720703125,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 60.38303751683151,
+          "median": 61.74351359397604,
+          "grid": 61.8702428964008,
+          "nominal": 61.89533510716423,
+          "robust": 60.38303751683151
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -1.6754676031818647,
+          "grid": -2.931095434648576,
+          "nominal": -1.9904022718830134,
+          "robust": 0.0
+        }
+      },
+      "y": {
+        "sweep": {
+          "predictions": 1259,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 1036,
+          "multiple": 0,
+          "transitions": 1311,
+          "event_locations": 533,
+          "vertices": 533
+        },
+        "proof": {
+          "nominal": "215054431819182599/677888775820410880",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": 0.3173828125
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": 0.0087890625,
+          "grid": -0.25,
+          "nominal": 0.3173828125,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 60.38303751683151,
+          "median": 60.33150856948354,
+          "grid": 60.44112867344988,
+          "nominal": 60.55897769683373,
+          "robust": 60.38303751683151
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.19812859926000215,
+          "grid": -1.5189266841033344,
+          "nominal": -1.3920132287945464,
+          "robust": 0.0
+        }
+      }
+    },
+    "yolo12l": {
+      "x": {
+        "sweep": {
+          "predictions": 1327,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 1103,
+          "multiple": 0,
+          "transitions": 1370,
+          "event_locations": 714,
+          "vertices": 714
+        },
+        "proof": {
+          "nominal": "-211651620503028623/432759485258268672",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.4892578125
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": -0.3798828125,
+          "grid": -0.5,
+          "nominal": -0.4892578125,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 64.57498492218441,
+          "median": 65.25097026667741,
+          "grid": 65.31745628710168,
+          "nominal": 65.37920112666293,
+          "robust": 64.57498492218441
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -2.144167029397984,
+          "grid": -3.0152779029866323,
+          "nominal": -2.915462244982791,
+          "robust": 0.0
+        }
+      },
+      "y": {
+        "sweep": {
+          "predictions": 1327,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 1090,
+          "multiple": 0,
+          "transitions": 1397,
+          "event_locations": 539,
+          "vertices": 539
+        },
+        "proof": {
+          "nominal": "26685912038005837/113748497982816256",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": 0.234375
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": 0.169921875,
+          "grid": 0.25,
+          "nominal": 0.234375,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 64.57498492218441,
+          "median": 64.89724952973846,
+          "grid": 64.956511364487,
+          "nominal": 65.07958838734503,
+          "robust": 64.57498492218441
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.6983947154153185,
+          "grid": -0.844273010074609,
+          "nominal": -0.7687681910762123,
+          "robust": 0.0
+        }
+      }
+    },
+    "yolo12m": {
+      "x": {
+        "sweep": {
+          "predictions": 1323,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 1107,
+          "multiple": 0,
+          "transitions": 1381,
+          "event_locations": 717,
+          "vertices": 717
+        },
+        "proof": {
+          "nominal": "-1265232166571/4810363371520",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [
+            [
+              "-609884908629680317/24497564369058529280",
+              "24301857221643374113929131/114238267044012186664960000",
+              -0.22357300092451737,
+              0.03644174837612013
+            ]
+          ],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.2626953125
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": -0.3447265625,
+          "grid": -0.25,
+          "nominal": -0.2626953125,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 65.18535384523666,
+          "median": 66.01696368439084,
+          "grid": 66.08124020095464,
+          "nominal": 66.20768667871467,
+          "robust": 65.18535384523666
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -1.836157553743476,
+          "grid": -1.4820595063403061,
+          "nominal": -1.6539391240870742,
+          "robust": 0.0
+        }
+      },
+      "y": {
+        "sweep": {
+          "predictions": 1323,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 1098,
+          "multiple": 0,
+          "transitions": 1427,
+          "event_locations": 565,
+          "vertices": 565
+        },
+        "proof": {
+          "nominal": "712361407144225921/7709207636209565696",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [
+            [
+              "2636567730186796605/28834072313867534336",
+              "-1065253063792733289408556239/11913511744292960273227055104",
+              -0.5387836445814287,
+              0.09247148689082962
+            ]
+          ],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": 0.0927734375
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": 0.16796875,
+          "grid": 0.0,
+          "nominal": 0.0927734375,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 65.18535384523666,
+          "median": 65.3451275238422,
+          "grid": 65.18535384523666,
+          "nominal": 65.68530607805258,
+          "robust": 65.18535384523666
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.6754124914607758,
+          "grid": 0.0,
+          "nominal": -0.5387836445814287,
+          "robust": 0.0
+        }
+      }
+    },
+    "yolo12s": {
+      "x": {
+        "sweep": {
+          "predictions": 1279,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 1051,
+          "multiple": 0,
+          "transitions": 1303,
+          "event_locations": 676,
+          "vertices": 676
+        },
+        "proof": {
+          "nominal": "-10032689064537153383/25249473489111351296",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.3974609375
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": -0.3984375,
+          "grid": -0.5,
+          "nominal": -0.3974609375,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 59.385747551991145,
+          "median": 61.08351382602041,
+          "grid": 60.884487728619355,
+          "nominal": 61.08351382602041,
+          "robust": 59.385747551991145
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -2.4527637795739565,
+          "grid": -2.8043038806809406,
+          "nominal": -2.4527637795739565,
+          "robust": 0.0
+        }
+      },
+      "y": {
+        "sweep": {
+          "predictions": 1279,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 1017,
+          "multiple": 0,
+          "transitions": 1308,
+          "event_locations": 510,
+          "vertices": 510
+        },
+        "proof": {
+          "nominal": "22145136647876083265/128509990956418727936",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [
+            [
+              "55961398074059606337/853701829982066573312",
+              "-2446583236413/5545405186048",
+              -0.4788034823477858,
+              0.1867627330278907
+            ]
+          ],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": 0.171875
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": 0.15625,
+          "grid": 0.25,
+          "nominal": 0.171875,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 59.385747551991145,
+          "median": 60.122257724229314,
+          "grid": 60.18130429463483,
+          "nominal": 60.329439490033884,
+          "robust": 59.385747551991145
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.76355361559758,
+          "grid": -0.9734658485283845,
+          "nominal": -0.76355361559758,
+          "robust": 0.0
+        }
+      }
+    },
+    "yolo5m": {
+      "x": {
+        "sweep": {
+          "predictions": 1482,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 1023,
+          "multiple": 0,
+          "transitions": 1273,
+          "event_locations": 694,
+          "vertices": 694
+        },
+        "proof": {
+          "nominal": "-9990632726642758095/26503271445319122944",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [
+            [
+              "-1733627915181853681/113672016489462366208",
+              "144868283623624805663646977/372480463632670281590374400",
+              -0.2662693898912636,
+              0.057203805098509974
+            ]
+          ],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.376953125
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": -0.427734375,
+          "grid": -0.5,
+          "nominal": -0.376953125,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 55.84334192443977,
+          "median": 56.50647287951526,
+          "grid": 56.492833733366524,
+          "nominal": 56.73044411939355,
+          "robust": 55.84334192443977
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -1.1951450862068853,
+          "grid": -1.79216075812041,
+          "nominal": -0.8548707585777748,
+          "robust": 0.0
+        }
+      },
+      "y": {
+        "sweep": {
+          "predictions": 1482,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 1039,
+          "multiple": 0,
+          "transitions": 1412,
+          "event_locations": 674,
+          "vertices": 674
+        },
+        "proof": {
+          "nominal": "327406474052569533/2488170074645463040",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": 0.1318359375
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": 0.177734375,
+          "grid": 0.0,
+          "nominal": 0.1318359375,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 55.84334192443977,
+          "median": 55.77946947103602,
+          "grid": 55.84334192443977,
+          "nominal": 56.10086478274495,
+          "robust": 55.84334192443977
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.7009532491052965,
+          "grid": 0.0,
+          "nominal": -0.8266780423544517,
+          "robust": 0.0
+        }
+      }
+    },
+    "yolo8n": {
+      "x": {
+        "sweep": {
+          "predictions": 1091,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 893,
+          "multiple": 0,
+          "transitions": 1127,
+          "event_locations": 577,
+          "vertices": 577
+        },
+        "proof": {
+          "nominal": "-531312400260476213/2855130185371484160",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [
+            [
+              "-85337714635438964171/527925668764474408960",
+              "294481058582281252376812547569967/1552222110973869689879212345262080",
+              -0.5460494564618728,
+              0.21418891180780264
+            ]
+          ],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.1865234375
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": -0.3583984375,
+          "grid": -0.25,
+          "nominal": -0.1865234375,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 47.556706705161275,
+          "median": 47.777172683537295,
+          "grid": 48.046418188233346,
+          "nominal": 48.269063517633256,
+          "robust": 47.556706705161275
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -1.0579250551794388,
+          "grid": -0.40933962916339084,
+          "nominal": -0.5089787808607227,
+          "robust": 0.0
+        }
+      },
+      "y": {
+        "sweep": {
+          "predictions": 1091,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 879,
+          "multiple": 0,
+          "transitions": 1224,
+          "event_locations": 449,
+          "vertices": 449
+        },
+        "proof": {
+          "nominal": "1775480019569275505/1724186061338574848",
+          "continuous": "6457162299896706176991623/11953172896604435670630400",
+          "adversary": "-559170925461/1368093884416",
+          "lower": 0.8612421342796637,
+          "upper": 0.8612421342796637,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [
+            [
+              "913386988899988081/1724186061338574848",
+              "-13357177559481041776905001717/31226573259319223309549699072",
+              0.7361557003749084,
+              0.9759251868627032
+            ],
+            [
+              "13424511973848525136643224165252268599021/24968878837170707530456571775835360460800",
+              "-5679699168379/13469017440256",
+              0.8329932990910223,
+              0.904568204864276
+            ],
+            [
+              "6457162299896706176991623/11953172896604435670630400",
+              "-559170925461/1368093884416",
+              0.8612421342796637,
+              0.904568204864276
+            ]
+          ],
+          "deploy": 0.5400390625,
+          "deploy_min": 0.8612421342796637,
+          "deploy_gap": 0.0,
+          "nominal_deploy": 1.029296875
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": 0.935546875,
+          "grid": 1.0,
+          "nominal": 1.029296875,
+          "robust": 0.5400390625
+        },
+        "nominal": {
+          "zero": 47.556706705161275,
+          "median": 49.98502121536657,
+          "grid": 50.175405356510694,
+          "nominal": 50.28939317728332,
+          "robust": 49.33777685826924
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.4868495388250125,
+          "grid": -0.8164233543343755,
+          "nominal": -0.8190905783345386,
+          "robust": 0.8612421342796637
+        }
+      }
+    },
+    "ys05": {
+      "x": {
+        "sweep": {
+          "predictions": 1090,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 767,
+          "multiple": 0,
+          "transitions": 972,
+          "event_locations": 490,
+          "vertices": 490
+        },
+        "proof": {
+          "nominal": "-114416762801008438991/491005449651858964480",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.2333984375
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": -0.2939453125,
+          "grid": -0.25,
+          "nominal": -0.2333984375,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 40.46047794236586,
+          "median": 40.72859922791234,
+          "grid": 40.90175675200693,
+          "nominal": 40.94588971425166,
+          "robust": 40.46047794236586
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -1.5181372156565587,
+          "grid": -1.4757375034908478,
+          "nominal": -1.3717519060831478,
+          "robust": 0.0
+        }
+      },
+      "y": {
+        "sweep": {
+          "predictions": 1090,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 761,
+          "multiple": 0,
+          "transitions": 985,
+          "event_locations": 398,
+          "vertices": 398
+        },
+        "proof": {
+          "nominal": "86057930722408033/1537850080130760704",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [
+            [
+              "3575173519193863397/48356802083711614976",
+              "-9164164316763095035332582924073/48064891790741771350246688817152",
+              -0.4350847258326098,
+              0.15006821251642322
+            ]
+          ],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": 0.0556640625
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": 0.2255859375,
+          "grid": -0.25,
+          "nominal": 0.0556640625,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 40.46047794236586,
+          "median": 40.582866824518554,
+          "grid": 40.72748500314442,
+          "nominal": 40.78150103773401,
+          "robust": 40.46047794236586
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.8487516357023495,
+          "grid": -1.074561648269679,
+          "nominal": -0.3780980227871993,
+          "robust": 0.0
+        }
+      }
+    },
+    "ys10": {
+      "x": {
+        "sweep": {
+          "predictions": 1313,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 1032,
+          "multiple": 0,
+          "transitions": 1275,
+          "event_locations": 677,
+          "vertices": 677
+        },
+        "proof": {
+          "nominal": "-411023126708146549/5222492215447650304",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [
+            [
+              "-174115747261697035/958510521718407168",
+              "4879572509/29263921152",
+              -0.3584613069380538,
+              0.2486823365277644
+            ]
+          ],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.0791015625
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": -0.4228515625,
+          "grid": -0.25,
+          "nominal": -0.0791015625,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 58.66305771998521,
+          "median": 58.693645815384585,
+          "grid": 58.776600608443545,
+          "nominal": 58.95733840521661,
+          "robust": 58.66305771998521
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.6049326325074205,
+          "grid": -0.4410368094368735,
+          "nominal": -0.3094399753026451,
+          "robust": 0.0
+        }
+      },
+      "y": {
+        "sweep": {
+          "predictions": 1313,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 1019,
+          "multiple": 0,
+          "transitions": 1279,
+          "event_locations": 528,
+          "vertices": 528
+        },
+        "proof": {
+          "nominal": "-440126733789240075/1712193763431940096",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.2568359375
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": -0.0400390625,
+          "grid": -0.25,
+          "nominal": -0.2568359375,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 58.66305771998521,
+          "median": 58.6660045016748,
+          "grid": 58.69039766044269,
+          "nominal": 58.87830828032629,
+          "robust": 58.66305771998521
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.31623955508796797,
+          "grid": -0.932564871026976,
+          "nominal": -1.0001981616911095,
+          "robust": 0.0
+        }
+      }
+    },
+    "ys25": {
+      "x": {
+        "sweep": {
+          "predictions": 1213,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 906,
+          "multiple": 0,
+          "transitions": 1118,
+          "event_locations": 614,
+          "vertices": 614
+        },
+        "proof": {
+          "nominal": "-3565165514345019869/14775394759094566912",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [
+            [
+              "-2462739230753393031/42910236622532378624",
+              "16855988099671520240080145162869/40911401993993310135139168157696",
+              -0.3852265344890853,
+              0.06916622393577398
+            ]
+          ],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.2412109375
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": -0.4736328125,
+          "grid": -0.25,
+          "nominal": -0.2412109375,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 48.7985902258832,
+          "median": 49.90999023807314,
+          "grid": 50.45000057382555,
+          "nominal": 50.60077516761082,
+          "robust": 48.7985902258832
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -1.2947331640584068,
+          "grid": -0.844246771277966,
+          "nominal": -0.844246771277966,
+          "robust": 0.0
+        }
+      },
+      "y": {
+        "sweep": {
+          "predictions": 1213,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 886,
+          "multiple": 0,
+          "transitions": 1149,
+          "event_locations": 469,
+          "vertices": 469
+        },
+        "proof": {
+          "nominal": "70379731963611975363/187771003855789096960",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": 0.375
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": 0.13671875,
+          "grid": 0.25,
+          "nominal": 0.375,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 48.7985902258832,
+          "median": 48.80763290744137,
+          "grid": 48.87208649238688,
+          "nominal": 49.05008094877941,
+          "robust": 48.7985902258832
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.7428842013017345,
+          "grid": -1.5757830257951824,
+          "nominal": -2.0124260941669405,
+          "robust": 0.0
+        }
+      }
+    },
+    "yunet": {
+      "x": {
+        "sweep": {
+          "predictions": 1487,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 653,
+          "multiple": 0,
+          "transitions": 849,
+          "event_locations": 444,
+          "vertices": 444
+        },
+        "proof": {
+          "nominal": "-1241267004279886389/5323577672373108736",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": -0.2333984375
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": -0.404296875,
+          "grid": -0.25,
+          "nominal": -0.2333984375,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 28.327716973703403,
+          "median": 28.28700310417758,
+          "grid": 28.376359189381468,
+          "nominal": 28.516243510897322,
+          "robust": 28.327716973703403
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -1.0869489220635913,
+          "grid": -0.7994451254541595,
+          "nominal": -0.8258722822655322,
+          "robust": 0.0
+        }
+      },
+      "y": {
+        "sweep": {
+          "predictions": 1487,
+          "faces": [
+            1536,
+            1536,
+            1536
+          ],
+          "arcs": 627,
+          "multiple": 0,
+          "transitions": 828,
+          "event_locations": 328,
+          "vertices": 328
+        },
+        "proof": {
+          "nominal": "2964662309006150841/4339923145384493056",
+          "continuous": "0",
+          "adversary": "0",
+          "lower": 0.0,
+          "upper": 0.0,
+          "gap": 0.0,
+          "tight": true,
+          "iterations": [
+            [
+              "413111543999653053/1534784641712521216",
+              "-31936202480879133967451/126912876807850091872256",
+              -0.4748308674513133,
+              0.25578918417085106
+            ]
+          ],
+          "deploy": 0.0,
+          "deploy_min": 0.0,
+          "deploy_gap": 0.0,
+          "nominal_deploy": 0.68359375
+        },
+        "shifts": {
+          "zero": 0.0,
+          "median": 0.345703125,
+          "grid": 0.25,
+          "nominal": 0.68359375,
+          "robust": 0.0
+        },
+        "nominal": {
+          "zero": 28.327716973703403,
+          "median": 28.271592520718308,
+          "grid": 28.583506157874254,
+          "nominal": 28.6961811768847,
+          "robust": 28.327716973703403
+        },
+        "minimum": {
+          "zero": 0.0,
+          "median": -0.37246556741134995,
+          "grid": -0.4748308674513133,
+          "nominal": -0.5136009527677423,
+          "robust": 0.0
+        }
+      }
+    }
+  }
+}

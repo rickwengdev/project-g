@@ -1,0 +1,15 @@
+{
+  "digests": {
+    "verify": "fdf5be1ddcec8c29fd628242beff54f6b0c50bcbae58ca0dd4d4539fada01946",
+    "probe_code": "631cb1bd750f91332747e3fba6a46b245b289d9a39529a56c805423a86284408",
+    "probe": "7d1398e8f094584cf9fec2f927f3f7b6f1da3a2fc8aacdeb1de72c4361663411",
+    "source": "578cc5fdf03a99079d5a51a652ad9d3415870dd64ac32f83db7877f27e97532d",
+    "model": "de1959f477fa21471ec36173f3e0b4e3c9dee179aa20d0e461645bb963f51c1b",
+    "lock": "e37cf9287a9dee4195f23964e80cd8511e123831b1c1dc55dc6a885a366d7c9a"
+  },
+  "matched_both_byte_for_byte": true,
+  "rows": 4429,
+  "different_center_subtractions": 1476,
+  "max_px": 3.0517578125e-05,
+  "images": 96
+}

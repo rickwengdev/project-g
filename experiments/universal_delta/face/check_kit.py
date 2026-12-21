@@ -9,6 +9,7 @@ from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 
 from experiments.selective import models
+from experiments.selective.heavy import models as large
 
 from ..common import digest, read, save
 from . import calibrate as cal
@@ -52,17 +53,18 @@ def main():
 
         run(
             "-c",
-            "import solver,trust,compress,subsets,xywh; import numpy as np; assert abs(trust.solve([[1]],[[3]],[[[2]]],[[0]],.09).delta[0]-.3)<1.e-5",
+            "import solver,trust,compress,subsets,xywh,ambiguity,prior; import numpy as np; assert abs(trust.solve([[1]],[[3]],[[[2]]],[[0]],.09).delta[0]-.3)<1.e-5",
         )
         checks = {
             "example": run("example.py"),
             "pytorch": run("example_torch.py").splitlines(),
+            "ranking": run("example_ranking.py"),
             "models": len(run("patch.py", "list").splitlines()),
             "verified": [],
         }
         catalog = read(root / "rules.json")["models"]
         for i, k in enumerate(sorted(catalog)):
-            old = models.FILES[k].resolve()
+            old = (large.source(k) if k in large.KEYS else models.FILES[k]).resolve()
             out = root / (k + ".onnx")
             row = json.loads(run("patch.py", "apply", old, out))
             if row["original"] != digest(old) or catalog[k]["output"] != digest(out):

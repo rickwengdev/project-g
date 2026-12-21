@@ -14,13 +14,18 @@ from experiments.selective import fields, models
 
 from ..common import BASE, DATA, read
 from . import calibrate as cal
-from . import deploy, patch
+from . import deploy, heavier, patch
 
 
 class Deployment(unittest.TestCase):
     def test_pins(self):
-        self.assertEqual(set(deploy.catalog()), set(cal.KEYS))
+        self.assertEqual(set(deploy.catalog()), set(cal.KEYS) | set(deploy.larger.KEYS))
         for k, r in deploy.catalog().items():
+            if k in deploy.larger.KEYS:
+                rec = read(heavier.LOCK)["models"][k]
+                self.assertEqual(r["source"], rec["base"]["sha256"])
+                self.assertEqual(r["output"], rec["output"]["sha256"])
+                continue
             self.assertEqual(
                 r["source"], read(cal.LOCK)["models"][k]["source"]["sha256"]
             )

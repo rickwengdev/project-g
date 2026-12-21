@@ -6,8 +6,11 @@
     "joint accepted 5.8237869779986795e-06",
     "Deliberately conflicting check witness_veto"
   ],
-  "models": 26,
+  "ranking": "Deployed shift -1.1611328125 worst observed AP change 100.0",
+  "models": 28,
   "verified": [
+    "m6l",
+    "m6m",
     "m6n",
     "m6s",
     "retina50",
@@ -36,5 +39,5 @@
     "yunet"
   ],
   "rejects_repeat_and_overwrite": true,
-  "bundle": "6344073982836a9bbce6d179653601d0443954971a41aa5f86d62e88bf355d5d"
+  "bundle": "f3ca0bb641136202b0b65d5069c02e6340537da495107277d168708e98a4bcf1"
 }

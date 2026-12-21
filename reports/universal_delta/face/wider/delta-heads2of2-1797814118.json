@@ -1,0 +1,1973 @@
+{
+  "report": {
+    "backend": {
+      "cuda": "13.0",
+      "cudnn": 92400,
+      "gpu": "NVIDIA L4",
+      "numpy": "2.4.6",
+      "onnx": "1.24.0",
+      "ort": "1.32.0",
+      "preprocessing": "4.14.0",
+      "providers": [
+        "TensorrtExecutionProvider",
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "python": "3.13.18",
+      "scipy": "1.16.3",
+      "tf32_override": "0",
+      "torch": "2.14.1+cu130"
+    },
+    "boxes": true,
+    "completed": {
+      "retina50": {
+        "arms": {
+          "base": {
+            "evidence": "retina50_base.npz",
+            "evidence_sha256": "a3c8ce447c4a8fd548423561a578c477908b692e10294c5aa41954601b851c5f",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "f7431be3e2672221880c4c1461534aefd4d002039827f450a244d9af373b303d",
+            "physical": true,
+            "prediction_sha256": "d4f03536d2eb56c6aafcc9bca800b1285c7731b49c2e4246c29e0a4b83fc5c3e",
+            "sha256": "ea3f7d12894980d52d3fd7f3f5cab463d48e9cfbcc06f40616bdeeab3e3f31d1",
+            "summary": {
+              "AP50": {
+                "easy": 0.9408108490090137,
+                "hard": 0.6445874756879993,
+                "medium": 0.903739357982078
+              },
+              "AP75": {
+                "easy": 0.7255539264720493,
+                "hard": 0.34050724637597063,
+                "medium": 0.6363476676551933
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1251,
+                  "tp": 6680
+                },
+                "hard": {
+                  "fp": 1252,
+                  "tp": 16700
+                },
+                "medium": {
+                  "fp": 1251,
+                  "tp": 11588
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6236,
+                  "tp": 5673
+                },
+                "hard": {
+                  "fp": 6236,
+                  "tp": 11716
+                },
+                "medium": {
+                  "fp": 6236,
+                  "tp": 9306
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 39303,
+              "pre_nms": 301454,
+              "score_range": [
+                0.050000838935375214,
+                0.9999731779098511
+              ]
+            },
+            "worker_seconds": 53.192
+          },
+          "folded": {
+            "evidence": "retina50_folded.npz",
+            "evidence_sha256": "6532ce16582e2a59493a1c91c15fd75c108d75fad11a5e00e7ab9d715062191e",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "f7431be3e2672221880c4c1461534aefd4d002039827f450a244d9af373b303d",
+            "physical": true,
+            "prediction_sha256": "c8fec6f7f72fc33cc8bc5869a45aa21000659f82d2fc54e1fb0e448915e90fcd",
+            "sha256": "9852ff9afc7ff631023683070d24b0d295f6dcd21ddcca3812be92bac5c3c594",
+            "summary": {
+              "AP50": {
+                "easy": 0.9409452721299727,
+                "hard": 0.6463275453580144,
+                "medium": 0.9035130782872574
+              },
+              "AP75": {
+                "easy": 0.7288118263037577,
+                "hard": 0.34686052282540597,
+                "medium": 0.6442077032462475
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1236,
+                  "tp": 6681
+                },
+                "hard": {
+                  "fp": 1237,
+                  "tp": 16715
+                },
+                "medium": {
+                  "fp": 1236,
+                  "tp": 11587
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6087,
+                  "tp": 5685
+                },
+                "hard": {
+                  "fp": 6087,
+                  "tp": 11866
+                },
+                "medium": {
+                  "fp": 6087,
+                  "tp": 9383
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 39374,
+              "pre_nms": 301454,
+              "score_range": [
+                0.050000838935375214,
+                0.9999731779098511
+              ]
+            },
+            "worker_seconds": 53.179
+          }
+        },
+        "device_cache": true,
+        "family": "RetinaFace",
+        "input_sha256": "f7431be3e2672221880c4c1461534aefd4d002039827f450a244d9af373b303d",
+        "key": "retina50"
+      },
+      "scrfd05": {
+        "arms": {
+          "base": {
+            "evidence": "scrfd05_base.npz",
+            "evidence_sha256": "e75223ce37bf3011ab8ee7f538a7aaa88f4aa78a65cc733607dff2bfaa550b2d",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+            "physical": true,
+            "prediction_sha256": "d037c4a004d918f5c193e50f59daa694e917af3be8cd7cb5d84d3d1c96a32d07",
+            "sha256": "5e4447f50245bbd7966bd6c0fa52938c61474a04ec7def48753668a9d8b4ea3a",
+            "summary": {
+              "AP50": {
+                "easy": 0.9086728452497155,
+                "hard": 0.6903447965154162,
+                "medium": 0.8824693252845072
+              },
+              "AP75": {
+                "easy": 0.6749290319983043,
+                "hard": 0.35972945021663805,
+                "medium": 0.6247161414407223
+              },
+              "display50": {
+                "easy": {
+                  "fp": 570,
+                  "tp": 6191
+                },
+                "hard": {
+                  "fp": 570,
+                  "tp": 15676
+                },
+                "medium": {
+                  "fp": 570,
+                  "tp": 10624
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 4713,
+                  "tp": 5346
+                },
+                "hard": {
+                  "fp": 4713,
+                  "tp": 11541
+                },
+                "medium": {
+                  "fp": 4713,
+                  "tp": 8783
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 362248,
+              "pre_nms": 1173610,
+              "score_range": [
+                0.05000004917383194,
+                0.9337134957313538
+              ]
+            },
+            "worker_seconds": 7.121
+          },
+          "folded": {
+            "evidence": "scrfd05_folded.npz",
+            "evidence_sha256": "6fef181bbfd4ef25577fad5add4c13ead2e3a75a9fc4d6c819f955f97a9d9f76",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+            "physical": true,
+            "prediction_sha256": "7e8c69ccb06edfb5802d0c74f8e23ca63f8b661043e9a12ed3a7bccd41d5f6d8",
+            "sha256": "2b789a1952aa4b2cebedf32535d329120fa910c8e454f0d3a92f88b45030defb",
+            "summary": {
+              "AP50": {
+                "easy": 0.9086988322829258,
+                "hard": 0.6930320514722553,
+                "medium": 0.8821533723104588
+              },
+              "AP75": {
+                "easy": 0.6745041446109072,
+                "hard": 0.36362076291676554,
+                "medium": 0.6258047166718864
+              },
+              "display50": {
+                "easy": {
+                  "fp": 556,
+                  "tp": 6190
+                },
+                "hard": {
+                  "fp": 556,
+                  "tp": 15691
+                },
+                "medium": {
+                  "fp": 556,
+                  "tp": 10622
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 4626,
+                  "tp": 5329
+                },
+                "hard": {
+                  "fp": 4626,
+                  "tp": 11628
+                },
+                "medium": {
+                  "fp": 4626,
+                  "tp": 8791
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 364652,
+              "pre_nms": 1173610,
+              "score_range": [
+                0.05000004917383194,
+                0.9337134957313538
+              ]
+            },
+            "worker_seconds": 7.143
+          }
+        },
+        "device_cache": true,
+        "family": "SCRFD",
+        "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+        "key": "scrfd05"
+      },
+      "scrfd05plain": {
+        "arms": {
+          "base": {
+            "evidence": "scrfd05plain_base.npz",
+            "evidence_sha256": "89abcb7bed9f6aeaa48f5c686e7af558b32862b006fd34bb193ae1081159cddc",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+            "physical": true,
+            "prediction_sha256": "4d33e2cb5882c63017f936074b243ba63c02413488fea90b14b7c2cddb7215e5",
+            "sha256": "72ce8732254ed6678d78e8a8c4b8bf2d4258128afe714edec877eaa90f7b7958",
+            "summary": {
+              "AP50": {
+                "easy": 0.9021506919108682,
+                "hard": 0.6825166833228421,
+                "medium": 0.8772063901211956
+              },
+              "AP75": {
+                "easy": 0.6643333924653394,
+                "hard": 0.34727890732475314,
+                "medium": 0.6130693931067596
+              },
+              "display50": {
+                "easy": {
+                  "fp": 715,
+                  "tp": 6143
+                },
+                "hard": {
+                  "fp": 715,
+                  "tp": 15624
+                },
+                "medium": {
+                  "fp": 715,
+                  "tp": 10574
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5103,
+                  "tp": 5286
+                },
+                "hard": {
+                  "fp": 5103,
+                  "tp": 11250
+                },
+                "medium": {
+                  "fp": 5103,
+                  "tp": 8671
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 372516,
+              "pre_nms": 1200682,
+              "score_range": [
+                0.050000034272670746,
+                0.9480009078979492
+              ]
+            },
+            "worker_seconds": 7.474
+          },
+          "folded": {
+            "evidence": "scrfd05plain_folded.npz",
+            "evidence_sha256": "cfce4633181bca23ed3b6798e013fdfeef8582d175eda7dcf2fc7e7cd390a624",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+            "physical": true,
+            "prediction_sha256": "230d9bfd07c87fa1c2d24f66d4029aa6def6fe8ff7f8cc7fa951322ecd7c4385",
+            "sha256": "fe4fbcf82ee5fa274424f6acefeac4faf2e206a40d71a154b4a659b75a0cdb97",
+            "summary": {
+              "AP50": {
+                "easy": 0.901474365074803,
+                "hard": 0.6839163875112749,
+                "medium": 0.8769152119025269
+              },
+              "AP75": {
+                "easy": 0.6659014399018812,
+                "hard": 0.35070998334807135,
+                "medium": 0.6152406594215348
+              },
+              "display50": {
+                "easy": {
+                  "fp": 701,
+                  "tp": 6143
+                },
+                "hard": {
+                  "fp": 701,
+                  "tp": 15638
+                },
+                "medium": {
+                  "fp": 701,
+                  "tp": 10575
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5034,
+                  "tp": 5274
+                },
+                "hard": {
+                  "fp": 5034,
+                  "tp": 11319
+                },
+                "medium": {
+                  "fp": 5034,
+                  "tp": 8674
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 374826,
+              "pre_nms": 1200682,
+              "score_range": [
+                0.050000034272670746,
+                0.9480009078979492
+              ]
+            },
+            "worker_seconds": 7.034
+          }
+        },
+        "device_cache": true,
+        "family": "SCRFD",
+        "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+        "key": "scrfd05plain"
+      },
+      "scrfd10": {
+        "arms": {
+          "base": {
+            "evidence": "scrfd10_base.npz",
+            "evidence_sha256": "1eb57ecb0be511e36631d5812a71e4640be80cf46090f50ce4c288c94832057e",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+            "physical": true,
+            "prediction_sha256": "0a7c1d205ae06d19e4e9846b9f27f22f45e25dde7308b937e43416caf92f67cc",
+            "sha256": "5838f7fe053675b1c7a08b633df49e7af5495cee0493c7dcf6697200b85b5b91",
+            "summary": {
+              "AP50": {
+                "easy": 0.9504038167671577,
+                "hard": 0.8236775476660759,
+                "medium": 0.9359064846674141
+              },
+              "AP75": {
+                "easy": 0.7321240924434105,
+                "hard": 0.47646607972145255,
+                "medium": 0.7105727122766883
+              },
+              "display50": {
+                "easy": {
+                  "fp": 697,
+                  "tp": 6684
+                },
+                "hard": {
+                  "fp": 697,
+                  "tp": 20244
+                },
+                "medium": {
+                  "fp": 697,
+                  "tp": 11888
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5682,
+                  "tp": 5804
+                },
+                "hard": {
+                  "fp": 5682,
+                  "tp": 15369
+                },
+                "medium": {
+                  "fp": 5682,
+                  "tp": 10025
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 199928,
+              "pre_nms": 627754,
+              "score_range": [
+                0.05000020191073418,
+                0.9419870972633362
+              ]
+            },
+            "worker_seconds": 14.28
+          },
+          "folded": {
+            "evidence": "scrfd10_folded.npz",
+            "evidence_sha256": "06df0b07dc5b3914227572e63a636278e16a32b3bc4b7d1efac55cc469e3f0cc",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+            "physical": true,
+            "prediction_sha256": "a8bb6bf846ab8a4185afa9dc12fa03462191f173b06d3d6e92583f805d08924d",
+            "sha256": "107b92054eaff1f01cdc52cc5f5e4c970c511409b6a08fb9b39f71b485a0d233",
+            "summary": {
+              "AP50": {
+                "easy": 0.9507885142922552,
+                "hard": 0.8252895243280854,
+                "medium": 0.9359483222732556
+              },
+              "AP75": {
+                "easy": 0.7389372547385752,
+                "hard": 0.4906646528413971,
+                "medium": 0.7177560425595174
+              },
+              "display50": {
+                "easy": {
+                  "fp": 678,
+                  "tp": 6685
+                },
+                "hard": {
+                  "fp": 678,
+                  "tp": 20256
+                },
+                "medium": {
+                  "fp": 678,
+                  "tp": 11889
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5416,
+                  "tp": 5805
+                },
+                "hard": {
+                  "fp": 5416,
+                  "tp": 15630
+                },
+                "medium": {
+                  "fp": 5416,
+                  "tp": 10064
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 200629,
+              "pre_nms": 627754,
+              "score_range": [
+                0.05000020191073418,
+                0.9419870972633362
+              ]
+            },
+            "worker_seconds": 14.409
+          }
+        },
+        "device_cache": true,
+        "family": "SCRFD",
+        "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+        "key": "scrfd10"
+      },
+      "scrfd1g": {
+        "arms": {
+          "base": {
+            "evidence": "scrfd1g_base.npz",
+            "evidence_sha256": "38bdb8593b2f81765588279367625e88aef201774766fac4b245fb964eeb9be5",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+            "physical": true,
+            "prediction_sha256": "6fb05f5f802b7f6ec9cd6c2303db116e3fcb3580d6f2b4e732b571d1a281fa08",
+            "sha256": "17c53cd387483b5b14f342568b1f23d9f15ee89b460e432c96dc1f273dc0ec92",
+            "summary": {
+              "AP50": {
+                "easy": 0.9235214886204584,
+                "hard": 0.7471200441950018,
+                "medium": 0.9063018795639736
+              },
+              "AP75": {
+                "easy": 0.676150475713581,
+                "hard": 0.3955187744276748,
+                "medium": 0.6483928542735022
+              },
+              "display50": {
+                "easy": {
+                  "fp": 650,
+                  "tp": 6339
+                },
+                "hard": {
+                  "fp": 650,
+                  "tp": 17593
+                },
+                "medium": {
+                  "fp": 650,
+                  "tp": 11074
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5406,
+                  "tp": 5455
+                },
+                "hard": {
+                  "fp": 5406,
+                  "tp": 12857
+                },
+                "medium": {
+                  "fp": 5406,
+                  "tp": 9197
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 317632,
+              "pre_nms": 1067046,
+              "score_range": [
+                0.05000002309679985,
+                0.9375367164611816
+              ]
+            },
+            "worker_seconds": 7.862
+          },
+          "folded": {
+            "evidence": "scrfd1g_folded.npz",
+            "evidence_sha256": "339cb3b552ce22e92c83e5d04acb3f1c1f1b6ee11af8f7239fd532df0718be7b",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+            "physical": true,
+            "prediction_sha256": "105a9aa4288ca61c25cc92b5d1ee8bb72f26e4276220424109e41ac800a1254b",
+            "sha256": "646001234c37a02fe62dbf482f15e6bad9b1daea0a370eb78349dc0ad032703a",
+            "summary": {
+              "AP50": {
+                "easy": 0.923484550959568,
+                "hard": 0.7497710840647986,
+                "medium": 0.9062747797279285
+              },
+              "AP75": {
+                "easy": 0.6831560529162545,
+                "hard": 0.4082261758758504,
+                "medium": 0.6550121693805879
+              },
+              "display50": {
+                "easy": {
+                  "fp": 626,
+                  "tp": 6338
+                },
+                "hard": {
+                  "fp": 626,
+                  "tp": 17615
+                },
+                "medium": {
+                  "fp": 626,
+                  "tp": 11071
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5131,
+                  "tp": 5463
+                },
+                "hard": {
+                  "fp": 5131,
+                  "tp": 13134
+                },
+                "medium": {
+                  "fp": 5131,
+                  "tp": 9230
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 319677,
+              "pre_nms": 1067046,
+              "score_range": [
+                0.05000002309679985,
+                0.9375367164611816
+              ]
+            },
+            "worker_seconds": 7.873
+          }
+        },
+        "device_cache": true,
+        "family": "SCRFD",
+        "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+        "key": "scrfd1g"
+      },
+      "scrfd25": {
+        "arms": {
+          "base": {
+            "evidence": "scrfd25_base.npz",
+            "evidence_sha256": "8dd0bf1ea23bc4a4a43f6d30609516938092f83f3e040b5f4ab06c491405c5ef",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+            "physical": true,
+            "prediction_sha256": "ef00bc7958c40a73a6a45047c7a84f2551f514edb204b4a1313a76dde07a6112",
+            "sha256": "3f1ac54e769cb5fd76eda11ac3c088eed78d1f51a935a839d04d49b0e770219e",
+            "summary": {
+              "AP50": {
+                "easy": 0.9342580832368631,
+                "hard": 0.7679834622103681,
+                "medium": 0.9158906111284568
+              },
+              "AP75": {
+                "easy": 0.7081529059561943,
+                "hard": 0.4230550728379055,
+                "medium": 0.678849042250961
+              },
+              "display50": {
+                "easy": {
+                  "fp": 525,
+                  "tp": 6477
+                },
+                "hard": {
+                  "fp": 526,
+                  "tp": 17827
+                },
+                "medium": {
+                  "fp": 526,
+                  "tp": 11296
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 4965,
+                  "tp": 5616
+                },
+                "hard": {
+                  "fp": 4965,
+                  "tp": 13431
+                },
+                "medium": {
+                  "fp": 4965,
+                  "tp": 9523
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 292435,
+              "pre_nms": 944942,
+              "score_range": [
+                0.05000002309679985,
+                0.9238669276237488
+              ]
+            },
+            "worker_seconds": 7.701
+          },
+          "folded": {
+            "evidence": "scrfd25_folded.npz",
+            "evidence_sha256": "108359e926a3dec0ffbfcf32da66aed069be4ee35996ebdbc5ff898f609a754b",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+            "physical": true,
+            "prediction_sha256": "3079b497b93f324f68c4dcd7058f0cce8205ea6df5912bbef813407312b1e8ce",
+            "sha256": "6f7d1c1d58fb36643caa26247869d961449c66481cc209936762b355dd02f6d8",
+            "summary": {
+              "AP50": {
+                "easy": 0.9347945713545568,
+                "hard": 0.7705666371469704,
+                "medium": 0.9157796648628469
+              },
+              "AP75": {
+                "easy": 0.7142438776207756,
+                "hard": 0.43637908283316634,
+                "medium": 0.685411269877805
+              },
+              "display50": {
+                "easy": {
+                  "fp": 521,
+                  "tp": 6477
+                },
+                "hard": {
+                  "fp": 521,
+                  "tp": 17828
+                },
+                "medium": {
+                  "fp": 521,
+                  "tp": 11294
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 4671,
+                  "tp": 5621
+                },
+                "hard": {
+                  "fp": 4671,
+                  "tp": 13724
+                },
+                "medium": {
+                  "fp": 4671,
+                  "tp": 9556
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 293326,
+              "pre_nms": 944942,
+              "score_range": [
+                0.05000002309679985,
+                0.9238669276237488
+              ]
+            },
+            "worker_seconds": 7.743
+          }
+        },
+        "device_cache": true,
+        "family": "SCRFD",
+        "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+        "key": "scrfd25"
+      },
+      "scrfd34": {
+        "arms": {
+          "base": {
+            "evidence": "scrfd34_base.npz",
+            "evidence_sha256": "a52920d8c893dd9aa84a4d137b7db2b41db73abbdc42663e384e5876fbea9cfc",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+            "physical": true,
+            "prediction_sha256": "2fd2d9d3b88890a6585cac44e9822d7b866219db5aaa88147a13443a33ad65e5",
+            "sha256": "aa19f0e7f4d120d4cf990086639ab74a0136adceaebd232e0dc4745e0cfd4257",
+            "summary": {
+              "AP50": {
+                "easy": 0.9576550138615173,
+                "hard": 0.8436001954040312,
+                "medium": 0.9475248017710147
+              },
+              "AP75": {
+                "easy": 0.7452289537458199,
+                "hard": 0.49515432443602125,
+                "medium": 0.7338767036513935
+              },
+              "display50": {
+                "easy": {
+                  "fp": 797,
+                  "tp": 6777
+                },
+                "hard": {
+                  "fp": 798,
+                  "tp": 21540
+                },
+                "medium": {
+                  "fp": 797,
+                  "tp": 12086
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6400,
+                  "tp": 5947
+                },
+                "hard": {
+                  "fp": 6400,
+                  "tp": 16151
+                },
+                "medium": {
+                  "fp": 6400,
+                  "tp": 10374
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 216532,
+              "pre_nms": 731046,
+              "score_range": [
+                0.05000036582350731,
+                0.9440659284591675
+              ]
+            },
+            "worker_seconds": 69.77
+          },
+          "folded": {
+            "evidence": "scrfd34_folded.npz",
+            "evidence_sha256": "53b73b98bb93af96d1c2b4663b778f0a43425fed9b88f4782a07e64050df35da",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+            "physical": true,
+            "prediction_sha256": "46a4235b83466224a6753759cbdefed383cd075f384d2428015edc1686abfd0d",
+            "sha256": "419fc5436dc9454c07016df2221be25539c7544e32b967fedbb5ba8b56ac7548",
+            "summary": {
+              "AP50": {
+                "easy": 0.9576971659471478,
+                "hard": 0.8480911906868719,
+                "medium": 0.9478025784281529
+              },
+              "AP75": {
+                "easy": 0.7517612737886796,
+                "hard": 0.51851301183672,
+                "medium": 0.741596965528909
+              },
+              "display50": {
+                "easy": {
+                  "fp": 741,
+                  "tp": 6776
+                },
+                "hard": {
+                  "fp": 742,
+                  "tp": 21580
+                },
+                "medium": {
+                  "fp": 741,
+                  "tp": 12088
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5860,
+                  "tp": 5921
+                },
+                "hard": {
+                  "fp": 5860,
+                  "tp": 16671
+                },
+                "medium": {
+                  "fp": 5860,
+                  "tp": 10389
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 218552,
+              "pre_nms": 731046,
+              "score_range": [
+                0.05000036582350731,
+                0.9440659284591675
+              ]
+            },
+            "worker_seconds": 69.964
+          }
+        },
+        "device_cache": true,
+        "family": "SCRFD",
+        "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+        "key": "scrfd34"
+      },
+      "scrfd34plain": {
+        "arms": {
+          "base": {
+            "evidence": "scrfd34plain_base.npz",
+            "evidence_sha256": "868fd8c366bbc378c4079932fd9366e7f90b3efdb2ac4521229edfe0665f8e98",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+            "physical": true,
+            "prediction_sha256": "f62b784aba7373175f92113b01ce68a317406f56e36db88fe352441dfb71cd74",
+            "sha256": "5fb6dce6dbdb3a2866ec401297fca008fbd48ea768ed2edb33546a8d7c3ae39d",
+            "summary": {
+              "AP50": {
+                "easy": 0.9602293456925114,
+                "hard": 0.8517260743009747,
+                "medium": 0.9475066296588729
+              },
+              "AP75": {
+                "easy": 0.7676185435358027,
+                "hard": 0.5056463336575834,
+                "medium": 0.7464973724502237
+              },
+              "display50": {
+                "easy": {
+                  "fp": 694,
+                  "tp": 6785
+                },
+                "hard": {
+                  "fp": 694,
+                  "tp": 21140
+                },
+                "medium": {
+                  "fp": 694,
+                  "tp": 12085
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5804,
+                  "tp": 6000
+                },
+                "hard": {
+                  "fp": 5804,
+                  "tp": 16180
+                },
+                "medium": {
+                  "fp": 5804,
+                  "tp": 10448
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 185858,
+              "pre_nms": 587052,
+              "score_range": [
+                0.05000010132789612,
+                0.9461796283721924
+              ]
+            },
+            "worker_seconds": 68.426
+          },
+          "folded": {
+            "evidence": "scrfd34plain_folded.npz",
+            "evidence_sha256": "e254da50d972a1ea5948c887a1c2aa2e9c383bf4c68014d6f0c93556370d7c70",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+            "physical": true,
+            "prediction_sha256": "827615c38939d3fcd890fcc61838d0ad3353f269762d1e00cb4ea4aab6881d28",
+            "sha256": "f8dbfd3fcd68134e0f3ad8deddbbb2147db74624169eff69fa9a848705555fff",
+            "summary": {
+              "AP50": {
+                "easy": 0.9600117407284903,
+                "hard": 0.8539356789744325,
+                "medium": 0.9473272751838165
+              },
+              "AP75": {
+                "easy": 0.7733439311948029,
+                "hard": 0.5288059130859625,
+                "medium": 0.7552854416185175
+              },
+              "display50": {
+                "easy": {
+                  "fp": 680,
+                  "tp": 6781
+                },
+                "hard": {
+                  "fp": 680,
+                  "tp": 21147
+                },
+                "medium": {
+                  "fp": 680,
+                  "tp": 12081
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5255,
+                  "tp": 5978
+                },
+                "hard": {
+                  "fp": 5255,
+                  "tp": 16700
+                },
+                "medium": {
+                  "fp": 5255,
+                  "tp": 10484
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 186875,
+              "pre_nms": 587052,
+              "score_range": [
+                0.05000010132789612,
+                0.9461796283721924
+              ]
+            },
+            "worker_seconds": 68.59
+          }
+        },
+        "device_cache": true,
+        "family": "SCRFD",
+        "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+        "key": "scrfd34plain"
+      },
+      "y7": {
+        "arms": {
+          "base": {
+            "evidence": "y7_base.npz",
+            "evidence_sha256": "49c028db0e31997e8b1a0cef86541198dc67aded6534bb6793847892b0a9ccf6",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+            "physical": true,
+            "prediction_sha256": "66e2e28090ead59f347778563761a01989c11c77f01e2ffbb0958c0445a9bb37",
+            "sha256": "dfc48fa65e6b8f1ce645f2dc9080bfd993b5df1d5c0708cad057cf632190061d",
+            "summary": {
+              "AP50": {
+                "easy": 0.9686500417677756,
+                "hard": 0.8791132912777083,
+                "medium": 0.9543555877256197
+              },
+              "AP75": {
+                "easy": 0.8053852093840534,
+                "hard": 0.4989479256349169,
+                "medium": 0.7458275166371134
+              },
+              "display50": {
+                "easy": {
+                  "fp": 977,
+                  "tp": 6902
+                },
+                "hard": {
+                  "fp": 977,
+                  "tp": 23899
+                },
+                "medium": {
+                  "fp": 977,
+                  "tp": 12324
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 8501,
+                  "tp": 6098
+                },
+                "hard": {
+                  "fp": 8501,
+                  "tp": 16850
+                },
+                "medium": {
+                  "fp": 8501,
+                  "tp": 10494
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 52542,
+              "pre_nms": 709016,
+              "score_range": [
+                0.05000445246696472,
+                0.9207525253295898
+              ]
+            },
+            "worker_seconds": 56.021
+          },
+          "folded": {
+            "evidence": "y7_folded.npz",
+            "evidence_sha256": "3eb43601462e1f7c997e19277db1738cedd517c1287f996838dff8dec6d77980",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+            "physical": true,
+            "prediction_sha256": "d5c86ae3a5a58227fa27297e0b50e5d5c5294f04128194f42fc3f6cac397aa0b",
+            "sha256": "a885cbc98474db1e4c2de91357a29b64ef10ecb13657bc1adf3335f69bc88fbe",
+            "summary": {
+              "AP50": {
+                "easy": 0.9693317715848137,
+                "hard": 0.8880885485077155,
+                "medium": 0.9555200964497614
+              },
+              "AP75": {
+                "easy": 0.8138736417219636,
+                "hard": 0.5601668707057178,
+                "medium": 0.7642040058074374
+              },
+              "display50": {
+                "easy": {
+                  "fp": 861,
+                  "tp": 6901
+                },
+                "hard": {
+                  "fp": 861,
+                  "tp": 23987
+                },
+                "medium": {
+                  "fp": 861,
+                  "tp": 12328
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6865,
+                  "tp": 6118
+                },
+                "hard": {
+                  "fp": 6865,
+                  "tp": 18406
+                },
+                "medium": {
+                  "fp": 6865,
+                  "tp": 10641
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 52878,
+              "pre_nms": 709016,
+              "score_range": [
+                0.05000445246696472,
+                0.9207525253295898
+              ]
+            },
+            "worker_seconds": 56.689
+          }
+        },
+        "device_cache": true,
+        "family": "YOLOv7",
+        "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+        "key": "y7"
+      },
+      "ys05": {
+        "arms": {
+          "base": {
+            "evidence": "ys05_base.npz",
+            "evidence_sha256": "cd04c63fa0f292874a2477820a76e5570534f58a8d7288566c6c6715a9370442",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+            "physical": true,
+            "prediction_sha256": "bf46503cc37037c94172a3287e32ac505be415990eea8363547639450ca88c93",
+            "sha256": "ab65b098c3cf4f41d77b64ee8b4364166f981392820011137bd53b5e5e091925",
+            "summary": {
+              "AP50": {
+                "easy": 0.9029340590675706,
+                "hard": 0.6884186086268811,
+                "medium": 0.8803919277137353
+              },
+              "AP75": {
+                "easy": 0.659976170198513,
+                "hard": 0.35618401534274174,
+                "medium": 0.6159107203568543
+              },
+              "display50": {
+                "easy": {
+                  "fp": 648,
+                  "tp": 6155
+                },
+                "hard": {
+                  "fp": 649,
+                  "tp": 15668
+                },
+                "medium": {
+                  "fp": 649,
+                  "tp": 10581
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 4861,
+                  "tp": 5284
+                },
+                "hard": {
+                  "fp": 4861,
+                  "tp": 11467
+                },
+                "medium": {
+                  "fp": 4861,
+                  "tp": 8710
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 369875,
+              "pre_nms": 1170369,
+              "score_range": [
+                0.05000009015202522,
+                0.9392969012260437
+              ]
+            },
+            "worker_seconds": 6.959
+          },
+          "folded": {
+            "evidence": "ys05_folded.npz",
+            "evidence_sha256": "10e842dac510235bc8c7d4bdcf6afe09bddf5009eccb6c79bd9ff8d630bd1a2a",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+            "physical": true,
+            "prediction_sha256": "8f2bd5fe1684a46783816c69b77a381f50996ed4dd17f399dd87222e112be25b",
+            "sha256": "ed87c657ef4dbbea1d2c354657c97b397d3fe15b5b645fc9b1f46f7a741005c2",
+            "summary": {
+              "AP50": {
+                "easy": 0.902797561061273,
+                "hard": 0.6898949775175597,
+                "medium": 0.8802635459541944
+              },
+              "AP75": {
+                "easy": 0.6547379915115277,
+                "hard": 0.35888275034080375,
+                "medium": 0.6140583846435154
+              },
+              "display50": {
+                "easy": {
+                  "fp": 646,
+                  "tp": 6152
+                },
+                "hard": {
+                  "fp": 647,
+                  "tp": 15670
+                },
+                "medium": {
+                  "fp": 647,
+                  "tp": 10575
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 4800,
+                  "tp": 5247
+                },
+                "hard": {
+                  "fp": 4800,
+                  "tp": 11528
+                },
+                "medium": {
+                  "fp": 4800,
+                  "tp": 8681
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 372667,
+              "pre_nms": 1170369,
+              "score_range": [
+                0.05000009015202522,
+                0.9392969012260437
+              ]
+            },
+            "worker_seconds": 6.868
+          }
+        },
+        "device_cache": true,
+        "family": "SCRFD",
+        "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+        "key": "ys05"
+      },
+      "ys10": {
+        "arms": {
+          "base": {
+            "evidence": "ys10_base.npz",
+            "evidence_sha256": "52716d81c654f1733030f71c52c5df90fff6e42832392bb72493156e4395961c",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+            "physical": true,
+            "prediction_sha256": "c7164777868d598aa3df91304096f906036a6576cc4edc312d79470e57b7923e",
+            "sha256": "479027021e80ac9d99ec8dd55ad0acf474d019a5550a9aef40d433e22a269e9b",
+            "summary": {
+              "AP50": {
+                "easy": 0.9491308076406528,
+                "hard": 0.8280310085402254,
+                "medium": 0.9375716712345947
+              },
+              "AP75": {
+                "easy": 0.724366986768017,
+                "hard": 0.47729788635240533,
+                "medium": 0.7078257529180481
+              },
+              "display50": {
+                "easy": {
+                  "fp": 798,
+                  "tp": 6723
+                },
+                "hard": {
+                  "fp": 799,
+                  "tp": 20807
+                },
+                "medium": {
+                  "fp": 798,
+                  "tp": 11977
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6201,
+                  "tp": 5815
+                },
+                "hard": {
+                  "fp": 6201,
+                  "tp": 15571
+                },
+                "medium": {
+                  "fp": 6201,
+                  "tp": 10051
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 212124,
+              "pre_nms": 651564,
+              "score_range": [
+                0.05000019073486328,
+                0.9483509659767151
+              ]
+            },
+            "worker_seconds": 14.211
+          },
+          "folded": {
+            "evidence": "ys10_folded.npz",
+            "evidence_sha256": "40254c542fbe2cf65008a08ba4a08f2cdcd538b84dac4942aa0d013f9410cdb3",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+            "physical": true,
+            "prediction_sha256": "214437a4effd6fa80e732dac3054b5a26a440913972dd497e46447bea8f150ce",
+            "sha256": "5afa921966c4697dd54d8394b2c245af3dbc77defd69d773af153db34ab660d1",
+            "summary": {
+              "AP50": {
+                "easy": 0.9495623973726213,
+                "hard": 0.8310679192174929,
+                "medium": 0.9378398243067829
+              },
+              "AP75": {
+                "easy": 0.7252593674341319,
+                "hard": 0.49108678844523423,
+                "medium": 0.7117884393577185
+              },
+              "display50": {
+                "easy": {
+                  "fp": 772,
+                  "tp": 6722
+                },
+                "hard": {
+                  "fp": 773,
+                  "tp": 20822
+                },
+                "medium": {
+                  "fp": 772,
+                  "tp": 11976
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5873,
+                  "tp": 5796
+                },
+                "hard": {
+                  "fp": 5873,
+                  "tp": 15887
+                },
+                "medium": {
+                  "fp": 5873,
+                  "tp": 10078
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 212964,
+              "pre_nms": 651564,
+              "score_range": [
+                0.05000019073486328,
+                0.9483509659767151
+              ]
+            },
+            "worker_seconds": 14.331
+          }
+        },
+        "device_cache": true,
+        "family": "SCRFD",
+        "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+        "key": "ys10"
+      },
+      "ys25": {
+        "arms": {
+          "base": {
+            "evidence": "ys25_base.npz",
+            "evidence_sha256": "57223eb405c8fd8c37a55b3f7802d1936f3383d78c463eeee80cc87a2b58f876",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+            "physical": true,
+            "prediction_sha256": "41483281c0c6994687d5f3b427c0bedd4f795ea47a34e7b446123d916f15b939",
+            "sha256": "f1a55fb4f7406ddcfdf8e781eae232a518d449329f60ae5e4f169fbadbf6e333",
+            "summary": {
+              "AP50": {
+                "easy": 0.9343525889532188,
+                "hard": 0.7751966004640108,
+                "medium": 0.9172282493049179
+              },
+              "AP75": {
+                "easy": 0.7050295141368335,
+                "hard": 0.4258031831598509,
+                "medium": 0.6803447126971457
+              },
+              "display50": {
+                "easy": {
+                  "fp": 644,
+                  "tp": 6491
+                },
+                "hard": {
+                  "fp": 644,
+                  "tp": 18422
+                },
+                "medium": {
+                  "fp": 644,
+                  "tp": 11388
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5424,
+                  "tp": 5622
+                },
+                "hard": {
+                  "fp": 5424,
+                  "tp": 13694
+                },
+                "medium": {
+                  "fp": 5424,
+                  "tp": 9585
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 295648,
+              "pre_nms": 942272,
+              "score_range": [
+                0.050000302493572235,
+                0.9335670471191406
+              ]
+            },
+            "worker_seconds": 7.631
+          },
+          "folded": {
+            "evidence": "ys25_folded.npz",
+            "evidence_sha256": "11a0e275572254f4a29153498a83fdf512560382e7c2a4ecf14912eab044295a",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+            "physical": true,
+            "prediction_sha256": "6847df5f3f14e366ef646ce9ebdfdfddb9ca675f41434f2b84b5ffd03bcf00f5",
+            "sha256": "8ee1b249563bd9d5f14becd1bf1a77fa2b439365ce4544b69a69b24b9a6ad737",
+            "summary": {
+              "AP50": {
+                "easy": 0.9344411507363802,
+                "hard": 0.7776251204688852,
+                "medium": 0.9173951161633812
+              },
+              "AP75": {
+                "easy": 0.7118768097266616,
+                "hard": 0.4406765112290762,
+                "medium": 0.6882951678236018
+              },
+              "display50": {
+                "easy": {
+                  "fp": 613,
+                  "tp": 6489
+                },
+                "hard": {
+                  "fp": 613,
+                  "tp": 18448
+                },
+                "medium": {
+                  "fp": 613,
+                  "tp": 11388
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5101,
+                  "tp": 5621
+                },
+                "hard": {
+                  "fp": 5101,
+                  "tp": 14014
+                },
+                "medium": {
+                  "fp": 5101,
+                  "tp": 9630
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 296771,
+              "pre_nms": 942272,
+              "score_range": [
+                0.050000302493572235,
+                0.9335670471191406
+              ]
+            },
+            "worker_seconds": 7.579
+          }
+        },
+        "device_cache": true,
+        "family": "SCRFD",
+        "input_sha256": "934905543070e8f2bbaac3e6dd97154200517820c2b9a954d4f1a5b63f37c788",
+        "key": "ys25"
+      },
+      "yunet": {
+        "arms": {
+          "base": {
+            "evidence": "yunet_base.npz",
+            "evidence_sha256": "e1340e9ae13c1144ca2ce01313758f10377601976ddde598bd8938ca8018336d",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "0515075579f00a7d07c33d5b65c9a3cc18dfb71209adf16b19433c56324dcfa1",
+            "physical": true,
+            "prediction_sha256": "eb52d2fed809182c9513faf95fdb8964324acbac4c35ba1638eab25459235032",
+            "sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+            "summary": {
+              "AP50": {
+                "easy": 0.8756287627684184,
+                "hard": 0.6018098619138922,
+                "medium": 0.8358165047007272
+              },
+              "AP75": {
+                "easy": 0.5966901198202116,
+                "hard": 0.264245098862462,
+                "medium": 0.511345217309002
+              },
+              "display50": {
+                "easy": {
+                  "fp": 4753,
+                  "tp": 6313
+                },
+                "hard": {
+                  "fp": 4796,
+                  "tp": 17472
+                },
+                "medium": {
+                  "fp": 4760,
+                  "tp": 10955
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 12514,
+                  "tp": 4799
+                },
+                "hard": {
+                  "fp": 12514,
+                  "tp": 9769
+                },
+                "medium": {
+                  "fp": 12514,
+                  "tp": 7659
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 253606,
+              "pre_nms": 697658,
+              "score_range": [
+                0.05000028759241104,
+                0.9618176221847534
+              ]
+            },
+            "worker_seconds": 5.858
+          },
+          "folded": {
+            "evidence": "yunet_folded.npz",
+            "evidence_sha256": "849c9c3f367250f65a96345341bac33444d9c92b01e7903b7b37f168022addc7",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "0515075579f00a7d07c33d5b65c9a3cc18dfb71209adf16b19433c56324dcfa1",
+            "physical": true,
+            "prediction_sha256": "b02251daf59bb335cb6eea8868816eea2788286b9c4f86de2446f122ba4797d0",
+            "sha256": "cc9a09c25dae95a733a00336549ec6e0cdcbe9ce2d98b19f41002946811ee3b0",
+            "summary": {
+              "AP50": {
+                "easy": 0.8759129258366429,
+                "hard": 0.602887922770129,
+                "medium": 0.8358716031894363
+              },
+              "AP75": {
+                "easy": 0.5969386555328474,
+                "hard": 0.26528748632673615,
+                "medium": 0.5120803128209107
+              },
+              "display50": {
+                "easy": {
+                  "fp": 4691,
+                  "tp": 6316
+                },
+                "hard": {
+                  "fp": 4739,
+                  "tp": 17521
+                },
+                "medium": {
+                  "fp": 4700,
+                  "tp": 10954
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 12441,
+                  "tp": 4812
+                },
+                "hard": {
+                  "fp": 12441,
+                  "tp": 9833
+                },
+                "medium": {
+                  "fp": 12441,
+                  "tp": 7691
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 253075,
+              "pre_nms": 697658,
+              "score_range": [
+                0.05000028759241104,
+                0.9618176221847534
+              ]
+            },
+            "worker_seconds": 5.834
+          }
+        },
+        "device_cache": true,
+        "family": "YuNet",
+        "input_sha256": "0515075579f00a7d07c33d5b65c9a3cc18dfb71209adf16b19433c56324dcfa1",
+        "key": "yunet"
+      }
+    },
+    "failed": {},
+    "manifest_sha256": "b3296f61ff043cc0ff49cac64d58ff2065ba008287a374cb03ed70756e004880",
+    "order_sha256": "96c7c726c21f3b274a84ee947ff88d135ceac30f5cccb18154f0a0a2e2dea854",
+    "protocol_sha256": "d3c44f280278e0ad058eae424230b7529cbda9c31f205bc643eb210d4d05477c",
+    "reference_sha256": "2053a262bddd5a867bb55240662e5d7155656ed093e7e98e6967b374751f9bfa",
+    "requested": [
+      "y7",
+      "scrfd05plain",
+      "scrfd05",
+      "ys05",
+      "scrfd1g",
+      "scrfd25",
+      "ys25",
+      "scrfd10",
+      "ys10",
+      "scrfd34plain",
+      "scrfd34",
+      "yunet",
+      "retina50"
+    ],
+    "status": "complete"
+  },
+  "worker": "e8a8187661d3cf2d1b39389c27833271a2967ade74165f2ded62a8cf1c002f7e",
+  "packet": "6260793bbc83e88ad59c9af04e0d1697487f85323d400a6a76c85d6db898e41d",
+  "archive": "0d0be87b9e2c94842ecdbdc8a64008f0cbbfffd7714520a67787e300563f74e3"
+}

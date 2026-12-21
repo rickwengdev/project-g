@@ -1,0 +1,14 @@
+{
+  "weight": "yolo11n",
+  "panel": "dark",
+  "frames": 256,
+  "rows": 5692,
+  "different_membership_frames": 0,
+  "row_aligned_max_px": 0.0,
+  "row_aligned_max_score": 0.0,
+  "locked": "e37cf9287a9dee4195f23964e80cd8511e123831b1c1dc55dc6a885a366d7c9a",
+  "source": "eff44135f80019399b1016d94810898d7ce82e5db886551fe0a79a0d1706218a",
+  "code": "631cb1bd750f91332747e3fba6a46b245b289d9a39529a56c805423a86284408",
+  "probe": "Separate auxiliary raw head tap on the same detector",
+  "diagnostic": "3db3b0bb231c0501555c67db599b97ab7b6509b7261b64fb8f840c43f72cbdc3"
+}

@@ -7,11 +7,12 @@ from zipfile import ZipFile
 from experiments.l4.common import finish
 from experiments.selective import models
 from experiments.selective.delta.geometry import apply
+from experiments.selective.heavy import models as larger
 
 from ..common import BASE, DATA, digest
 from . import patch
 
-RULES = "3a716ce630fe3e4a6e5c4a871c58235d5a2af5487e311a7bd75b5fbcd18eb218"
+RULES = "2b203ddb3543b0af529295f26f8fe28a72ec96bf88724e09e77dd0f7d3b1c5fe"
 MODES = ("base", "plain", "minimax", "folded")
 
 
@@ -26,10 +27,11 @@ def catalog():
 
 
 def resolve(k, mode="base"):
-    if mode not in MODES or k not in catalog() or k not in models.FILES:
-        raise ValueError("這個模型未列入 26 份通用 δ 驗證清單。")
+    adapter = larger if k in larger.KEYS else models
+    if mode not in MODES or k not in catalog() or k not in adapter.FILES:
+        raise ValueError("這個模型未列入 28 份通用 δ 驗證清單。")
     spec = catalog()[k]
-    src = models.FILES[k]
+    src = adapter.FILES[k]
     if not src.is_file() or digest(src) != spec["source"]:
         raise ValueError(f"原始模型缺失或檔案不符 {src.name}")
     if mode != "folded" or spec["output"] == spec["source"]:
@@ -46,14 +48,15 @@ def resolve(k, mode="base"):
 
 
 def detector(k, mode, coreml=False):
-    net = models.capture(k, resolve(k, mode), coreml=coreml)
+    adapter = larger if k in larger.KEYS else models
+    net = adapter.capture(k, resolve(k, mode), coreml=coreml)
     delta = None
     if mode in ("plain", "minimax"):
         name = "constant4" if mode == "plain" else "worst4"
         delta = catalog()[k]["post"][name][0]
 
     def run(bgr):
-        p = finish(models.replay(k, net(bgr)))[:, :5]
+        p = finish(adapter.replay(k, net(bgr)))[:, :5]
         return p if delta is None else apply(p, delta)
 
     return run

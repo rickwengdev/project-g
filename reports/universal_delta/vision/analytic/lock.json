@@ -1,0 +1,28 @@
+{
+  "study": {
+    "question": "Can a correction computed from a pretrained nonlinear operator, with no calibration images, recover an internal width cut under transfer? This is a local, prospective follow-up to the MobileNetV3 diagnostics on ImageNet-V2 MatchedFrequency. It is not a public preregistration.",
+    "benchmark": "Primary tests average three separate panels with equal weight. ImageNet-V2 Threshold0.7 after excluding all exact preprocessed pixel matches to MatchedFrequency, ImageNet-R and ImageNet-Sketch. Exclude exact matches to the STL10 calibration images too. Recount and report any internal or cross-domain pixel repeats. R uses the original full 1000-way predictions even though it covers 200 categories. Scores on R restricted to those 200 are secondary. Do not present these subsets as official leaderboard scores. No guarantee of disjoint upstream training, nor independence of V2 variants. Training and label policies must never depend on evaluation scores.",
+    "networks": "Two ImageNet checkpoints in each of four families. MobileNetV3 Large V2 and Small V1; EfficientNet B0 V1 and B1 V2; ResNet50 V2 and 101 V2; ConvNeXt Tiny and Small V1. Three of these files were used in prior V2 MatchedFrequency experiments. ResNet halves the final bottleneck conv2 channels, ConvNeXt halves the hidden width of the last MLP, MobileNet and EfficientNet halve the final expansion before average pooling. No change to class count. Count whole-model MACs and parameters. Verify every variant with actual complete 224x224 FP32 forward calls, then reuse the common prefix. No new branches at inference.",
+    "data_free": "The main structured mask retains the top 50 percent by the magnitude of normalization scale times outgoing row norm. For layer-normalized MLPs replace the scale by centered norm of the preceding affine weights after folding layer normalization gamma. Use the same mask in all matched contrasts. Infer normalized preactivation correlations from incoming filter cosines after flattening. Signed BN scales and offsets or analytic LN moments determine the per-channel activation. Include the constant and first eight orthonormal Hermite terms, Gauss-Hermite quadrature at 160 nodes. Mean-pool heuristic divides centered covariance by 49 at the last spatial average only for the mobile and efficient families. Project the lost outgoing rows by regularized least squares in that covariance with trace-relative .001 damping. This procedure does not call a network, read labels or observe calibration features.",
+    "controls": "With the fixed structured mask, compare no compensation, OLS and ridge using actual STL10 features, diagonal-only prior, rank-one mean plus diagonal, truncation to order one, full prior without the spatial-pooling reduction, the main analytic prior, and shrinkage toward it. Also test the empirical activation-energy mask and an empirical block OBS retention as alternative controls. The calibration comparators may use the first 768 fixed STL10 training photos and the same three views as in the previous image study. No control may change the retained count. The analytic mask and updates must be bit-identical if image inputs are omitted entirely.",
+    "primary": "Unweighted mean top1 over eight fixed models, then three fixed panels. Four one-sided tests of analytic / structured minus (1) no compensation, same mask, (2) OLS, same mask, (3) first-order prior, same mask, and (4) empirical energy mask plus OLS. Bonferroni lower .05/4 with 10000 paired category resamples, same ImageNet class multipliers across all networks and panels, normalizing by total resampled image count within each panel. Disclose macro and per-family effects on all three, leave-one-family-out summaries, and secondary interval comparisons to ridge and OBS. Primary accuracy uses all eligible images with their original frequency. Comparisons are conditional on this model and class collection, not evidence for all images or networks.",
+    "claims": "An improvement of the compressed architecture relative to a matched repair is not a claim of improved accuracy over a full unmodified model. Activation moments, channel ranking, and minimax decisions are different mechanisms; no gain here will be attributed to the finite-scenario minimax solver.",
+    "seed": 8319143
+  },
+  "files": {
+    "surgery.py": "6e970934b81501bfe2117a782898a5230ee22c19f2a69ba518cd53ac9afa7c5f",
+    "worker.py": "84a5d2a7b3368083ce2d72ea3b3eb4c1faf26766cbbbf7bd03629181ca16f4dc",
+    "repair.py": "72bd9be2574ef0cdb0879d24750e91c08a6474367a93150e7032388e17891eef",
+    "torch_delta.py": "963194ada803408775f8cd7c92942c3dc1e4006854e446650d0d2d6fcef89cb9",
+    "solver.py": "d4d0cd76d65fe4edfb71fb69bb52ad11d327cc557a6c4fbf523478c9a3150115",
+    "trust.py": "0485df3adcc0a39c7bc396327c01e3bccf63d222d96fdd490050d75f3244078c",
+    "analytic_op.py": "17ba32750feba1ea78eb89479b074ba59e7181b166819927b3460aa5228d6feb",
+    "benchmark_data.py": "00105f4fa15cbd36f0646fac938bc36e21efb654111c7588d76e6daa72603a3e",
+    "run_remote.py": "b1864fae3dd695827e296193e736ca537233ae3ec871680f5e443e09f988d3cf",
+    "prior.py": "bfaf989e80a6091cbc38780f49f3ed6bd314960d2a234a14e5592c15b9546ade",
+    "analytic.json": "ea35da040654103facec6b604fc0226d8b769022f5e50f0f1dbb3ec62f9a2688"
+  },
+  "report": "858ecd0fe3fad106e3eced3a21519368b7cfcf27daee5584a9a4af42c931a12c",
+  "comparison": "7c40e30128dac17c67e59d6f78a5f5843ed79bad47a3da7c1ec375247080f615",
+  "exploration": "a2131d80af9be1ace4daab56b846880dc3186e1b7946872a6ca09c6147c65f78"
+}

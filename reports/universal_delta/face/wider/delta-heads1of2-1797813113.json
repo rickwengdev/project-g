@@ -1,0 +1,1973 @@
+{
+  "report": {
+    "backend": {
+      "cuda": "13.0",
+      "cudnn": 92400,
+      "gpu": "NVIDIA L4",
+      "numpy": "2.4.6",
+      "onnx": "1.24.0",
+      "ort": "1.32.0",
+      "preprocessing": "4.14.0",
+      "providers": [
+        "TensorrtExecutionProvider",
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "python": "3.13.18",
+      "scipy": "1.16.3",
+      "tf32_override": "0",
+      "torch": "2.14.1+cu130"
+    },
+    "boxes": true,
+    "completed": {
+      "m6n": {
+        "arms": {
+          "base": {
+            "evidence": "m6n_base.npz",
+            "evidence_sha256": "eb1f5de8cd1242e9a6bca83718fca6dedf002537d9b403b3de45c46daeeb4fd3",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+            "physical": true,
+            "prediction_sha256": "241fd473e6ab3198307ac30fbbedc394257b33ffdf4f1ff4db3f748ffd67b981",
+            "sha256": "3378fdbb0c7e8b7057a8f8e2c3be9dfa5c7519b73f9399fc979ca45167f87445",
+            "summary": {
+              "AP50": {
+                "easy": 0.9490617001836036,
+                "hard": 0.8026433866915008,
+                "medium": 0.9236399885139968
+              },
+              "AP75": {
+                "easy": 0.7630504491855225,
+                "hard": 0.44025612133311454,
+                "medium": 0.7034836406184811
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1251,
+                  "tp": 6730
+                },
+                "hard": {
+                  "fp": 1251,
+                  "tp": 20761
+                },
+                "medium": {
+                  "fp": 1251,
+                  "tp": 11766
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 7470,
+                  "tp": 5909
+                },
+                "hard": {
+                  "fp": 7470,
+                  "tp": 14723
+                },
+                "medium": {
+                  "fp": 7470,
+                  "tp": 9949
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 287931,
+              "pre_nms": 931376,
+              "score_range": [
+                0.05000010132789612,
+                0.9470133185386658
+              ]
+            },
+            "worker_seconds": 9.727
+          },
+          "folded": {
+            "evidence": "m6n_folded.npz",
+            "evidence_sha256": "2b28f5f70c9ed78d4f47244531f81305e59fb4a1d62b4d6305968024c9f9fbb5",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+            "physical": true,
+            "prediction_sha256": "aee0bc895c4114d6aff758ed03f59e44907683bab90506338905ff1753fe8bb8",
+            "sha256": "9aaa035a70f9320f5866c4bae577730ab910d936302998884a61ec04c31f92e8",
+            "summary": {
+              "AP50": {
+                "easy": 0.9490585015269483,
+                "hard": 0.8053455823397548,
+                "medium": 0.9239724487579805
+              },
+              "AP75": {
+                "easy": 0.765511761119896,
+                "hard": 0.452562533384928,
+                "medium": 0.709266051642343
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1216,
+                  "tp": 6728
+                },
+                "hard": {
+                  "fp": 1216,
+                  "tp": 20786
+                },
+                "medium": {
+                  "fp": 1216,
+                  "tp": 11767
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 7155,
+                  "tp": 5895
+                },
+                "hard": {
+                  "fp": 7155,
+                  "tp": 15034
+                },
+                "medium": {
+                  "fp": 7155,
+                  "tp": 9982
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 289348,
+              "pre_nms": 931376,
+              "score_range": [
+                0.05000010132789612,
+                0.9470133185386658
+              ]
+            },
+            "worker_seconds": 9.75
+          }
+        },
+        "device_cache": true,
+        "family": "YOLOv6",
+        "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+        "key": "m6n"
+      },
+      "m6s": {
+        "arms": {
+          "base": {
+            "evidence": "m6s_base.npz",
+            "evidence_sha256": "f21e272f99ac5f2bbb42235d5bfecb352de871405374214ab264f0ae3e7579bb",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+            "physical": true,
+            "prediction_sha256": "c85474584c180e802ba847136229f679b0d9453af014f69a9a002c07725167cc",
+            "sha256": "6d062e273bb411f6f5d169a4bb1d47bb6df897a380af63c0839f155b58e54660",
+            "summary": {
+              "AP50": {
+                "easy": 0.9614073369020206,
+                "hard": 0.8506406851662235,
+                "medium": 0.945683084001451
+              },
+              "AP75": {
+                "easy": 0.7832652313229664,
+                "hard": 0.49768631962066406,
+                "medium": 0.7438705542962829
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1376,
+                  "tp": 6866
+                },
+                "hard": {
+                  "fp": 1376,
+                  "tp": 22806
+                },
+                "medium": {
+                  "fp": 1376,
+                  "tp": 12200
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 7953,
+                  "tp": 6067
+                },
+                "hard": {
+                  "fp": 7953,
+                  "tp": 16607
+                },
+                "medium": {
+                  "fp": 7953,
+                  "tp": 10451
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 223160,
+              "pre_nms": 734310,
+              "score_range": [
+                0.050000034272670746,
+                0.9375230073928833
+              ]
+            },
+            "worker_seconds": 22.049
+          },
+          "folded": {
+            "evidence": "m6s_folded.npz",
+            "evidence_sha256": "fcbe20fe9f4df21fc479a1d9e9fd7dea819aa22a288d52cd0e432a9929338cef",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+            "physical": true,
+            "prediction_sha256": "5b02bd21db06dd8d4d10db7df00772552e4f2fe947a0f33a7ddeee0e2080bb93",
+            "sha256": "7a9193ab2fb11d056470ec19ff6f51646dd208039c22ef1d768ee0da670eddf8",
+            "summary": {
+              "AP50": {
+                "easy": 0.9613073812218534,
+                "hard": 0.8526391313066368,
+                "medium": 0.9455991808662715
+              },
+              "AP75": {
+                "easy": 0.7829106588501218,
+                "hard": 0.5129807450456549,
+                "medium": 0.7473183240814177
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1348,
+                  "tp": 6865
+                },
+                "hard": {
+                  "fp": 1348,
+                  "tp": 22816
+                },
+                "medium": {
+                  "fp": 1348,
+                  "tp": 12199
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 7536,
+                  "tp": 6043
+                },
+                "hard": {
+                  "fp": 7536,
+                  "tp": 17006
+                },
+                "medium": {
+                  "fp": 7536,
+                  "tp": 10464
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 224511,
+              "pre_nms": 734310,
+              "score_range": [
+                0.050000034272670746,
+                0.9375230073928833
+              ]
+            },
+            "worker_seconds": 22.345
+          }
+        },
+        "device_cache": true,
+        "family": "YOLOv6",
+        "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+        "key": "m6s"
+      },
+      "y5n": {
+        "arms": {
+          "base": {
+            "evidence": "y5n_base.npz",
+            "evidence_sha256": "926be40039b68f832501ccba554c002e3bc515c89a952a5300defefb94df77ec",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+            "physical": true,
+            "prediction_sha256": "40495ba52414151700c03b94a4a29579981d050b9f7cf0a63871950eaa0d1205",
+            "sha256": "c42beee6b9c3d3081de6545c0f18bae3dff0604638a63bee3eefe5f3813a2f7c",
+            "summary": {
+              "AP50": {
+                "easy": 0.9378800472021215,
+                "hard": 0.8047118202426049,
+                "medium": 0.9148209250320852
+              },
+              "AP75": {
+                "easy": 0.6257928260956113,
+                "hard": 0.3637969681112561,
+                "medium": 0.5787310866281958
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1443,
+                  "tp": 6667
+                },
+                "hard": {
+                  "fp": 1443,
+                  "tp": 22000
+                },
+                "medium": {
+                  "fp": 1443,
+                  "tp": 11725
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 10369,
+                  "tp": 5344
+                },
+                "hard": {
+                  "fp": 10369,
+                  "tp": 13525
+                },
+                "medium": {
+                  "fp": 10369,
+                  "tp": 8925
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 55341,
+              "pre_nms": 678533,
+              "score_range": [
+                0.05000561475753784,
+                0.9136216640472412
+              ]
+            },
+            "worker_seconds": 11.067
+          },
+          "folded": {
+            "evidence": "y5n_folded.npz",
+            "evidence_sha256": "6735b412f577586f1bb72a6b6c2c5de5a3ba9fa639112ab2697c86021c097a8a",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+            "physical": true,
+            "prediction_sha256": "6f20c15d4a69fc224d427fb8122456a9eae7dda0c73a52ad72587d5cb6d87b5f",
+            "sha256": "3d3cb9bbd085b4375297e98b48a7b33d1d09edf0987397ea529b38ed31dc8080",
+            "summary": {
+              "AP50": {
+                "easy": 0.9396406912019802,
+                "hard": 0.8169073492341211,
+                "medium": 0.9177933731655351
+              },
+              "AP75": {
+                "easy": 0.7432368305617281,
+                "hard": 0.45997320303867284,
+                "medium": 0.6899287424157992
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1227,
+                  "tp": 6669
+                },
+                "hard": {
+                  "fp": 1227,
+                  "tp": 22169
+                },
+                "medium": {
+                  "fp": 1227,
+                  "tp": 11740
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 8235,
+                  "tp": 5755
+                },
+                "hard": {
+                  "fp": 8235,
+                  "tp": 15600
+                },
+                "medium": {
+                  "fp": 8235,
+                  "tp": 9758
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 56245,
+              "pre_nms": 678533,
+              "score_range": [
+                0.05000561475753784,
+                0.9136216640472412
+              ]
+            },
+            "worker_seconds": 9.644
+          }
+        },
+        "device_cache": true,
+        "family": "YOLOv5",
+        "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+        "key": "y5n"
+      },
+      "y5s": {
+        "arms": {
+          "base": {
+            "evidence": "y5s_base.npz",
+            "evidence_sha256": "8eab76d9c2fd93fb1ba74d74ee43d8ff8d9fa127a18522a5046614cbd1b23226",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+            "physical": true,
+            "prediction_sha256": "e4a8cbc0745811828c61a8aa9c1b3f60d99705d70c241e3cce2095bb50cda35c",
+            "sha256": "9d8f8755b1fd6e5716d44fea7ae36b5fc252cc5309f81531ce766417dcf11719",
+            "summary": {
+              "AP50": {
+                "easy": 0.9439462215289512,
+                "hard": 0.8341615322844823,
+                "medium": 0.9255374523531107
+              },
+              "AP75": {
+                "easy": 0.6773044135854112,
+                "hard": 0.4141565582693429,
+                "medium": 0.6324335499777001
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1676,
+                  "tp": 6729
+                },
+                "hard": {
+                  "fp": 1676,
+                  "tp": 23429
+                },
+                "medium": {
+                  "fp": 1676,
+                  "tp": 11941
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 10947,
+                  "tp": 5588
+                },
+                "hard": {
+                  "fp": 10947,
+                  "tp": 15028
+                },
+                "medium": {
+                  "fp": 10947,
+                  "tp": 9444
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 59627,
+              "pre_nms": 698124,
+              "score_range": [
+                0.050000835210084915,
+                0.9191817045211792
+              ]
+            },
+            "worker_seconds": 13.973
+          },
+          "folded": {
+            "evidence": "y5s_folded.npz",
+            "evidence_sha256": "d0dd338b5bdcc8a154ce8cda91ee8e10865a41f242b7f857211afb12a60cc0f8",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+            "physical": true,
+            "prediction_sha256": "862fd3dd5e5c5b0ea8cad2c7494cbf308c3157dda8ffad717b45dfdb6c1403df",
+            "sha256": "7d29926ea711ae4ae3f9299a5ffad1df0fa6536b7d28ec59b6139998631b5acb",
+            "summary": {
+              "AP50": {
+                "easy": 0.9442335563527768,
+                "hard": 0.8419620865694918,
+                "medium": 0.9256778738069584
+              },
+              "AP75": {
+                "easy": 0.7518289945926465,
+                "hard": 0.4932887040467257,
+                "medium": 0.708555947816772
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1508,
+                  "tp": 6726
+                },
+                "hard": {
+                  "fp": 1508,
+                  "tp": 23519
+                },
+                "medium": {
+                  "fp": 1508,
+                  "tp": 11937
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 9080,
+                  "tp": 5823
+                },
+                "hard": {
+                  "fp": 9080,
+                  "tp": 16813
+                },
+                "medium": {
+                  "fp": 9080,
+                  "tp": 10016
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 60405,
+              "pre_nms": 698124,
+              "score_range": [
+                0.050000835210084915,
+                0.9191817045211792
+              ]
+            },
+            "worker_seconds": 14.016
+          }
+        },
+        "device_cache": true,
+        "family": "YOLOv5",
+        "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+        "key": "y5s"
+      },
+      "y7s": {
+        "arms": {
+          "base": {
+            "evidence": "y7s_base.npz",
+            "evidence_sha256": "5b9e4eaf0b45c86da19517c06403a91195c87a8d5e65e2230be7ffb3209efa1c",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+            "physical": true,
+            "prediction_sha256": "c1aa9a47f03f3960ae66094e87b7e37469ea79e54df83527760f4a0253b4f950",
+            "sha256": "df058f9346d534403dfc0e64360be99f5e7afe8b408c6707c98c78f70babbf65",
+            "summary": {
+              "AP50": {
+                "easy": 0.9472272798907626,
+                "hard": 0.845994498116581,
+                "medium": 0.9289717982700626
+              },
+              "AP75": {
+                "easy": 0.7623442365395461,
+                "hard": 0.46074981159365336,
+                "medium": 0.69989808117617
+              },
+              "display50": {
+                "easy": {
+                  "fp": 644,
+                  "tp": 6670
+                },
+                "hard": {
+                  "fp": 644,
+                  "tp": 21664
+                },
+                "medium": {
+                  "fp": 644,
+                  "tp": 11766
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 7159,
+                  "tp": 5804
+                },
+                "hard": {
+                  "fp": 7159,
+                  "tp": 15371
+                },
+                "medium": {
+                  "fp": 7159,
+                  "tp": 9882
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 49866,
+              "pre_nms": 658540,
+              "score_range": [
+                0.05000205338001251,
+                0.9294866323471069
+              ]
+            },
+            "worker_seconds": 16.858
+          },
+          "folded": {
+            "evidence": "y7s_folded.npz",
+            "evidence_sha256": "9c5abb16bd988f0eaaa3975cc8f405378a1767c81e91866f5f715958548b08fd",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+            "physical": true,
+            "prediction_sha256": "c853186518d26027bb17eed81e712ec5e6fe5cb36ab660cc271817952359570c",
+            "sha256": "5bea2dde52cfc9fcb2ef469f76e950ba15dd25e4c1aa691b2604eb32cbe7e353",
+            "summary": {
+              "AP50": {
+                "easy": 0.947147946941735,
+                "hard": 0.8535430629133863,
+                "medium": 0.9294291929007704
+              },
+              "AP75": {
+                "easy": 0.7728993452339283,
+                "hard": 0.5088853074176029,
+                "medium": 0.7154775075293763
+              },
+              "display50": {
+                "easy": {
+                  "fp": 583,
+                  "tp": 6666
+                },
+                "hard": {
+                  "fp": 583,
+                  "tp": 21710
+                },
+                "medium": {
+                  "fp": 583,
+                  "tp": 11764
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6012,
+                  "tp": 5832
+                },
+                "hard": {
+                  "fp": 6012,
+                  "tp": 16485
+                },
+                "medium": {
+                  "fp": 6012,
+                  "tp": 9990
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 50201,
+              "pre_nms": 658540,
+              "score_range": [
+                0.05000205338001251,
+                0.9294866323471069
+              ]
+            },
+            "worker_seconds": 16.829
+          }
+        },
+        "device_cache": true,
+        "family": "YOLOv7",
+        "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+        "key": "y7s"
+      },
+      "yolo11m": {
+        "arms": {
+          "base": {
+            "evidence": "yolo11m_base.npz",
+            "evidence_sha256": "d640e5852941b9698a11026df2476a99b012d41cbd8b08c553f6f4d25351e596",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+            "physical": true,
+            "prediction_sha256": "6d89db3393ef725e59d0be88e6ed3cdb89fbb6d775f09d1ceefc8e76b67ee314",
+            "sha256": "0c8d44c97d890fb3f199a818abf510c48fc0a937f0c3daec26c221ec802123f5",
+            "summary": {
+              "AP50": {
+                "easy": 0.9575685064610672,
+                "hard": 0.8549562577442879,
+                "medium": 0.9455064833127419
+              },
+              "AP75": {
+                "easy": 0.7856869262943251,
+                "hard": 0.5265834884972181,
+                "medium": 0.7496901839367074
+              },
+              "display50": {
+                "easy": {
+                  "fp": 832,
+                  "tp": 6813
+                },
+                "hard": {
+                  "fp": 832,
+                  "tp": 22377
+                },
+                "medium": {
+                  "fp": 832,
+                  "tp": 12163
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6437,
+                  "tp": 6021
+                },
+                "hard": {
+                  "fp": 6437,
+                  "tp": 17092
+                },
+                "medium": {
+                  "fp": 6437,
+                  "tp": 10477
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 47848,
+              "pre_nms": 210427,
+              "score_range": [
+                0.050017356872558594,
+                0.9265943765640259
+              ]
+            },
+            "worker_seconds": 46.389
+          },
+          "folded": {
+            "evidence": "yolo11m_folded.npz",
+            "evidence_sha256": "b702ef1dfc01c384bbcaaffd88a348277f88e93ca1a311d7f8afcd335f9fc327",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+            "physical": true,
+            "prediction_sha256": "2be30622edb3ef95a179743cede11c0c69665fbd287fec212aaded6a89d22241",
+            "sha256": "427546e718146a6d9f4c10a0ecbc67723f29a7517a729b2a2b0d36246c8b8de3",
+            "summary": {
+              "AP50": {
+                "easy": 0.9569688982359585,
+                "hard": 0.8565012711269192,
+                "medium": 0.9448643485353275
+              },
+              "AP75": {
+                "easy": 0.7851070525898184,
+                "hard": 0.5431334178428076,
+                "medium": 0.7539310059192876
+              },
+              "display50": {
+                "easy": {
+                  "fp": 810,
+                  "tp": 6809
+                },
+                "hard": {
+                  "fp": 810,
+                  "tp": 22388
+                },
+                "medium": {
+                  "fp": 810,
+                  "tp": 12158
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6035,
+                  "tp": 5997
+                },
+                "hard": {
+                  "fp": 6035,
+                  "tp": 17473
+                },
+                "medium": {
+                  "fp": 6035,
+                  "tp": 10501
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 47920,
+              "pre_nms": 210427,
+              "score_range": [
+                0.050017356872558594,
+                0.9265943765640259
+              ]
+            },
+            "worker_seconds": 46.618
+          }
+        },
+        "device_cache": true,
+        "family": "YOLO11",
+        "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+        "key": "yolo11m"
+      },
+      "yolo11n": {
+        "arms": {
+          "base": {
+            "evidence": "yolo11n_base.npz",
+            "evidence_sha256": "dde62ae4d975173d3d8dacbf474c46a638ca9f117f141677f22fed890f77dc06",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+            "physical": true,
+            "prediction_sha256": "d1b5dbd5c2b230c4882286ca6ee7fd1b661c997218ece0d5e645b4681b14c5ec",
+            "sha256": "50a7bd72ef7eede3f0948eab1ea4b8dc0f8fc9dae01774e41bf437cf611204a5",
+            "summary": {
+              "AP50": {
+                "easy": 0.93764965441823,
+                "hard": 0.7876685802163778,
+                "medium": 0.9123168534951286
+              },
+              "AP75": {
+                "easy": 0.7504832885302998,
+                "hard": 0.44559918615749083,
+                "medium": 0.6973632717051934
+              },
+              "display50": {
+                "easy": {
+                  "fp": 643,
+                  "tp": 6559
+                },
+                "hard": {
+                  "fp": 643,
+                  "tp": 18887
+                },
+                "medium": {
+                  "fp": 643,
+                  "tp": 11380
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5523,
+                  "tp": 5738
+                },
+                "hard": {
+                  "fp": 5523,
+                  "tp": 14135
+                },
+                "medium": {
+                  "fp": 5523,
+                  "tp": 9689
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 51084,
+              "pre_nms": 219085,
+              "score_range": [
+                0.05000115931034088,
+                0.9290176033973694
+              ]
+            },
+            "worker_seconds": 10.029
+          },
+          "folded": {
+            "evidence": "yolo11n_folded.npz",
+            "evidence_sha256": "ee00258e8b64596bad6071843339617ca8d71e2985553136adbb0be9173860e1",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+            "physical": true,
+            "prediction_sha256": "15ce7dd9c01a57b29b0e7b9332c2378cb5f57bf8599ec2414b857f093507d115",
+            "sha256": "30d5674255fb3292c7e41446a12315a459aef3cee29625e9a7fd3991088a0ca2",
+            "summary": {
+              "AP50": {
+                "easy": 0.936938287606447,
+                "hard": 0.7900856964256172,
+                "medium": 0.9120806957113645
+              },
+              "AP75": {
+                "easy": 0.7502728641318188,
+                "hard": 0.4551909457049094,
+                "medium": 0.700781855229501
+              },
+              "display50": {
+                "easy": {
+                  "fp": 632,
+                  "tp": 6554
+                },
+                "hard": {
+                  "fp": 632,
+                  "tp": 18895
+                },
+                "medium": {
+                  "fp": 632,
+                  "tp": 11375
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5309,
+                  "tp": 5721
+                },
+                "hard": {
+                  "fp": 5309,
+                  "tp": 14349
+                },
+                "medium": {
+                  "fp": 5309,
+                  "tp": 9712
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 51209,
+              "pre_nms": 219085,
+              "score_range": [
+                0.05000115931034088,
+                0.9290176033973694
+              ]
+            },
+            "worker_seconds": 9.98
+          }
+        },
+        "device_cache": true,
+        "family": "YOLO11",
+        "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+        "key": "yolo11n"
+      },
+      "yolo11s": {
+        "arms": {
+          "base": {
+            "evidence": "yolo11s_base.npz",
+            "evidence_sha256": "f6d8583bc619c76050c056a6290b2feec7a38e6e0a7d321267172ee3c1c6463c",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+            "physical": true,
+            "prediction_sha256": "b57bc96e134fb54597a8351d1632e769f49a242c7f186aa1829e06ba3f4b56f3",
+            "sha256": "f32d722e99d818c35d04a650a27f98e7f42a7010290542eb263fd79ae4bb148e",
+            "summary": {
+              "AP50": {
+                "easy": 0.9525983728715728,
+                "hard": 0.828436093733073,
+                "medium": 0.9344823805737907
+              },
+              "AP75": {
+                "easy": 0.7714520730452895,
+                "hard": 0.49278570418884393,
+                "medium": 0.7303297247010414
+              },
+              "display50": {
+                "easy": {
+                  "fp": 766,
+                  "tp": 6743
+                },
+                "hard": {
+                  "fp": 766,
+                  "tp": 21146
+                },
+                "medium": {
+                  "fp": 766,
+                  "tp": 11914
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6177,
+                  "tp": 5917
+                },
+                "hard": {
+                  "fp": 6177,
+                  "tp": 15922
+                },
+                "medium": {
+                  "fp": 6177,
+                  "tp": 10217
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 48427,
+              "pre_nms": 212368,
+              "score_range": [
+                0.05000405013561249,
+                0.922135055065155
+              ]
+            },
+            "worker_seconds": 19.847
+          },
+          "folded": {
+            "evidence": "yolo11s_folded.npz",
+            "evidence_sha256": "4ebe98bf63073d35ce1dba0c8d3a23f8b80d639299393511cdc7d47b036b56fa",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+            "physical": true,
+            "prediction_sha256": "c8659d6bedfdd795f2b0f323ce5d34afd57ac1f8e324e98b1d3efdf3691310fc",
+            "sha256": "93caa880f5333b34a619ed95f7d44bebabdb5695970bd9489986671bfaf474c9",
+            "summary": {
+              "AP50": {
+                "easy": 0.9524631955317702,
+                "hard": 0.8309541694690984,
+                "medium": 0.9345271951092893
+              },
+              "AP75": {
+                "easy": 0.7749000889190415,
+                "hard": 0.5075413715502758,
+                "medium": 0.7353361139920859
+              },
+              "display50": {
+                "easy": {
+                  "fp": 746,
+                  "tp": 6741
+                },
+                "hard": {
+                  "fp": 746,
+                  "tp": 21155
+                },
+                "medium": {
+                  "fp": 746,
+                  "tp": 11912
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5810,
+                  "tp": 5908
+                },
+                "hard": {
+                  "fp": 5810,
+                  "tp": 16268
+                },
+                "medium": {
+                  "fp": 5810,
+                  "tp": 10229
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 48534,
+              "pre_nms": 212368,
+              "score_range": [
+                0.05000405013561249,
+                0.922135055065155
+              ]
+            },
+            "worker_seconds": 20.191
+          }
+        },
+        "device_cache": true,
+        "family": "YOLO11",
+        "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+        "key": "yolo11s"
+      },
+      "yolo12l": {
+        "arms": {
+          "base": {
+            "evidence": "yolo12l_base.npz",
+            "evidence_sha256": "c0a8618e551bda406263ea5fe8d6e9b7bda33bbfdc095c1e0db68abc730eb9b6",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+            "physical": true,
+            "prediction_sha256": "7457c95dc1b1d34be775dfde6beb0ebb35d2fe7ba8406b4b0f42414168de7387",
+            "sha256": "de1959f477fa21471ec36173f3e0b4e3c9dee179aa20d0e461645bb963f51c1b",
+            "summary": {
+              "AP50": {
+                "easy": 0.9594220312212943,
+                "hard": 0.8551347654779511,
+                "medium": 0.9467259968039649
+              },
+              "AP75": {
+                "easy": 0.7888314321269664,
+                "hard": 0.5249839951992263,
+                "medium": 0.7506239170132928
+              },
+              "display50": {
+                "easy": {
+                  "fp": 916,
+                  "tp": 6826
+                },
+                "hard": {
+                  "fp": 916,
+                  "tp": 22518
+                },
+                "medium": {
+                  "fp": 916,
+                  "tp": 12198
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6654,
+                  "tp": 6024
+                },
+                "hard": {
+                  "fp": 6654,
+                  "tp": 17100
+                },
+                "medium": {
+                  "fp": 6654,
+                  "tp": 10497
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 47316,
+              "pre_nms": 206582,
+              "score_range": [
+                0.050001632422208786,
+                0.9346849918365479
+              ]
+            },
+            "worker_seconds": 78.374
+          },
+          "folded": {
+            "evidence": "yolo12l_folded.npz",
+            "evidence_sha256": "9282c74a6439f25d82219ed4008b8dad3de5166edc888f351bd6e64cb1336edb",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+            "physical": true,
+            "prediction_sha256": "7e93820ba01f2f895204cdc0baa5ea8389226e5710bf3da3fbd2bd418854b263",
+            "sha256": "e143350c2a63a73f2d9061c0e2933538297f6b4b8d6a666c5bd9c4d092603c68",
+            "summary": {
+              "AP50": {
+                "easy": 0.9597387059063864,
+                "hard": 0.8579136681470539,
+                "medium": 0.9471158888638147
+              },
+              "AP75": {
+                "easy": 0.7885605401695872,
+                "hard": 0.5425238749549482,
+                "medium": 0.7527495284850716
+              },
+              "display50": {
+                "easy": {
+                  "fp": 885,
+                  "tp": 6827
+                },
+                "hard": {
+                  "fp": 885,
+                  "tp": 22532
+                },
+                "medium": {
+                  "fp": 885,
+                  "tp": 12200
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6191,
+                  "tp": 6006
+                },
+                "hard": {
+                  "fp": 6191,
+                  "tp": 17529
+                },
+                "medium": {
+                  "fp": 6191,
+                  "tp": 10493
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 47374,
+              "pre_nms": 206582,
+              "score_range": [
+                0.050001632422208786,
+                0.9346849918365479
+              ]
+            },
+            "worker_seconds": 78.902
+          }
+        },
+        "device_cache": true,
+        "family": "YOLO12",
+        "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+        "key": "yolo12l"
+      },
+      "yolo12m": {
+        "arms": {
+          "base": {
+            "evidence": "yolo12m_base.npz",
+            "evidence_sha256": "6374fa5ecfcb312abadd6f71f638b30148dfe9ed48228de33a60cab502a7ea02",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+            "physical": true,
+            "prediction_sha256": "4c83968dfd29b11a7207a1aa921bae459e32baf8a25452d35fba4fae9049f976",
+            "sha256": "293aaf9fd1498ff82fc3e3e166aecd152647c63669f1736c4d40879dda3b9cbd",
+            "summary": {
+              "AP50": {
+                "easy": 0.959356162180503,
+                "hard": 0.8535061004488342,
+                "medium": 0.9449468515014385
+              },
+              "AP75": {
+                "easy": 0.7807704549309771,
+                "hard": 0.5162770589124437,
+                "medium": 0.7397609741021719
+              },
+              "display50": {
+                "easy": {
+                  "fp": 933,
+                  "tp": 6840
+                },
+                "hard": {
+                  "fp": 933,
+                  "tp": 22469
+                },
+                "medium": {
+                  "fp": 933,
+                  "tp": 12202
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6796,
+                  "tp": 6007
+                },
+                "hard": {
+                  "fp": 6796,
+                  "tp": 16941
+                },
+                "medium": {
+                  "fp": 6796,
+                  "tp": 10411
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 47404,
+              "pre_nms": 205531,
+              "score_range": [
+                0.05000387132167816,
+                0.9380164742469788
+              ]
+            },
+            "worker_seconds": 55.415
+          },
+          "folded": {
+            "evidence": "yolo12m_folded.npz",
+            "evidence_sha256": "c5ec8500577cad52477ee9ce2cd30a54dd112720c2276f58ce7f5bd191232f5e",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+            "physical": true,
+            "prediction_sha256": "e137f59d9a5973e29921048813410737a622e2a7b41920d028f548635fe40a49",
+            "sha256": "f4649525d3e3867d5b516be7934c04d180b7a5284812a70b178571fd9811cc1d",
+            "summary": {
+              "AP50": {
+                "easy": 0.9595669290975486,
+                "hard": 0.8555726251452156,
+                "medium": 0.9449152513941659
+              },
+              "AP75": {
+                "easy": 0.7820183960896129,
+                "hard": 0.535544306127438,
+                "medium": 0.7446330703088699
+              },
+              "display50": {
+                "easy": {
+                  "fp": 904,
+                  "tp": 6842
+                },
+                "hard": {
+                  "fp": 904,
+                  "tp": 22487
+                },
+                "medium": {
+                  "fp": 904,
+                  "tp": 12203
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6321,
+                  "tp": 5980
+                },
+                "hard": {
+                  "fp": 6321,
+                  "tp": 17394
+                },
+                "medium": {
+                  "fp": 6321,
+                  "tp": 10420
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 47454,
+              "pre_nms": 205531,
+              "score_range": [
+                0.05000387132167816,
+                0.9380164742469788
+              ]
+            },
+            "worker_seconds": 56.369
+          }
+        },
+        "device_cache": true,
+        "family": "YOLO12",
+        "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+        "key": "yolo12m"
+      },
+      "yolo12s": {
+        "arms": {
+          "base": {
+            "evidence": "yolo12s_base.npz",
+            "evidence_sha256": "135db0d4e4dd245ec2ddc621c5c0ecb51e5f59b424dce65c61c5a9b21f8739ee",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+            "physical": true,
+            "prediction_sha256": "aef10e84729f4c629a7b6802bf1cbb729da249645a1f91147913d9d0316f5a72",
+            "sha256": "eda67a31b399d663edb490f107ff72927ea56c8af263bccd6c9a432cc3d88b4e",
+            "summary": {
+              "AP50": {
+                "easy": 0.951355775233673,
+                "hard": 0.8291327050769487,
+                "medium": 0.9334287437536912
+              },
+              "AP75": {
+                "easy": 0.7760939056866278,
+                "hard": 0.49280483759334714,
+                "medium": 0.7310910943759074
+              },
+              "display50": {
+                "easy": {
+                  "fp": 788,
+                  "tp": 6733
+                },
+                "hard": {
+                  "fp": 788,
+                  "tp": 21156
+                },
+                "medium": {
+                  "fp": 788,
+                  "tp": 11866
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 6273,
+                  "tp": 5941
+                },
+                "hard": {
+                  "fp": 6273,
+                  "tp": 15908
+                },
+                "medium": {
+                  "fp": 6273,
+                  "tp": 10190
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 48351,
+              "pre_nms": 212976,
+              "score_range": [
+                0.050000082701444626,
+                0.9352270364761353
+              ]
+            },
+            "worker_seconds": 26.209
+          },
+          "folded": {
+            "evidence": "yolo12s_folded.npz",
+            "evidence_sha256": "eda170b306e96aa50589c3e7a51cf3fca2dd6db8f0853d32f00c422483a09525",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+            "physical": true,
+            "prediction_sha256": "3db9275bfefbbfd933605478c26120b20a0bd7653bf5174dcb391d1e2ab72db0",
+            "sha256": "0dcc69fa649a212df41fbd3c5f57492900ed18c75faf78d339c24b42f69b19dd",
+            "summary": {
+              "AP50": {
+                "easy": 0.9514395457029101,
+                "hard": 0.8320786100186434,
+                "medium": 0.9335176158735482
+              },
+              "AP75": {
+                "easy": 0.7728705580533454,
+                "hard": 0.5043932656850647,
+                "medium": 0.7302761148859352
+              },
+              "display50": {
+                "easy": {
+                  "fp": 765,
+                  "tp": 6731
+                },
+                "hard": {
+                  "fp": 765,
+                  "tp": 21166
+                },
+                "medium": {
+                  "fp": 765,
+                  "tp": 11867
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 5977,
+                  "tp": 5906
+                },
+                "hard": {
+                  "fp": 5977,
+                  "tp": 16183
+                },
+                "medium": {
+                  "fp": 5977,
+                  "tp": 10163
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 48417,
+              "pre_nms": 212976,
+              "score_range": [
+                0.050000082701444626,
+                0.9352270364761353
+              ]
+            },
+            "worker_seconds": 24.914
+          }
+        },
+        "device_cache": true,
+        "family": "YOLO12",
+        "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+        "key": "yolo12s"
+      },
+      "yolo5m": {
+        "arms": {
+          "base": {
+            "evidence": "yolo5m_base.npz",
+            "evidence_sha256": "038c0e368d01aeebfb1ba66b82aac66662ee6f79fb10e273c8e5838b0f25a9cb",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+            "physical": true,
+            "prediction_sha256": "a4ce324e626d8ac8fad8e4b6cce194e179e1c2006c155aee49b198ececa62226",
+            "sha256": "034013964231fc6d9f14b1a03bab9986747ec8cc1c9c22ea8f50cdbf3455baa2",
+            "summary": {
+              "AP50": {
+                "easy": 0.953356005821068,
+                "hard": 0.8556785523969991,
+                "medium": 0.9371187698006055
+              },
+              "AP75": {
+                "easy": 0.6954465070426261,
+                "hard": 0.4451707450448618,
+                "medium": 0.6559306605975155
+              },
+              "display50": {
+                "easy": {
+                  "fp": 2031,
+                  "tp": 6831
+                },
+                "hard": {
+                  "fp": 2032,
+                  "tp": 24862
+                },
+                "medium": {
+                  "fp": 2031,
+                  "tp": 12233
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 11859,
+                  "tp": 5704
+                },
+                "hard": {
+                  "fp": 11859,
+                  "tp": 16211
+                },
+                "medium": {
+                  "fp": 11859,
+                  "tp": 9767
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 56067,
+              "pre_nms": 676509,
+              "score_range": [
+                0.05000058934092522,
+                0.9256705045700073
+              ]
+            },
+            "worker_seconds": 30.777
+          },
+          "folded": {
+            "evidence": "yolo5m_folded.npz",
+            "evidence_sha256": "ab663996196d206d6ae217d3e22864a93739289bcbdca045e9bf1888e252eba1",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+            "physical": true,
+            "prediction_sha256": "4e570fcaa25c55b7222ca5a34fb4750caa76805127ff15e71132d9049e769cd4",
+            "sha256": "9e599c5c5175632f6c8205c6d3ebffdabea91f5cd93cdf8b0c8f9ed2d778df40",
+            "summary": {
+              "AP50": {
+                "easy": 0.9532482903872302,
+                "hard": 0.8611611225630209,
+                "medium": 0.9371204534852611
+              },
+              "AP75": {
+                "easy": 0.7673347047388037,
+                "hard": 0.5246348751713478,
+                "medium": 0.7314804191367268
+              },
+              "display50": {
+                "easy": {
+                  "fp": 1867,
+                  "tp": 6827
+                },
+                "hard": {
+                  "fp": 1868,
+                  "tp": 24939
+                },
+                "medium": {
+                  "fp": 1867,
+                  "tp": 12226
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 9915,
+                  "tp": 5915
+                },
+                "hard": {
+                  "fp": 9915,
+                  "tp": 17988
+                },
+                "medium": {
+                  "fp": 9915,
+                  "tp": 10308
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 56684,
+              "pre_nms": 676509,
+              "score_range": [
+                0.05000058934092522,
+                0.9256705045700073
+              ]
+            },
+            "worker_seconds": 31.496
+          }
+        },
+        "device_cache": true,
+        "family": "YOLOv5",
+        "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+        "key": "yolo5m"
+      },
+      "yolo8n": {
+        "arms": {
+          "base": {
+            "evidence": "yolo8n_base.npz",
+            "evidence_sha256": "9032a1d2134e0ff3cacc38657467acca81c2c1f50fdf00f563881d9fae89000e",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+            "physical": true,
+            "prediction_sha256": "d5a0d734dd8baeec78dbc530f9f8bd168d2a8c54deedc3ec88e8c12afc214fe4",
+            "sha256": "821cdbb1e65fbbabdde7dd0933f754797a343e56fd962729c61ffcefcd135929",
+            "summary": {
+              "AP50": {
+                "easy": 0.9432422777233039,
+                "hard": 0.7777928440149814,
+                "medium": 0.9182226010153066
+              },
+              "AP75": {
+                "easy": 0.7627889453647727,
+                "hard": 0.41692691479210753,
+                "medium": 0.6955921318606892
+              },
+              "display50": {
+                "easy": {
+                  "fp": 303,
+                  "tp": 6551
+                },
+                "hard": {
+                  "fp": 303,
+                  "tp": 16995
+                },
+                "medium": {
+                  "fp": 303,
+                  "tp": 11274
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 4398,
+                  "tp": 5766
+                },
+                "hard": {
+                  "fp": 4398,
+                  "tp": 12925
+                },
+                "medium": {
+                  "fp": 4398,
+                  "tp": 9599
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 45411,
+              "pre_nms": 208956,
+              "score_range": [
+                0.050001464784145355,
+                0.9035724997520447
+              ]
+            },
+            "worker_seconds": 9.181
+          },
+          "folded": {
+            "evidence": "yolo8n_folded.npz",
+            "evidence_sha256": "133aa8ba9379882bc4ae1e492b860066fdc02eb5ea823e0b43f140c40f22108e",
+            "execution": {
+              "batch": 1,
+              "convolution_search": "HEURISTIC",
+              "deterministic_compute": true,
+              "input_dtype": "float32",
+              "provider": "CUDAExecutionProvider",
+              "tf32": false,
+              "use_tf32_option": "0"
+            },
+            "inferences": 3226,
+            "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+            "physical": true,
+            "prediction_sha256": "40569d8abb167d6a812171d4f8bb4cbc36040f789a258d83526f95c6ef8ca99b",
+            "sha256": "b72619ff91cad4c3cc8f09c1d9b55843196a13f59d20c5c2326625cae5525137",
+            "summary": {
+              "AP50": {
+                "easy": 0.9433419608604923,
+                "hard": 0.7833523920297567,
+                "medium": 0.9189590915815007
+              },
+              "AP75": {
+                "easy": 0.7666255577166633,
+                "hard": 0.4385162394230223,
+                "medium": 0.7076789758427605
+              },
+              "display50": {
+                "easy": {
+                  "fp": 286,
+                  "tp": 6550
+                },
+                "hard": {
+                  "fp": 286,
+                  "tp": 17009
+                },
+                "medium": {
+                  "fp": 286,
+                  "tp": 11273
+                }
+              },
+              "display75": {
+                "easy": {
+                  "fp": 3958,
+                  "tp": 5767
+                },
+                "hard": {
+                  "fp": 3958,
+                  "tp": 13365
+                },
+                "medium": {
+                  "fp": 3958,
+                  "tp": 9710
+                }
+              },
+              "gt_totals": [
+                7211,
+                13319,
+                31958
+              ],
+              "post_nms": 45495,
+              "pre_nms": 208956,
+              "score_range": [
+                0.050001464784145355,
+                0.9035724997520447
+              ]
+            },
+            "worker_seconds": 9.277
+          }
+        },
+        "device_cache": true,
+        "family": "YOLOv8",
+        "input_sha256": "01728be4378e3c15541eccf36490a8a7139143c0561a4c9eb76ce8d0f3e76aae",
+        "key": "yolo8n"
+      }
+    },
+    "failed": {},
+    "manifest_sha256": "aeabdb0b20092ed02dea581cc278125ff3112eb73c0e4d9018fe2630cf249e20",
+    "order_sha256": "96c7c726c21f3b274a84ee947ff88d135ceac30f5cccb18154f0a0a2e2dea854",
+    "protocol_sha256": "d3c44f280278e0ad058eae424230b7529cbda9c31f205bc643eb210d4d05477c",
+    "reference_sha256": "2053a262bddd5a867bb55240662e5d7155656ed093e7e98e6967b374751f9bfa",
+    "requested": [
+      "y5n",
+      "yolo11n",
+      "yolo8n",
+      "m6n",
+      "y5s",
+      "y7s",
+      "yolo11s",
+      "yolo12s",
+      "m6s",
+      "yolo5m",
+      "yolo11m",
+      "yolo12m",
+      "yolo12l"
+    ],
+    "status": "complete"
+  },
+  "worker": "e8a8187661d3cf2d1b39389c27833271a2967ade74165f2ded62a8cf1c002f7e",
+  "packet": "4e74e6f5dda9afca63015fa23d1c3656dd0b54cc4e545efc3b3939f7e1cb30ea",
+  "archive": "dba0a72ce9bfa191ef4459b8f1817d5e9b75bd7b433e04d0884d45807548178f"
+}

@@ -1,0 +1,16 @@
+{
+  "receipt": {
+    "calibration": "ecc57bed602ebc2c01fdd80a56c0dc59bd3a5fb4e0556149a1b68087ae456948",
+    "test": "6966cb6c8b9ffe73e0881fe0fdb8576c3813bf667188f59704dfe77696685fe5",
+    "test_images": "7962efff7eb449136c41d53c8bd891ffc784a7e45d83bcd85065f5f8b0abdcb1",
+    "stl_images": "0929ebd952abb185228907f07631240adf5e48f5718525bf94f9f640c2c5f289",
+    "mix_images": "03be6d4c5029a2457926584b15cd6785f5f032b4f2cb1ae8e9ad3cea251f6b0b",
+    "overlap": 0,
+    "repeated_calibration": 0,
+    "worker": "b5e4892d0f90f248cac4cde0d18cf3e7b816b93f05121064192021ca01efab54",
+    "model": "5c1a416349c4cf298f2a6a5e2600ed0ee55e604713578f5e74e6bc8bcaef7997",
+    "source": "2832028e3c4e017967609a197b79840e5904fdcd77443241fa187ded176ff08a"
+  },
+  "packet": "0ded8e32ae00d1e3ea4833f4c6e216fb62c38674eb04157e608705638366b398",
+  "scope": "Post-hoc study of the MobileNetV3 failure using the existing ImageNet-V2 MatchedFrequency images. No new independent test."
+}

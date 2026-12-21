@@ -1,6 +1,13 @@
 {
   "files": {
-    "rules.json": "3a716ce630fe3e4a6e5c4a871c58235d5a2af5487e311a7bd75b5fbcd18eb218",
+    "rules.json": "2b203ddb3543b0af529295f26f8fe28a72ec96bf88724e09e77dd0f7d3b1c5fe",
+    "prior.py": "bfaf989e80a6091cbc38780f49f3ed6bd314960d2a234a14e5592c15b9546ade",
+    "ambiguity.py": "7ad69de2cdec5233f0524725b0194d8caed5a1cf5eb39b0564153f270637bd18",
+    "rank_curve.py": "2f95fdbaade098eaf4ee6b93b46d9a59233b42f2770ed86aff3a41d923fefc8b",
+    "rank_events.py": "2dfd608a0448e729359dbe878410938cc3071aa4d72e72fae5d49daebeb2bec7",
+    "rank_solver.py": "775a9cd58584e4490ac767935415d5e7124cda79d49f0aeac1ff9891a8103763",
+    "rank_bins.py": "e7875921aad8ecdfad7725bf88c12a4fc396c69705fe7d54c2bdf52e137958bb",
+    "example_ranking.py": "dd937822ef9b6ef89b7e81fcb9d4d2debd44ac2314fc1d80420dea9765654de8",
     "patch.py": "24c3f52f964dd0c8215eee2ee2427c5b058d78fa25d471ac1aa6b631cc13b6be",
     "solver.py": "d4d0cd76d65fe4edfb71fb69bb52ad11d327cc557a6c4fbf523478c9a3150115",
     "trust.py": "3e178008973919c144986a124ff0408ce7f77369290712c60a5872fc1d0306a0",
@@ -9,12 +16,12 @@
     "example_torch.py": "144c3bdabfe651360106702e15289414e454c522afe6446b92295764a7ea88e2",
     "compress.py": "d563e5c16e0f3625efa5c6ace86be3bf38ee4428e25ba844e609d87d1398c645",
     "xywh.py": "b9a39091a5f224935c78c12b3eb948a05c8484cac440145d7bb99ff57fec4e08",
-    "README.md": "9a3995721582d70e150d697a5f8d85200ed5ace6ce023f5f4a3e2013a8455bb8",
+    "README.md": "e855aec46c95403f4e9245bbbec3ad74ce3bdfa7e6b2342062790b0074364e34",
     "example.py": "f0de7ccd808758e3e5b4a827d44d06ef8cf928aa93799c93318536b32459c600"
   },
-  "bundle": "6344073982836a9bbce6d179653601d0443954971a41aa5f86d62e88bf355d5d",
-  "bytes": 603278,
+  "bundle": "f3ca0bb641136202b0b65d5069c02e6340537da495107277d168708e98a4bcf1",
+  "bytes": 759573,
   "head_lock": "ec7820bc5fb795f3b50cff4bb5cff1fd5b2c7e1873d69743656882c6962f0f68",
-  "verified_models": 26,
-  "scope": "Reconstructed from exact FP32 source, all 26 byte-identical to the evaluated compiled models. No model weights in ZIP."
+  "verified_models": 28,
+  "scope": "Reconstructed from exact FP32 source, all 28 byte-identical to the evaluated compiled models. No model weights in ZIP."
 }

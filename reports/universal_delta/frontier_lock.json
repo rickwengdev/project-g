@@ -1,0 +1,18 @@
+{
+  "lock": "0aa21c270160c7495fd4ec5561d5c41be99cc459f61ec55fa11c37f343265913",
+  "observed": "0ad857e461cbcbf987675960569912c7a1fabf0e53e4126814aaeb7d27e4af3d",
+  "code": "f8d0931255526678f80d3d98ecb62672ae1f378eea3fb7c4daf4260f3c8c4878",
+  "study": "7a9a96c5bbc5f6ffde84dad1f5b3af34de0fd3676bfa2b398b9fb62370c0ea14",
+  "grid": [
+    100,
+    200,
+    250,
+    300,
+    325,
+    350,
+    375,
+    400,
+    450,
+    500
+  ]
+}

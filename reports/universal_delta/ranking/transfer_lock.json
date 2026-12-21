@@ -1,0 +1,19 @@
+{
+  "code": "ef52693eebb40ff525527e59b0461e6a922f58b483bc0f6ea17c61094bee0d64",
+  "rank": "52c899e3ea219f456bdb2d73c2d8a06486e0b375c27ec085a6613f6c5a29f3bd",
+  "axis": "vertical",
+  "arms": [
+    "median",
+    "grid",
+    "nominal",
+    "robust",
+    "same_median",
+    "same_grid",
+    "same_nominal"
+  ],
+  "external": [
+    "447ccfdd812e7fbceb4de58c86da0897f88cfe95ec88426735df0c7b90208b5b",
+    "c02912fe40cc5fab283f6e54c0e303534f83310c71a1eb12ba0c3fb461e93e4e"
+  ],
+  "scope": "Vertical only because horizontal is a universal abstention on WIDER calibration. Supplementary experiment specified after WIDER validation and older panels had been seen and before either complete external result. Never part of the original eight-test decision. No new training or choice on these panels. Each same_ control applies its own WIDER-only amplitude at precisely the three accepted weights, keeping all others unchanged. No oracle policy. Use a full continuum of common shifts from -0.5 to +0.5 vertical pixels per evaluation domain. Image or scene bootstrap intervals for the original annotation and the four matched-acceptance variants only. No confidence claim for these policy extrema."
+}

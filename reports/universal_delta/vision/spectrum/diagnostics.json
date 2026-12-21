@@ -1,0 +1,1423 @@
+{
+  "fit": "2760eec68512847e4556fdf2d84d20811b0986d7f3b186654230983ce5d7a4e1",
+  "csv": "a5c3c9f71f019707283a52b26568336eaef468aa33290ead9b1868a63f350d91",
+  "protocol": "e9e33c677944ac7eb9b68df763049b7646b7bdb723bcf7c8ff2dea980b9fff7e",
+  "cases": 240,
+  "original_top1": 63.06,
+  "reference_disagreements": 0,
+  "scope": "Exploratory same V2 labels, fixed masks and operators fitted without V2 labels. Pointwise image intervals do not account for retained-channel selection, calibration sets or earlier inspections.",
+  "scores": {
+    "stl_energy": {
+      "naive": {
+        "accuracy": 38.14,
+        "agreement": 48.82,
+        "output_mse": 0.4923045594582086
+      },
+      "ols": {
+        "accuracy": 42.44,
+        "agreement": 54.56999999999999,
+        "output_mse": 0.5434146659293562
+      },
+      "ridge": {
+        "accuracy": 42.47,
+        "agreement": 54.56999999999999,
+        "output_mse": 0.5331549906887114
+      },
+      "ridge10": {
+        "accuracy": 42.089999999999996,
+        "agreement": 54.14,
+        "output_mse": 0.4168124830470935
+      },
+      "ridge100": {
+        "accuracy": 40.39,
+        "agreement": 52.059999999999995,
+        "output_mse": 0.42146950585670684
+      },
+      "gaussian": {
+        "accuracy": 49.230000000000004,
+        "agreement": 65.44,
+        "output_mse": 0.6075160510038556
+      },
+      "pooled_gaussian": {
+        "accuracy": 49.3,
+        "agreement": 65.53999999999999,
+        "output_mse": 0.6088318156308166
+      },
+      "diag_blend": {
+        "accuracy": 41.49,
+        "agreement": 53.54,
+        "output_mse": 0.41317768202447924
+      },
+      "uncentered_blend": {
+        "accuracy": 46.79,
+        "agreement": 62.08,
+        "output_mse": 0.4392046752637266
+      },
+      "blend": {
+        "accuracy": 45.23,
+        "agreement": 59.5,
+        "output_mse": 0.44535347819423077
+      },
+      "mean": {
+        "accuracy": 43.9,
+        "agreement": 57.13,
+        "output_mse": 0.46585452123544063
+      },
+      "joint": {
+        "accuracy": 44.74,
+        "agreement": 58.47,
+        "output_mse": 0.4496365496743342
+      },
+      "guard": {
+        "accuracy": 40.39,
+        "agreement": 52.059999999999995,
+        "output_mse": 0.42146950585670684
+      }
+    },
+    "stl_random": {
+      "naive": {
+        "accuracy": 36.449999999999996,
+        "agreement": 45.34,
+        "output_mse": 0.4684694840945799
+      },
+      "ols": {
+        "accuracy": 38.89,
+        "agreement": 48.24,
+        "output_mse": 2.1475099695229334
+      },
+      "ridge": {
+        "accuracy": 39.589999999999996,
+        "agreement": 49.35,
+        "output_mse": 1.9195460306290733
+      },
+      "ridge10": {
+        "accuracy": 44.09,
+        "agreement": 56.05,
+        "output_mse": 0.5708112362557611
+      },
+      "ridge100": {
+        "accuracy": 41.99,
+        "agreement": 53.26,
+        "output_mse": 0.4202022205003911
+      },
+      "gaussian": {
+        "accuracy": 48.9,
+        "agreement": 63.839999999999996,
+        "output_mse": 0.5006563189655141
+      },
+      "pooled_gaussian": {
+        "accuracy": 48.85,
+        "agreement": 63.82,
+        "output_mse": 0.4939293705968339
+      },
+      "diag_blend": {
+        "accuracy": 42.72,
+        "agreement": 54.16,
+        "output_mse": 0.45372333015484717
+      },
+      "uncentered_blend": {
+        "accuracy": 48.58,
+        "agreement": 63.4,
+        "output_mse": 0.46596011324102626
+      },
+      "blend": {
+        "accuracy": 47.57,
+        "agreement": 61.75000000000001,
+        "output_mse": 0.5377175404449472
+      },
+      "mean": {
+        "accuracy": 47.660000000000004,
+        "agreement": 62.17,
+        "output_mse": 0.5178088296169289
+      },
+      "joint": {
+        "accuracy": 48.38,
+        "agreement": 63.2,
+        "output_mse": 0.46781815776917274
+      },
+      "guard": {
+        "accuracy": 41.99,
+        "agreement": 53.26,
+        "output_mse": 0.4202022205003911
+      }
+    },
+    "stl_outgoing": {
+      "naive": {
+        "accuracy": 47.17,
+        "agreement": 60.81999999999999,
+        "output_mse": 0.4055445087735148
+      },
+      "ols": {
+        "accuracy": 43.72,
+        "agreement": 54.339999999999996,
+        "output_mse": 2.20433843328469
+      },
+      "ridge": {
+        "accuracy": 44.92,
+        "agreement": 56.279999999999994,
+        "output_mse": 1.7414699837625272
+      },
+      "ridge10": {
+        "accuracy": 50.580000000000005,
+        "agreement": 66.93,
+        "output_mse": 0.3993225563105275
+      },
+      "ridge100": {
+        "accuracy": 49.72,
+        "agreement": 65.91,
+        "output_mse": 0.3289935500934275
+      },
+      "gaussian": {
+        "accuracy": 50.91,
+        "agreement": 67.47,
+        "output_mse": 0.29854096817357734
+      },
+      "pooled_gaussian": {
+        "accuracy": 50.94,
+        "agreement": 67.36,
+        "output_mse": 0.2973125328853211
+      },
+      "diag_blend": {
+        "accuracy": 50.019999999999996,
+        "agreement": 66.29,
+        "output_mse": 0.3337618877344208
+      },
+      "uncentered_blend": {
+        "accuracy": 51.61,
+        "agreement": 69.28999999999999,
+        "output_mse": 0.2897304307750261
+      },
+      "blend": {
+        "accuracy": 51.68000000000001,
+        "agreement": 69.36,
+        "output_mse": 0.33263525441047576
+      },
+      "mean": {
+        "accuracy": 51.76,
+        "agreement": 69.41000000000001,
+        "output_mse": 0.299518915502393
+      },
+      "joint": {
+        "accuracy": 51.64,
+        "agreement": 69.38,
+        "output_mse": 0.2939801138701863
+      },
+      "guard": {
+        "accuracy": 51.76,
+        "agreement": 69.41000000000001,
+        "output_mse": 0.299518915502393
+      }
+    },
+    "stl_gamma": {
+      "naive": {
+        "accuracy": 48.82,
+        "agreement": 61.919999999999995,
+        "output_mse": 0.41442976846780405
+      },
+      "ols": {
+        "accuracy": 43.32,
+        "agreement": 53.190000000000005,
+        "output_mse": 2.5363112788266466
+      },
+      "ridge": {
+        "accuracy": 44.36,
+        "agreement": 54.800000000000004,
+        "output_mse": 2.0514251773479746
+      },
+      "ridge10": {
+        "accuracy": 50.09,
+        "agreement": 64.18,
+        "output_mse": 0.4856804376661112
+      },
+      "ridge100": {
+        "accuracy": 50.14999999999999,
+        "agreement": 63.849999999999994,
+        "output_mse": 0.38260742094424127
+      },
+      "gaussian": {
+        "accuracy": 52.05,
+        "agreement": 68.02,
+        "output_mse": 0.32561748620379405
+      },
+      "pooled_gaussian": {
+        "accuracy": 52.09,
+        "agreement": 68.07,
+        "output_mse": 0.32408742362706633
+      },
+      "diag_blend": {
+        "accuracy": 50.18,
+        "agreement": 63.43,
+        "output_mse": 0.3949176142179727
+      },
+      "uncentered_blend": {
+        "accuracy": 52.0,
+        "agreement": 67.55,
+        "output_mse": 0.3338765254563359
+      },
+      "blend": {
+        "accuracy": 51.65,
+        "agreement": 67.23,
+        "output_mse": 0.38245838770167545
+      },
+      "mean": {
+        "accuracy": 51.92,
+        "agreement": 67.53,
+        "output_mse": 0.3391332217314344
+      },
+      "joint": {
+        "accuracy": 52.01,
+        "agreement": 67.56,
+        "output_mse": 0.327972049973343
+      },
+      "guard": {
+        "accuracy": 51.92,
+        "agreement": 67.53,
+        "output_mse": 0.3391332217314344
+      }
+    },
+    "stl_per_token": {
+      "naive": {
+        "accuracy": 46.400000000000006,
+        "agreement": 60.28,
+        "output_mse": 0.44014468631644993
+      },
+      "ols": {
+        "accuracy": 42.35,
+        "agreement": 53.080000000000005,
+        "output_mse": 2.2122732017354734
+      },
+      "ridge": {
+        "accuracy": 43.76,
+        "agreement": 55.25,
+        "output_mse": 1.7469971098427726
+      },
+      "ridge10": {
+        "accuracy": 49.79,
+        "agreement": 65.85,
+        "output_mse": 0.40971653272510167
+      },
+      "ridge100": {
+        "accuracy": 49.02,
+        "agreement": 65.06,
+        "output_mse": 0.35237607561579565
+      },
+      "gaussian": {
+        "accuracy": 49.669999999999995,
+        "agreement": 65.71000000000001,
+        "output_mse": 0.32339028367595957
+      },
+      "pooled_gaussian": {
+        "accuracy": 49.64,
+        "agreement": 65.71000000000001,
+        "output_mse": 0.3206553281991574
+      },
+      "diag_blend": {
+        "accuracy": 49.21,
+        "agreement": 65.02,
+        "output_mse": 0.35527959037192014
+      },
+      "uncentered_blend": {
+        "accuracy": 50.580000000000005,
+        "agreement": 67.39,
+        "output_mse": 0.30697787907040935
+      },
+      "blend": {
+        "accuracy": 50.51,
+        "agreement": 67.72,
+        "output_mse": 0.3409282901596001
+      },
+      "mean": {
+        "accuracy": 50.54,
+        "agreement": 67.47999999999999,
+        "output_mse": 0.3097115365615203
+      },
+      "joint": {
+        "accuracy": 50.580000000000005,
+        "agreement": 67.52,
+        "output_mse": 0.3057554543460004
+      },
+      "guard": {
+        "accuracy": 50.54,
+        "agreement": 67.47999999999999,
+        "output_mse": 0.3097115365615203
+      }
+    },
+    "stl_prior_energy": {
+      "naive": {
+        "accuracy": 45.48,
+        "agreement": 59.14,
+        "output_mse": 0.4395620755796189
+      },
+      "ols": {
+        "accuracy": 41.449999999999996,
+        "agreement": 51.92,
+        "output_mse": 2.2374524439795502
+      },
+      "ridge": {
+        "accuracy": 42.68,
+        "agreement": 54.059999999999995,
+        "output_mse": 1.7658551086950858
+      },
+      "ridge10": {
+        "accuracy": 49.09,
+        "agreement": 65.10000000000001,
+        "output_mse": 0.41657557699215975
+      },
+      "ridge100": {
+        "accuracy": 48.42,
+        "agreement": 63.99,
+        "output_mse": 0.353076967760814
+      },
+      "gaussian": {
+        "accuracy": 48.82,
+        "agreement": 64.95,
+        "output_mse": 0.32084392352982766
+      },
+      "pooled_gaussian": {
+        "accuracy": 48.78,
+        "agreement": 64.85,
+        "output_mse": 0.31855303298229876
+      },
+      "diag_blend": {
+        "accuracy": 48.5,
+        "agreement": 64.02,
+        "output_mse": 0.35609418577112606
+      },
+      "uncentered_blend": {
+        "accuracy": 49.9,
+        "agreement": 67.0,
+        "output_mse": 0.30689335256741396
+      },
+      "blend": {
+        "accuracy": 49.980000000000004,
+        "agreement": 67.05,
+        "output_mse": 0.34342754345836446
+      },
+      "mean": {
+        "accuracy": 49.89,
+        "agreement": 67.0,
+        "output_mse": 0.31005489861841257
+      },
+      "joint": {
+        "accuracy": 49.9,
+        "agreement": 66.99000000000001,
+        "output_mse": 0.3049630274166858
+      },
+      "guard": {
+        "accuracy": 49.89,
+        "agreement": 67.0,
+        "output_mse": 0.31005489861841257
+      }
+    },
+    "stl_mix_energy": {
+      "naive": {
+        "accuracy": 43.29,
+        "agreement": 55.64,
+        "output_mse": 0.42085715216316005
+      },
+      "ols": {
+        "accuracy": 43.08,
+        "agreement": 55.82,
+        "output_mse": 1.1090228964609874
+      },
+      "ridge": {
+        "accuracy": 44.55,
+        "agreement": 57.76,
+        "output_mse": 0.8397865624689622
+      },
+      "ridge10": {
+        "accuracy": 46.61,
+        "agreement": 61.47,
+        "output_mse": 0.3556130840081735
+      },
+      "ridge100": {
+        "accuracy": 45.17,
+        "agreement": 59.53000000000001,
+        "output_mse": 0.3551959834959306
+      },
+      "gaussian": {
+        "accuracy": 48.06,
+        "agreement": 63.73,
+        "output_mse": 0.3222688271601054
+      },
+      "pooled_gaussian": {
+        "accuracy": 47.99,
+        "agreement": 63.73,
+        "output_mse": 0.32272196099523465
+      },
+      "diag_blend": {
+        "accuracy": 45.46,
+        "agreement": 59.96,
+        "output_mse": 0.35146331430745714
+      },
+      "uncentered_blend": {
+        "accuracy": 48.010000000000005,
+        "agreement": 64.07000000000001,
+        "output_mse": 0.3116999253276384
+      },
+      "blend": {
+        "accuracy": 47.83,
+        "agreement": 63.73,
+        "output_mse": 0.3287205306596516
+      },
+      "mean": {
+        "accuracy": 47.81,
+        "agreement": 63.739999999999995,
+        "output_mse": 0.32735298253823303
+      },
+      "joint": {
+        "accuracy": 47.839999999999996,
+        "agreement": 63.970000000000006,
+        "output_mse": 0.3186542373962743
+      },
+      "guard": {
+        "accuracy": 48.010000000000005,
+        "agreement": 64.07000000000001,
+        "output_mse": 0.3116999253276384
+      }
+    },
+    "stl_obs": {
+      "naive": {
+        "accuracy": 38.4,
+        "agreement": 48.89,
+        "output_mse": 0.4839606322406222
+      },
+      "ols": {
+        "accuracy": 42.28,
+        "agreement": 54.67999999999999,
+        "output_mse": 0.5160863775394244
+      },
+      "ridge": {
+        "accuracy": 42.33,
+        "agreement": 54.779999999999994,
+        "output_mse": 0.5057922620971446
+      },
+      "ridge10": {
+        "accuracy": 41.72,
+        "agreement": 54.379999999999995,
+        "output_mse": 0.39695933154347113
+      },
+      "ridge100": {
+        "accuracy": 40.31,
+        "agreement": 51.980000000000004,
+        "output_mse": 0.40567294661660697
+      },
+      "gaussian": {
+        "accuracy": 48.870000000000005,
+        "agreement": 64.91,
+        "output_mse": 0.5512298646357197
+      },
+      "pooled_gaussian": {
+        "accuracy": 48.93,
+        "agreement": 64.94,
+        "output_mse": 0.5545948256223264
+      },
+      "diag_blend": {
+        "accuracy": 41.25,
+        "agreement": 53.480000000000004,
+        "output_mse": 0.3961135970352015
+      },
+      "uncentered_blend": {
+        "accuracy": 46.35,
+        "agreement": 61.31999999999999,
+        "output_mse": 0.40612636119497436
+      },
+      "blend": {
+        "accuracy": 44.74,
+        "agreement": 59.099999999999994,
+        "output_mse": 0.4074854051328682
+      },
+      "mean": {
+        "accuracy": 43.5,
+        "agreement": 57.02,
+        "output_mse": 0.4268159425553971
+      },
+      "joint": {
+        "accuracy": 44.36,
+        "agreement": 58.5,
+        "output_mse": 0.4096879919482647
+      },
+      "guard": {
+        "accuracy": 40.31,
+        "agreement": 51.980000000000004,
+        "output_mse": 0.40567294661660697
+      }
+    },
+    "stl_prior_obs": {
+      "naive": {
+        "accuracy": 47.260000000000005,
+        "agreement": 61.3,
+        "output_mse": 0.43822880866256764
+      },
+      "ols": {
+        "accuracy": 42.480000000000004,
+        "agreement": 53.169999999999995,
+        "output_mse": 2.247075671711846
+      },
+      "ridge": {
+        "accuracy": 44.04,
+        "agreement": 55.230000000000004,
+        "output_mse": 1.786308134777734
+      },
+      "ridge10": {
+        "accuracy": 50.080000000000005,
+        "agreement": 66.25,
+        "output_mse": 0.4172455487233279
+      },
+      "ridge100": {
+        "accuracy": 49.71,
+        "agreement": 65.78,
+        "output_mse": 0.3528857265188439
+      },
+      "gaussian": {
+        "accuracy": 50.54,
+        "agreement": 66.84,
+        "output_mse": 0.3227193676193925
+      },
+      "pooled_gaussian": {
+        "accuracy": 50.51,
+        "agreement": 66.82000000000001,
+        "output_mse": 0.3200544987822504
+      },
+      "diag_blend": {
+        "accuracy": 49.81,
+        "agreement": 65.72,
+        "output_mse": 0.3561174852192773
+      },
+      "uncentered_blend": {
+        "accuracy": 51.42,
+        "agreement": 68.69,
+        "output_mse": 0.3075964333381744
+      },
+      "blend": {
+        "accuracy": 51.449999999999996,
+        "agreement": 68.56,
+        "output_mse": 0.3429348143909331
+      },
+      "mean": {
+        "accuracy": 51.519999999999996,
+        "agreement": 68.86,
+        "output_mse": 0.3099506531366293
+      },
+      "joint": {
+        "accuracy": 51.41,
+        "agreement": 68.67999999999999,
+        "output_mse": 0.3056136604271368
+      },
+      "guard": {
+        "accuracy": 51.519999999999996,
+        "agreement": 68.86,
+        "output_mse": 0.3099506531366293
+      }
+    },
+    "stl_mix_obs": {
+      "naive": {
+        "accuracy": 43.41,
+        "agreement": 55.57,
+        "output_mse": 0.41875154903987666
+      },
+      "ols": {
+        "accuracy": 44.5,
+        "agreement": 57.66,
+        "output_mse": 0.8709475155992055
+      },
+      "ridge": {
+        "accuracy": 45.23,
+        "agreement": 58.87,
+        "output_mse": 0.689940911171553
+      },
+      "ridge10": {
+        "accuracy": 46.44,
+        "agreement": 61.14000000000001,
+        "output_mse": 0.35102803975451013
+      },
+      "ridge100": {
+        "accuracy": 45.08,
+        "agreement": 58.8,
+        "output_mse": 0.35355056338408586
+      },
+      "gaussian": {
+        "accuracy": 48.85,
+        "agreement": 64.68,
+        "output_mse": 0.3325039875569573
+      },
+      "pooled_gaussian": {
+        "accuracy": 48.88,
+        "agreement": 64.77000000000001,
+        "output_mse": 0.3336139025470116
+      },
+      "diag_blend": {
+        "accuracy": 45.440000000000005,
+        "agreement": 59.419999999999995,
+        "output_mse": 0.3484541489628309
+      },
+      "uncentered_blend": {
+        "accuracy": 48.309999999999995,
+        "agreement": 64.35,
+        "output_mse": 0.3157289111360782
+      },
+      "blend": {
+        "accuracy": 48.010000000000005,
+        "agreement": 63.77,
+        "output_mse": 0.33257432668029935
+      },
+      "mean": {
+        "accuracy": 47.980000000000004,
+        "agreement": 63.660000000000004,
+        "output_mse": 0.3395445025850014
+      },
+      "joint": {
+        "accuracy": 48.06,
+        "agreement": 63.9,
+        "output_mse": 0.33017418467796655
+      },
+      "guard": {
+        "accuracy": 45.440000000000005,
+        "agreement": 59.419999999999995,
+        "output_mse": 0.3484541489628309
+      }
+    },
+    "mix_energy": {
+      "naive": {
+        "accuracy": 34.92,
+        "agreement": 44.64,
+        "output_mse": 0.45303904542766993
+      },
+      "ols": {
+        "accuracy": 42.449999999999996,
+        "agreement": 55.34,
+        "output_mse": 0.5764343228106608
+      },
+      "ridge": {
+        "accuracy": 42.53,
+        "agreement": 55.45,
+        "output_mse": 0.5653273553322946
+      },
+      "ridge10": {
+        "accuracy": 41.949999999999996,
+        "agreement": 55.11000000000001,
+        "output_mse": 0.39961449307176233
+      },
+      "ridge100": {
+        "accuracy": 39.06,
+        "agreement": 51.03,
+        "output_mse": 0.3813490133997681
+      },
+      "gaussian": {
+        "accuracy": 48.0,
+        "agreement": 63.73,
+        "output_mse": 0.5283678933497293
+      },
+      "pooled_gaussian": {
+        "accuracy": 48.010000000000005,
+        "agreement": 63.690000000000005,
+        "output_mse": 0.5265786718869359
+      },
+      "diag_blend": {
+        "accuracy": 40.660000000000004,
+        "agreement": 53.290000000000006,
+        "output_mse": 0.3846395201297603
+      },
+      "uncentered_blend": {
+        "accuracy": 45.72,
+        "agreement": 60.550000000000004,
+        "output_mse": 0.4001112900415913
+      },
+      "blend": {
+        "accuracy": 44.61,
+        "agreement": 59.03,
+        "output_mse": 0.41690450135701085
+      },
+      "mean": {
+        "accuracy": 44.0,
+        "agreement": 58.17,
+        "output_mse": 0.43986378938195847
+      },
+      "joint": {
+        "accuracy": 44.37,
+        "agreement": 58.77,
+        "output_mse": 0.42234468525326685
+      },
+      "guard": {
+        "accuracy": 39.06,
+        "agreement": 51.03,
+        "output_mse": 0.3813490133997681
+      }
+    },
+    "mix_random": {
+      "naive": {
+        "accuracy": 36.449999999999996,
+        "agreement": 45.34,
+        "output_mse": 0.4684694840945799
+      },
+      "ols": {
+        "accuracy": 43.9,
+        "agreement": 55.54,
+        "output_mse": 1.2163104391102282
+      },
+      "ridge": {
+        "accuracy": 44.09,
+        "agreement": 55.7,
+        "output_mse": 1.1676703280929868
+      },
+      "ridge10": {
+        "accuracy": 45.58,
+        "agreement": 59.0,
+        "output_mse": 0.5368768709976605
+      },
+      "ridge100": {
+        "accuracy": 43.3,
+        "agreement": 55.769999999999996,
+        "output_mse": 0.40264303137727764
+      },
+      "gaussian": {
+        "accuracy": 48.9,
+        "agreement": 63.839999999999996,
+        "output_mse": 0.5006563189655141
+      },
+      "pooled_gaussian": {
+        "accuracy": 48.85,
+        "agreement": 63.82,
+        "output_mse": 0.4939293705968339
+      },
+      "diag_blend": {
+        "accuracy": 44.080000000000005,
+        "agreement": 57.3,
+        "output_mse": 0.43733915926649614
+      },
+      "uncentered_blend": {
+        "accuracy": 48.84,
+        "agreement": 64.07000000000001,
+        "output_mse": 0.45307105082001353
+      },
+      "blend": {
+        "accuracy": 48.120000000000005,
+        "agreement": 62.79,
+        "output_mse": 0.529129802177613
+      },
+      "mean": {
+        "accuracy": 48.199999999999996,
+        "agreement": 63.029999999999994,
+        "output_mse": 0.5116422542973833
+      },
+      "joint": {
+        "accuracy": 48.42,
+        "agreement": 63.44,
+        "output_mse": 0.47763887305439695
+      },
+      "guard": {
+        "accuracy": 43.3,
+        "agreement": 55.769999999999996,
+        "output_mse": 0.40264303137727764
+      }
+    },
+    "mix_outgoing": {
+      "naive": {
+        "accuracy": 47.17,
+        "agreement": 60.81999999999999,
+        "output_mse": 0.4055445087735148
+      },
+      "ols": {
+        "accuracy": 47.11,
+        "agreement": 61.18,
+        "output_mse": 1.0024601782896443
+      },
+      "ridge": {
+        "accuracy": 47.370000000000005,
+        "agreement": 61.53999999999999,
+        "output_mse": 0.9473138606909804
+      },
+      "ridge10": {
+        "accuracy": 50.260000000000005,
+        "agreement": 66.91,
+        "output_mse": 0.38943911560972644
+      },
+      "ridge100": {
+        "accuracy": 50.24999999999999,
+        "agreement": 66.67,
+        "output_mse": 0.31771480258997736
+      },
+      "gaussian": {
+        "accuracy": 50.91,
+        "agreement": 67.47,
+        "output_mse": 0.29854096817357734
+      },
+      "pooled_gaussian": {
+        "accuracy": 50.94,
+        "agreement": 67.36,
+        "output_mse": 0.2973125328853211
+      },
+      "diag_blend": {
+        "accuracy": 50.49,
+        "agreement": 66.78,
+        "output_mse": 0.322560077977181
+      },
+      "uncentered_blend": {
+        "accuracy": 51.7,
+        "agreement": 69.08999999999999,
+        "output_mse": 0.28961010651804087
+      },
+      "blend": {
+        "accuracy": 51.370000000000005,
+        "agreement": 68.8,
+        "output_mse": 0.33674119904622685
+      },
+      "mean": {
+        "accuracy": 51.559999999999995,
+        "agreement": 69.04,
+        "output_mse": 0.2999224477296627
+      },
+      "joint": {
+        "accuracy": 51.77,
+        "agreement": 69.17,
+        "output_mse": 0.29457702350270487
+      },
+      "guard": {
+        "accuracy": 51.77,
+        "agreement": 69.17,
+        "output_mse": 0.29457702350270487
+      }
+    },
+    "mix_gamma": {
+      "naive": {
+        "accuracy": 48.82,
+        "agreement": 61.919999999999995,
+        "output_mse": 0.41442976846780405
+      },
+      "ols": {
+        "accuracy": 47.54,
+        "agreement": 60.73,
+        "output_mse": 1.1557729056645647
+      },
+      "ridge": {
+        "accuracy": 47.74,
+        "agreement": 61.160000000000004,
+        "output_mse": 1.0966316762807469
+      },
+      "ridge10": {
+        "accuracy": 51.24999999999999,
+        "agreement": 66.55,
+        "output_mse": 0.44699204861539094
+      },
+      "ridge100": {
+        "accuracy": 51.27,
+        "agreement": 66.47,
+        "output_mse": 0.3493323431634696
+      },
+      "gaussian": {
+        "accuracy": 52.05,
+        "agreement": 68.02,
+        "output_mse": 0.32561748620379405
+      },
+      "pooled_gaussian": {
+        "accuracy": 52.09,
+        "agreement": 68.07,
+        "output_mse": 0.32408742362706633
+      },
+      "diag_blend": {
+        "accuracy": 51.32,
+        "agreement": 66.41,
+        "output_mse": 0.3568859829820056
+      },
+      "uncentered_blend": {
+        "accuracy": 52.7,
+        "agreement": 69.05,
+        "output_mse": 0.3194231494547666
+      },
+      "blend": {
+        "accuracy": 52.26,
+        "agreement": 68.54,
+        "output_mse": 0.37411715042760224
+      },
+      "mean": {
+        "accuracy": 52.669999999999995,
+        "agreement": 69.02000000000001,
+        "output_mse": 0.3269999284606857
+      },
+      "joint": {
+        "accuracy": 52.629999999999995,
+        "agreement": 69.06,
+        "output_mse": 0.31854910133709646
+      },
+      "guard": {
+        "accuracy": 52.669999999999995,
+        "agreement": 69.02000000000001,
+        "output_mse": 0.3269999284606857
+      }
+    },
+    "mix_per_token": {
+      "naive": {
+        "accuracy": 46.400000000000006,
+        "agreement": 60.28,
+        "output_mse": 0.44014468631644993
+      },
+      "ols": {
+        "accuracy": 45.86,
+        "agreement": 59.81999999999999,
+        "output_mse": 0.9620088139648669
+      },
+      "ridge": {
+        "accuracy": 46.26,
+        "agreement": 60.3,
+        "output_mse": 0.9094201287341959
+      },
+      "ridge10": {
+        "accuracy": 49.53,
+        "agreement": 65.74,
+        "output_mse": 0.38888923880625437
+      },
+      "ridge100": {
+        "accuracy": 48.99,
+        "agreement": 65.32,
+        "output_mse": 0.33057001056744356
+      },
+      "gaussian": {
+        "accuracy": 49.669999999999995,
+        "agreement": 65.71000000000001,
+        "output_mse": 0.32339028367595957
+      },
+      "pooled_gaussian": {
+        "accuracy": 49.64,
+        "agreement": 65.71000000000001,
+        "output_mse": 0.3206553281991574
+      },
+      "diag_blend": {
+        "accuracy": 49.15,
+        "agreement": 65.49000000000001,
+        "output_mse": 0.334405345521167
+      },
+      "uncentered_blend": {
+        "accuracy": 50.239999999999995,
+        "agreement": 67.67999999999999,
+        "output_mse": 0.30224360842859876
+      },
+      "blend": {
+        "accuracy": 50.14999999999999,
+        "agreement": 67.47999999999999,
+        "output_mse": 0.3377385872794388
+      },
+      "mean": {
+        "accuracy": 50.260000000000005,
+        "agreement": 67.72,
+        "output_mse": 0.30524303655145
+      },
+      "joint": {
+        "accuracy": 50.4,
+        "agreement": 67.75999999999999,
+        "output_mse": 0.30130457261503896
+      },
+      "guard": {
+        "accuracy": 50.260000000000005,
+        "agreement": 67.72,
+        "output_mse": 0.30524303655145
+      }
+    },
+    "mix_prior_energy": {
+      "naive": {
+        "accuracy": 45.48,
+        "agreement": 59.14,
+        "output_mse": 0.4395620755796189
+      },
+      "ols": {
+        "accuracy": 45.21,
+        "agreement": 58.96,
+        "output_mse": 0.9363384949117717
+      },
+      "ridge": {
+        "accuracy": 45.56,
+        "agreement": 59.48,
+        "output_mse": 0.8854546396357504
+      },
+      "ridge10": {
+        "accuracy": 48.93,
+        "agreement": 65.11,
+        "output_mse": 0.38612189684501425
+      },
+      "ridge100": {
+        "accuracy": 48.25,
+        "agreement": 64.33,
+        "output_mse": 0.33232172183165287
+      },
+      "gaussian": {
+        "accuracy": 48.82,
+        "agreement": 64.95,
+        "output_mse": 0.32084392352982766
+      },
+      "pooled_gaussian": {
+        "accuracy": 48.78,
+        "agreement": 64.85,
+        "output_mse": 0.31855303298229876
+      },
+      "diag_blend": {
+        "accuracy": 48.309999999999995,
+        "agreement": 64.45,
+        "output_mse": 0.33543725024738585
+      },
+      "uncentered_blend": {
+        "accuracy": 49.980000000000004,
+        "agreement": 66.85,
+        "output_mse": 0.303343252053842
+      },
+      "blend": {
+        "accuracy": 49.91,
+        "agreement": 66.79,
+        "output_mse": 0.3382108503069083
+      },
+      "mean": {
+        "accuracy": 50.0,
+        "agreement": 66.99000000000001,
+        "output_mse": 0.3067104544864321
+      },
+      "joint": {
+        "accuracy": 49.96,
+        "agreement": 66.82000000000001,
+        "output_mse": 0.3022610402771719
+      },
+      "guard": {
+        "accuracy": 50.0,
+        "agreement": 66.99000000000001,
+        "output_mse": 0.3067104544864321
+      }
+    },
+    "mix_mix_energy": {
+      "naive": {
+        "accuracy": 42.14,
+        "agreement": 54.96,
+        "output_mse": 0.41353911806854193
+      },
+      "ols": {
+        "accuracy": 44.43,
+        "agreement": 58.91,
+        "output_mse": 0.6773853643159771
+      },
+      "ridge": {
+        "accuracy": 44.629999999999995,
+        "agreement": 59.18,
+        "output_mse": 0.63945213567349
+      },
+      "ridge10": {
+        "accuracy": 46.22,
+        "agreement": 62.31,
+        "output_mse": 0.346346926421742
+      },
+      "ridge100": {
+        "accuracy": 44.46,
+        "agreement": 59.89,
+        "output_mse": 0.3317364427526497
+      },
+      "gaussian": {
+        "accuracy": 46.83,
+        "agreement": 63.11,
+        "output_mse": 0.30948717097997186
+      },
+      "pooled_gaussian": {
+        "accuracy": 46.83,
+        "agreement": 63.22,
+        "output_mse": 0.3093485124398282
+      },
+      "diag_blend": {
+        "accuracy": 44.629999999999995,
+        "agreement": 60.24,
+        "output_mse": 0.3311712960986631
+      },
+      "uncentered_blend": {
+        "accuracy": 47.12,
+        "agreement": 63.690000000000005,
+        "output_mse": 0.2997474932516018
+      },
+      "blend": {
+        "accuracy": 47.22,
+        "agreement": 63.74999999999999,
+        "output_mse": 0.32390056221788716
+      },
+      "mean": {
+        "accuracy": 47.25,
+        "agreement": 63.7,
+        "output_mse": 0.31315158944862764
+      },
+      "joint": {
+        "accuracy": 47.27,
+        "agreement": 63.75999999999999,
+        "output_mse": 0.30591185979886576
+      },
+      "guard": {
+        "accuracy": 47.12,
+        "agreement": 63.690000000000005,
+        "output_mse": 0.2997474932516018
+      }
+    },
+    "mix_obs": {
+      "naive": {
+        "accuracy": 36.18,
+        "agreement": 46.33,
+        "output_mse": 0.43775928001891695
+      },
+      "ols": {
+        "accuracy": 42.89,
+        "agreement": 56.28999999999999,
+        "output_mse": 0.5324424644044259
+      },
+      "ridge": {
+        "accuracy": 42.88,
+        "agreement": 56.32,
+        "output_mse": 0.5226369111050786
+      },
+      "ridge10": {
+        "accuracy": 42.64,
+        "agreement": 56.45,
+        "output_mse": 0.37313980547489944
+      },
+      "ridge100": {
+        "accuracy": 40.21,
+        "agreement": 53.04,
+        "output_mse": 0.36001790931922933
+      },
+      "gaussian": {
+        "accuracy": 48.010000000000005,
+        "agreement": 63.949999999999996,
+        "output_mse": 0.4722200179890113
+      },
+      "pooled_gaussian": {
+        "accuracy": 47.9,
+        "agreement": 63.88,
+        "output_mse": 0.4737603159322878
+      },
+      "diag_blend": {
+        "accuracy": 41.349999999999994,
+        "agreement": 54.730000000000004,
+        "output_mse": 0.36096653810803464
+      },
+      "uncentered_blend": {
+        "accuracy": 45.739999999999995,
+        "agreement": 61.129999999999995,
+        "output_mse": 0.3703681778333435
+      },
+      "blend": {
+        "accuracy": 44.68,
+        "agreement": 59.36,
+        "output_mse": 0.3842956978736072
+      },
+      "mean": {
+        "accuracy": 44.49,
+        "agreement": 58.75,
+        "output_mse": 0.3993217209597981
+      },
+      "joint": {
+        "accuracy": 44.769999999999996,
+        "agreement": 59.5,
+        "output_mse": 0.3828077946562421
+      },
+      "guard": {
+        "accuracy": 40.21,
+        "agreement": 53.04,
+        "output_mse": 0.36001790931922933
+      }
+    },
+    "mix_prior_obs": {
+      "naive": {
+        "accuracy": 47.260000000000005,
+        "agreement": 61.3,
+        "output_mse": 0.43822880866256764
+      },
+      "ols": {
+        "accuracy": 46.68,
+        "agreement": 60.440000000000005,
+        "output_mse": 0.9706611468020515
+      },
+      "ridge": {
+        "accuracy": 46.87,
+        "agreement": 60.8,
+        "output_mse": 0.9186423364981307
+      },
+      "ridge10": {
+        "accuracy": 50.17,
+        "agreement": 66.25,
+        "output_mse": 0.39410832499967746
+      },
+      "ridge100": {
+        "accuracy": 49.830000000000005,
+        "agreement": 66.77,
+        "output_mse": 0.33095007010771016
+      },
+      "gaussian": {
+        "accuracy": 50.54,
+        "agreement": 66.84,
+        "output_mse": 0.3227193676193925
+      },
+      "pooled_gaussian": {
+        "accuracy": 50.51,
+        "agreement": 66.82000000000001,
+        "output_mse": 0.3200544987822504
+      },
+      "diag_blend": {
+        "accuracy": 50.260000000000005,
+        "agreement": 66.81,
+        "output_mse": 0.33457607038998516
+      },
+      "uncentered_blend": {
+        "accuracy": 51.339999999999996,
+        "agreement": 69.08,
+        "output_mse": 0.30226689732210804
+      },
+      "blend": {
+        "accuracy": 51.06,
+        "agreement": 68.54,
+        "output_mse": 0.3391938334833251
+      },
+      "mean": {
+        "accuracy": 51.480000000000004,
+        "agreement": 69.16,
+        "output_mse": 0.3048878616955386
+      },
+      "joint": {
+        "accuracy": 51.35999999999999,
+        "agreement": 69.0,
+        "output_mse": 0.3007026844690503
+      },
+      "guard": {
+        "accuracy": 51.480000000000004,
+        "agreement": 69.16,
+        "output_mse": 0.3048878616955386
+      }
+    },
+    "mix_mix_obs": {
+      "naive": {
+        "accuracy": 41.91,
+        "agreement": 54.24,
+        "output_mse": 0.4049732105504693
+      },
+      "ols": {
+        "accuracy": 45.47,
+        "agreement": 60.36,
+        "output_mse": 0.6043738150869489
+      },
+      "ridge": {
+        "accuracy": 45.65,
+        "agreement": 60.58,
+        "output_mse": 0.5758482637269347
+      },
+      "ridge10": {
+        "accuracy": 46.37,
+        "agreement": 62.12,
+        "output_mse": 0.34113526932497695
+      },
+      "ridge100": {
+        "accuracy": 44.57,
+        "agreement": 59.37,
+        "output_mse": 0.3284303682967198
+      },
+      "gaussian": {
+        "accuracy": 47.93,
+        "agreement": 64.22,
+        "output_mse": 0.32301407991237857
+      },
+      "pooled_gaussian": {
+        "accuracy": 47.81,
+        "agreement": 64.23,
+        "output_mse": 0.3252338261452109
+      },
+      "diag_blend": {
+        "accuracy": 45.24,
+        "agreement": 60.17,
+        "output_mse": 0.328093887095729
+      },
+      "uncentered_blend": {
+        "accuracy": 47.65,
+        "agreement": 64.24,
+        "output_mse": 0.30361254777850943
+      },
+      "blend": {
+        "accuracy": 47.56,
+        "agreement": 63.81,
+        "output_mse": 0.3277017190325498
+      },
+      "mean": {
+        "accuracy": 47.620000000000005,
+        "agreement": 63.870000000000005,
+        "output_mse": 0.32609068866768287
+      },
+      "joint": {
+        "accuracy": 47.589999999999996,
+        "agreement": 64.08,
+        "output_mse": 0.3181073191330713
+      },
+      "guard": {
+        "accuracy": 47.65,
+        "agreement": 64.24,
+        "output_mse": 0.30361254777850943
+      }
+    }
+  },
+  "comparisons": {
+    "mix_energy/ols - stl_energy/ols": {
+      "difference": 0.01,
+      "ci95": [
+        -0.92,
+        0.92
+      ]
+    },
+    "mix_obs/ols - mix_energy/ols": {
+      "difference": 0.44,
+      "ci95": [
+        -0.2802499999999998,
+        1.1602499999999962
+      ]
+    },
+    "stl_prior_energy/pooled_gaussian - stl_energy/ols": {
+      "difference": 6.34,
+      "ci95": [
+        5.239750000000001,
+        7.46
+      ]
+    },
+    "stl_prior_obs/pooled_gaussian - stl_prior_energy/pooled_gaussian": {
+      "difference": 1.73,
+      "ci95": [
+        1.15,
+        2.31
+      ]
+    },
+    "mix_mix_obs/joint - mix_obs/ols": {
+      "difference": 4.7,
+      "ci95": [
+        3.91,
+        5.490249999999997
+      ]
+    },
+    "mix_mix_obs/joint - mix_mix_obs/mean": {
+      "difference": -0.03,
+      "ci95": [
+        -0.21,
+        0.15
+      ]
+    },
+    "mix_mix_obs/guard - mix_mix_obs/joint": {
+      "difference": 0.06,
+      "ci95": [
+        -0.18,
+        0.3
+      ]
+    },
+    "stl_energy/joint - stl_energy/ridge10": {
+      "difference": 2.65,
+      "ci95": [
+        2.25,
+        3.05
+      ]
+    },
+    "mix_energy/joint - mix_energy/ridge10": {
+      "difference": 2.42,
+      "ci95": [
+        2.04,
+        2.81
+      ]
+    },
+    "mix_energy/joint - mix_energy/mean": {
+      "difference": 0.37,
+      "ci95": [
+        0.18,
+        0.5602499999999964
+      ]
+    }
+  }
+}
