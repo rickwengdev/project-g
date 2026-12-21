@@ -1,0 +1,9 @@
+{
+  "cv": "4.14.0",
+  "design": "88254b5a318746e4b6255dbc52a934b3f42b628e9ca2d8e0ceb0c289d346bb23",
+  "implementation": "378bbe60c41dff413ddb13fcc06a9ad89db761a64b386e12f5d35b76d193922c",
+  "numpy": "2.2.6",
+  "panels": "771914c04b46751391599a0d770d4abb3703afadfacf3c6ed3fe392bee83c9f7",
+  "runtime": "1.32.0",
+  "scipy": "1.18.1"
+}

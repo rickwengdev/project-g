@@ -1,0 +1,21 @@
+{
+  "design": "88254b5a318746e4b6255dbc52a934b3f42b628e9ca2d8e0ceb0c289d346bb23",
+  "inputs": {
+    "coco": {
+      "bytes": 252907541,
+      "sha256": "113a836d90195ee1f884e704da6304dfaaecff1f023f49b6ca93c4aaae470268"
+    },
+    "images": {
+      "bytes": 815585330,
+      "sha256": "4f7e2ccb2866ec5041993c9cf2a952bbed69647b115d0f74da7ce8f4bef82f05"
+    },
+    "rem": {
+      "bytes": 10410664,
+      "sha256": "a8064d71f6f4a9eb365c4e10f11772743829eac1eb32031d8b4038e2ce5d8f26"
+    },
+    "sama": {
+      "bytes": 5744782,
+      "sha256": "c55454f6657ce63891783136cc5dfe5f1e9c5e1748c0d8ca08b456a804eab15f"
+    }
+  }
+}

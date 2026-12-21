@@ -1,0 +1,42 @@
+{
+  "archives": "d93349715bd026f629be4ef4404fbb9dc16556c697509ce87a98e89b2485e211",
+  "categories": 80,
+  "coverage": {
+    "coco": {
+      "crowds": 446,
+      "degenerate": 0,
+      "empty": 48,
+      "images": 5000,
+      "labels": 36781,
+      "reused_annotation_ids": 0
+    },
+    "rem": {
+      "crowds": 464,
+      "degenerate": 0,
+      "empty": 48,
+      "images": 5000,
+      "labels": 40713,
+      "reused_annotation_ids": 0
+    },
+    "sama": {
+      "crowds": 1670,
+      "degenerate": 0,
+      "empty": 60,
+      "images": 5000,
+      "labels": 47469,
+      "reused_annotation_ids": 0
+    }
+  },
+  "images": 5000,
+  "lock": "88254b5a318746e4b6255dbc52a934b3f42b628e9ca2d8e0ceb0c289d346bb23",
+  "notes": "Preserve all original boxes, including degenerate annotations if present. Allocate sequential unique annotation IDs in COCO API adapter, retaining list order. No photo filenames or boxes in this report.",
+  "parser": "07c24c6c1e46bf54bbb9cb34222a2679264ffe44a4d6d4ad445ede8c22446b54",
+  "sizes": {
+    "A": 2000,
+    "B": 2000,
+    "calibration": 1000
+  },
+  "split": "2b1235f93a52ac8e3a697d255138df87f19b21387bf28e78d448f726d1ce2762",
+  "unique_file": 5000,
+  "unique_pixels": 5000
+}

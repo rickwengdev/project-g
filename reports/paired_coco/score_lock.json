@@ -1,0 +1,17 @@
+{
+  "design": "88254b5a318746e4b6255dbc52a934b3f42b628e9ca2d8e0ceb0c289d346bb23",
+  "details": "No test AP before this code seal. Measurements restricted to common supported classes (all 80 passed the pre-score inventory). Use the documented .10 pp material margin. Standardized simultaneous family includes 120 signed components. Supplementary +2% scale, annotations and cross-family gap matches cannot change the decision.",
+  "draws": 2000,
+  "implementation": {
+    "analysis.py": "85099f447b3fb920a93439677762b00a2f49225a4d7074a3c40079bd3da8be3e",
+    "metric.cpp": "d9b4eef84615c1fffafd8f096b7cdcc18d0d4f5a13b02ad6cada6dbe8f79547e",
+    "metric.py": "5454f6406804f0850df5019eadb1670f6b08c6073dc5bd2ee5ae2c74e327c163",
+    "policies.py": "17c737628782dff08f65d72b47a97fa1bac580927d031d1256e3907e6de5f9df",
+    "study.py": "eb08f5b792d7e23d5400f64cd8d6eff376a9da11872e33586c0fe1872754f789"
+  },
+  "inventory": "771914c04b46751391599a0d770d4abb3703afadfacf3c6ed3fe392bee83c9f7",
+  "predict": "f5913286bc56a89489044e78605c974132620cbe56ecc9f834a3edc3bf2f76eb",
+  "reference": "2.0.11",
+  "seed": 351713,
+  "tolerance": 1e-08
+}
