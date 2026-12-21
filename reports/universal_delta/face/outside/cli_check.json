@@ -1,0 +1,42 @@
+{
+  "calibration": {
+    "format": "projectg.box-convention.1",
+    "backbone": "yunet",
+    "variant": "delta-base",
+    "source_sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+    "proposal_threshold": 0.05,
+    "confidence_cut": 0.4,
+    "mutual_iou": 0.45,
+    "estimator": "direct",
+    "resolution": 640,
+    "status": "applied",
+    "frames": 12,
+    "labels": 38,
+    "matches": 38,
+    "matched_scenes": 12,
+    "delta": [
+      0.07999998412592205,
+      -0.059999989297427045,
+      0.120000006738669,
+      0.1499999954811148
+    ],
+    "calibration_backend": "CPU"
+  },
+  "synthetic_delta": [
+    0.08,
+    -0.06,
+    0.12,
+    0.15
+  ],
+  "condition": "Synthetic geometry injection on twelve public WIDER training photos and one different test training photo. Not AP evidence.",
+  "checks": {
+    "overwrite_refused": true,
+    "wrong_model_refused": true,
+    "repeated_update_refused": true,
+    "scores_unchanged": true,
+    "candidates": 17,
+    "changed": 17
+  },
+  "source": "611bd65ed8d1660e0614dedefc0fe4cf3a2491c0495a730497faa0eba12fd6a4",
+  "cli": "1df585a35b7159e9b7ea2045add563bf4d85e7b81f53cd826d33be1ebb965244"
+}

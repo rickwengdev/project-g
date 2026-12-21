@@ -1,0 +1,19 @@
+{
+  "tag": "heavy-1797801213",
+  "bytes": 1716977,
+  "packet_sha256": "14de1f1a6b2853bb7d1bc66a67e85b7b42124f3861522074f2e37b98feeb7765",
+  "remote_sha256": "bf32070973124016e845668d4e72f380d97a8ac19d8dfbc2f8143e8cbe9e55bc",
+  "manifest_sha256": "5c3fd1635ce0009a768602fd872f20deb44555da056a436c255bf480ba3b6afa",
+  "protocol_sha256": "56ea811e74be208280dc2f4a14b4d8e1bed7c8abaf28d379f403702ae7ab0eb6",
+  "lock": "aed5bce87fd1ce4bd4654b5e53433f9de9bcf37347aa00cb05c03e3195b0ff17",
+  "boxes": false,
+  "models": {
+    "m6m": [
+      "base"
+    ],
+    "m6l": [
+      "base",
+      "cert"
+    ]
+  }
+}

@@ -1,0 +1,1156 @@
+{
+  "lock": "9d2ea89233a1a420bba84e84a456df09a661222971e51acc037c6481f7e42a39",
+  "packet": "b4a7bb4361d82e35a056cd592e40c4d5a23075387d4edb4852c6604f1775f133",
+  "archive": "595fcc8ca7fb8e36acd7f194581212ddc881879c7967d4eb8a38d8ee86e2b921",
+  "info": {
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "gpu": "NVIDIA L4",
+    "worker": "b1864fae3dd695827e296193e736ca537233ae3ec871680f5e443e09f988d3cf",
+    "sources": "ea35da040654103facec6b604fc0226d8b769022f5e50f0f1dbb3ec62f9a2688",
+    "arms": [
+      "original",
+      "naive",
+      "analytic",
+      "linear",
+      "spatial",
+      "diag",
+      "mean_diag",
+      "ols",
+      "ridge",
+      "ridge10",
+      "blend",
+      "energy_naive",
+      "energy_ols",
+      "energy_ridge",
+      "energy_analytic",
+      "obs_ols",
+      "obs_ridge"
+    ],
+    "metrics": [
+      "accuracy",
+      "top5",
+      "agreement",
+      "restricted",
+      "logit_mse"
+    ],
+    "models": {
+      "mobilenet_v3_large": {
+        "file": "5c1a416349c4cf298f2a6a5e2600ed0ee55e604713578f5e74e6bc8bcaef7997",
+        "pure": {
+          "naive": "c4b60e3749c8e719f8e55417281d441a7c0c6bfd7c8f059626b0a2d865e049e0",
+          "analytic": "be40b7507a8ac2cb441c99b21a4214e074d885d04a3a991d42e9698a175cc1ad",
+          "linear": "4aac45c6e43bd12e185947e47eade4426b43d1e8ba06cb9409d2ce7b380647be",
+          "spatial": "f21d989115f66644346b3267be5a58aeebac59ccfcfe55b5f24acc0fab20ee85",
+          "diag": "c4b60e3749c8e719f8e55417281d441a7c0c6bfd7c8f059626b0a2d865e049e0",
+          "mean_diag": "f76c6409ba7e30b4854b7692bea04a1f6274827642cc0abf82207db9f54285b1"
+        },
+        "conditions": {
+          "naive": "c4b60e3749c8e719f8e55417281d441a7c0c6bfd7c8f059626b0a2d865e049e0",
+          "analytic": "be40b7507a8ac2cb441c99b21a4214e074d885d04a3a991d42e9698a175cc1ad",
+          "linear": "4aac45c6e43bd12e185947e47eade4426b43d1e8ba06cb9409d2ce7b380647be",
+          "spatial": "f21d989115f66644346b3267be5a58aeebac59ccfcfe55b5f24acc0fab20ee85",
+          "diag": "c4b60e3749c8e719f8e55417281d441a7c0c6bfd7c8f059626b0a2d865e049e0",
+          "mean_diag": "f76c6409ba7e30b4854b7692bea04a1f6274827642cc0abf82207db9f54285b1",
+          "ols": "251b8d3d3f07dae12b86695c3a3f342d00503c5bb0f066f907ac48fb0340fb37",
+          "ridge": "e6bea0286e7260acd3de879a9e89a17c5b75fd3832005878047cb2bb6118193b",
+          "ridge10": "a7a23aded43b4b33a768d55cb085a163576f759b905e952ea273713ca894557b",
+          "blend": "3d98972921ea9091a4fa8e355ac52461c00b738681ffc12d2646e11dac7a1f01",
+          "energy_naive": "9e0d728a61d59db74943616c498deb2b2849a0ebb746c6e282c1e39b6403698c",
+          "energy_ols": "54dc49a6e40c6be4b22eba8d59210177e6581bcf46da48a0eb806ff247f91840",
+          "energy_ridge": "bd4a50baf586a496fba5d0732b28332053d05e0a673e31a1b4b1d499b32f32c3",
+          "energy_analytic": "f267a8a2bb1b488f9dc6a14163190222c02f10421dcca6724f901f1be4b2a1e8",
+          "obs_ols": "eeb7092fa114436d6a13f8a2a95105b0a6eff038eed9aacea7f177726283470b",
+          "obs_ridge": "b52d5f6758e8a92f166e92f61c0776716e9d9ed9b833c99b54a0079eec98a787"
+        },
+        "physical": {
+          "original": {
+            "mac": 216589760,
+            "parameters": 5483032,
+            "max_error": 1.1920928955078125e-06
+          },
+          "naive": {
+            "mac": 212212160,
+            "parameters": 4790872,
+            "max_error": 9.5367431640625e-07
+          },
+          "analytic": {
+            "mac": 212212160,
+            "parameters": 4790872,
+            "max_error": 9.5367431640625e-07
+          },
+          "linear": {
+            "mac": 212212160,
+            "parameters": 4790872,
+            "max_error": 9.5367431640625e-07
+          },
+          "spatial": {
+            "mac": 212212160,
+            "parameters": 4790872,
+            "max_error": 9.5367431640625e-07
+          },
+          "diag": {
+            "mac": 212212160,
+            "parameters": 4790872,
+            "max_error": 9.5367431640625e-07
+          },
+          "mean_diag": {
+            "mac": 212212160,
+            "parameters": 4790872,
+            "max_error": 1.430511474609375e-06
+          },
+          "ols": {
+            "mac": 212212160,
+            "parameters": 4790872,
+            "max_error": 1.9073486328125e-06
+          },
+          "ridge": {
+            "mac": 212212160,
+            "parameters": 4790872,
+            "max_error": 1.9073486328125e-06
+          },
+          "ridge10": {
+            "mac": 212212160,
+            "parameters": 4790872,
+            "max_error": 9.5367431640625e-07
+          },
+          "blend": {
+            "mac": 212212160,
+            "parameters": 4790872,
+            "max_error": 1.1920928955078125e-06
+          },
+          "energy_naive": {
+            "mac": 212212160,
+            "parameters": 4790872,
+            "max_error": 1.430511474609375e-06
+          },
+          "energy_ols": {
+            "mac": 212212160,
+            "parameters": 4790872,
+            "max_error": 1.1920928955078125e-06
+          },
+          "energy_ridge": {
+            "mac": 212212160,
+            "parameters": 4790872,
+            "max_error": 1.430511474609375e-06
+          },
+          "energy_analytic": {
+            "mac": 212212160,
+            "parameters": 4790872,
+            "max_error": 1.430511474609375e-06
+          },
+          "obs_ols": {
+            "mac": 212212160,
+            "parameters": 4790872,
+            "max_error": 1.430511474609375e-06
+          },
+          "obs_ridge": {
+            "mac": 212212160,
+            "parameters": 4790872,
+            "max_error": 1.430511474609375e-06
+          }
+        }
+      },
+      "mobilenet_v3_small": {
+        "file": "047dcff4addef86ea5bc2eff13c9614dc11f47ab1160d0a71a25e7db994f4e1f",
+        "pure": {
+          "naive": "32db166d8a0fd997986a21b0cb9cf8ede566dc7e2904c15268c87feb9eeae31b",
+          "analytic": "b42f01bc5506db757c9158bf0917c65cbe56db12e62b9883407317e169798347",
+          "linear": "034a2bf0566b8f9d1e3c41ce767cb09d266ff48faaf9d69b034c2207f38d88bf",
+          "spatial": "d1cb8636efac6917ed784430b3cb17ff3b431f3d1657f088829d28b06d078a98",
+          "diag": "32db166d8a0fd997986a21b0cb9cf8ede566dc7e2904c15268c87feb9eeae31b",
+          "mean_diag": "92bd4dea03a929e55573ce257f0f6acc84bfcea2843810e1df54cc7268737f70"
+        },
+        "conditions": {
+          "naive": "32db166d8a0fd997986a21b0cb9cf8ede566dc7e2904c15268c87feb9eeae31b",
+          "analytic": "b42f01bc5506db757c9158bf0917c65cbe56db12e62b9883407317e169798347",
+          "linear": "034a2bf0566b8f9d1e3c41ce767cb09d266ff48faaf9d69b034c2207f38d88bf",
+          "spatial": "d1cb8636efac6917ed784430b3cb17ff3b431f3d1657f088829d28b06d078a98",
+          "diag": "32db166d8a0fd997986a21b0cb9cf8ede566dc7e2904c15268c87feb9eeae31b",
+          "mean_diag": "92bd4dea03a929e55573ce257f0f6acc84bfcea2843810e1df54cc7268737f70",
+          "ols": "3354148bfb739b5e714d128578da775380d7e6338099e72f77ff571a3578eece",
+          "ridge": "a248f8109c3eecd884c09103788443ff21fa80a9ce0466def9599702acd101b4",
+          "ridge10": "cc2e7c4a3dc1e8d1685190a4bc09828571c33f2b074b2cb4872ee821c37472a7",
+          "blend": "4820c198d0dff08560602afe76fb06a06aee97c97685e3b8ab244f8c933987a2",
+          "energy_naive": "e5f4e37d1e2e1d4afb9d715d64c0097f7069690b5e09a97e6ffcf67f325c28a9",
+          "energy_ols": "c5c3974f1ab3cd1198911ec77402979930f0f6324935083df19d448767308adb",
+          "energy_ridge": "391e6f6b7b52a1c466bbf0bf4fc626a9c303d2edf00157bd3780a39d5eba5850",
+          "energy_analytic": "aa40c7b49d4e3b8d074a3d28d651286ab5126d76e853285cc4a1498c0077b277",
+          "obs_ols": "d4ccbb8b6da3ef127d6dca5fa9ed46c01d63a6189d40022761c8bfbadaec07f3",
+          "obs_ridge": "4f924afd697023dbce00215fa9dfce639f2582cfbb09122ca0ddf9d4d52382b4"
+        },
+        "physical": {
+          "original": {
+            "mac": 56510400,
+            "parameters": 2542856,
+            "max_error": 3.337860107421875e-06
+          },
+          "naive": {
+            "mac": 54860736,
+            "parameters": 2219720,
+            "max_error": 2.86102294921875e-06
+          },
+          "analytic": {
+            "mac": 54860736,
+            "parameters": 2219720,
+            "max_error": 2.384185791015625e-06
+          },
+          "linear": {
+            "mac": 54860736,
+            "parameters": 2219720,
+            "max_error": 3.814697265625e-06
+          },
+          "spatial": {
+            "mac": 54860736,
+            "parameters": 2219720,
+            "max_error": 1.9073486328125e-06
+          },
+          "diag": {
+            "mac": 54860736,
+            "parameters": 2219720,
+            "max_error": 2.86102294921875e-06
+          },
+          "mean_diag": {
+            "mac": 54860736,
+            "parameters": 2219720,
+            "max_error": 1.6689300537109375e-06
+          },
+          "ols": {
+            "mac": 54860736,
+            "parameters": 2219720,
+            "max_error": 2.86102294921875e-06
+          },
+          "ridge": {
+            "mac": 54860736,
+            "parameters": 2219720,
+            "max_error": 2.86102294921875e-06
+          },
+          "ridge10": {
+            "mac": 54860736,
+            "parameters": 2219720,
+            "max_error": 2.384185791015625e-06
+          },
+          "blend": {
+            "mac": 54860736,
+            "parameters": 2219720,
+            "max_error": 2.86102294921875e-06
+          },
+          "energy_naive": {
+            "mac": 54860736,
+            "parameters": 2219720,
+            "max_error": 2.86102294921875e-06
+          },
+          "energy_ols": {
+            "mac": 54860736,
+            "parameters": 2219720,
+            "max_error": 2.384185791015625e-06
+          },
+          "energy_ridge": {
+            "mac": 54860736,
+            "parameters": 2219720,
+            "max_error": 2.86102294921875e-06
+          },
+          "energy_analytic": {
+            "mac": 54860736,
+            "parameters": 2219720,
+            "max_error": 2.384185791015625e-06
+          },
+          "obs_ols": {
+            "mac": 54860736,
+            "parameters": 2219720,
+            "max_error": 2.86102294921875e-06
+          },
+          "obs_ridge": {
+            "mac": 54860736,
+            "parameters": 2219720,
+            "max_error": 2.86102294921875e-06
+          }
+        }
+      },
+      "efficientnet_b0": {
+        "file": "7f5810bc96def8f7552d5b7e68d53c4786f81167d28291b21c0d90e1fca14934",
+        "pure": {
+          "naive": "ef22e70d08294d0e8a6503a8d52d7a87cb8b90e6a449c05d18c9f13d959ceaa6",
+          "analytic": "ddfd7b2d996e14497099f7b408cc021dce2a1a8f1d2cd18eb9ac7d19812b6a52",
+          "linear": "b4990634214f3ac399e478cb602ac57fc9f442c48d07e061d9793ad96d79eb32",
+          "spatial": "629229bcce6fcc4bb84b437eb066cce094d97bebda5ac995b56e4618c38b8828",
+          "diag": "ef22e70d08294d0e8a6503a8d52d7a87cb8b90e6a449c05d18c9f13d959ceaa6",
+          "mean_diag": "e4a2fcd90c5bc64d135db803924938e4499971596a06bc3889308d09f2ca415a"
+        },
+        "conditions": {
+          "naive": "ef22e70d08294d0e8a6503a8d52d7a87cb8b90e6a449c05d18c9f13d959ceaa6",
+          "analytic": "ddfd7b2d996e14497099f7b408cc021dce2a1a8f1d2cd18eb9ac7d19812b6a52",
+          "linear": "b4990634214f3ac399e478cb602ac57fc9f442c48d07e061d9793ad96d79eb32",
+          "spatial": "629229bcce6fcc4bb84b437eb066cce094d97bebda5ac995b56e4618c38b8828",
+          "diag": "ef22e70d08294d0e8a6503a8d52d7a87cb8b90e6a449c05d18c9f13d959ceaa6",
+          "mean_diag": "e4a2fcd90c5bc64d135db803924938e4499971596a06bc3889308d09f2ca415a",
+          "ols": "f4f35f66efeb15594b644d5e55ac72406fcf91ed1a80b6c7a06cd6eeb4fccd47",
+          "ridge": "b95241b8c3227c01330b8cc7b1b5001bffb7cd34d1fdb03109b5725bdcc2ef48",
+          "ridge10": "68cac8f752a64b0a94e169fbab3afb45cd580499f6a99899ef41d95a16c053b8",
+          "blend": "ac668209a51729b340da01e1cb44ea73d58bed922ef3d498b59aa7ad90c4e55d",
+          "energy_naive": "02b8faecf7df5e5a75689b1100087c2e8d5641e42ab26cd5e5faa5ce7b06cf50",
+          "energy_ols": "1373a293e249cc5226cab325838777a1bba5460b895fdb63fb4206ded4a5ab0f",
+          "energy_ridge": "b247e3b1d8960b4ffd73c729eee1e88858dcc834ea693141a2c96e0c5e57e07d",
+          "energy_analytic": "e302734282e2a6388cb949c12e317232db7f0427627f0b47fd5e5d40a810a54b",
+          "obs_ols": "a5219f9e0af675e2ef422fc1d4c1c3decd376faae41a920fbd91b99e50041870",
+          "obs_ridge": "2b23c8e21af53caedb6b6994884508b0ff8c03f3ab77bca6d5bb4784359e97f4"
+        },
+        "physical": {
+          "original": {
+            "mac": 385814752,
+            "parameters": 5288548,
+            "max_error": 1.9073486328125e-06
+          },
+          "naive": {
+            "mac": 375139552,
+            "parameters": 4442468,
+            "max_error": 9.5367431640625e-07
+          },
+          "analytic": {
+            "mac": 375139552,
+            "parameters": 4442468,
+            "max_error": 9.5367431640625e-07
+          },
+          "linear": {
+            "mac": 375139552,
+            "parameters": 4442468,
+            "max_error": 1.9073486328125e-06
+          },
+          "spatial": {
+            "mac": 375139552,
+            "parameters": 4442468,
+            "max_error": 1.0728836059570312e-06
+          },
+          "diag": {
+            "mac": 375139552,
+            "parameters": 4442468,
+            "max_error": 9.5367431640625e-07
+          },
+          "mean_diag": {
+            "mac": 375139552,
+            "parameters": 4442468,
+            "max_error": 8.940696716308594e-07
+          },
+          "ols": {
+            "mac": 375139552,
+            "parameters": 4442468,
+            "max_error": 1.9073486328125e-06
+          },
+          "ridge": {
+            "mac": 375139552,
+            "parameters": 4442468,
+            "max_error": 1.9073486328125e-06
+          },
+          "ridge10": {
+            "mac": 375139552,
+            "parameters": 4442468,
+            "max_error": 1.9073486328125e-06
+          },
+          "blend": {
+            "mac": 375139552,
+            "parameters": 4442468,
+            "max_error": 1.9073486328125e-06
+          },
+          "energy_naive": {
+            "mac": 375139552,
+            "parameters": 4442468,
+            "max_error": 1.430511474609375e-06
+          },
+          "energy_ols": {
+            "mac": 375139552,
+            "parameters": 4442468,
+            "max_error": 2.1457672119140625e-06
+          },
+          "energy_ridge": {
+            "mac": 375139552,
+            "parameters": 4442468,
+            "max_error": 1.5497207641601562e-06
+          },
+          "energy_analytic": {
+            "mac": 375139552,
+            "parameters": 4442468,
+            "max_error": 1.1920928955078125e-06
+          },
+          "obs_ols": {
+            "mac": 375139552,
+            "parameters": 4442468,
+            "max_error": 1.430511474609375e-06
+          },
+          "obs_ridge": {
+            "mac": 375139552,
+            "parameters": 4442468,
+            "max_error": 1.9073486328125e-06
+          }
+        }
+      },
+      "efficientnet_b1": {
+        "file": "c27df63ce6eb17ef8bcea58922fd3a254cba910c720f41ee89d64d99fb7a4ddf",
+        "pure": {
+          "naive": "84cbebb2230597128fc77c910376d9dd9069d783fc5f825e17115d1bfe88c64b",
+          "analytic": "188936be488282ac41b630408e6cefb5d8e1600b0313baca6a2ee98c437541ed",
+          "linear": "24272bb8ee923586a53c8ef0b33cab4dc514eb6904fd1e0ad7056b55e0ef230a",
+          "spatial": "6550c2c6364f00c75a45317a0ec395edcd91b1eeeb6b385bbc0620129f852125",
+          "diag": "84cbebb2230597128fc77c910376d9dd9069d783fc5f825e17115d1bfe88c64b",
+          "mean_diag": "9e7db7036201dc31b5d46fb74c1f581ca126c1132c0bc1a56eb3dea72cd76b26"
+        },
+        "conditions": {
+          "naive": "84cbebb2230597128fc77c910376d9dd9069d783fc5f825e17115d1bfe88c64b",
+          "analytic": "188936be488282ac41b630408e6cefb5d8e1600b0313baca6a2ee98c437541ed",
+          "linear": "24272bb8ee923586a53c8ef0b33cab4dc514eb6904fd1e0ad7056b55e0ef230a",
+          "spatial": "6550c2c6364f00c75a45317a0ec395edcd91b1eeeb6b385bbc0620129f852125",
+          "diag": "84cbebb2230597128fc77c910376d9dd9069d783fc5f825e17115d1bfe88c64b",
+          "mean_diag": "9e7db7036201dc31b5d46fb74c1f581ca126c1132c0bc1a56eb3dea72cd76b26",
+          "ols": "542f31949468c10e2c9dd526785ea0ace7f1e00df7eac145e564626c6f922a01",
+          "ridge": "02a41627211fde0c75d05bcc01c48f6d4e7f20b6cd382e8e26b16700a18ceb2b",
+          "ridge10": "9e906b352e1a3d778d628c71bd5800add79e0fb9dc302ba87700d63d888681b6",
+          "blend": "83fa02c1efe6f9bc20863ad6a1608fef0a1c6d66ceb30c6fab5e96143580b220",
+          "energy_naive": "770135129ac0165e3346974a73d16d01cb2e1e05723d0833b0d9eb6910ad21c6",
+          "energy_ols": "a210d8c2c407ec44e85681a0c02ad26a035b95fb1dce0563a52e4986f5d07ca8",
+          "energy_ridge": "178619abbda81a66841ad77a1736377fa3b1e9d842045ff68fa12c5fa9398242",
+          "energy_analytic": "88557c7934496a211f71a9b46a4b32feaa94633b0d992b241c2b9555e1767962",
+          "obs_ols": "e55964ec63adaaac2c798fb8fbbea90ef1cb59aab26bca23302d757a4bef7709",
+          "obs_ridge": "cb87a45a877a042193c228cc71009f17d13aa96fb6824bf3d97909eb65ac6821"
+        },
+        "physical": {
+          "original": {
+            "mac": 569651680,
+            "parameters": 7794184,
+            "max_error": 1.430511474609375e-06
+          },
+          "naive": {
+            "mac": 558976480,
+            "parameters": 6948104,
+            "max_error": 7.152557373046875e-07
+          },
+          "analytic": {
+            "mac": 558976480,
+            "parameters": 6948104,
+            "max_error": 9.5367431640625e-07
+          },
+          "linear": {
+            "mac": 558976480,
+            "parameters": 6948104,
+            "max_error": 1.430511474609375e-06
+          },
+          "spatial": {
+            "mac": 558976480,
+            "parameters": 6948104,
+            "max_error": 9.5367431640625e-07
+          },
+          "diag": {
+            "mac": 558976480,
+            "parameters": 6948104,
+            "max_error": 7.152557373046875e-07
+          },
+          "mean_diag": {
+            "mac": 558976480,
+            "parameters": 6948104,
+            "max_error": 7.152557373046875e-07
+          },
+          "ols": {
+            "mac": 558976480,
+            "parameters": 6948104,
+            "max_error": 1.9073486328125e-06
+          },
+          "ridge": {
+            "mac": 558976480,
+            "parameters": 6948104,
+            "max_error": 1.430511474609375e-06
+          },
+          "ridge10": {
+            "mac": 558976480,
+            "parameters": 6948104,
+            "max_error": 9.5367431640625e-07
+          },
+          "blend": {
+            "mac": 558976480,
+            "parameters": 6948104,
+            "max_error": 1.430511474609375e-06
+          },
+          "energy_naive": {
+            "mac": 558976480,
+            "parameters": 6948104,
+            "max_error": 9.5367431640625e-07
+          },
+          "energy_ols": {
+            "mac": 558976480,
+            "parameters": 6948104,
+            "max_error": 1.430511474609375e-06
+          },
+          "energy_ridge": {
+            "mac": 558976480,
+            "parameters": 6948104,
+            "max_error": 1.1920928955078125e-06
+          },
+          "energy_analytic": {
+            "mac": 558976480,
+            "parameters": 6948104,
+            "max_error": 1.430511474609375e-06
+          },
+          "obs_ols": {
+            "mac": 558976480,
+            "parameters": 6948104,
+            "max_error": 1.430511474609375e-06
+          },
+          "obs_ridge": {
+            "mac": 558976480,
+            "parameters": 6948104,
+            "max_error": 1.1920928955078125e-06
+          }
+        }
+      },
+      "resnet50": {
+        "file": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+        "pure": {
+          "naive": "762b148e53b23886e04eb72c7dae792f5a4e0a2e1346e454f005ecb560d157fa",
+          "analytic": "a97fbca8602695e751111565a68fd5acd4fa1e51c2cd67248b5a445498b26c9a",
+          "linear": "fe2cb2d574247f1f5a65585523f543caa84f6c48bbafb09b6ff63da8a9e87ce0",
+          "spatial": "a97fbca8602695e751111565a68fd5acd4fa1e51c2cd67248b5a445498b26c9a",
+          "diag": "762b148e53b23886e04eb72c7dae792f5a4e0a2e1346e454f005ecb560d157fa",
+          "mean_diag": "547148a6675b81485e9d9c4278e2e052b44f7ab7b1a52933a12fa3a267c6b19f"
+        },
+        "conditions": {
+          "naive": "762b148e53b23886e04eb72c7dae792f5a4e0a2e1346e454f005ecb560d157fa",
+          "analytic": "a97fbca8602695e751111565a68fd5acd4fa1e51c2cd67248b5a445498b26c9a",
+          "linear": "fe2cb2d574247f1f5a65585523f543caa84f6c48bbafb09b6ff63da8a9e87ce0",
+          "spatial": "a97fbca8602695e751111565a68fd5acd4fa1e51c2cd67248b5a445498b26c9a",
+          "diag": "762b148e53b23886e04eb72c7dae792f5a4e0a2e1346e454f005ecb560d157fa",
+          "mean_diag": "547148a6675b81485e9d9c4278e2e052b44f7ab7b1a52933a12fa3a267c6b19f",
+          "ols": "5411dc27d21882467558c2e3c6185fb4b1c675a60f1972af57349d2fb2b6da78",
+          "ridge": "192f5c354001bdf0e52f65b17bb8a8953631ca5606ed38997a87aadcb2eaff98",
+          "ridge10": "9661789cfdc3cf742b129984a8147f334119bfb7784c2cf82e40d0e33aab5d91",
+          "blend": "d55de5b525bd820c76c5a9c2bcb4907836579c52dc9764acd0e5ebd3efb5b615",
+          "energy_naive": "01f3478935133bc5ec9f4f3d090b475eb829998a2e40bec593e6a72653c41149",
+          "energy_ols": "504c969ea78f438ff8c29f447a51ebd465201280d95700af975eb7ebb4d49b97",
+          "energy_ridge": "7d5975b476d2ccff3f704e705c6c1f385928ab22ab83ac2b11a9e7c7553125fc",
+          "energy_analytic": "95d95e73f2aac588b0d70fe65337d3642a475f401b0cbc135490f86cb3a1a975",
+          "obs_ols": "a3e9a317c775359db6208c6736465e38cb6c24bac4d908cb46f305acf2e13538",
+          "obs_ridge": "980a4bc561440c92825d163fcd90b4141c3aa94bc6d5747497a5d94da24ebb5a"
+        },
+        "physical": {
+          "original": {
+            "mac": 4089184256,
+            "parameters": 25557032,
+            "max_error": 9.5367431640625e-07
+          },
+          "naive": {
+            "mac": 4005691392,
+            "parameters": 23852584,
+            "max_error": 1.9073486328125e-06
+          },
+          "analytic": {
+            "mac": 4005691392,
+            "parameters": 23852584,
+            "max_error": 4.76837158203125e-07
+          },
+          "linear": {
+            "mac": 4005691392,
+            "parameters": 23852584,
+            "max_error": 1.430511474609375e-06
+          },
+          "spatial": {
+            "mac": 4005691392,
+            "parameters": 23852584,
+            "max_error": 4.76837158203125e-07
+          },
+          "diag": {
+            "mac": 4005691392,
+            "parameters": 23852584,
+            "max_error": 1.9073486328125e-06
+          },
+          "mean_diag": {
+            "mac": 4005691392,
+            "parameters": 23852584,
+            "max_error": 4.76837158203125e-07
+          },
+          "ols": {
+            "mac": 4005691392,
+            "parameters": 23852584,
+            "max_error": 7.152557373046875e-07
+          },
+          "ridge": {
+            "mac": 4005691392,
+            "parameters": 23852584,
+            "max_error": 9.5367431640625e-07
+          },
+          "ridge10": {
+            "mac": 4005691392,
+            "parameters": 23852584,
+            "max_error": 4.76837158203125e-07
+          },
+          "blend": {
+            "mac": 4005691392,
+            "parameters": 23852584,
+            "max_error": 4.76837158203125e-07
+          },
+          "energy_naive": {
+            "mac": 4005691392,
+            "parameters": 23852584,
+            "max_error": 9.5367431640625e-07
+          },
+          "energy_ols": {
+            "mac": 4005691392,
+            "parameters": 23852584,
+            "max_error": 7.152557373046875e-07
+          },
+          "energy_ridge": {
+            "mac": 4005691392,
+            "parameters": 23852584,
+            "max_error": 9.5367431640625e-07
+          },
+          "energy_analytic": {
+            "mac": 4005691392,
+            "parameters": 23852584,
+            "max_error": 4.76837158203125e-07
+          },
+          "obs_ols": {
+            "mac": 4005691392,
+            "parameters": 23852584,
+            "max_error": 7.152557373046875e-07
+          },
+          "obs_ridge": {
+            "mac": 4005691392,
+            "parameters": 23852584,
+            "max_error": 4.76837158203125e-07
+          }
+        }
+      },
+      "resnet101": {
+        "file": "cd907fc2a0de2292b2ba2b27d2216bc672d84632d1cf20058d01c0c03b5e020e",
+        "pure": {
+          "naive": "13041a27a3ec3aa5d528ba0069a29d8f8c6d3c3edb8dc98b5fd446e9eadb95a2",
+          "analytic": "23d116585475142ea462f15a55ea3ab2d8499a7ec0d88533cbf6c30306bda744",
+          "linear": "8de2620a3a3cbd789c129ade495e012343a3fe262b6ed0db28dc1c1e4ad0cdcd",
+          "spatial": "23d116585475142ea462f15a55ea3ab2d8499a7ec0d88533cbf6c30306bda744",
+          "diag": "13041a27a3ec3aa5d528ba0069a29d8f8c6d3c3edb8dc98b5fd446e9eadb95a2",
+          "mean_diag": "293b74b72b98ae11e983cb92cd6c82039225d7942e49b478de26334b3f778dc7"
+        },
+        "conditions": {
+          "naive": "13041a27a3ec3aa5d528ba0069a29d8f8c6d3c3edb8dc98b5fd446e9eadb95a2",
+          "analytic": "23d116585475142ea462f15a55ea3ab2d8499a7ec0d88533cbf6c30306bda744",
+          "linear": "8de2620a3a3cbd789c129ade495e012343a3fe262b6ed0db28dc1c1e4ad0cdcd",
+          "spatial": "23d116585475142ea462f15a55ea3ab2d8499a7ec0d88533cbf6c30306bda744",
+          "diag": "13041a27a3ec3aa5d528ba0069a29d8f8c6d3c3edb8dc98b5fd446e9eadb95a2",
+          "mean_diag": "293b74b72b98ae11e983cb92cd6c82039225d7942e49b478de26334b3f778dc7",
+          "ols": "35431af2a7114a989a65f5f8b8ea49e2d948d1e5a2636b5db042a24bcf26b907",
+          "ridge": "c35e519a4db82a3c71c89e0a0a721cbe01835b6b1734eab435ca58e1615122c5",
+          "ridge10": "4d05eb0dd86186a9ba480cce7b0203fcb7431e43e8a6c7a229fac8139f19ff0b",
+          "blend": "9d55bba7ed4f683954ac1a99169de6b1a23db5bf4c61677e89ff8a4c72cddfd9",
+          "energy_naive": "0153b854ab62d0f196a1fadc5829715a29e8164f666027755b261b9c25a68d0c",
+          "energy_ols": "70a5f58adf3fbab687cf7ab973570d45412badf6590f20fd21cce6669ac59363",
+          "energy_ridge": "0ce32f5cb0f771c05306f195610a33307b2498c3e4f61a2139a6dc01a10b1368",
+          "energy_analytic": "1c4613de07fe43a439671421e80995ef74c0f7d610c624513134ddba3938e48d",
+          "obs_ols": "365160a84aa6e3c3ecd84df73a48e9a41bf39c92bcd00a9fdfdeccff77bf5c25",
+          "obs_ridge": "b983207301de1c6e9aa7213e35ef6d52461d0ff043f85f5bd3c0fc28d1474788"
+        },
+        "physical": {
+          "original": {
+            "mac": 7801405440,
+            "parameters": 44549160,
+            "max_error": 1.9073486328125e-06
+          },
+          "naive": {
+            "mac": 7717912576,
+            "parameters": 42844712,
+            "max_error": 1.6689300537109375e-06
+          },
+          "analytic": {
+            "mac": 7717912576,
+            "parameters": 42844712,
+            "max_error": 4.76837158203125e-07
+          },
+          "linear": {
+            "mac": 7717912576,
+            "parameters": 42844712,
+            "max_error": 9.5367431640625e-07
+          },
+          "spatial": {
+            "mac": 7717912576,
+            "parameters": 42844712,
+            "max_error": 4.76837158203125e-07
+          },
+          "diag": {
+            "mac": 7717912576,
+            "parameters": 42844712,
+            "max_error": 1.6689300537109375e-06
+          },
+          "mean_diag": {
+            "mac": 7717912576,
+            "parameters": 42844712,
+            "max_error": 9.5367431640625e-07
+          },
+          "ols": {
+            "mac": 7717912576,
+            "parameters": 42844712,
+            "max_error": 9.5367431640625e-07
+          },
+          "ridge": {
+            "mac": 7717912576,
+            "parameters": 42844712,
+            "max_error": 4.76837158203125e-07
+          },
+          "ridge10": {
+            "mac": 7717912576,
+            "parameters": 42844712,
+            "max_error": 4.76837158203125e-07
+          },
+          "blend": {
+            "mac": 7717912576,
+            "parameters": 42844712,
+            "max_error": 4.76837158203125e-07
+          },
+          "energy_naive": {
+            "mac": 7717912576,
+            "parameters": 42844712,
+            "max_error": 9.5367431640625e-07
+          },
+          "energy_ols": {
+            "mac": 7717912576,
+            "parameters": 42844712,
+            "max_error": 9.5367431640625e-07
+          },
+          "energy_ridge": {
+            "mac": 7717912576,
+            "parameters": 42844712,
+            "max_error": 9.5367431640625e-07
+          },
+          "energy_analytic": {
+            "mac": 7717912576,
+            "parameters": 42844712,
+            "max_error": 7.152557373046875e-07
+          },
+          "obs_ols": {
+            "mac": 7717912576,
+            "parameters": 42844712,
+            "max_error": 4.76837158203125e-07
+          },
+          "obs_ridge": {
+            "mac": 7717912576,
+            "parameters": 42844712,
+            "max_error": 9.5367431640625e-07
+          }
+        }
+      },
+      "convnext_tiny": {
+        "file": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d",
+        "pure": {
+          "naive": "c5ca99f2bf88b2ee2bc0ec45f5905e422c3dea3d87af89ae852276ec315c11c4",
+          "analytic": "5d4bdeb9f05fc8792275fc2a0b8ea035cc0592ec204192eaf118b4cfdf6dd50b",
+          "linear": "502068a2aee4caaf84f7ebb07ca6f3cfa1b40309c330155fda82ba5ce6538aba",
+          "spatial": "5d4bdeb9f05fc8792275fc2a0b8ea035cc0592ec204192eaf118b4cfdf6dd50b",
+          "diag": "c5ca99f2bf88b2ee2bc0ec45f5905e422c3dea3d87af89ae852276ec315c11c4",
+          "mean_diag": "a6b0f9864e40ee6af42055cdb519459d408026afd1e9b306708b7a2535b158c7"
+        },
+        "conditions": {
+          "naive": "c5ca99f2bf88b2ee2bc0ec45f5905e422c3dea3d87af89ae852276ec315c11c4",
+          "analytic": "5d4bdeb9f05fc8792275fc2a0b8ea035cc0592ec204192eaf118b4cfdf6dd50b",
+          "linear": "502068a2aee4caaf84f7ebb07ca6f3cfa1b40309c330155fda82ba5ce6538aba",
+          "spatial": "5d4bdeb9f05fc8792275fc2a0b8ea035cc0592ec204192eaf118b4cfdf6dd50b",
+          "diag": "c5ca99f2bf88b2ee2bc0ec45f5905e422c3dea3d87af89ae852276ec315c11c4",
+          "mean_diag": "a6b0f9864e40ee6af42055cdb519459d408026afd1e9b306708b7a2535b158c7",
+          "ols": "84920d2413304251b13f2b3762154af556eab1f2028437cf67338bbdc96a561e",
+          "ridge": "239559ed783f915eac4dca8d030386328eb5639612bae0a2191f78f43f062363",
+          "ridge10": "5deb2c158647ee89f0ef2644dd27e796ed7439d11b65013291c9dc5838e65cd7",
+          "blend": "c8161e87fb98466d091d334c4fcbe377ca5792e3b6a965d5e4e54121ab38aae4",
+          "energy_naive": "96d8a1285fd066b03be34c98ba3a17291dd5225d02c314670550abf385b667bd",
+          "energy_ols": "71affce447c4dee5e116f5ecca4af8206f8da54cd8c8e154cbb1b10b5e9a6bdd",
+          "energy_ridge": "788d139fcd93098eedd921b2bed38a0cd9aa4d48a393d061a3b47e249791625b",
+          "energy_analytic": "5f24f80055f22ac7141964c327272337187e9ab52d4c948960694f87346f32e5",
+          "obs_ols": "be857e1bb4b966bcf12b514f6d271ded223258812a32b6239e84c37496ecbeaa",
+          "obs_ridge": "ef5c1e94d13db3e8dfedc69e5f79612b05a6773963b45e5522b88f02d3f60ec2"
+        },
+        "physical": {
+          "original": {
+            "mac": 4455531264,
+            "parameters": 28589128,
+            "max_error": 9.5367431640625e-07
+          },
+          "naive": {
+            "mac": 4339925760,
+            "parameters": 26228296,
+            "max_error": 9.5367431640625e-07
+          },
+          "analytic": {
+            "mac": 4339925760,
+            "parameters": 26228296,
+            "max_error": 9.5367431640625e-07
+          },
+          "linear": {
+            "mac": 4339925760,
+            "parameters": 26228296,
+            "max_error": 9.5367431640625e-07
+          },
+          "spatial": {
+            "mac": 4339925760,
+            "parameters": 26228296,
+            "max_error": 9.5367431640625e-07
+          },
+          "diag": {
+            "mac": 4339925760,
+            "parameters": 26228296,
+            "max_error": 9.5367431640625e-07
+          },
+          "mean_diag": {
+            "mac": 4339925760,
+            "parameters": 26228296,
+            "max_error": 4.76837158203125e-07
+          },
+          "ols": {
+            "mac": 4339925760,
+            "parameters": 26228296,
+            "max_error": 9.5367431640625e-07
+          },
+          "ridge": {
+            "mac": 4339925760,
+            "parameters": 26228296,
+            "max_error": 9.5367431640625e-07
+          },
+          "ridge10": {
+            "mac": 4339925760,
+            "parameters": 26228296,
+            "max_error": 9.5367431640625e-07
+          },
+          "blend": {
+            "mac": 4339925760,
+            "parameters": 26228296,
+            "max_error": 9.5367431640625e-07
+          },
+          "energy_naive": {
+            "mac": 4339925760,
+            "parameters": 26228296,
+            "max_error": 9.5367431640625e-07
+          },
+          "energy_ols": {
+            "mac": 4339925760,
+            "parameters": 26228296,
+            "max_error": 7.152557373046875e-07
+          },
+          "energy_ridge": {
+            "mac": 4339925760,
+            "parameters": 26228296,
+            "max_error": 9.5367431640625e-07
+          },
+          "energy_analytic": {
+            "mac": 4339925760,
+            "parameters": 26228296,
+            "max_error": 9.5367431640625e-07
+          },
+          "obs_ols": {
+            "mac": 4339925760,
+            "parameters": 26228296,
+            "max_error": 5.960464477539062e-07
+          },
+          "obs_ridge": {
+            "mac": 4339925760,
+            "parameters": 26228296,
+            "max_error": 9.5367431640625e-07
+          }
+        }
+      },
+      "convnext_small": {
+        "file": "0c510722adfd92966a2bd72b92f785ca05966bbac03cafe2f7a90b1f54bfab9a",
+        "pure": {
+          "naive": "5730ec442beab8ddde619503d37c2f9eb58515a4d9fd04d26ccf38a932d9d8c4",
+          "analytic": "2144c38b84165e214ea2b70bf9c639d2dba01bd005fd1b69e23f1c33b8fddf98",
+          "linear": "75f3313869e7cadd8ecd6c59d423a077672faf7548f4334685176f2864439a5f",
+          "spatial": "2144c38b84165e214ea2b70bf9c639d2dba01bd005fd1b69e23f1c33b8fddf98",
+          "diag": "5730ec442beab8ddde619503d37c2f9eb58515a4d9fd04d26ccf38a932d9d8c4",
+          "mean_diag": "94409f0a0d1160ef241d4daee2d3ea7d6b5bf4b6e584321ee7b900f018ccb860"
+        },
+        "conditions": {
+          "naive": "5730ec442beab8ddde619503d37c2f9eb58515a4d9fd04d26ccf38a932d9d8c4",
+          "analytic": "2144c38b84165e214ea2b70bf9c639d2dba01bd005fd1b69e23f1c33b8fddf98",
+          "linear": "75f3313869e7cadd8ecd6c59d423a077672faf7548f4334685176f2864439a5f",
+          "spatial": "2144c38b84165e214ea2b70bf9c639d2dba01bd005fd1b69e23f1c33b8fddf98",
+          "diag": "5730ec442beab8ddde619503d37c2f9eb58515a4d9fd04d26ccf38a932d9d8c4",
+          "mean_diag": "94409f0a0d1160ef241d4daee2d3ea7d6b5bf4b6e584321ee7b900f018ccb860",
+          "ols": "297a79e2d1f9e425efad010c6511a370762d66441ebda0f510f2b354fd0c4ed1",
+          "ridge": "cdd010a10f31e68c5b1d41b56443b9aeb57c11b6d15e2d502a51b0394107bcaf",
+          "ridge10": "095e12642af8436f35e34704fa338bd1b8bdc606a0cb0eeded41b76b97c7be1a",
+          "blend": "afb205826a36a54fa602efa03ac056464f514f44e44f2d6de72239eb0e5ac4c8",
+          "energy_naive": "785c045297eb5cb206f96150df56f3e33fa1e9a19d6c9a9ea65af53fbc85337a",
+          "energy_ols": "c6f05d29db895f30a1cba234272e6a9517775b5628e1f33ba133efdc5004e220",
+          "energy_ridge": "ae9b3a5f85dccae4976bd30bb05e280aacb29b983764cf751f9dba0360105115",
+          "energy_analytic": "82779a34f45e40c22718d951b95eb658c5711f4fac3c1457ecd4f45908b856c6",
+          "obs_ols": "3bb60077975f71b6b80de4a3e18206a7be8ffc289d499995d2e004aeb9884e88",
+          "obs_ridge": "0402ecfabd255978dc6f3f87548080cb440e4a2a5aefc0ee8641c8f5e869e3d5"
+        },
+        "physical": {
+          "original": {
+            "mac": 8683712256,
+            "parameters": 50223688,
+            "max_error": 1.9073486328125e-06
+          },
+          "naive": {
+            "mac": 8568106752,
+            "parameters": 47862856,
+            "max_error": 9.5367431640625e-07
+          },
+          "analytic": {
+            "mac": 8568106752,
+            "parameters": 47862856,
+            "max_error": 9.5367431640625e-07
+          },
+          "linear": {
+            "mac": 8568106752,
+            "parameters": 47862856,
+            "max_error": 9.5367431640625e-07
+          },
+          "spatial": {
+            "mac": 8568106752,
+            "parameters": 47862856,
+            "max_error": 9.5367431640625e-07
+          },
+          "diag": {
+            "mac": 8568106752,
+            "parameters": 47862856,
+            "max_error": 9.5367431640625e-07
+          },
+          "mean_diag": {
+            "mac": 8568106752,
+            "parameters": 47862856,
+            "max_error": 4.76837158203125e-07
+          },
+          "ols": {
+            "mac": 8568106752,
+            "parameters": 47862856,
+            "max_error": 4.76837158203125e-07
+          },
+          "ridge": {
+            "mac": 8568106752,
+            "parameters": 47862856,
+            "max_error": 9.5367431640625e-07
+          },
+          "ridge10": {
+            "mac": 8568106752,
+            "parameters": 47862856,
+            "max_error": 9.5367431640625e-07
+          },
+          "blend": {
+            "mac": 8568106752,
+            "parameters": 47862856,
+            "max_error": 9.5367431640625e-07
+          },
+          "energy_naive": {
+            "mac": 8568106752,
+            "parameters": 47862856,
+            "max_error": 4.76837158203125e-07
+          },
+          "energy_ols": {
+            "mac": 8568106752,
+            "parameters": 47862856,
+            "max_error": 5.960464477539062e-07
+          },
+          "energy_ridge": {
+            "mac": 8568106752,
+            "parameters": 47862856,
+            "max_error": 9.5367431640625e-07
+          },
+          "energy_analytic": {
+            "mac": 8568106752,
+            "parameters": 47862856,
+            "max_error": 9.5367431640625e-07
+          },
+          "obs_ols": {
+            "mac": 8568106752,
+            "parameters": 47862856,
+            "max_error": 1.9073486328125e-06
+          },
+          "obs_ridge": {
+            "mac": 8568106752,
+            "parameters": 47862856,
+            "max_error": 4.76837158203125e-07
+          }
+        }
+      }
+    },
+    "data": {
+      "threshold": {
+        "all": 10000,
+        "retained": 6814,
+        "duplicates_inside": 0,
+        "excluded": 3186,
+        "pixel_digest": "5df23e42f7a7a0adcbbcd83db79816e4331c9c330a927a9a710de67ba5f05662",
+        "label_digest": "6d53d4e44771c3994610b726323435764df17b5abaa0bc104488553b08aa3257",
+        "cross_panel": {}
+      },
+      "r": {
+        "all": 30000,
+        "retained": 30000,
+        "duplicates_inside": 95,
+        "excluded": 0,
+        "pixel_digest": "21aa9a7e6644bf21af18d596e0c47bd23e242c80ec03f76d6566d771a760f686",
+        "label_digest": "d3cae0930ee71de64dfb18de017f4d887a774b7effacfe96f25c22387605f5b0",
+        "cross_panel": {
+          "threshold": 0
+        }
+      },
+      "sketch": {
+        "all": 50889,
+        "retained": 50889,
+        "duplicates_inside": 2342,
+        "excluded": 0,
+        "pixel_digest": "26ac90d9deb3696c80a34b9443caed9334264e997af855c78e1dac627153d4d5",
+        "label_digest": "ce2d5e8b3d11b6266099cc0cb14ee8ad0d26bdb8c67ce77eba4a48ad04470ffe",
+        "cross_panel": {
+          "threshold": 0,
+          "r": 4530
+        }
+      }
+    },
+    "scores": {
+      "threshold/mobilenet_v3_large": {
+        "images": 6814,
+        "evidence": "threshold_mobilenet_v3_large.npz",
+        "max_gap": 9.5367431640625e-07
+      },
+      "threshold/mobilenet_v3_small": {
+        "images": 6814,
+        "evidence": "threshold_mobilenet_v3_small.npz",
+        "max_gap": 2.384185791015625e-06
+      },
+      "threshold/efficientnet_b0": {
+        "images": 6814,
+        "evidence": "threshold_efficientnet_b0.npz",
+        "max_gap": 1.9073486328125e-06
+      },
+      "threshold/efficientnet_b1": {
+        "images": 6814,
+        "evidence": "threshold_efficientnet_b1.npz",
+        "max_gap": 1.430511474609375e-06
+      },
+      "threshold/resnet50": {
+        "images": 6814,
+        "evidence": "threshold_resnet50.npz",
+        "max_gap": 1.9073486328125e-06
+      },
+      "threshold/resnet101": {
+        "images": 6814,
+        "evidence": "threshold_resnet101.npz",
+        "max_gap": 1.9073486328125e-06
+      },
+      "threshold/convnext_tiny": {
+        "images": 6814,
+        "evidence": "threshold_convnext_tiny.npz",
+        "max_gap": 1.9073486328125e-06
+      },
+      "threshold/convnext_small": {
+        "images": 6814,
+        "evidence": "threshold_convnext_small.npz",
+        "max_gap": 1.430511474609375e-06
+      },
+      "r/mobilenet_v3_large": {
+        "images": 30000,
+        "evidence": "r_mobilenet_v3_large.npz",
+        "max_gap": 4.291534423828125e-06
+      },
+      "r/mobilenet_v3_small": {
+        "images": 30000,
+        "evidence": "r_mobilenet_v3_small.npz",
+        "max_gap": 3.814697265625e-06
+      },
+      "r/efficientnet_b0": {
+        "images": 30000,
+        "evidence": "r_efficientnet_b0.npz",
+        "max_gap": 1.9073486328125e-06
+      },
+      "r/efficientnet_b1": {
+        "images": 30000,
+        "evidence": "r_efficientnet_b1.npz",
+        "max_gap": 1.9073486328125e-06
+      },
+      "r/resnet50": {
+        "images": 30000,
+        "evidence": "r_resnet50.npz",
+        "max_gap": 1.430511474609375e-06
+      },
+      "r/resnet101": {
+        "images": 30000,
+        "evidence": "r_resnet101.npz",
+        "max_gap": 1.3113021850585938e-06
+      },
+      "r/convnext_tiny": {
+        "images": 30000,
+        "evidence": "r_convnext_tiny.npz",
+        "max_gap": 1.6987323760986328e-06
+      },
+      "r/convnext_small": {
+        "images": 30000,
+        "evidence": "r_convnext_small.npz",
+        "max_gap": 1.430511474609375e-06
+      },
+      "sketch/mobilenet_v3_large": {
+        "images": 50889,
+        "evidence": "sketch_mobilenet_v3_large.npz",
+        "max_gap": 1.6689300537109375e-06
+      },
+      "sketch/mobilenet_v3_small": {
+        "images": 50889,
+        "evidence": "sketch_mobilenet_v3_small.npz",
+        "max_gap": 3.814697265625e-06
+      },
+      "sketch/efficientnet_b0": {
+        "images": 50889,
+        "evidence": "sketch_efficientnet_b0.npz",
+        "max_gap": 1.430511474609375e-06
+      },
+      "sketch/efficientnet_b1": {
+        "images": 50889,
+        "evidence": "sketch_efficientnet_b1.npz",
+        "max_gap": 1.6689300537109375e-06
+      },
+      "sketch/resnet50": {
+        "images": 50889,
+        "evidence": "sketch_resnet50.npz",
+        "max_gap": 1.5497207641601562e-06
+      },
+      "sketch/resnet101": {
+        "images": 50889,
+        "evidence": "sketch_resnet101.npz",
+        "max_gap": 1.430511474609375e-06
+      },
+      "sketch/convnext_tiny": {
+        "images": 50889,
+        "evidence": "sketch_convnext_tiny.npz",
+        "max_gap": 1.9073486328125e-06
+      },
+      "sketch/convnext_small": {
+        "images": 50889,
+        "evidence": "sketch_convnext_small.npz",
+        "max_gap": 1.9073486328125e-06
+      }
+    },
+    "weight_only_digest": "e1a828c5d40ff428d84e903bfe33150caa1a383b0e66bb9ddf1bf3e17031f2ab",
+    "calibration": "0929ebd952abb185228907f07631240adf5e48f5718525bf94f9f640c2c5f289",
+    "files": {
+      "threshold_metadata.npz": "64e2122b937c5d8207ebb80db4563042b5a586617d2f695c7aed48999e6f1cbd",
+      "threshold_mobilenet_v3_large.npz": "81328af562d2143b9b75056e5477df6c658623a9c3f6252120285372c4d665bc",
+      "threshold_mobilenet_v3_small.npz": "05328b11c0a1da2ea0500149b05b3e7c26076e35da56692d4ef524b7667afcaa",
+      "threshold_efficientnet_b0.npz": "10b3add2ac6a2a1047ffa032bc93cdcb747cd538feb9d1ec882e74a0d36e67b0",
+      "threshold_efficientnet_b1.npz": "3eb04c693652cdd1bf171af2faf698d53ff08d2aa9a341aff766c01b5ca0ef45",
+      "threshold_resnet50.npz": "81785422ddb40f9c462fe887b431ade68861cf56782cae9555364c760cc9e54f",
+      "threshold_resnet101.npz": "d577bb39fa7a68a528635e301e02daf79d1946de26a6485ceafc30f81a3f7636",
+      "threshold_convnext_tiny.npz": "c9d8ac8b10fd5760a357fd027ea2d52a62016576ef10ed7f157d4ca02f638ba1",
+      "threshold_convnext_small.npz": "d4eb475323a12aba048b5e83e4343db318d7adb3bf4b3c9a822f6a71e67b291b",
+      "r_metadata.npz": "2145d4effbe601abd4501dac23d158e723f52e83d4d348f7c0e465d4a83defdd",
+      "r_mobilenet_v3_large.npz": "91d0792415d5bf52ab5479a4cb38d1eb5318f58f0b80bea8dc90b973f62ad743",
+      "r_mobilenet_v3_small.npz": "67d18fdc7dfd7bc8fd04240e488c5bdc9ecbde1ffdd3712a2ff75ffefc0ab709",
+      "r_efficientnet_b0.npz": "c043a4eccf9e3d06b539ae43537acf4a066d65d6b1acfecfe27e66f2fafed721",
+      "r_efficientnet_b1.npz": "eddae8ed4da164eebf5d8ab16fc9903fc6c7b5f964599d59b37e0f03c5f4e3be",
+      "r_resnet50.npz": "9120dee1e9d6def73cd060067dea8bd42a886bc68d7450812dc318de9d7bc0a0",
+      "r_resnet101.npz": "e720796676b77a8e80f0c32a4c801282e679d661fb53b8de8f6eb97c0853e1dd",
+      "r_convnext_tiny.npz": "fc02a0cbe842c4b65f88f80507b8c0f6995ce6e2154fccac1de57402313d666a",
+      "r_convnext_small.npz": "9012e342fa8cc6137bbc689d247d8c57da039bd32b66560e6045701e06d51f0c",
+      "sketch_metadata.npz": "a15f8173fa9091430b302ece19505e17ace151b4c7aded1f94172be21f7dd625",
+      "sketch_mobilenet_v3_large.npz": "cd873d5d304dfb81f181dd5254a1530510af7349ddc7b54f798c3fe0e76960a3",
+      "sketch_mobilenet_v3_small.npz": "7b12a1868dca67464541465019a46d0f0d89238fb7826d7d656e8c1e0e16e90f",
+      "sketch_efficientnet_b0.npz": "c9af4222d40a8c226385e2f02fd4024eb939da04b5ab0037a7d7eae4b35a9e66",
+      "sketch_efficientnet_b1.npz": "1036a232cdef41bd7c6ba52f7f6ea6c29c695fd211ef091a59a610866017d83e",
+      "sketch_resnet50.npz": "10f6ee5c74556ec7b70e7114b6c1fa4884b820f90a61b84cd8f70b39f7ac3aa3",
+      "sketch_resnet101.npz": "14d45a9e7ef97e6f7706b2821626d26bf82943598d68851bfce2a227bf8c52ea",
+      "sketch_convnext_tiny.npz": "e4710c3165665e14e57d03dc6fb1f784290763c758081933b43c0e8a805d326c",
+      "sketch_convnext_small.npz": "a4e22fd271b348968f0c5a3758ff7f0e73c4307e0c19de0d2ca73c8daeb2aa02"
+    },
+    "old_pixels": "7962efff7eb449136c41d53c8bd891ffc784a7e45d83bcd85065f5f8b0abdcb1"
+  }
+}

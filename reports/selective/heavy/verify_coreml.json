@@ -1,0 +1,237 @@
+{
+  "scope": "Four synthetic BGR images, native DFL reconstruction, no benchmark data.",
+  "backend": "coreml",
+  "versions": {
+    "machine": "arm64",
+    "macos": "27.2.1",
+    "python": "3.12.15",
+    "numpy": "2.2.6",
+    "opencv": "4.14.0",
+    "onnx": "1.24.0",
+    "onnxruntime": "1.32.0",
+    "available_providers": [
+      "CoreMLExecutionProvider",
+      "AzureExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "CoreML": {
+      "CFBundleShortVersionString": "1.0",
+      "CFBundleVersion": "3600.25.2",
+      "DTPlatformVersion": "27.2"
+    }
+  },
+  "legacy_16_bin_control": true,
+  "17_bin_projection": true,
+  "source_sha256": "e889c26065e65b3a6d5ba48a05f6b85abe3d9e981df1a2ffe08b622ff2906e81",
+  "test_sha256": "94556e4f6986a394ee3525cb35730fdb92ddd8a3f80171c8ea8085a2e6162f12",
+  "models": {
+    "m6m": {
+      "source": {
+        "url": "https://github.com/meituan/YOLOv6/releases/download/0.3.1/yolov6m_face.onnx",
+        "sha256": "300938c36922003a556924db6b4dc7949d23d25337f6dc29a07fd3f6fef1fa11",
+        "bytes": 99788187
+      },
+      "probe": {
+        "file_sha256": "300938c36922003a556924db6b4dc7949d23d25337f6dc29a07fd3f6fef1fa11",
+        "runtime_sha256": "a3acdb72edebcc16c41ee37a896040f3e948856c522f5172f7d26010b7829a8b",
+        "nodes": 377,
+        "probe": true,
+        "outputs": [
+          "outputs",
+          "onnx::Slice_581",
+          "onnx::Slice_648",
+          "onnx::Slice_715"
+        ],
+        "renamed_tensor": true,
+        "onnx": "1.24.0",
+        "ort": "1.32.0",
+        "providers": [
+          "CoreMLExecutionProvider",
+          "CPUExecutionProvider"
+        ]
+      },
+      "synthetic_images": 4,
+      "decoded_proposals": 33600,
+      "sparse_rows": 15336,
+      "reconstructed_max_xywh_landmark": [
+        0.00014912303413439076,
+        3.0517578125e-05
+      ],
+      "theta": [
+        [
+          0.008,
+          -0.013,
+          0.027,
+          -0.016,
+          -0.03
+        ],
+        [
+          -0.012,
+          0.004,
+          -0.014,
+          0.021,
+          0.0
+        ],
+        [
+          0.011,
+          0.015,
+          0.02,
+          -0.035,
+          -0.08
+        ]
+      ],
+      "original": {
+        "runtime": {
+          "file_sha256": "300938c36922003a556924db6b4dc7949d23d25337f6dc29a07fd3f6fef1fa11",
+          "runtime_sha256": "9f2ac9ce9deba32b06b210a4ceb818502da5596bb69354bbf1ebff2850905576",
+          "nodes": 377,
+          "probe": false,
+          "outputs": [
+            "outputs"
+          ],
+          "renamed_tensor": true,
+          "onnx": "1.24.0",
+          "ort": "1.32.0",
+          "providers": [
+            "CoreMLExecutionProvider",
+            "CPUExecutionProvider"
+          ]
+        },
+        "admitted": 3211,
+        "max_xywh_score": [
+          0.0,
+          0.0
+        ],
+        "max_landmark_abs": 0.0
+      },
+      "folded": {
+        "runtime": {
+          "file_sha256": "8e42270b1ca3328318eb0e8a5100d7c2e4a7da5549d9dd5ba43485ccd18e0333",
+          "runtime_sha256": "ccd0c6005c227fa9fd7df8df740628e4c44b31fb131b489014029a3617a3804b",
+          "nodes": 377,
+          "probe": false,
+          "outputs": [
+            "outputs"
+          ],
+          "renamed_tensor": true,
+          "onnx": "1.24.0",
+          "ort": "1.32.0",
+          "providers": [
+            "CoreMLExecutionProvider",
+            "CPUExecutionProvider"
+          ]
+        },
+        "admitted": 3211,
+        "max_xywh_score": [
+          0.00018310546875,
+          5.364418029785156e-07
+        ],
+        "max_landmark_abs": 0.0
+      }
+    },
+    "m6l": {
+      "source": {
+        "url": "https://github.com/meituan/YOLOv6/releases/download/0.3.1/yolov6l_face.onnx",
+        "sha256": "d6e3bbf180590539d1664d97bf3a2105cdbc22c0a56a1cfa492cd519f248ae3d",
+        "bytes": 227474875
+      },
+      "probe": {
+        "file_sha256": "d6e3bbf180590539d1664d97bf3a2105cdbc22c0a56a1cfa492cd519f248ae3d",
+        "runtime_sha256": "a3fa5551bf98d57d8b158d3ad76f62d5026b4458ea30d513cd5731298267ac05",
+        "nodes": 588,
+        "probe": true,
+        "outputs": [
+          "outputs",
+          "onnx::Slice_867",
+          "onnx::Slice_934",
+          "onnx::Slice_1001"
+        ],
+        "renamed_tensor": true,
+        "onnx": "1.24.0",
+        "ort": "1.32.0",
+        "providers": [
+          "CoreMLExecutionProvider",
+          "CPUExecutionProvider"
+        ]
+      },
+      "synthetic_images": 4,
+      "decoded_proposals": 33600,
+      "sparse_rows": 12174,
+      "reconstructed_max_xywh_landmark": [
+        0.00015315769155677117,
+        3.0517578125e-05
+      ],
+      "theta": [
+        [
+          0.008,
+          -0.013,
+          0.027,
+          -0.016,
+          -0.03
+        ],
+        [
+          -0.012,
+          0.004,
+          -0.014,
+          0.021,
+          0.0
+        ],
+        [
+          0.011,
+          0.015,
+          0.02,
+          -0.035,
+          -0.08
+        ]
+      ],
+      "original": {
+        "runtime": {
+          "file_sha256": "d6e3bbf180590539d1664d97bf3a2105cdbc22c0a56a1cfa492cd519f248ae3d",
+          "runtime_sha256": "d375cdfa8c1f02a748b4a882dbe1f477243b68a68d1be2cca177f317b49d940d",
+          "nodes": 588,
+          "probe": false,
+          "outputs": [
+            "outputs"
+          ],
+          "renamed_tensor": true,
+          "onnx": "1.24.0",
+          "ort": "1.32.0",
+          "providers": [
+            "CoreMLExecutionProvider",
+            "CPUExecutionProvider"
+          ]
+        },
+        "admitted": 1247,
+        "max_xywh_score": [
+          0.0,
+          0.0
+        ],
+        "max_landmark_abs": 0.0
+      },
+      "folded": {
+        "runtime": {
+          "file_sha256": "5f00885e57d61d140651809ed53f6ad95d8981060e412f0ac764fc9d14f3070b",
+          "runtime_sha256": "19e9b1adc02b2611e64d088a6f665605b6b93ef64d3493565f2078a4d9ab1b31",
+          "nodes": 588,
+          "probe": false,
+          "outputs": [
+            "outputs"
+          ],
+          "renamed_tensor": true,
+          "onnx": "1.24.0",
+          "ort": "1.32.0",
+          "providers": [
+            "CoreMLExecutionProvider",
+            "CPUExecutionProvider"
+          ]
+        },
+        "admitted": 1247,
+        "max_xywh_score": [
+          0.00018310546875,
+          7.152557373046875e-07
+        ],
+        "max_landmark_abs": 0.0
+      }
+    }
+  }
+}

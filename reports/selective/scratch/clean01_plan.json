@@ -1,0 +1,23 @@
+{
+  "seed": 721006,
+  "batch": 32,
+  "epochs": 112,
+  "peak_lr": 0.00125,
+  "url": "https://huggingface.co/datasets/CUHK-CSE/wider_face/resolve/db171f1b7fedf4d3453e81297ff02f9915356d19/data/WIDER_train.zip",
+  "sha256": "e23b76129c825cafae8be944f65310b2e1ba1c76885afe732f179c41e5ed6d59",
+  "labels_sha256": "b3de1adffec8396cedcb8f709a9805b81d3249420532d7b707d4902c69a56518",
+  "assets": {
+    "network.py": "bb7634a96a12ca00c5bd9ef2285b71ed824a1aaa1f5bd6ee2f91c9142485c5ce",
+    "training_tools.py": "cefe4f04ad2e91cf9ba2a107ea1d3b0d72d7bcc53d56de1ad55b8d03f66966ee",
+    "yv2_schema.py": "e4f3fa1aa04b8508f2e561951770c6ae1d4f2f041503c8e10c96ade31aa58a1e",
+    "train.py": "897611a5be7ca06dbedbc8a9339dcc1e15b42254d4ffad81eb563c2fd8b03b3e",
+    "images.py": "de578b0f717f36b8c7e22d02b7fdf89ceb2f4ae7ce657e2c085a41d7fe39d532",
+    "targets.py": "2d73e33278a239ac9f697c2c2dd86a8b8383f4b329b1cb9c70e1cdff7199d8be",
+    "labels.json": "b3de1adffec8396cedcb8f709a9805b81d3249420532d7b707d4902c69a56518",
+    "yv2.structure.gz": "a159f97d3ebe3abd87e3d74c42389b9b95d73cfca8af173d09ac5c90fd083055"
+  },
+  "run": "50556e3bfe26a9ac943fdee4eaa1fd6f89ec62c57fabe96243761e40bebc6500",
+  "previous": "",
+  "time_limit": 4500,
+  "stop": 112
+}

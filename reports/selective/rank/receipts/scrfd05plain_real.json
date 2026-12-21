@@ -1,0 +1,71 @@
+{
+  "key": "scrfd05plain",
+  "domain": "real",
+  "peers": [
+    "y5s",
+    "y7s",
+    "yolo11s",
+    "yolo12s",
+    "yolo8n",
+    "yunet",
+    "retina50"
+  ],
+  "weight_sha256": "72ce8732254ed6678d78e8a8c4b8bf2d4258128afe714edec877eaa90f7b7958",
+  "policy": "4839d9ac18f6f2f2de9460fc26d33c4bb969e2874de5852db42194dfdff893df",
+  "groups": [
+    [
+      0,
+      1,
+      2
+    ]
+  ],
+  "candidates": 1,
+  "raw": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "theta": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "abstain": true,
+  "reason": "no_rank_freedom_or_low_support"
+}

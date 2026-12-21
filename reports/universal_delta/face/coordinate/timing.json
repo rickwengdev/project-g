@@ -1,0 +1,1559 @@
+{
+  "host": {
+    "chip": "Apple M1 Pro",
+    "os": "macOS-27.2.1-arm64-arm-64bit",
+    "onnxruntime": "1.32.0",
+    "cv2": "4.14.0",
+    "provider": "CPUExecutionProvider",
+    "cpu_threads": 1,
+    "batch_size": 1,
+    "side": 640,
+    "warmup_per_arm": 3,
+    "frames": 16,
+    "repetitions": 3,
+    "seed": 309457,
+    "code": "c88fa7be2332aef661d4d79089826d9667dddf891ba38054a9158a0116ac127d",
+    "lock": "bd9787181d725b46a9db01e19443c7ce2f8207f2e9fd3d527d5e5645bb66c259"
+  },
+  "models": {
+    "yolo11s": {
+      "base": {
+        "median_ms": {
+          "preprocess": 0.537729,
+          "network": 275.174792,
+          "decode_nms": 0.12635449999999998,
+          "total": 275.8196455
+        },
+        "p95_ms": 276.96451479999996,
+        "paired_ratio": 1.0,
+        "ratio_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "static_post": {
+        "median_ms": {
+          "preprocess": 0.5401875,
+          "network": 275.132917,
+          "decode_nms": 0.18256250000000002,
+          "total": 275.8773545
+        },
+        "p95_ms": 278.6419932,
+        "paired_ratio": 1.0000714100551273,
+        "ratio_interval": [
+          0.999750591310939,
+          1.0004245651593453
+        ]
+      },
+      "folded": {
+        "median_ms": {
+          "preprocess": 0.5373954999999999,
+          "network": 275.23283349999997,
+          "decode_nms": 0.1201665,
+          "total": 275.92064600000003
+        },
+        "p95_ms": 278.0738419,
+        "paired_ratio": 1.0002164752025229,
+        "ratio_interval": [
+          0.99993830671156,
+          1.0007486411005977
+        ]
+      },
+      "relocated": {
+        "median_ms": {
+          "preprocess": 0.5369375000000001,
+          "network": 275.1501875,
+          "decode_nms": 0.125771,
+          "total": 275.85979150000003
+        },
+        "p95_ms": 278.686658,
+        "paired_ratio": 1.0001857510039114,
+        "ratio_interval": [
+          0.9998756610416424,
+          1.0004954301093694
+        ]
+      }
+    },
+    "yolo11m": {
+      "base": {
+        "median_ms": {
+          "preprocess": 0.541104,
+          "network": 809.4053745,
+          "decode_nms": 0.136,
+          "total": 810.132938
+        },
+        "p95_ms": 814.01935845,
+        "paired_ratio": 1.0,
+        "ratio_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "static_post": {
+        "median_ms": {
+          "preprocess": 0.5454795,
+          "network": 809.3135835,
+          "decode_nms": 0.1916455,
+          "total": 810.0663125
+        },
+        "p95_ms": 818.14776875,
+        "paired_ratio": 1.0000309177930715,
+        "ratio_interval": [
+          0.9999136041602702,
+          1.0001703266054576
+        ]
+      },
+      "folded": {
+        "median_ms": {
+          "preprocess": 0.5494375,
+          "network": 809.2516665,
+          "decode_nms": 0.136167,
+          "total": 810.011479
+        },
+        "p95_ms": 821.58991065,
+        "paired_ratio": 0.9999771933814776,
+        "ratio_interval": [
+          0.9997454696143302,
+          1.0001069175429225
+        ]
+      },
+      "relocated": {
+        "median_ms": {
+          "preprocess": 0.539771,
+          "network": 809.8606665,
+          "decode_nms": 0.136625,
+          "total": 810.6037705
+        },
+        "p95_ms": 826.1394876999999,
+        "paired_ratio": 1.000620773489416,
+        "ratio_interval": [
+          1.0005313125985187,
+          1.0008063229225084
+        ]
+      }
+    },
+    "y5s": {
+      "base": {
+        "median_ms": {
+          "preprocess": 0.5404585,
+          "network": 195.1702295,
+          "decode_nms": 0.278146,
+          "total": 196.0025
+        },
+        "p95_ms": 196.51690670000002,
+        "paired_ratio": 1.0,
+        "ratio_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "static_post": {
+        "median_ms": {
+          "preprocess": 0.5377915,
+          "network": 195.1969795,
+          "decode_nms": 0.3215,
+          "total": 196.0639165
+        },
+        "p95_ms": 197.0813125,
+        "paired_ratio": 1.0002918855330636,
+        "ratio_interval": [
+          1.0001463194603257,
+          1.000535762535616
+        ]
+      },
+      "folded": {
+        "median_ms": {
+          "preprocess": 0.5402290000000001,
+          "network": 195.1972295,
+          "decode_nms": 0.278125,
+          "total": 196.054146
+        },
+        "p95_ms": 197.16584835,
+        "paired_ratio": 1.000164404249162,
+        "ratio_interval": [
+          0.9999622914774146,
+          1.000478090124799
+        ]
+      },
+      "relocated": {
+        "median_ms": {
+          "preprocess": 0.5370835,
+          "network": 195.207896,
+          "decode_nms": 0.286166,
+          "total": 196.0447915
+        },
+        "p95_ms": 205.5106022,
+        "paired_ratio": 1.000092565794923,
+        "ratio_interval": [
+          0.9998599535947479,
+          1.0002358992666993
+        ]
+      }
+    },
+    "scrfd1g": {
+      "base": {
+        "median_ms": {
+          "preprocess": 0.489896,
+          "network": 47.6968535,
+          "decode_nms": 0.1915625,
+          "total": 48.3957295
+        },
+        "p95_ms": 48.77614835,
+        "paired_ratio": 1.0,
+        "ratio_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "static_post": {
+        "median_ms": {
+          "preprocess": 0.494521,
+          "network": 47.7001665,
+          "decode_nms": 0.23314600000000002,
+          "total": 48.440749499999995
+        },
+        "p95_ms": 48.786352199999996,
+        "paired_ratio": 1.0009997650485936,
+        "ratio_interval": [
+          1.0007810004259148,
+          1.0014054656371443
+        ]
+      },
+      "folded": {
+        "median_ms": {
+          "preprocess": 0.492104,
+          "network": 47.705187,
+          "decode_nms": 0.188771,
+          "total": 48.4010415
+        },
+        "p95_ms": 48.731320399999994,
+        "paired_ratio": 1.000057302137126,
+        "ratio_interval": [
+          0.9995404254376885,
+          1.0001972895031295
+        ]
+      },
+      "relocated": {
+        "median_ms": {
+          "preprocess": 0.48900049999999995,
+          "network": 47.716625,
+          "decode_nms": 0.19072899999999998,
+          "total": 48.4199375
+        },
+        "p95_ms": 48.72926075,
+        "paired_ratio": 1.0002482797388148,
+        "ratio_interval": [
+          0.999944164463441,
+          1.0008855320323213
+        ]
+      }
+    },
+    "ys25": {
+      "base": {
+        "median_ms": {
+          "preprocess": 0.490813,
+          "network": 100.3155835,
+          "decode_nms": 0.176958,
+          "total": 100.99775
+        },
+        "p95_ms": 101.3932455,
+        "paired_ratio": 1.0,
+        "ratio_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "static_post": {
+        "median_ms": {
+          "preprocess": 0.491688,
+          "network": 100.30866649999999,
+          "decode_nms": 0.225375,
+          "total": 101.0433745
+        },
+        "p95_ms": 101.37710405,
+        "paired_ratio": 1.000449974510182,
+        "ratio_interval": [
+          1.0002993823861648,
+          1.0007602707523688
+        ]
+      },
+      "folded": {
+        "median_ms": {
+          "preprocess": 0.49058349999999995,
+          "network": 100.3148545,
+          "decode_nms": 0.1770835,
+          "total": 101.0139585
+        },
+        "p95_ms": 101.83643585,
+        "paired_ratio": 1.0002091329722513,
+        "ratio_interval": [
+          1.0000852688207398,
+          1.000542735370264
+        ]
+      },
+      "relocated": {
+        "median_ms": {
+          "preprocess": 0.48914599999999997,
+          "network": 100.3644585,
+          "decode_nms": 0.17425049999999997,
+          "total": 101.0388125
+        },
+        "p95_ms": 101.75913539999999,
+        "paired_ratio": 1.0004274909394801,
+        "ratio_interval": [
+          1.0001336524293096,
+          1.0007760632315579
+        ]
+      }
+    },
+    "y5n": {
+      "base": {
+        "median_ms": {
+          "preprocess": 0.5365205,
+          "network": 88.387958,
+          "decode_nms": 0.2731245,
+          "total": 89.201979
+        },
+        "p95_ms": 89.935317,
+        "paired_ratio": 1.0,
+        "ratio_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "static_post": {
+        "median_ms": {
+          "preprocess": 0.534896,
+          "network": 88.4455,
+          "decode_nms": 0.3149995,
+          "total": 89.3144165
+        },
+        "p95_ms": 89.8920205,
+        "paired_ratio": 1.000933706460669,
+        "ratio_interval": [
+          1.0007626532096963,
+          1.0012833976204507
+        ]
+      },
+      "folded": {
+        "median_ms": {
+          "preprocess": 0.5380625,
+          "network": 88.3417295,
+          "decode_nms": 0.26287499999999997,
+          "total": 89.1645005
+        },
+        "p95_ms": 89.6422919,
+        "paired_ratio": 0.99946522663841,
+        "ratio_interval": [
+          0.9991601116112115,
+          0.9996168333979413
+        ]
+      },
+      "relocated": {
+        "median_ms": {
+          "preprocess": 0.5358745,
+          "network": 88.384979,
+          "decode_nms": 0.2689375,
+          "total": 89.21029150000001
+        },
+        "p95_ms": 90.46799594999999,
+        "paired_ratio": 1.000316261882705,
+        "ratio_interval": [
+          0.9997565688862226,
+          1.000764109973427
+        ]
+      }
+    },
+    "yolo11n": {
+      "base": {
+        "median_ms": {
+          "preprocess": 0.537917,
+          "network": 96.39379149999999,
+          "decode_nms": 0.116917,
+          "total": 97.0442085
+        },
+        "p95_ms": 97.45594605,
+        "paired_ratio": 1.0,
+        "ratio_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "static_post": {
+        "median_ms": {
+          "preprocess": 0.5400625,
+          "network": 96.37768750000001,
+          "decode_nms": 0.1726255,
+          "total": 97.08722900000001
+        },
+        "p95_ms": 97.44257315,
+        "paired_ratio": 1.000234687407437,
+        "ratio_interval": [
+          1.0000979711655198,
+          1.0004842169876214
+        ]
+      },
+      "folded": {
+        "median_ms": {
+          "preprocess": 0.5355415,
+          "network": 96.370875,
+          "decode_nms": 0.11856249999999999,
+          "total": 97.037479
+        },
+        "p95_ms": 97.49373759999999,
+        "paired_ratio": 1.0000487351761738,
+        "ratio_interval": [
+          0.9997114937196759,
+          1.0003692177354992
+        ]
+      },
+      "relocated": {
+        "median_ms": {
+          "preprocess": 0.5362085,
+          "network": 96.42658349999999,
+          "decode_nms": 0.1216665,
+          "total": 97.0804375
+        },
+        "p95_ms": 97.9144375,
+        "paired_ratio": 1.0002948968062504,
+        "ratio_interval": [
+          1.0001047718405502,
+          1.0006175163209952
+        ]
+      }
+    },
+    "yolo12s": {
+      "base": {
+        "median_ms": {
+          "preprocess": 0.5405415,
+          "network": 318.55762500000003,
+          "decode_nms": 0.120979,
+          "total": 319.222938
+        },
+        "p95_ms": 319.6688375,
+        "paired_ratio": 1.0,
+        "ratio_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "static_post": {
+        "median_ms": {
+          "preprocess": 0.542062,
+          "network": 318.5801045,
+          "decode_nms": 0.175,
+          "total": 319.32072900000003
+        },
+        "p95_ms": 320.0017852,
+        "paired_ratio": 1.0003249641563796,
+        "ratio_interval": [
+          1.0001289506733007,
+          1.0004882210971018
+        ]
+      },
+      "folded": {
+        "median_ms": {
+          "preprocess": 0.54,
+          "network": 318.5118545,
+          "decode_nms": 0.12468749999999999,
+          "total": 319.18925049999996
+        },
+        "p95_ms": 319.97378565,
+        "paired_ratio": 0.9999152160894664,
+        "ratio_interval": [
+          0.9996823522624573,
+          1.0000959562855778
+        ]
+      },
+      "relocated": {
+        "median_ms": {
+          "preprocess": 0.539833,
+          "network": 318.694979,
+          "decode_nms": 0.125417,
+          "total": 319.361917
+        },
+        "p95_ms": 319.91196655000005,
+        "paired_ratio": 1.000432091442216,
+        "ratio_interval": [
+          1.0002755660785745,
+          1.0007280733691246
+        ]
+      }
+    },
+    "yolo5m": {
+      "base": {
+        "median_ms": {
+          "preprocess": 0.547417,
+          "network": 573.6701455,
+          "decode_nms": 0.283896,
+          "total": 574.508896
+        },
+        "p95_ms": 577.0455296,
+        "paired_ratio": 1.0,
+        "ratio_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "static_post": {
+        "median_ms": {
+          "preprocess": 0.5452085,
+          "network": 573.7089165,
+          "decode_nms": 0.33389599999999997,
+          "total": 574.638333
+        },
+        "p95_ms": 575.06405,
+        "paired_ratio": 1.0001388602910324,
+        "ratio_interval": [
+          1.0000689592559757,
+          1.0002224350239703
+        ]
+      },
+      "folded": {
+        "median_ms": {
+          "preprocess": 0.5399165,
+          "network": 573.5229165000001,
+          "decode_nms": 0.277417,
+          "total": 574.3623545
+        },
+        "p95_ms": 575.11166885,
+        "paired_ratio": 0.9997590311697121,
+        "ratio_interval": [
+          0.9996534962259433,
+          0.9999343927744516
+        ]
+      },
+      "relocated": {
+        "median_ms": {
+          "preprocess": 0.5395625,
+          "network": 573.738688,
+          "decode_nms": 0.28125,
+          "total": 574.5903125
+        },
+        "p95_ms": 575.8253126,
+        "paired_ratio": 0.9999805339422158,
+        "ratio_interval": [
+          0.9999285047538029,
+          1.000166791941659
+        ]
+      }
+    },
+    "y7": {
+      "base": {
+        "median_ms": {
+          "preprocess": 0.5406249999999999,
+          "network": 1226.042271,
+          "decode_nms": 0.2964795,
+          "total": 1226.9827500000001
+        },
+        "p95_ms": 1232.6355374999998,
+        "paired_ratio": 1.0,
+        "ratio_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "static_post": {
+        "median_ms": {
+          "preprocess": 0.5450625,
+          "network": 1226.217562,
+          "decode_nms": 0.3647085,
+          "total": 1227.1159165
+        },
+        "p95_ms": 1252.1567856499998,
+        "paired_ratio": 1.000024929625459,
+        "ratio_interval": [
+          0.9997320105521509,
+          1.0001616491765213
+        ]
+      },
+      "folded": {
+        "median_ms": {
+          "preprocess": 0.548333,
+          "network": 1226.8521875000001,
+          "decode_nms": 0.30400000000000005,
+          "total": 1227.7208955
+        },
+        "p95_ms": 1234.5239022,
+        "paired_ratio": 1.000669663877306,
+        "ratio_interval": [
+          1.000259648943862,
+          1.0008323007267255
+        ]
+      },
+      "relocated": {
+        "median_ms": {
+          "preprocess": 0.5422499999999999,
+          "network": 1225.9768125,
+          "decode_nms": 0.30700000000000005,
+          "total": 1226.885667
+        },
+        "p95_ms": 1236.58230845,
+        "paired_ratio": 0.9998421406611702,
+        "ratio_interval": [
+          0.999619922164185,
+          1.0000493801630201
+        ]
+      }
+    },
+    "scrfd34": {
+      "base": {
+        "median_ms": {
+          "preprocess": 0.5034795000000001,
+          "network": 1071.708625,
+          "decode_nms": 0.22822900000000002,
+          "total": 1072.6908545000001
+        },
+        "p95_ms": 1084.1394959499999,
+        "paired_ratio": 1.0,
+        "ratio_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "static_post": {
+        "median_ms": {
+          "preprocess": 0.507375,
+          "network": 1072.4173335,
+          "decode_nms": 0.29929150000000004,
+          "total": 1073.2948744999999
+        },
+        "p95_ms": 1095.2445314499998,
+        "paired_ratio": 1.0001789574409914,
+        "ratio_interval": [
+          0.9999962957238959,
+          1.0009891897211385
+        ]
+      },
+      "folded": {
+        "median_ms": {
+          "preprocess": 0.5064165,
+          "network": 1076.3821665,
+          "decode_nms": 0.2208755,
+          "total": 1077.1396255
+        },
+        "p95_ms": 1096.1687629500002,
+        "paired_ratio": 1.004521193225957,
+        "ratio_interval": [
+          1.0041669094806691,
+          1.0049677488792117
+        ]
+      },
+      "relocated": {
+        "median_ms": {
+          "preprocess": 0.5054585,
+          "network": 1078.1580415,
+          "decode_nms": 0.225729,
+          "total": 1078.940187
+        },
+        "p95_ms": 1092.15642675,
+        "paired_ratio": 1.00631084183117,
+        "ratio_interval": [
+          1.0059262464031429,
+          1.0073548834827581
+        ]
+      }
+    },
+    "ys05": {
+      "base": {
+        "median_ms": {
+          "preprocess": 0.480375,
+          "network": 28.053583,
+          "decode_nms": 0.16920800000000003,
+          "total": 28.760396
+        },
+        "p95_ms": 29.21422905,
+        "paired_ratio": 1.0,
+        "ratio_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "static_post": {
+        "median_ms": {
+          "preprocess": 0.4827915,
+          "network": 28.053021,
+          "decode_nms": 0.2214375,
+          "total": 28.796667
+        },
+        "p95_ms": 29.331662599999998,
+        "paired_ratio": 1.00190902804296,
+        "ratio_interval": [
+          1.0008572127832307,
+          1.005994271804206
+        ]
+      },
+      "folded": {
+        "median_ms": {
+          "preprocess": 0.4827705,
+          "network": 28.088541999999997,
+          "decode_nms": 0.17772949999999998,
+          "total": 28.8168955
+        },
+        "p95_ms": 29.1303919,
+        "paired_ratio": 1.000724767686843,
+        "ratio_interval": [
+          0.999795585179465,
+          1.0019694032167763
+        ]
+      },
+      "relocated": {
+        "median_ms": {
+          "preprocess": 0.477521,
+          "network": 28.135416499999998,
+          "decode_nms": 0.1776455,
+          "total": 28.856271
+        },
+        "p95_ms": 29.2172103,
+        "paired_ratio": 1.0038354783505359,
+        "ratio_interval": [
+          1.00231945304772,
+          1.0055293802973786
+        ]
+      }
+    },
+    "scrfd05": {
+      "base": {
+        "median_ms": {
+          "preprocess": 0.4785835,
+          "network": 28.428770999999998,
+          "decode_nms": 0.187479,
+          "total": 29.1083955
+        },
+        "p95_ms": 29.4419604,
+        "paired_ratio": 1.0,
+        "ratio_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "static_post": {
+        "median_ms": {
+          "preprocess": 0.48039600000000005,
+          "network": 28.4178125,
+          "decode_nms": 0.23460399999999998,
+          "total": 29.172854
+        },
+        "p95_ms": 29.55751435,
+        "paired_ratio": 1.0014189231642607,
+        "ratio_interval": [
+          1.00034405067288,
+          1.0018955675140255
+        ]
+      },
+      "folded": {
+        "median_ms": {
+          "preprocess": 0.48062499999999997,
+          "network": 28.395646,
+          "decode_nms": 0.19083299999999997,
+          "total": 29.089979
+        },
+        "p95_ms": 29.369512399999998,
+        "paired_ratio": 0.998909222692364,
+        "ratio_interval": [
+          0.9984983757502743,
+          0.9997865887497193
+        ]
+      },
+      "relocated": {
+        "median_ms": {
+          "preprocess": 0.480542,
+          "network": 28.395583,
+          "decode_nms": 0.1891455,
+          "total": 29.0825835
+        },
+        "p95_ms": 29.373464799999997,
+        "paired_ratio": 0.9988673097617617,
+        "ratio_interval": [
+          0.9986026585242076,
+          0.9991526906537054
+        ]
+      }
+    },
+    "scrfd10": {
+      "base": {
+        "median_ms": {
+          "preprocess": 0.49735450000000003,
+          "network": 330.411167,
+          "decode_nms": 0.2005625,
+          "total": 331.1570625
+        },
+        "p95_ms": 332.63820635,
+        "paired_ratio": 1.0,
+        "ratio_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "static_post": {
+        "median_ms": {
+          "preprocess": 0.49845849999999997,
+          "network": 330.4260205,
+          "decode_nms": 0.252791,
+          "total": 331.1785
+        },
+        "p95_ms": 332.10009375,
+        "paired_ratio": 1.000211146248195,
+        "ratio_interval": [
+          1.0000616684801937,
+          1.0002895465496813
+        ]
+      },
+      "folded": {
+        "median_ms": {
+          "preprocess": 0.499458,
+          "network": 331.215062,
+          "decode_nms": 0.206125,
+          "total": 331.942354
+        },
+        "p95_ms": 334.01525385,
+        "paired_ratio": 1.0024477100891636,
+        "ratio_interval": [
+          1.0022845243159078,
+          1.0026027201865033
+        ]
+      },
+      "relocated": {
+        "median_ms": {
+          "preprocess": 0.4965835,
+          "network": 331.17229150000003,
+          "decode_nms": 0.20606249999999998,
+          "total": 331.873083
+        },
+        "p95_ms": 334.39771709999997,
+        "paired_ratio": 1.0022605192243637,
+        "ratio_interval": [
+          1.0020887799592169,
+          1.0023567857408364
+        ]
+      }
+    },
+    "yunet": {
+      "base": {
+        "median_ms": {
+          "preprocess": 0.40206200000000003,
+          "network": 14.18075,
+          "decode_nms": 0.21618700000000002,
+          "total": 14.812313
+        },
+        "p95_ms": 15.1520499,
+        "paired_ratio": 1.0,
+        "ratio_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "static_post": {
+        "median_ms": {
+          "preprocess": 0.40902099999999997,
+          "network": 14.169062,
+          "decode_nms": 0.26222900000000005,
+          "total": 14.8586455
+        },
+        "p95_ms": 15.18906305,
+        "paired_ratio": 1.0030292103007103,
+        "ratio_interval": [
+          1.0022622316885885,
+          1.0036783550162611
+        ]
+      },
+      "folded": {
+        "median_ms": {
+          "preprocess": 0.40266650000000004,
+          "network": 14.1556665,
+          "decode_nms": 0.215979,
+          "total": 14.779229
+        },
+        "p95_ms": 15.131865999999999,
+        "paired_ratio": 0.9983125221542968,
+        "ratio_interval": [
+          0.9979300364672234,
+          0.999476015342876
+        ]
+      },
+      "relocated": {
+        "median_ms": {
+          "preprocess": 0.402875,
+          "network": 14.162271,
+          "decode_nms": 0.215188,
+          "total": 14.7832915
+        },
+        "p95_ms": 15.0643477,
+        "paired_ratio": 0.9988597412279775,
+        "ratio_interval": [
+          0.9978141874155853,
+          0.9996922949996684
+        ]
+      }
+    },
+    "yolo8n": {
+      "base": {
+        "median_ms": {
+          "preprocess": 0.5378959999999999,
+          "network": 118.2123335,
+          "decode_nms": 0.12795800000000002,
+          "total": 118.88874999999999
+        },
+        "p95_ms": 119.10867225,
+        "paired_ratio": 1.0,
+        "ratio_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "static_post": {
+        "median_ms": {
+          "preprocess": 0.540208,
+          "network": 118.235146,
+          "decode_nms": 0.1806875,
+          "total": 118.984479
+        },
+        "p95_ms": 119.35924155,
+        "paired_ratio": 1.000601272114101,
+        "ratio_interval": [
+          1.0004644529871303,
+          1.0008143731258619
+        ]
+      },
+      "folded": {
+        "median_ms": {
+          "preprocess": 0.5476245,
+          "network": 118.10431299999999,
+          "decode_nms": 0.12964599999999998,
+          "total": 118.7855835
+        },
+        "p95_ms": 119.13057675,
+        "paired_ratio": 0.9990434726448788,
+        "ratio_interval": [
+          0.9986536574645792,
+          0.9994823697050017
+        ]
+      },
+      "relocated": {
+        "median_ms": {
+          "preprocess": 0.5443335,
+          "network": 117.7110835,
+          "decode_nms": 0.13487500000000002,
+          "total": 118.403167
+        },
+        "p95_ms": 118.84985395,
+        "paired_ratio": 0.9958043854283125,
+        "ratio_interval": [
+          0.9957055957635728,
+          0.9960431164597996
+        ]
+      }
+    },
+    "ys10": {
+      "base": {
+        "median_ms": {
+          "preprocess": 0.5020415,
+          "network": 330.4394375,
+          "decode_nms": 0.17662499999999998,
+          "total": 331.1178335
+        },
+        "p95_ms": 333.1003976,
+        "paired_ratio": 1.0,
+        "ratio_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "static_post": {
+        "median_ms": {
+          "preprocess": 0.5055625,
+          "network": 330.4383125,
+          "decode_nms": 0.2389375,
+          "total": 331.204917
+        },
+        "p95_ms": 339.859634,
+        "paired_ratio": 1.0001388753636942,
+        "ratio_interval": [
+          0.9999169541393603,
+          1.0003661342066013
+        ]
+      },
+      "folded": {
+        "median_ms": {
+          "preprocess": 0.5021045,
+          "network": 330.3805625,
+          "decode_nms": 0.181917,
+          "total": 331.1146875
+        },
+        "p95_ms": 334.4357455,
+        "paired_ratio": 0.999807883453626,
+        "ratio_interval": [
+          0.999639886530284,
+          1.0000245412269082
+        ]
+      },
+      "relocated": {
+        "median_ms": {
+          "preprocess": 0.505771,
+          "network": 330.377729,
+          "decode_nms": 0.1894795,
+          "total": 331.0935625
+        },
+        "p95_ms": 332.10736875,
+        "paired_ratio": 0.9997264477077272,
+        "ratio_interval": [
+          0.9995605712007425,
+          0.9998701217770367
+        ]
+      }
+    },
+    "m6s": {
+      "base": {
+        "median_ms": {
+          "preprocess": 0.5369585,
+          "network": 384.9763335,
+          "decode_nms": 0.1867085,
+          "total": 385.7123955
+        },
+        "p95_ms": 386.12102315,
+        "paired_ratio": 1.0,
+        "ratio_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "static_post": {
+        "median_ms": {
+          "preprocess": 0.5347295,
+          "network": 384.9561665,
+          "decode_nms": 0.239542,
+          "total": 385.7777085
+        },
+        "p95_ms": 386.8608705,
+        "paired_ratio": 1.0001792688795885,
+        "ratio_interval": [
+          1.0000921362205013,
+          1.000278280389662
+        ]
+      },
+      "folded": {
+        "median_ms": {
+          "preprocess": 0.539188,
+          "network": 385.2795,
+          "decode_nms": 0.1939585,
+          "total": 386.0138545
+        },
+        "p95_ms": 387.0991627,
+        "paired_ratio": 1.000754975238307,
+        "ratio_interval": [
+          1.0005357118333948,
+          1.0010424681260663
+        ]
+      },
+      "relocated": {
+        "median_ms": {
+          "preprocess": 0.5378544999999999,
+          "network": 385.186729,
+          "decode_nms": 0.19022899999999998,
+          "total": 385.9354585
+        },
+        "p95_ms": 386.61735,
+        "paired_ratio": 1.000585775724838,
+        "ratio_interval": [
+          1.00041791666413,
+          1.000748300127393
+        ]
+      }
+    },
+    "scrfd34plain": {
+      "base": {
+        "median_ms": {
+          "preprocess": 0.5031665,
+          "network": 1068.128,
+          "decode_nms": 0.19958350000000002,
+          "total": 1068.8774165
+        },
+        "p95_ms": 1092.7777999,
+        "paired_ratio": 1.0,
+        "ratio_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "static_post": {
+        "median_ms": {
+          "preprocess": 0.4976045,
+          "network": 1068.061,
+          "decode_nms": 0.26639599999999997,
+          "total": 1068.9788745
+        },
+        "p95_ms": 1085.6985124999999,
+        "paired_ratio": 1.0000519889993835,
+        "ratio_interval": [
+          0.999826641965424,
+          1.0003026411052003
+        ]
+      },
+      "folded": {
+        "median_ms": {
+          "preprocess": 0.506875,
+          "network": 1069.2650625,
+          "decode_nms": 0.203833,
+          "total": 1070.047917
+        },
+        "p95_ms": 1083.8379182,
+        "paired_ratio": 1.0011652997458196,
+        "ratio_interval": [
+          1.0009412290504038,
+          1.0012525723957588
+        ]
+      },
+      "relocated": {
+        "median_ms": {
+          "preprocess": 0.5090414999999999,
+          "network": 1069.166708,
+          "decode_nms": 0.207229,
+          "total": 1069.937417
+        },
+        "p95_ms": 1075.0299817,
+        "paired_ratio": 1.00095458456006,
+        "ratio_interval": [
+          1.0008817411026152,
+          1.001169704510814
+        ]
+      }
+    },
+    "yolo12m": {
+      "base": {
+        "median_ms": {
+          "preprocess": 0.5478540000000001,
+          "network": 876.3036245,
+          "decode_nms": 0.13847900000000002,
+          "total": 877.0460625000001
+        },
+        "p95_ms": 886.94508345,
+        "paired_ratio": 1.0,
+        "ratio_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "static_post": {
+        "median_ms": {
+          "preprocess": 0.5456455,
+          "network": 876.229271,
+          "decode_nms": 0.2002295,
+          "total": 876.9827295
+        },
+        "p95_ms": 894.9604808,
+        "paired_ratio": 0.9999972001651813,
+        "ratio_interval": [
+          0.999697490735872,
+          1.0000856632997448
+        ]
+      },
+      "folded": {
+        "median_ms": {
+          "preprocess": 0.5466664999999999,
+          "network": 876.339333,
+          "decode_nms": 0.1388335,
+          "total": 877.0676045
+        },
+        "p95_ms": 888.12107895,
+        "paired_ratio": 1.0000635066199488,
+        "ratio_interval": [
+          0.9999099311445733,
+          1.0001448257301726
+        ]
+      },
+      "relocated": {
+        "median_ms": {
+          "preprocess": 0.549396,
+          "network": 876.3556040000001,
+          "decode_nms": 0.1430415,
+          "total": 877.037937
+        },
+        "p95_ms": 888.1891478,
+        "paired_ratio": 1.0001415315761408,
+        "ratio_interval": [
+          0.9999918788876851,
+          1.0002557894644326
+        ]
+      }
+    },
+    "retina50": {
+      "base": {
+        "median_ms": {
+          "preprocess": 0.498854,
+          "network": 993.861896,
+          "decode_nms": 0.198771,
+          "total": 994.5604165
+        },
+        "p95_ms": 999.55052905,
+        "paired_ratio": 1.0,
+        "ratio_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "static_post": {
+        "median_ms": {
+          "preprocess": 0.5008954999999999,
+          "network": 995.574625,
+          "decode_nms": 0.2508745,
+          "total": 996.2636669999999
+        },
+        "p95_ms": 1008.21403365,
+        "paired_ratio": 1.0002900858821278,
+        "ratio_interval": [
+          1.0000435287102392,
+          1.0006947049350512
+        ]
+      },
+      "folded": {
+        "median_ms": {
+          "preprocess": 0.497104,
+          "network": 994.1095625,
+          "decode_nms": 0.199833,
+          "total": 995.0201875
+        },
+        "p95_ms": 1006.346675,
+        "paired_ratio": 1.0003047787619073,
+        "ratio_interval": [
+          0.9991653649276455,
+          1.0007325847135835
+        ]
+      },
+      "relocated": {
+        "median_ms": {
+          "preprocess": 0.5004585,
+          "network": 994.392021,
+          "decode_nms": 0.1995,
+          "total": 995.0737710000001
+        },
+        "p95_ms": 1008.64316875,
+        "paired_ratio": 1.0002265654978286,
+        "ratio_interval": [
+          0.998888082680647,
+          1.0006520104645737
+        ]
+      }
+    },
+    "m6n": {
+      "base": {
+        "median_ms": {
+          "preprocess": 0.5360415000000001,
+          "network": 139.303854,
+          "decode_nms": 0.1816665,
+          "total": 140.0607915
+        },
+        "p95_ms": 141.7050419,
+        "paired_ratio": 1.0,
+        "ratio_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "static_post": {
+        "median_ms": {
+          "preprocess": 0.5407705,
+          "network": 139.3096875,
+          "decode_nms": 0.23633349999999997,
+          "total": 140.1125215
+        },
+        "p95_ms": 141.65996305,
+        "paired_ratio": 1.0002772680492438,
+        "ratio_interval": [
+          1.000004160798549,
+          1.000494250466506
+        ]
+      },
+      "folded": {
+        "median_ms": {
+          "preprocess": 0.5493954999999999,
+          "network": 139.275375,
+          "decode_nms": 0.1840205,
+          "total": 140.039667
+        },
+        "p95_ms": 140.99972664999999,
+        "paired_ratio": 0.9997968276660045,
+        "ratio_interval": [
+          0.9996233532342274,
+          1.000282477410183
+        ]
+      },
+      "relocated": {
+        "median_ms": {
+          "preprocess": 0.544625,
+          "network": 139.22329150000002,
+          "decode_nms": 0.1914165,
+          "total": 140.000334
+        },
+        "p95_ms": 142.03789154999998,
+        "paired_ratio": 0.9994305339211644,
+        "ratio_interval": [
+          0.9988583258062238,
+          0.9997151071077263
+        ]
+      }
+    },
+    "scrfd05plain": {
+      "base": {
+        "median_ms": {
+          "preprocess": 0.4796875,
+          "network": 25.584792,
+          "decode_nms": 0.1696245,
+          "total": 26.2514795
+        },
+        "p95_ms": 26.511758099999998,
+        "paired_ratio": 1.0,
+        "ratio_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "static_post": {
+        "median_ms": {
+          "preprocess": 0.472604,
+          "network": 25.582667,
+          "decode_nms": 0.21722950000000002,
+          "total": 26.286458500000002
+        },
+        "p95_ms": 26.661950100000002,
+        "paired_ratio": 1.0017432134208855,
+        "ratio_interval": [
+          1.0009906428092017,
+          1.0025508156050933
+        ]
+      },
+      "folded": {
+        "median_ms": {
+          "preprocess": 0.477958,
+          "network": 25.603312000000003,
+          "decode_nms": 0.165625,
+          "total": 26.250708500000002
+        },
+        "p95_ms": 26.606622899999998,
+        "paired_ratio": 1.0002569924238496,
+        "ratio_interval": [
+          0.9994223899779767,
+          1.001400162962213
+        ]
+      },
+      "relocated": {
+        "median_ms": {
+          "preprocess": 0.475021,
+          "network": 25.5606455,
+          "decode_nms": 0.16625,
+          "total": 26.217813
+        },
+        "p95_ms": 26.5685625,
+        "paired_ratio": 0.9996146289846799,
+        "ratio_interval": [
+          0.9989116161736357,
+          1.0004845600390058
+        ]
+      }
+    },
+    "y7s": {
+      "base": {
+        "median_ms": {
+          "preprocess": 0.542875,
+          "network": 223.8826255,
+          "decode_nms": 0.27052149999999997,
+          "total": 224.7264585
+        },
+        "p95_ms": 228.0308148,
+        "paired_ratio": 1.0,
+        "ratio_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "static_post": {
+        "median_ms": {
+          "preprocess": 0.5408335,
+          "network": 224.00185399999998,
+          "decode_nms": 0.334437,
+          "total": 224.88960400000002
+        },
+        "p95_ms": 235.76507095,
+        "paired_ratio": 1.0002794365186896,
+        "ratio_interval": [
+          1.000053234516257,
+          1.0011910752752815
+        ]
+      },
+      "folded": {
+        "median_ms": {
+          "preprocess": 0.5410415,
+          "network": 223.92312550000003,
+          "decode_nms": 0.26841649999999995,
+          "total": 224.7866665
+        },
+        "p95_ms": 227.99589135,
+        "paired_ratio": 0.999405150606606,
+        "ratio_interval": [
+          0.999121668412365,
+          0.9999437856738747
+        ]
+      },
+      "relocated": {
+        "median_ms": {
+          "preprocess": 0.541104,
+          "network": 224.0159585,
+          "decode_nms": 0.2883545,
+          "total": 224.92952100000002
+        },
+        "p95_ms": 228.35558125,
+        "paired_ratio": 1.000048073483099,
+        "ratio_interval": [
+          0.9997300688300663,
+          1.0002347334487989
+        ]
+      }
+    },
+    "yolo12l": {
+      "base": {
+        "median_ms": {
+          "preprocess": 0.5481455,
+          "network": 1207.8269165000002,
+          "decode_nms": 0.148667,
+          "total": 1208.5493335
+        },
+        "p95_ms": 1223.86013345,
+        "paired_ratio": 1.0,
+        "ratio_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "static_post": {
+        "median_ms": {
+          "preprocess": 0.5503545000000001,
+          "network": 1207.788854,
+          "decode_nms": 0.209667,
+          "total": 1208.524917
+        },
+        "p95_ms": 1226.09442905,
+        "paired_ratio": 0.9998805747453521,
+        "ratio_interval": [
+          0.9997457589271883,
+          1.0000300619768847
+        ]
+      },
+      "folded": {
+        "median_ms": {
+          "preprocess": 0.5435620000000001,
+          "network": 1207.774416,
+          "decode_nms": 0.1395205,
+          "total": 1208.4989165
+        },
+        "p95_ms": 1217.56047315,
+        "paired_ratio": 0.999917116948692,
+        "ratio_interval": [
+          0.9995216529763311,
+          1.0001576606592038
+        ]
+      },
+      "relocated": {
+        "median_ms": {
+          "preprocess": 0.54825,
+          "network": 1207.542,
+          "decode_nms": 0.15150000000000002,
+          "total": 1208.242104
+        },
+        "p95_ms": 1229.3009795,
+        "paired_ratio": 0.9999142762235649,
+        "ratio_interval": [
+          0.9997424288626864,
+          1.0000840067593235
+        ]
+      }
+    },
+    "scrfd25": {
+      "base": {
+        "median_ms": {
+          "preprocess": 0.496813,
+          "network": 99.48991649999999,
+          "decode_nms": 0.2097915,
+          "total": 100.2277085
+        },
+        "p95_ms": 100.85699155,
+        "paired_ratio": 1.0,
+        "ratio_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "static_post": {
+        "median_ms": {
+          "preprocess": 0.49241650000000003,
+          "network": 99.4712705,
+          "decode_nms": 0.2546875,
+          "total": 100.2563545
+        },
+        "p95_ms": 100.86008989999999,
+        "paired_ratio": 1.0003116873741533,
+        "ratio_interval": [
+          0.9998977363996969,
+          1.0006755088619892
+        ]
+      },
+      "folded": {
+        "median_ms": {
+          "preprocess": 0.4973535,
+          "network": 99.499375,
+          "decode_nms": 0.211479,
+          "total": 100.22981250000001
+        },
+        "p95_ms": 100.65736875,
+        "paired_ratio": 0.9997993333768409,
+        "ratio_interval": [
+          0.9993853774557262,
+          1.000423140359868
+        ]
+      },
+      "relocated": {
+        "median_ms": {
+          "preprocess": 0.4937705,
+          "network": 99.5042705,
+          "decode_nms": 0.214479,
+          "total": 100.224562
+        },
+        "p95_ms": 100.58378125,
+        "paired_ratio": 1.0001291049750964,
+        "ratio_interval": [
+          0.9995426591012182,
+          1.0003519561453313
+        ]
+      }
+    }
+  },
+  "ratios": {
+    "base": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "static_post": [
+      0.9998805747453521,
+      1.0001388640591977,
+      1.0002783522839667,
+      1.0005634477131213,
+      1.0030292103007103
+    ],
+    "folded": [
+      0.9983125221542968,
+      0.9997974540937136,
+      1.0000530186566499,
+      1.0002928321773927,
+      1.004521193225957
+    ],
+    "relocated": [
+      0.9958043854283125,
+      0.9998601745517688,
+      1.000163641290026,
+      1.000430941316532,
+      1.00631084183117
+    ]
+  },
+  "scope": "Interleaved four-condition Williams squares. Clock covers center resize through NMS, excluding file loading, compilation and camera. Medians of paired latency ratios, not a throughput guarantee. Percentile intervals over 16 repeated calibration frames only."
+}

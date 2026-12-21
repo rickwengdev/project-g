@@ -1,0 +1,16 @@
+{
+  "source": {
+    "collector": "30e33ebdb6343deea81775fe7f8653a8b5bfc2a97ad5fd9dc67b17d4544ec37b",
+    "raw": "8db69c5c5ae51a1c88eb97e1a0a964f1e47e56cd9e7cbcdb4b96177898ec3682",
+    "network": "327822c4e41d8d3daa5676bb6733bf5046ed104f34b9d97c20ed79066592fea3"
+  },
+  "train": "3ba63d9646ec2fa674ba19349a8da7dcafb88b7df575e39963c4207c020d27d2",
+  "frames": 320,
+  "old_alignment": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

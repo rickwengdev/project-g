@@ -1,0 +1,217 @@
+{
+  "scope": "WIDER public development only. Post-hoc stress test. Artificial shifts of positive-size GT boxes including ignored ones, no clipping. They are not additional human annotations. No inference or parameter selection on new panels.",
+  "fixed": "Actual reprojected Y7 predictions, learned minus four-parameter control, all 52536 scores/ranks fixed. Hard AP75, inclusive overlap. Resample 61 event groups jointly using fixed full-sample score thresholds.",
+  "resamples": 4000,
+  "seed": 342702,
+  "events": 61,
+  "frames": 3226,
+  "faces": 31958,
+  "unmodified_bad_rectangles": 11,
+  "simultaneous": "Exploratory maximum absolute centered deviation across 11 conditions (95th percentile). No adjustment for past model selection.",
+  "code": "814aee2fb6e8be94ec4b4c3e88e9c78a27456f9402a40f09ccd9978ac535d654",
+  "inputs": {
+    "y7": "0cb28b765485063b865d6ea2a54ee2ff6d177838f8435a6169b2dd16c5448b3e",
+    "control": "cd56fabeaaac9a5f8c310adba748d4646c028dba35427aad98efcf26bef334b9",
+    "model": "00a306bd4581bb965f02f25b160e82aaaacd82bac29890d825d8cdd2f6eb1250"
+  },
+  "conditions": {
+    "original": {
+      "dx_dy_scale": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "global_pct": 56.544150092897524,
+      "learned_pct": 56.861309312072095,
+      "delta_pp": 0.31715921917457024,
+      "paired_ci95_pp": [
+        0.010406575263786522,
+        0.646489145772386
+      ],
+      "simultaneous_band_pp": [
+        -0.05573596375877049,
+        0.6900544021079109
+      ]
+    },
+    "x-1px": {
+      "dx_dy_scale": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "global_pct": 49.697326936704165,
+      "learned_pct": 49.657187245297806,
+      "delta_pp": -0.040139691406359645,
+      "paired_ci95_pp": [
+        -0.23397204236861704,
+        0.1894725059438935
+      ],
+      "simultaneous_band_pp": [
+        -0.4130348743397004,
+        0.3327554915269811
+      ]
+    },
+    "x-0.5px": {
+      "dx_dy_scale": [
+        -0.5,
+        0.0,
+        1.0
+      ],
+      "global_pct": 54.59399317793719,
+      "learned_pct": 54.65737069795967,
+      "delta_pp": 0.06337752002247754,
+      "paired_ci95_pp": [
+        -0.18789930142766964,
+        0.351371346341815
+      ],
+      "simultaneous_band_pp": [
+        -0.3095176629108632,
+        0.43627270295581827
+      ]
+    },
+    "x+0.5px": {
+      "dx_dy_scale": [
+        0.5,
+        0.0,
+        1.0
+      ],
+      "global_pct": 55.006390004444484,
+      "learned_pct": 55.194621621812026,
+      "delta_pp": 0.18823161736754201,
+      "paired_ci95_pp": [
+        -0.12296161568538277,
+        0.4929975634633193
+      ],
+      "simultaneous_band_pp": [
+        -0.18466356556579872,
+        0.5611268003008827
+      ]
+    },
+    "x+1px": {
+      "dx_dy_scale": [
+        1.0,
+        0.0,
+        1.0
+      ],
+      "global_pct": 50.46938125628675,
+      "learned_pct": 50.62341683860112,
+      "delta_pp": 0.1540355823143713,
+      "paired_ci95_pp": [
+        -0.07375675764736069,
+        0.370814036067706
+      ],
+      "simultaneous_band_pp": [
+        -0.21885960061896942,
+        0.526930765247712
+      ]
+    },
+    "y-1px": {
+      "dx_dy_scale": [
+        0.0,
+        -1.0,
+        1.0
+      ],
+      "global_pct": 52.95565135165242,
+      "learned_pct": 53.07165794548202,
+      "delta_pp": 0.11600659382960288,
+      "paired_ci95_pp": [
+        -0.16366605469774897,
+        0.37553057821755814
+      ],
+      "simultaneous_band_pp": [
+        -0.25688858910373785,
+        0.4889017767629436
+      ]
+    },
+    "y-0.5px": {
+      "dx_dy_scale": [
+        0.0,
+        -0.5,
+        1.0
+      ],
+      "global_pct": 55.75140460501087,
+      "learned_pct": 55.88922227472195,
+      "delta_pp": 0.1378176697110831,
+      "paired_ci95_pp": [
+        -0.12271485446384052,
+        0.3545047963441624
+      ],
+      "simultaneous_band_pp": [
+        -0.23507751322225762,
+        0.5107128526444238
+      ]
+    },
+    "y+0.5px": {
+      "dx_dy_scale": [
+        0.0,
+        0.5,
+        1.0
+      ],
+      "global_pct": 55.033758343337006,
+      "learned_pct": 55.001451216313754,
+      "delta_pp": -0.03230712702325178,
+      "paired_ci95_pp": [
+        -0.19969050313447453,
+        0.17591321949537062
+      ],
+      "simultaneous_band_pp": [
+        -0.4052023099565925,
+        0.34058805591008895
+      ]
+    },
+    "y+1px": {
+      "dx_dy_scale": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "global_pct": 51.38844257916961,
+      "learned_pct": 51.388816913475125,
+      "delta_pp": 0.0003743343055120363,
+      "paired_ci95_pp": [
+        -0.20174831233974225,
+        0.26866598997104135
+      ],
+      "simultaneous_band_pp": [
+        -0.3725208486278287,
+        0.37326951723885277
+      ]
+    },
+    "size0.95": {
+      "dx_dy_scale": [
+        0.0,
+        0.0,
+        0.95
+      ],
+      "global_pct": 49.67823030889311,
+      "learned_pct": 49.99514948560504,
+      "delta_pp": 0.31691917671192726,
+      "paired_ci95_pp": [
+        0.05734262351015059,
+        0.5672737892932739
+      ],
+      "simultaneous_band_pp": [
+        -0.055976006221413466,
+        0.6898143596452679
+      ]
+    },
+    "size1.05": {
+      "dx_dy_scale": [
+        0.0,
+        0.0,
+        1.05
+      ],
+      "global_pct": 54.69544955510525,
+      "learned_pct": 54.6543714208653,
+      "delta_pp": -0.041078134239945996,
+      "paired_ci95_pp": [
+        -0.24736214563170975,
+        0.24316568785798334
+      ],
+      "simultaneous_band_pp": [
+        -0.4139733171732867,
+        0.33181704869339473
+      ]
+    }
+  }
+}

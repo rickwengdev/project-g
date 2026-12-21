@@ -1,0 +1,14 @@
+{
+  "policy": {
+    "scope": "Post-hoc one-box annotation simulation on the already-used external images. Primary scenes are candidate acquisition only. The held-out decision results have been examined before. The oracle can locate an existing annotation for a requested predicted face and may refuse unmatched requests. No claims of actual click cost, new blind data or quality under missing, ambiguous or adversarial annotations.",
+    "donor": "One fixed YOLOv7 release selects the highest raw confidence post-NMS face per scene with score >=.4 and both sides >=1. The calibration inputs contain no outputs of any transfer target. Exclude the entire YOLOv7 family from results (24 checkpoints in 8 families); make target models share the exact same four coefficients per dataset. No second detector, no other WIDER transfer, no ensemble and no inference graph update in the transfer arm. Only the post-NMS boxes move.",
+    "protocol": "Replay the previous 256 nested orders of 64 primary scenes per domain, with the same 4 scene-bootstrap weights per confirmation replicate. At each label budget of 1, 2, 4, 8 and 16, one query returns at most one valid reference. Match the chosen face to its best current annotation at continuous IoU >=.45. Charge failed requests too. Uniform policy uses the next eligible scenes. Confidence policy requests the first n highest confidence across the same 64-image acquisition window. The source annotation oracle never selects a scene. Four vector entries are the median normalized center displacement and log size ratios. No support gives zero displacement. The presence-only sensitivity uses the previously explored simultaneous sign intervals.",
+    "cost": "Whole-image target calibration on the random first n, as before, requires labeling all faces in these images and is not matched in number of boxes. Also report one-box vs full direct16 on exactly the same 24 held-out checkpoints. Negative scenes without any high-scoring proposal do not incur oracle cost in the automatic selection, so disclose the size of the screened pool, proposal count, fulfilled requests, skipped images and the number of valid annotations in the full-image reference.",
+    "outcomes": "AP50 and AP75 percentage points, all domains weighted equally, within each domain balance the eight eligible families. Report the random calibration spread and the combined calibration and test spread. This is an experimental budget study only."
+  },
+  "code": "16a514829257cfab772f687e1bc6dfdf830aac44a4936d99952edb94c2548da2",
+  "study": "d79b6333a3879f654cc320b73507e3cec33f62aa2eee2e60bffbdf092e57caf6",
+  "original": "71adc8c05bdfbc6de7cd8469ee3f2ced89884336d5617b933aad774191653591",
+  "kernel": "f6384cf177ce1708bf167c56be29dc6654df55bfcffd1373a2e6802c862b0bc9",
+  "decision": "0a89a4014d9c9a284a4f3dfad95a20fbc2719f557f9a49cf4df33e8acc39698e"
+}

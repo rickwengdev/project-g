@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>從一張臉讀懂 Project G ｜14 堂互動課</title>
+<style>
+:root{--bg:#fbfaf6;--ink:#192f36;--muted:#52656a;--teal:#00685f;--wash:#e5f2eb;--edge:#d7dfda;--paper:#fffefa;--rust:#a34321;--sand:#faeee3;--soft:#eff1ed;--num:ui-monospace,"SFMono-Regular",Consolas,monospace}
+@media(prefers-color-scheme:dark){:root{--bg:#122125;--ink:#ecf1ea;--muted:#afc2c4;--teal:#7ee4cb;--wash:#193833;--edge:#344b4e;--paper:#192b2f;--rust:#ffb586;--sand:#3e2a23;--soft:#23373b}}
+*{box-sizing:border-box}
+html{scroll-padding-top:25px}
+body{margin:0;color:var(--ink);background:var(--bg);font:17px/1.92 system-ui,"PingFang TC","Noto Sans TC",sans-serif;overflow-wrap:anywhere}
+a{color:var(--teal);text-underline-offset:4px}
+button,select,input{font:inherit;accent-color:var(--teal)}
+a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+#page{display:grid;grid-template-columns:218px minmax(0,778px);gap:clamp(30px,6vw,96px);justify-content:center;padding:0 4vw}
+aside{height:100vh;overflow:auto;position:sticky;top:0;border-right:1px solid var(--edge);padding:38px 18px 30px 0;scrollbar-width:thin}
+nav a{display:flex;gap:12px;padding:6px 9px;text-decoration:none;color:var(--muted);font-size:14px;line-height:1.5;border-radius:7px}
+nav a:hover,nav a.on{background:var(--wash);color:var(--teal)}
+nav a.on{font-weight:700}
+nav b,.mono,.tag,output,td:not(:first-child){font-family:var(--num);font-variant-numeric:tabular-nums}
+nav b{font-size:12px;line-height:1.8}
+aside h4{font-size:13px;margin:1.45rem 0 .4rem 9px;letter-spacing:.12em}
+.brand{display:flex;gap:11px;align-items:center;font-weight:700;letter-spacing:.05em;text-decoration:none}
+.mark{height:32px;width:32px;flex:none}
+main{min-width:0;padding-bottom:88px}
+header{padding:64px 0 42px}
+h1,h2,h3,h4,p,figure{margin:0}
+h1,h2,h3{line-height:1.38;text-wrap:balance}
+h1{font:700 clamp(33px,4.55vw,55px)/1.35 "Songti TC","Noto Serif TC",serif;margin:16px 0}
+h2{font-size:clamp(25px,3vw,34px);margin:10px 0 21px}
+h3{font-size:21px;margin:36px 0 12px}
+p+p,p+details,details+p,.table+p,ul+p,.lab+p,ol+p{margin-top:15px}
+.tag{font-size:13px;letter-spacing:.08em;color:var(--teal);font-weight:bold}
+.lead{font-size:19px;line-height:1.85}
+small,.meta,figcaption{font-size:14px;color:var(--muted);line-height:1.75}
+section{border-top:1px solid var(--edge);padding:44px 0 56px}
+.route{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 0}
+.route a,button,select{display:inline-block;cursor:pointer;line-height:1.5;padding:9px 14px;border-radius:8px;border:1px solid var(--edge);color:var(--ink);background:var(--paper);font-size:15px;text-decoration:none;max-width:100%}
+.route a:hover,button:hover,button[aria-pressed=true]{color:var(--teal);background:var(--wash);border-color:var(--teal)}
+.route a:first-child{background:var(--teal);color:var(--paper)}
+.lab{background:var(--paper);border:1px solid var(--edge);border-radius:15px;padding:clamp(15px,3vw,27px);margin:24px 0 18px}
+.lab h3{margin:5px 0 16px;font-size:20px}
+.lab .controls{display:flex;gap:7px;align-items:center;flex-wrap:wrap;margin:16px 0}
+.lab label{font-size:15px;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-weight:600}
+input[type=range]{width:100%;margin:6px 0 12px;cursor:pointer;min-height:28px}
+output{font-size:16px;color:var(--teal);font-weight:600}
+.response{background:var(--wash);border-radius:8px;font-size:16px;padding:12px 16px;line-height:1.7;margin:14px 0}
+.lab .bad,.warning{background:var(--sand)}
+.note{margin:20px 0;padding:4px 0 4px 17px;border-left:3px solid var(--rust)}
+.steps{display:flex;gap:9px;align-items:center;flex-wrap:wrap;font-size:15px;margin:20px 0}
+.steps span{background:var(--wash);padding:6px 11px;color:var(--teal);border-radius:7px;font-weight:600}
+.math,pre{font-family:var(--num);font-size:16px;line-height:1.8;padding:14px 17px;border-radius:9px;background:var(--soft);margin:16px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+code{font-family:var(--num);font-size:.9em}
+details{border-top:1px dashed var(--edge);margin:18px 0 0;padding-top:14px}
+summary{cursor:pointer;font-size:16px;font-weight:650;color:var(--teal)}
+details[open]>summary{margin-bottom:12px}
+details p,details ul{font-size:16px}
+details.practice{border:none;padding:15px 17px;background:var(--wash);border-radius:9px;margin-top:21px}
+.source{font-size:14px;line-height:1.85;color:var(--muted);margin-top:24px}
+ul,ol{padding-left:1.45em;margin:14px 0}
+li+li{margin-top:8px}
+.table{overflow-x:auto;margin:18px 0}
+table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums;line-height:1.65}
+th,td{text-align:right;padding:10px 8px;border-bottom:1px solid var(--edge);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{font-size:14px;color:var(--muted);font-weight:600}
+.em{background:var(--wash)}
+.good{color:var(--teal)}.risk{color:var(--rust)}
+.dual{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.reading{font-size:15px;padding:12px 0;line-height:1.8;border-top:1px solid var(--edge)}
+.track{height:12px;background:var(--soft);border-radius:3px;position:relative;margin:11px 0}
+.track i{height:100%;display:block;background:var(--teal);border-radius:3px}
+.track u{position:absolute;top:-5px;bottom:-5px;border-left:2px dashed var(--rust)}
+.blockout{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:15px;flex-wrap:wrap}
+.big{font-size:22px;font-weight:700;line-height:1.55}
+.lab svg{display:block;width:100%;margin:8px auto}
+figure.center{text-align:center}
+.quiz{padding:20px 0;border-top:1px solid var(--edge)}
+.quiz button{margin:10px 6px 0 0}
+.quiz p{font-size:16px}
+.mobile{display:none}
+#progress{position:fixed;inset:0 auto auto 0;height:3px;background:var(--teal);z-index:4}
+@media(max-width:930px){aside{display:none}#page{display:block;max-width:820px;margin:auto;padding:0 5vw}.mobile{display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--bg);z-index:2;position:sticky;top:0;padding:12px 0;border-bottom:1px solid var(--edge)}.mobile select{max-width:72%;font-size:15px}header{padding:34px 0}html{scroll-padding-top:74px}}
+@media(max-width:580px){body{font-size:16px}.lead{font-size:17px}section{padding:31px 0 40px}.dual{grid-template-columns:1fr;gap:12px}.math{font-size:14px}.big{font-size:20px}.mobile .brand{font-size:14px}h3{font-size:19px}.lab button{min-height:44px}td,th{padding:8px 5px}table{font-size:14px}}
+@media print{body{font-size:11pt;background:white;color:#182b32}#page{display:block;padding:0}aside,.mobile,.route,#progress,input,button,select{display:none}section{break-before:page;padding:14px 0}header{padding:0 0 12px}section:first-of-type{break-before:auto}.lab,details,table,.math{break-inside:avoid}details>*,details::details-content{display:block!important;content-visibility:visible!important}a{text-decoration:none;color:inherit}.table{overflow:visible}td,th{white-space:normal}h2{font-size:20pt}}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<div id="page">
+<aside>
+<a class="brand" href="#top"><svg class="mark" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M2 12V2H12M30 12V2H20M2 20V30H12M30 20V30H20"/><circle cx="16" cy="16" r="7"/><path d="M16 16H24"/></svg>Project G</a>
+<nav aria-label="課程目錄" id="contents"></nav>
+</aside>
+<main>
+<div class="mobile"><a href="#top" class="brand">Project G</a><select id="jump" aria-label="前往課程"></select></div>
+<header id="top">
+<div class="tag">PROJECT G　/　研究入門　·　2026.12.20</div>
+<h1>從一張臉讀懂 Project G</h1>
+<p class="lead">相機拍到一位陌生人。電腦圈出他的臉，估他大約 79 歲，名字卻留白。這三個答案可以同時成立嗎？我們從程式真的做過的這一次判斷開始。</p>
+<p class="meta">第一次讀，只要會加減乘除。每課先看例子，再動手改一個數字。遇到「展開推導」可以先跳過。想驗收自己，試著先說出答案再打開練習。</p>
+<div class="route"><a href="#lesson1">從示範開始 ↓</a><a href="#lesson9">直接讀最新研究</a><a href="#lesson13">看跨領域實驗</a><a href="#lesson14">做結業練習</a></div>
+</header>
+<section id="lesson1" data-menu="三個不同的問題">
+<div class="tag">01　／　第一張照片</div>
+<h2>找到臉、認出人、猜年齡</h2>
+<p>想像你在同學會幫忙報到。你先指出照片裡哪裡有人臉，再翻名冊找誰最像。即使你從沒見過他，還是可以猜他大概幾歲。</p>
+<div class="steps"><span>照片</span>→<span>偵測位置</span>→<span>檢查細節與對齊</span>→<span>比對名冊、估年齡</span></div>
+<p>剛剛在這份專案跑的 <code>./face --native demo</code>，用三張參考照建了一個只有「Demo」的臨時名冊，再分別拿本人和陌生人的另一張照片來問。下面的數字來自這次執行。程式平常只顯示結果，這裡也讀出了內部比對分數。</p>
+<figure class="lab">
+<div class="tag">實測 01　／　名冊裡只有一個人</div>
+<h3>把准許叫出名字的門檻調高或調低</h3>
+<div class="dual">
+<div class="reading"><b>甲　已登錄本人</b><br>找臉分數 0.7441　·　估齡 27.7 歲<div class="track"><i style="width:75.028%"></i><u></u></div><div class="blockout"><span>比對 0.4502</span><b id="known"></b></div></div>
+<div class="reading"><b>乙　陌生人</b><br>找臉分數 0.7141　·　估齡 79.1 歲<div class="track"><i style="width:13.949%"></i><u></u></div><div class="blockout"><span>比對 0.0837</span><b id="unknown"></b></div></div>
+</div>
+<label for="cut">身分門檻（虛線）<output id="cutout" for="cut"></output></label>
+<input id="cut" type="range" min="0" max="0.6" step="0.0001" value="0.3103">
+<div class="controls"><button data-cut="0.05">放寬到 0.05</button><button data-cut="0.3103">本機值約 0.3103</button><button data-cut="0.5">提高到 0.50</button></div>
+<div class="response" id="decision" aria-live="polite"></div>
+<figcaption>長條只畫身分分數，橫軸從 0 到 0.6。達到門檻就報出名冊第一名。為了方便手算，這個練習用四位小數。兩個樣本不足以決定實際門檻。</figcaption>
+</figure>
+<p><b>找臉</b>需要判斷「這裡看起來像臉嗎？」。<b>認人</b>需要判斷「這張臉和名冊裡的誰夠像？」。估齡走另一條計算路徑，沒有名字也能得到結果。三者要分開評分。</p>
+<p class="note">最近的論文只研究第一件事。它輸出人臉框和分數，在這條流程裡沒有名冊、五點對齊或年齡輸出。看到某個分數變好，要先問它回答的是哪個問題。</p>
+<details class="practice"><summary>練習　乙的找臉分數是 0.7141，可以說有 71.41% 機會是 Demo 嗎？</summary><p>不行。找臉分數用來篩選可能有人臉的位置。乙和 Demo 的身分比對分數只有 0.0837。兩種分數都不能直接讀成身分正確機率。</p></details>
+<p class="source">沿著程式讀　<a href="../app.py">app.py</a> 的 demo、Pipeline.analyze　·　<a href="../model.py">model.py</a> 的 scores　·　<a href="../reports/silicon_train.json">原生版門檻</a></p>
+</section>
+<section id="lesson2" data-menu="像素、向量、矩陣">
+<div class="tag">02　／　把照片寫成數字</div>
+<h2>一張照片怎麼交給數學處理？</h2>
+<p>把照片放大到一格一格，每格叫一個<b>像素</b>。普通 8 位元彩色照片用三個數字表示紅、綠、藍的強度，各從 0 到 255。RGB 的 [255, 0, 0] 是紅色。程式讀進來的順序可能是 BGR，所以送入要求 RGB 的模型前要交換順序。</p>
+<p>最新偵測器吃 640 × 640 的正方形。以橫向 1280 × 720 的原圖為例，寬高都除以二，得到 640 × 360，再在上下各補 140 像素。若模型指出位置 (200, 240)，原圖位置就是 (200 ÷ 0.5, (240 − 140) ÷ 0.5) = (400, 200)。</p>
+<h3>你只需要先認識四種裝數字的方式</h3>
+<ul>
+<li><b>純量</b>是一個數。例如分數 0.71。</li>
+<li><b>向量</b>是一排有順序的數。例如框的 [左, 上, 右, 下]，或一張臉的 512 個特徵值。維度指有幾個數。</li>
+<li><b>矩陣</b>是一張數字表。每一列可以代表一個人，每一欄是一個特徵。換行列叫轉置，記成 Xᵀ。</li>
+<li><b>張量</b>可以有更多軸。彩圖有高、寬、顏色三個軸。一次送多張給模型再加一個批次軸。一次只送一張叫 batch 1。</li>
+</ul>
+<h3>一招會一直出現的運算</h3>
+<p>手上有兩項觀察 [2, 3]，第一項算四倍，第二項扣一倍。逐項相乘再相加，叫<b>內積</b>。最後再加一個固定的底分，叫<b>偏置</b>。</p>
+<div class="math">[2, 3] · [4, −1] = 2×4 + 3×(−1) = 5
+加上偏置 1，輸出就變成 6。</div>
+<p>把多套權重排成矩陣，就是同時問好幾個問題。再用 [1, 2] 問一次，不加底分會得到 2×1 + 3×2 = 8。這就是矩陣乘向量的兩列計算。程式裡的 <code>@</code> 常常在做這件事。</p>
+<details><summary>展開推導　Σ、平均、標準差、範數、對數怎麼念？</summary>
+<ul><li>Σ 就是「把後面的東西逐項加起來」。[2,4,6] 的平均 μ = Σxᵢ / 3 = 4，下標 i 指第幾個。</li>
+<li>變異數衡量分散。用整組資料當母體，先減平均再平方取平均，得到 (4+0+4)/3 = 8/3。開根號是標準差 σ ≈ 1.633。標準化 (x−μ)/σ 表示離平均幾個標準差。樣本變異數估計常用 n−1 作分母。</li>
+<li>‖[3,4]‖ = √(3²+4²) = 5，是向量長度，叫 L2 範數。除以 5 變成 [0.6,0.8]，方向相同、長度為 1。</li>
+<li>exp(x) 就是 e 的 x 次方，e 約 2.718。ln 是反過來問「e 要幾次方才能變成這個數」。所以 exp(0)=1、ln(1)=0、ln(exp(2))=2。本課 log 都用自然對數。</li>
+</ul></details>
+<details class="practice"><summary>練習　640 × 640 的 RGB 輸入，補邊也算進去，總共有多少個顏色數值？</summary><p>640 × 640 × 3 = 1,228,800。這是輸入數量，跟模型內有幾個可學習權重是兩回事。</p></details>
+<p class="source">對照　<a href="../engine.py">engine.py</a>　·　<a href="../experiments/single/cache.py">研究版輸入前處理</a></p>
+</section>
+<section id="lesson3" data-menu="卷積與模型學習">
+<div class="tag">03　／　神經網路</div>
+<h2>電腦靠什麼發現照片裡的線索？</h2>
+<p>先看一條很簡單的線索。左邊暗、右邊亮，可能有一條直的邊界。拿一個小方格掃過整張照片，每次都把右欄加起來，減去左欄總和。左、右差越多，結果的絕對值越大。</p>
+<figure class="lab">
+<div class="tag">手算 02　／　簡化成單色的 3 × 3 卷積</div>
+<h3>讓右邊從比左邊暗，變成比左邊亮</h3>
+<div class="dual">
+<figure class="center"><svg id="patch" viewBox="0 0 160 148" role="img" aria-label="亮度方格"></svg><figcaption>輸入亮度</figcaption></figure>
+<figure class="center"><svg id="kernel" viewBox="0 0 160 148" role="img" aria-label="左負、中零、右正的卷積權重"></svg><figcaption>共用權重</figcaption></figure>
+</div>
+<label for="light">右欄的亮度<output id="lightout" for="light"></output></label><input type="range" min="0" max="255" id="light" value="180">
+<div id="filtervalue" class="response" aria-live="polite"></div>
+<figcaption>左欄固定為 60。試試 60 和 0，觀察輸出何時為零或變負。這組權重是手寫的教學例子。</figcaption>
+</figure>
+<p>這個方法叫<b>卷積</b>。每個位置共用同一套權重，所以邊緣搬到別的角落也能被找到。掃完一輪得到一張反應強弱的地圖，叫<b>特徵圖</b>。同時用不同的權重找不同線索，就有很多個通道。</p>
+<p>網路會把數層運算接起來。中間加上像 ReLU(x) = max(0,x) 這種簡單規則，讓負數變零、正數留下。這種非線性讓網路可以組合更複雜的條件。先提取線索的部分叫<b>骨幹</b>，把線索轉成框、分數或年齡的部分叫<b>預測頭</b>。</p>
+<h3>模型怎麼知道權重該往哪邊改？</h3>
+<p>假設有一個玩具模型，只會算「輸出 = 2 × 權重 w」。標準答案是 6。把猜錯的差距平方，得到一個扣分數，叫<b>損失</b>。w = 1 時，猜 2，損失是 (2−6)² = 16。把 w 改到 2，損失剩 4。</p>
+<div class="math">損失 L = (2w−6)²
+斜率 dL/dw = 2(2w−6) × 2
+在 w = 1，斜率 = −16
+用步長 0.1 更新，w ← 1 − 0.1×(−16) = 2.6
+這次猜 5.2，損失剩 0.64。</div>
+<p><b>導數</b>是附近的斜率。斜率為負，代表向右走一小步會降低損失。很多個權重各有斜率，排起來叫<b>梯度</b>。從結果往回算每層的責任叫<b>反向傳播</b>。步長又叫學習率，太大可能跨過最低點。</p>
+<details><summary>展開推導　為什麼要乘兩次 2？所有模型都這樣學嗎？</summary>
+<p>先設 u = 2w−6，L = u²。把 u 增加很小的 h，平方多了 2uh+h²，除以 h 得到 2u+h。h 趨近零，斜率就是 2u。接著 w 每多 1，u 會多 2，兩段變化率相乘得到 2u×2，這叫鏈鎖律。</p>
+<p>專案的年齡嶺迴歸可以直接解聯立方程。最新的排序器用 L-BFGS-B，利用前幾步梯度變化估計下一步要往哪走。CVRM 神經網路才有完整的多層訓練。共同點是先定義怎樣算錯。</p>
+</details>
+<p class="note">Project G 主要沿用已訓練好的特徵網路，鎖住許多權重再學較小的修正。訓練時可以看答案並更新數字。推論時，模型帶著已學好的數字處理新照片。登錄一個人只是替名冊增加參考向量。</p>
+<details class="practice"><summary>練習　若把 w 設成 3，損失和斜率各多少？</summary><p>輸出正好是 6，損失和斜率都是 0。真實資料有數千張照片，一套權重通常無法剛好滿足每個樣本。</p></details>
+<p class="source">對照　<a href="../kernels.cpp">原生卷積核心</a>　·　<a href="../train_silicon.py">估齡求解</a>　·　<a href="../experiments/robust/learn.py">排序訓練</a></p>
+</section>
+<section id="lesson4" data-menu="框、IoU 與去重">
+<div class="tag">04　／　偵測</div>
+<h2>同樣偏三格，為什麼小臉更容易漏掉？</h2>
+<p>一張照片可以同時有近處的大臉和遠處的小臉。最新研究用的 <a href="https://arxiv.org/abs/2105.04714">SCRFD</a> 偵測器，會在不同疏密的格子上做預測。每個位置提出兩個可能的框，每個框都有位置和一個「像不像臉」的分數。</p>
+<div class="math">640 ÷ 8 = 80，第一張圖有 80 × 80 格
+另外兩張每隔 16、32 像素取一格，分別有 40 × 40 和 20 × 20 格
+(80² + 40² + 20²) × 2 = 16,800 個候選框</div>
+<p>即使照片裡只有一個人，也會先提出這麼多假設。要評分，先把模型的框和人工標好的答案疊起來。重疊面積叫交集，兩框一共蓋住的面積叫聯集。<b>交並比 IoU = 交集 ÷ 聯集</b>，完全重疊是 1，完全分開是 0。</p>
+<figure class="lab">
+<div class="tag">手算 03　／　水平平移</div>
+<h3>實線是答案，虛線是模型畫的框</h3>
+<svg id="boxes" viewBox="0 0 320 112" role="img" aria-label="比較小框與大框水平位移造成的重疊變化"></svg>
+<div class="dual" id="iouout" aria-live="polite"></div>
+<label for="shift">水平偏移<output id="shiftout" for="shift"></output></label><input type="range" id="shift" min="0" max="8" value="3">
+<label><span><input type="checkbox" id="endpoint"> 改用評分程式的含端點座標</span></label>
+<figcaption>左右各自放大，保持框內的比例。這裡只檢查重疊條件，實際命中還取決於配對和是否重複。試著把偏移從 3 拉回 2。</figcaption>
+</figure>
+<p>用連續座標算，邊長 8 的兩個方框右移 3 格，交集是 5×8 = 40。聯集要扣掉重複的部分，所以是 64+64−40 = 88。IoU = 40/88 ≈ 0.455。右移減少一格時，IoU 就變成 6/10 = 0.6，跨過了 0.5 的及格線。</p>
+<details><summary>展開推導　為什麼打開含端點，剛好變成及格？</summary>
+<p>連續幾何中，從 0 到 8 長度是 8。把 0 和 8 都當作要計數的像素位置，則共 9 個。專案重現 WIDER 評分時，對輸入的寬高加 1。所以同一個寬度欄位 8、偏移 3，結果會變成 6/12 = 0.500。兩個框等寬、等高、只水平位移 d 時，只要 0 ≤ d ≤ w，就能約掉高度，得到 (w−d)/(w+d)。令它至少為 0.5，整理得 d ≤ w/3。w 是採用該座標規則後的有效寬度。</p>
+</details>
+<h3>同一張臉被框了五次怎麼辦？</h3>
+<p>假設甲框 0.92 分，乙框 0.87 分，兩者重疊達 0.80。程式先留下甲，再去掉和它太重疊的乙，反覆處理剩下的框。這叫<b>非極大值抑制 NMS</b>。如果乙其實框得更準，交換兩者分數，留下來的框就會換一個。</p>
+<p>在最新研究中，先篩掉分數不高於 0.05 的候選，最多取 5,000 個做 NMS，重疊門檻為 0.4，最後最多留 750 個。下面三個門檻用途不同。</p>
+<div class="table"><table><thead><tr><th>門檻</th><th>比較誰</th><th>決定什麼</th></tr></thead><tbody><tr><td>NMS 0.4</td><td>預測框和預測框</td><td>是否去重</td></tr><tr><td>IoU 0.5</td><td>預測框和標準框</td><td>位置能否算對</td></tr><tr><td>分數 0.5</td><td>模型分數和顯示下限</td><td>這次要不要報出</td></tr></tbody></table></div>
+<details class="practice"><summary>練習　分數 0.99、與答案的 IoU 是 0.3，能得分嗎？</summary><p>如果只有這一個有效答案，就不能。它可以被顯示出來，評分時卻會多一個誤報。若也沒有其他框命中，還會漏掉那張真臉。</p></details>
+<p class="source">對照　<a href="../experiments/single/head.py">head.py 的 SIZES、decode</a>　·　<a href="../experiments/frontier/wider_ap.py">wider_ap.py 的 flags</a>　·　<a href="https://arxiv.org/abs/1511.06523">WIDER FACE 論文</a></p>
+</section>
+<section id="lesson5" data-menu="精確率、召回率與 AP">
+<div class="tag">05　／　怎麼算成績</div>
+<h2>只喊一次，剛好喊對，算滿分嗎？</h2>
+<p>照片中明明有 10 張臉，模型畫出 8 個框。6 個框各命中不同的臉，2 個框錯了，還有 4 張臉完全沒找到。</p>
+<ul><li><b>命中 TP = 6</b>，真有臉，而且框到它。</li><li><b>誤報 FP = 2</b>，把別的東西當成臉，或對同一目標重複報出。</li><li><b>漏檢 FN = 4</b>，真有臉，卻沒被算到。</li></ul>
+<div class="math">精確率 P = TP / (TP+FP) = 6 / 8 = 75%
+召回率 R = TP / (TP+FN) = 6 / 10 = 60%
+F1 = 2PR / (P+R) = 12 / (12+2+4) ≈ 66.7%</div>
+<p>分母最重要。精確率問「我報出來的，有多少是真的？」召回率問「所有真的，我抓到多少？」只報一個且報對，精確率 100%，召回率卻只有 10%。F1 同時照顧兩者。</p>
+<figure class="lab">
+<div class="tag">手算 04　／　兩張真臉與一個背景框</div>
+<h3>只改門檻，然後再換順序</h3>
+<div class="controls" id="order"><button data-order="0" aria-pressed="true">真、假、真</button><button data-order="1" aria-pressed="false">真、真、假</button><button data-order="2" aria-pressed="false">假、真、真</button></div>
+<div id="ranklist"></div>
+<label for="threshold">顯示門檻<output id="thresholdout" for="threshold"></output></label><input type="range" id="threshold" min="0" max="1" value="0.5" step="0.05">
+<div class="response" id="prout" aria-live="polite"></div>
+<figcaption>示意已做完 NMS 且兩個真框各對應一人。門檻只改顯示結果。AP 始終用完整排序，採和研究相同的精確率包絡概念。沒有報出任何框時，精確率分母為零。</figcaption>
+</figure>
+<h3>AP50 裡的 50 指什麼？</h3>
+<p>先固定位置及格線 IoU ≥ 0.50。再把預測按照分數從高到低排隊，逐步放寬分數門檻。每多找到一張臉，就看召回率多走了多少，以及這段的精確率如何。把這些面積加起來，叫<b>平均精確率 AP</b>。AP50 的 50 指位置重疊要求，跟顯示門檻無關。</p>
+<details open><summary>手算一次「真、假、真」的 AP</summary>
+<p>收第一個框，精確率 1、召回率 1/2。收第二個，精確率 1/2、召回率仍是 1/2。收第三個，精確率 2/3、召回率到 1。先由右往左取後面能達到的最大精確率，得到 1、2/3、2/3，叫精確率包絡。</p>
+<div class="math">AP = Σ(召回率增加量 × 包絡精確率)
+   = ½ × 1 + 0 × ⅔ + ½ × ⅔
+   = 5/6 ≈ 83.33%</div>
+<p>假框搶到第二名，把下一張真臉擠到第三名。把它移到最後，兩張真臉都能在犯錯前找到，AP 就變成 100%。這也是研究要重新排序的理由。</p>
+</details>
+<p>正式程式先對整批輸出分數做最小值到最大值的正規化，掃描 1,000 個門檻。每個預測挑最大重疊的標註，合格的目標第一次被命中才計分。配到指定難度排除的標註時依規則忽略。WIDER 的 Easy、Medium、Hard 名單有重疊，不能把三欄相加算人數。</p>
+<details class="practice"><summary>練習　把顯示門檻由 0.50 提到 0.85，這個練習的 AP 會變嗎？</summary><p>不會。這裡用全數候選算 AP。若你在產生評測檔前就刪掉低分框，或改掉 NMS，評測拿到的清單會變，AP 才可能跟著改變。</p></details>
+<p class="source">對照　<a href="../experiments/frontier/wider_ap.py">precision_integral 與 evaluate</a>　·　<a href="../experiments/robust/evaluate.py">固定門檻 at_half</a></p>
+</section>
+<section id="lesson6" data-menu="認人、向量與拒認">
+<div class="tag">06　／　身分辨識</div>
+<h2>照片沒寫名字，名字從哪裡來？</h2>
+<p>名字來自你事先登錄的名冊。先把照片變成一串可比較的數字，再到名冊裡找相近的一串。這個概念也能在 <a href="https://arxiv.org/abs/1503.03832">FaceNet</a> 看到。本機原生版用來產生這串數字的模型叫 MobileFaceNet。</p>
+<ol><li><b>對齊。</b>找到兩眼、鼻尖、兩個嘴角。旋轉、縮放、平移，使五點盡量接近標準位置，裁出 112 × 112 的臉。原生近照版也讀左右鏡像，兩次特徵取平均。</li>
+<li><b>編碼。</b>把臉轉成 512 個數，叫嵌入向量。組合在一起才有用，沒有規定第 1 格是鼻子、第 2 格是眼睛。</li>
+<li><b>做名冊。</b>每人的三張登錄照先轉成特徵，平均後再把身分部分調回單位長度。換角度或光線時，一張照片的偶然變化就比較不容易主導結果。</li>
+<li><b>比對與拒認。</b>找分數最高的人。如果第一名仍低於門檻，回報未知。能說「不認得」叫開放名單辨識。</li></ol>
+<figure class="lab">
+<div class="tag">手算 05　／　用兩個數字代替 512 個</div>
+<h3>兩支箭頭方向越像，相似度越高</h3>
+<svg viewBox="0 0 310 126" role="img" aria-label="從共同原點出發的參考向量與查詢向量，改變夾角可看出餘弦變化">
+<path d="M25 107 H285 M155 8 V119" stroke="var(--edge)" stroke-width="1.5"/>
+<path d="M65 107 A90 90 0 0 1 245 107" fill="none" stroke="var(--edge)" stroke-dasharray="3 3"/>
+<path d="M155 107H245M237 102L245 107L237 112" fill="none" stroke="var(--teal)" stroke-width="2.6"/>
+<g id="arrow"><path d="M155 107H245M237 102L245 107L237 112" fill="none" stroke="var(--rust)" stroke-width="2.6" stroke-dasharray="6 2"/></g>
+<circle cx="155" cy="107" r="3" fill="var(--ink)"/></svg>
+<label for="theta">參考實線與查詢虛線的夾角<output for="theta" id="angleout"></output></label>
+<input type="range" id="theta" value="60" min="0" max="180">
+<div class="response" aria-live="polite" id="simout"></div>
+<figcaption>0° 同向，90° 垂直，180° 反向。這裡只畫原始餘弦，沒有套用品質修正或身分門檻。</figcaption>
+</figure>
+<p>若 a = [3,4]，b = [4,3]，兩支箭頭長度都是 5。餘弦相似度 = (a·b)/(‖a‖‖b‖) = (12+12)/25 = 0.96。把 b 變成兩倍長，分子與分母也同時加倍，結果仍是 0.96。</p>
+<details><summary>展開推導　五點怎麼對齊？</summary><p>先把兩組點各自減去自己的中心，讓臉的平移不影響旋轉與縮放。用矩陣 [[a,−b],[b,a]] 乘每個點，再加平移 t。求讓五組點的距離平方總和最小的 a、b、t，叫最小平方法。當 (a,b) = (0,1)，點 (2,1) 會變成 (−1,2)，等於轉了四分之一圈。縮放倍率是 √(a²+b²)。</p></details>
+<details><summary>展開推導　同一人換光線，為什麼要做白化？</summary>
+<p>假設同一人的照片中，第一個特徵常上下飄 10，第二個只飄 1。兩張照片差 3，在哪個方向比較值得懷疑？第二個。先把每人各張單位向量減掉本人平均，得到「同一人自己會變多少」的殘差，把所有殘差排成 R。</p>
+<p>RᵀR 的對角線是每欄殘差平方和，非對角線是兩欄一同變動的程度。程式除以對角線的平均，再找出能把這些變動分開的正交方向，稱為特徵向量。每個方向的變動大小用特徵值 λ 表示。</p>
+<div class="math">縮放倍率 = √((1+ρ)/(λ+ρ))
+原生版選 ρ = 16。若 λ = 52，倍率 = √(17/68) = 0.5。
+若 λ = 1，倍率 = 1。</div>
+<p>這叫正則化白化。ρ 限制放大或縮小的程度。新照片先做單位化，減掉訓練集總平均，按上述方向投影與縮放，再做一次單位化。</p></details>
+<details><summary>展開推導　第一課的 0.4502 是怎麼算的？</summary>
+<p>用原始向量長度減訓練平均、除以標準差，再限制於 −3 到 3，作為品質的代理量。把查詢與名冊這兩個值從小排到大，叫 l、h。把投影後的餘弦叫 s。用同一人和不同人的配對做邏輯迴歸，學出五項權重。推論時將共同截距拿掉、權重等比例調整，重新校準門檻。</p>
+<div class="math">分數 ≈ s − 0.013477l − 0.018720h
+          − 0.004646sl + 0.068762sh
+甲的 s ≈ 0.43354，l ≈ −2.00206，h ≈ −1.29737
+代入後約 0.45017，通過門檻 0.31026。</div>
+<p>原生版用了 149,615 對同人、150,000 對不同人。調參時用的是兩張照片的配對。部署時是一張對整本名冊，必須另外校準。比的人越多，碰巧有個高分的機會也可能越大。</p></details>
+<h3>看懂四個成績</h3>
+<p><b>Rank-1</b> 問本人查詢時第一名是不是本人。<b>正確接受率</b>還要第一名過門檻。<b>陌生人誤認率</b>則只在陌生人的查詢裡算錯叫出名字的比例。<b>一對一驗證</b>只看指定兩張是否同一人，常用 TAR（同人通過率）和 FAR（異人錯誤通過率）。</p>
+<p>原生版 710 次本人查詢中，695 次第一名正確，其中 677 次通過，另有 18 次答對人卻被門檻擋下。410 次陌生人查詢有 1 次誤認。它們是查詢次數，同一人可能出現好幾次。</p>
+<details class="practice"><summary>練習　名冊只登錄小林。即使陌生人查詢的第一名也是小林，為什麼？</summary><p>名冊只有一個候選人，當然會排第一。門檻才讓模型可以回覆「未知」。程式還會分開回報沒有名冊、臉太小而不足以比對等狀況。</p></details>
+<p class="source">對照　<a href="../engine.py">aligned</a>　·　<a href="../train.py">fit_id、fit_pairs、cutoff</a>　·　<a href="../model.py">representation、centroid、pair_features</a>　·　<a href="../reports/silicon_heldout.json">測試紀錄</a></p>
+</section>
+<section id="lesson7" data-menu="估齡、迴歸與誤差">
+<div class="tag">07　／　外觀年齡</div>
+<h2>模型猜 27.7 歲，誤差會有多大？</h2>
+<p>年齡是連續數字，可以用<b>迴歸</b>來估算。假設模型只看兩個特徵 2 和 3，分別乘上 4 和 −1，最後加 22，就會猜 27 歲。真正的原生版會用 2,048 個數做類似的加權總和，再把結果限制在 0 到 110。</p>
+<p>這 2,048 個數中，512 個來自臉部向量。另 1,536 個來自同一網路四層的通道平均值，分別有 256、256、512、512 個。想像把每張特徵圖壓成「這種線索平均有多強」，就是全域平均池化。重用已算過的中間結果，能省下一套單獨抽特徵的運算。</p>
+<figure class="lab">
+<div class="tag">手算 06　／　三張假想照片</div>
+<h3>猜高和猜低，能不能互相抵銷？</h3>
+<p class="meta">標示年齡為 20、40、60 歲。前兩張固定猜 25、35 歲，最後一張由你決定。</p>
+<label for="age">第三張估計值<output id="ageout" for="age"></output></label><input id="age" type="range" min="30" max="90" value="60">
+<div class="response" id="mae" aria-live="polite"></div>
+<figcaption>偏差保留正負號，用來查是否常猜老或猜年輕。平均絕對誤差 MAE 先把負號拿掉，再平均，單位仍是歲。</figcaption>
+</figure>
+<p>原生版在 3,287 張測試照的 MAE 是 <b>5.856 歲</b>，絕對誤差中位數是 4.74 歲，約 52.36% 在 5 歲內。這三個量都沒承諾下一張的最大誤差。</p>
+<h3>為什麼 Demo 給的是 14 到 41 歲？</h3>
+<p>拿另一批校準照片，把每張的絕對誤差排好，選接近第 90 百分位的位置，得到半徑 12.6948 歲。程式用未四捨五入的 27.6754 算上下界，得到約 14.98 和 40.37。下界往下取整，上界往上取整，所以顯示 14 到 41。用畫面上的 27.7 回推，可能會差一歲。</p>
+<p>按未取整誤差半徑計算，這批測試照有 90.81% 落在範圍內。這說明整批資料的覆蓋情形，無法保證一位特定陌生人的真實年齡。標籤來自照片拍攝時的歲數，模型從外觀推估，不能用它確認成年或判斷健康。</p>
+<details><summary>展開推導　嶺迴歸怎麼選權重？</summary>
+<p>把答案寫成 y，預測寫成 ŷ。w 是每個特徵的權重，b 是偏置。訓練時對大錯誤加重處罰，還要防止某個權重太大、只記住手上這幾張照片。後者叫正則化。</p>
+<div class="math">ŷᵢ = xᵢ·w + b
+損失 = Σᵢ aᵢ(ŷᵢ−yᵢ)² + αΣⱼ wⱼ²</div>
+<p>樣本權重 aᵢ 調整不同年齡組和人物的影響。把每項權重乘進資料和目標時要乘 √aᵢ，因為接下來會平方。經標準化、加權置中後記為 X 和 y，求導數為零可得 (XᵀX + αI)w = Xᵀy。I 是對角線為 1 的單位矩陣。程式以 Cholesky 分解解方程，把常數項還原。</p>
+<p>例如單一特徵已置中，Σxy = 12，Σx² = 4。無懲罰的斜率是 12/4 = 3，加 α = 2 就成 12/6 = 2。原生版選到 α = 4,000，數值和資料量、縮放方式有關。選模用 55% 全體 MAE 加 45% 年齡組等權 MAE，讓樣本少的組別也有影響力。訓練用平方損失，評估用絕對誤差，目的不同。</p>
+</details>
+<details class="practice"><summary>練習　兩張分別猜老 10 歲、猜年輕 10 歲，偏差為零，能說很準嗎？</summary><p>不能。平均偏差是 (10−10)/2 = 0，MAE 卻是 (10+10)/2 = 10 歲。還要看各年齡組是否有特別大的錯誤。</p></details>
+<p class="source">對照　<a href="../portrait.py">特徵來源</a>　·　<a href="../train_silicon.py">age_regressor</a>　·　<a href="../app.py">年齡區間顯示</a>　·　<a href="../reports/frontier/README.md">多模型估齡結果</a></p>
+</section>
+<section id="lesson8" data-menu="各版本與硬體速度">
+<div class="tag">08　／　應用研究史</div>
+<h2>一路做過哪些改動？</h2>
+<p>最初的參考做法有三種。把年齡分到八組，用局部紋理直方圖 LBPH 對照已登錄的灰階臉，以及把照片轉成向量再找最像的人。Project G 把偵測、認人和估齡拆開，才能知道改動到底幫到誰。</p>
+<ol>
+<li><b>v1 快速版與全精度版。</b>用 SCRFD-500M 找臉，用 MobileFaceNet 產生身分向量，另取年齡網路的線索和初估值，再學本機修正。快速版把偵測卷積量化成 INT8，全精度版保留 FP32。第一版快速模式仍是沒加旗標時的預設。</li>
+<li><b>v1.1 近照版。</b>偵測輸入縮為 160 × 160。清整後留 9,720 張訓練照，學習時用鏡像差異約束估齡。推論共用一次人臉編碼。在 3,265 張三版都能處理的近照上，快速版 MAE 7.28 歲，近照版 5.86 歲。多項改動一起發生，無法只歸功於資料清理。</li>
+<li><b>v1.2 原生版。</b>近照先試 256，找不到再試 160。原圖與鏡像特徵平均。用 C++、NEON 向量指令和 Accelerate 數值函式庫加速。人群模式依長寬比配置像素，再看定位點與相鄰框修正結果。</li>
+<li><b>Frontier 精度模式。</b>先讓原生版比對，分數低於 0.45 或前兩名差小於 0.15 才請 R100 複核。這是是否複核的條件。複核後用 25% 原生加 75% R100 計分。估齡也能另外融合 MiVOLO v2。人群偵測可以動用兩個骨幹、兩種解析度。</li>
+</ol>
+<h3>同一批 AgeDB 身分查詢</h3>
+<div class="table"><table><thead><tr><th>版本</th><th>本人正確接受 / 710</th><th>陌生人誤認 / 410</th></tr></thead><tbody>
+<tr><td>v1 快速</td><td>673</td><td>2</td></tr><tr><td>v1 全精度</td><td>683</td><td>4</td></tr><tr><td>v1.1 近照</td><td>680</td><td>4</td></tr><tr><td>v1.2 原生</td><td>677</td><td>1</td></tr><tr><td>條件融合 R100</td><td>691</td><td>0</td></tr><tr><td>YuNet + SFace</td><td>652</td><td>5</td></tr><tr><td>YOLOv8n-face + SFace</td><td>650</td><td>4</td></tr></tbody></table></div>
+<p class="meta">前幾版及早期對照在校準組訂的陌生人誤認目標是 1%，原生與條件融合是 0.5%。表中為各自部署設定。原生若用 1% 目標，本人結果相同，陌生人誤認變 2 次。零次也只涵蓋這批查詢。YOLO 和 YuNet 負責找臉，由 SFace 比身分。</p>
+<p>同一專案還在 LFW 做過 6,000 對照片的十折驗證，單張 R100 的平均正確率為 99.85%。這是已指定兩張照片的任務。拿 99.85% 當成開放名冊的辨識率，會換掉問題和分母。</p>
+<h3>要精度還是要速度？先弄清楚計時範圍</h3>
+<p>在精度分支的估齡計時中，原生版 MAE 5.856 歲、中位 8.98 毫秒。雙模型用 0.75 × MiVOLO + 0.25 × 原生 + 0.223，MAE 降為 5.220 歲、中位 87.13 毫秒。70 歲以上組卻從 7.41 歲增加到 7.90 歲。這組計時含定位和估齡，沒算比名冊。</p>
+<p>另一輪的 v1.2 近照辨識加估齡中位數是 9.39 毫秒。中位數表示一半觀察值在這附近或以下。P95 是較慢那端的指標，約 95% 不超過該數。即使 1,000 ÷ 9.39 ≈ 106.5，也不能承諾相機每秒 106 幀。解碼、鏡頭、畫圖和多人處理都要時間。</p>
+<details><summary>展開推導　量化、卷積成本、硬體加速各在省什麼？</summary>
+<p>FP32 每個數用 32 位元，INT8 用 8 位元。量化近似把 x 編成 q = clip(round(x/s)+z)，解回 x ≈ s(q−z)。s 是一格的大小，z 是零值的位置。例如 s = 0.1、z = 0，0.36 會變成 4，解回 0.4。節省儲存也有捨入代價，整套系統不會因此必然快四倍。</p>
+<p>標準卷積每張大約需要 H×W×輸出通道×輸入通道×核高×核寬 次乘加（MAC）。逐通道卷積先分開算每個通道，以 1×1 卷積再混合。NEON 能同時處理多個數，合併相鄰運算能減少搬動資料。ONNX 描述模型計算圖與權重，ONNX Runtime 執行它，Core ML 可以接手部分運算，其餘可能回到 CPU。算術次數、記憶體流量、延遲和能耗是不同量。</p>
+</details>
+<h3>為什麼後來開始限制算力？</h3>
+<p>早期自訂 WIDER 測試用 2,581 張。原生人群模式 AP50 72.10%，中位 15.49 ms，高於該輪 YOLOv8n-face 的 67.22%，也比它的 119.87 ms 快。但原生用了約 66.6 萬輸入像素，對照只有約 41 萬。把校正套到舊版同尺寸 640 候選上，AP50 只剩 58.19%，這項診斷沒有為 640 重新訓練。</p>
+<p>後來改用完整 WIDER 驗證集與官方難度索引。34G 加 10G、640 加 1280 雙路融合，Hard 可到 90.34%，中位 94.70 ms。兩輪評分協定不同。接下來的問題就很自然了，<b>只讓同一個模型看同樣大小的圖一次，還能不能進步？</b></p>
+<details class="practice"><summary>練習　看到 90.34% 和後面單次推論的 85.62%，能說研究倒退了嗎？</summary><p>雙路可以多看一次較大的圖，還能讓兩套預測投票。評估新修正的貢獻，要拿同一個原版、同一解析度、同一次數作比較。</p></details>
+<p class="source">歷史報告　<a href="../reports/RESULTS.md">v1</a>　·　<a href="../reports/PORTRAIT.md">v1.1</a>　·　<a href="../reports/NATIVE.md">v1.2</a>　·　<a href="../reports/frontier/README.md">Frontier</a></p>
+</section>
+<section id="lesson9" data-menu="學會移動框中心">
+<div class="tag">09　／　單次推論的研究</div>
+<h2>框的大小已經對了，只差往右兩格</h2>
+<p>現在進入最新論文。主角是 <b>SCRFD-34G 無關鍵點版</b>。我們先把身分、年齡放一邊，只管畫框。格點是固定的參考位置，框用格點往左、上、右、下的距離 L、T、R、B 表示。</p>
+<figure class="lab">
+<div class="tag">手算 07　／　只移中心，保持寬高</div>
+<h3>從左邊扣掉的距離，補到右邊</h3>
+<svg viewBox="0 0 320 126" role="img" aria-label="固定格點上左右邊距與框中心的變化">
+<rect x="76" y="12" width="140" height="84" fill="none" stroke="var(--muted)" stroke-dasharray="4 3"/>
+<g id="motionbox"><rect x="76" y="12" width="140" height="84" stroke="var(--teal)" stroke-width="2" fill="var(--wash)" fill-opacity=".6"/><path d="M146 15V94" stroke="var(--teal)" stroke-dasharray="3 3"/><circle cx="146" cy="54" r="4" fill="var(--teal)"/></g>
+<path d="M160 4V100" stroke="var(--rust)" stroke-width="2"/><circle cx="160" cy="54" r="3" fill="var(--rust)"/>
+<text x="160" y="118" text-anchor="middle" fill="var(--rust)" font-size="12">固定格點 x = 100</text></svg>
+<label for="move">中心修正 dₓ<output id="moveout" for="move"></output></label><input type="range" min="-3" max="4" value="2" id="move">
+<div class="response" aria-live="polite" id="geometry"></div>
+<figcaption>灰虛線是原框，實線是新框，框內虛線穿過新中心。試著移到 −2，觀察左邊距怎麼變。</figcaption>
+</figure>
+<div class="math">原本 L=6、R=4，範圍是 94 到 104，中心在 99。
+向右平移 2，L′=6−2=4，R′=4+2=6。
+新範圍是 96 到 106，中心在 101。寬度仍是 10。</div>
+<p>左右距離相加 L+R 得到寬度，(R−L)/2 得到「中心相對格點往哪邊偏了多少」。把左右互換，寬度一樣，方向卻反過來。上下同理。這就是<b>帶符號的方向資訊</b>。</p>
+<details><summary>展開推導　真實的平移量怎麼學？</summary>
+<p>訓練時知道標準框，就能量出中心還差多少。用自己的半寬、半高、水平與垂直帶符號偏移，加上同一格兩個候選的原始分類值作輸入。每軸各學一個嶺迴歸，直接預測需要的位移。以 IoU² 除以相應半軸長度平方作基本權重，另外反覆降低離群殘差的影響。前者偏重定位已有根據、尺寸又小的框，後者防止少數離譜錯誤牽動整套係數。</p>
+<div class="math">L′ = L−dₓ　　R′ = R+dₓ
+T′ = T−dᵧ　　B′ = B+dᵧ
+L′+R′ = L+R
+(R′−L′)/2 = (R−L)/2 + dₓ</div>
+<p>沿用的版本把方向無關的部分乘 0.8，水平和垂直修正的增益分別是 1.2、1.0。固定的是已學到的係數，每個框的輸入不同，位移仍會變。</p></details>
+<h3>哪一步真的幫了忙？</h3>
+<p>第一輪預先指定的聯合改框、改分方案，在有關鍵點 34G 的 Hard 只增加 0.084 個百分點，區間跨零。後來才試只修中心。換到無關鍵點版，同骨幹的 Hard 由 85.166% 提高到 85.522%。該輪同增益的固定平移為 85.381%，依輸入調整額外增加約 0.141 點。</p>
+<p>下一輪的 <code>balanced</code> 取得 85.5822%，去掉方向資訊只剩 85.3890%。更重要的是，把該輪的分數修正關掉，只移動中心就有 85.5947%。這一版叫 <code>motion</code>。它讓研究可以單獨問「現在改分數還有多少幫助？」</p>
+<details class="practice"><summary>練習　L = 3、R = 7，中心相對格點在哪裡？若要置中要移多少？</summary><p>(7−3)/2 = +2，中心在右側兩格。取 dₓ = −2，L′ = R′ = 5。只是演練公式，真實照片的正確中心不一定在格點上。</p></details>
+<p class="source">對照　<a href="../reports/single/README.md">單骨幹 A 至 E</a>　·　<a href="../reports/direction/README.md">方向敏感實驗與外部失利</a>　·　<a href="../experiments/direction/fit.py">regress、axes</a></p>
+</section>
+<section id="lesson10" data-menu="排序、損失與權重合併">
+<div class="tag">10　／　讀懂論文的四條公式</div>
+<h2>兩個框都很像臉，讓誰先出線？</h2>
+<p>假設一張單人照有兩個互相重疊的框。甲框有 0.86 分，但只框到半張臉。乙框有 0.82 分，卻框得剛好。假如甲先被 NMS 留下，乙可能就沒機會了。這回先固定第 9 課的位置修正，再學怎麼把更合適的候選往前排。</p>
+<h3>第一步　把 0 到 1 的分數攤開</h3>
+<p>模型內部先算出一個可正可負的數 z，叫 logit。再用 sigmoid 函數把它壓到 0 和 1 之間。z = 0 會變成 0.5，z 越大，輸出越接近 1。這個轉換保留原先順序，所以可以直接學習怎麼調整 z。</p>
+<div class="math">p = 1/(1+exp(−z))　　z = log(p/(1−p))
+例如 p = 0.8，z = log(4) ≈ 1.386。</div>
+<h3>第二步　找原始分數沒說完的線索</h3>
+<p>從網路的中間層取出中心格的 256 個特徵 x，再取上、下、左、右四格的平均 m。先算 m−x，再接到 x 後面。想像只看一個通道，中心值 8，四鄰為 4、6、3、7，平均為 5，於是交給模型 [8,−3]。完整版本共 512 個數。這裡的 512 描述偵測格點，和第 6 課的身分向量用途不同。</p>
+<p>若某個特徵平常光看原分數就能猜到 7，現在量到 8，那多出來的 1 就叫<b>殘差</b>。把這些殘差各乘上一個學到的權重再加總，決定這個候選值得加分或扣分多少。</p>
+<div class="math">h = [x, m−x]　　 r = h − Pₐ[z,1]ᵀ
+新分數原值 z′ = z + η(w·r)</div>
+<p>Pₐ 是用原分數和常數預測特徵的係數，每種候選類型 a 各有一套。w 是學到的調分方向，兩類共用。η 讀作 eta，代表修正強度。設為零就回到純定位版。這一步扣除的是擬合資料中的線性關係，仍可能留下其他關聯。</p>
+<h3>第三步　讓比較好的一個排前面</h3>
+<p>拿兩個原分數相近的候選做一道選擇題。希望排前面的放左邊，算出左邊減右邊的差 M。M 是正的，順序對了。負的，順序反了。用一條平滑曲線把這個差換成扣分，模型就能順著斜率修正權重。</p>
+<figure class="lab">
+<div class="tag">手算 08　／　兩個候選的排序損失</div>
+<h3>甲應該排在乙前面</h3>
+<label for="margin">甲減乙的 logit 差 M<output id="marginout" for="margin"></output></label><input id="margin" type="range" min="-4" max="4" value="-1" step="0.1">
+<svg id="lossgraph" viewBox="0 0 320 127" role="img" aria-label="分差由負轉正時，配對損失平滑下降"></svg>
+<div id="lossout" class="response" aria-live="polite"></div>
+<figcaption>一對的損失是 log(1+exp(−M))。把差值調成 −1、0、1，觀察排錯、打平、排對要各扣多少。</figcaption>
+</figure>
+<details><summary>展開推導　訓練時怎麼出題，為什麼要有困難負例？</summary>
+<p>正例指成功匹配的框，負例包含背景與重複框。這輪在固定位置後做 NMS，每張圖取全部正例和最高分的至多 40 個有效負例。WIDER 與 UFDD 訓練各用 1,024 張，共 43,542 個候選，其中 10,386 個正例。無臉圖片給的負例，WIDER 只有 40 個，UFDD 有 10,648 個。</p>
+<p>原始 z 按 0.5 間隔分 11 組。正例和同組或相鄰組負例配對。高分誤報和無臉背景更常被抽到。也拿同組 IoU ≥ 0.73 的正例跟 IoU &lt; 0.62 的正例比較。正例的品質是匹配 IoU，負例的品質設零。</p>
+<div class="math">M = (zᵢ−zⱼ) + w·(rᵢ−rⱼ)
+R = Σ αᵢⱼ log(1+exp(−M))
+單對損失對 M 的斜率 = −1/(1+exp(M))</div>
+<p>α 是每題占的權重，域內合計 1。其中 65% 用整體配對，另 35% 平分給臉高至少 10、25、50 像素的三種子任務。一張高度 60 的臉同時符合三種。訓練完成後，將修正值的均方根縮放到 1，再由開發集選 η = 0.15。訓練時最佳化的 M 和部署時經過縮放的差值因此有別。</p>
+</details>
+<h3>第四步　別讓某一批照片一直考得特別差</h3>
+<p>不同資料來源叫不同的「域」。若兩批損失分別為 0.1 和 0.9，平均是 0.5。另一模型兩批都是 0.5，平均一樣。這次訓練想多照顧較差的一批，還想限制兩批中相似候選的平均調分差距。</p>
+<details><summary>展開推導　把跨域目標拆成三張帳單</summary>
+<div class="math">J(w) = log((exp(5R₁)+exp(5R₂))/2) / 5
+     + 0.8 ‖Aw‖²/K
+     + 0.25 ‖w‖²</div>
+<ol><li>R₁、R₂ 是兩個來源各自的配對損失。第一項是平滑最大值。用上面兩組數字算，約 0.765 和 0.500。它對前一組失衡情況扣較多分。</li>
+<li>把原分數分五段，再依正負例分組。兩域都至少有 12 筆的組別才留下。A 的每一列是該組兩域平均殘差特徵之差，K 是列數。Aw 是各組平均調分差。平方再平均，鼓勵相近條件的修正不要差太遠。</li>
+<li>‖w‖² 就是每個係數平方相加。太倚賴少數大係數會提高損失。這三項都只接觸訓練來源，新來源依然可能退步。</li></ol></details>
+<h3>加了新數學，為什麼推論不用多跑一層？</h3>
+<p>先算 2x+3，又要加 4x−1，整理就成了 6x+2。把係數先算好，每張照片只要照原來的形式乘一次、加一次。這個概念叫<b>結構重參數化</b>，可以對照 <a href="https://arxiv.org/abs/2101.03697">RepVGG</a>。</p>
+<details><summary>展開推導　3 × 3 卷積裡到底改了哪幾格？</summary>
+<p>把 r 展開，將依賴原分數 z 的項合併。令 u 和 v 是中心特徵、鄰域差值的係數，c、b 來自扣除原分數與常數。以下係數都已乘上增益。</p>
+<div class="math">z′ = (1+c)z + u·x + v·(m−x) + b
+   = (1+c)z + (u−v)·x + v·m + b</div>
+<p>原分類卷積的核與偏置先乘 (1+c)。中心格權重再加 u−v，上下左右各加 v/4，偏置另加 b。因為 m 本來就是四鄰平均，原來的 3 × 3 視窗已經看得到所需的所有格子。這些項要在 sigmoid 前合併。一般非線性運算無法這樣直接相加。</p>
+</details>
+<p>與純定位版比，匯出只改分類卷積的權重和偏置。定位卷積保持相同，每個候選的位置不變。分數仍會影響預篩與 NMS，所以最終留下的框可以不同。</p>
+<details class="practice"><summary>練習　假如每一個框的分數都同時加 0.1，能修正誰排在前面嗎？</summary><p>在沒有截斷、同分或其他變化時，名次完全相同。固定門檻會多放行一些框。要改順序，就需要不同候選得到不同幅度的修正。</p></details>
+<p class="source">對照　<a href="../experiments/robust/cache.py">特徵擷取</a>　·　<a href="../experiments/robust/learn.py">訓練與梯度</a>　·　<a href="../experiments/robust/strata.py">選擇增益</a>　·　<a href="../experiments/robust/head.py">compose</a>　·　<a href="robust_ranking_zh.md">中文論文草稿 §3</a></p>
+</section>
+<section id="lesson11" data-menu="實驗結果與跨域失利">
+<div class="tag">11　／　最新實測結果</div>
+<h2>誤報減少，為什麼總成績還會下降？</h2>
+<p>先看同一張考卷。完整 WIDER FACE 公開驗證集有 3,226 張圖，Hard 有 31,958 個有效目標。以下三版使用同一個無關鍵點 SCRFD-34G，輸入 640 × 640，每張圖只跑一次。表內是 AP50，越高越好。</p>
+<div class="table"><table><thead><tr><th>版本</th><th>Easy</th><th>Medium</th><th>Hard</th></tr></thead><tbody>
+<tr><td>原版 stock</td><td>96.0449%</td><td>94.7950%</td><td>85.1661%</td></tr>
+<tr><td>只移中心 motion</td><td>96.0140%</td><td>94.8092%</td><td>85.5947%</td></tr>
+<tr class="em"><td>再調分 robust</td><td>95.8916%</td><td>94.7983%</td><td>85.6226%</td></tr></tbody></table></div>
+<div class="math">原版 → 只移中心　85.5947 − 85.1661 = +0.4286 點
+只移中心 → 再調分　85.6226 − 85.5947 = +0.0279 點
+原版 → 完整新版　85.6226 − 85.1661 = +0.4565 點</div>
+<p><b>這條比較路徑中，Hard 的大部分改善出現在移動中心時。</b>新增排序對 Hard 的 95% 配對區間為 [−0.0211, +0.0699] 點，仍跨過零。Easy 同時掉了 0.1224 點，區間 [−0.2331, −0.0248]。在分數門檻 0.5，Hard 多命中 373 張臉，也多出 93 個誤報框。</p>
+<p>公有驗證集曾被看過多次。為了觀察新照片，研究先把模型鎖好，再看兩個留出集。<a href="https://arxiv.org/abs/1804.10275">UFDD</a> 含模糊和天候等困難畫面，這輪用的是同來源未用照片。Open Images 第一批則是這輪未拿來擬合的新來源。</p>
+<figure class="lab">
+<div class="tag">實測 09　／　把問題換掉，答案也可能改變</div>
+<h3>比較純定位版與加入新排序的版本</h3>
+<div class="controls" id="cohort"><button data-domain="oi" aria-pressed="true">Open Images</button><button data-domain="ufdd" aria-pressed="false">UFDD</button></div>
+<div class="controls" id="criterion"><button data-rule="half" aria-pressed="true">同樣門檻 0.5</button><button data-rule="recall" aria-pressed="false">同樣召回約 60%</button></div>
+<div id="population" class="meta"></div>
+<div class="table"><table><thead><tr><th>比較項目</th><th>只移中心</th><th>再調分</th></tr></thead><tbody id="evidence"></tbody></table></div>
+<div class="response" id="interpret" aria-live="polite"></div>
+<figcaption>誤報框計算全部照片中的錯框。無臉誤報圖只數沒有臉卻至少報一次的照片，同張有三個錯框也只算一張。固定召回是事後診斷，分別調兩版門檻，不會改變實際應用設定。</figcaption>
+</figure>
+<p>Open Images 的 600 張無臉照片裡，門檻固定在 0.5 時，誤報圖從 112 張降到 72 張，從 18.67% 降為 12.00%。但全體照片中，命中的真臉也從 929 降為 919。再要求兩版都抓到 652 張真臉，純定位版報錯 134 個框，新版反而報錯 153 個框。</p>
+<p>這就解開了矛盾。<b>單一門檻下，模型可以靠少報來減少誤報。AP 問的是沿著整條分數排序，能否早一點把真臉找齊。</b>同召回率只抽查曲線上一個位置，也不能代替整條曲線。</p>
+<figure class="lab">
+<div class="tag">實測 10　／　固定位置、固定方向，只改調分強度</div>
+<h3>同樣的權重，調強會發生什麼？</h3>
+<div class="controls" id="gains"><button data-gain="0">關閉</button><button data-gain="1">一半</button><button data-gain="2" aria-pressed="true">原強度</button><button data-gain="3">兩倍</button></div>
+<div class="table"><table><thead><tr><th id="gainlabel">資料集</th><th>AP50</th><th>相對關閉</th></tr></thead><tbody id="gainrows"></tbody></table></div>
+<figcaption>四個選項都是已做過的實驗，沒有插值。WIDER 用 Hard，另外兩批用整體。只在同一列內比較差值，單位為百分點。</figcaption>
+</figure>
+<p>以原強度對照純定位版，UFDD 得到 <b>+0.7313 點</b>，95% 區間 [+0.4477, +1.0361]。Open Images 得到 <b>−2.4480 點</b>，區間 [−4.8136, +0.0788]。後者點估計較差，區間仍包含零。能支持的說法是排序收益沒有穩定跨來源重現。</p>
+<details><summary>探索版 protected 有救回來嗎？</summary>
+<p>看到公開 Easy 下降後，研究另鎖定一個探索版，降低較大、可靠正例上的分數漂移，再加回部分尺寸修正。它用這些正例的加權二階矩 C，解 (I+0.5C)w′ = w。常在可靠臉上大幅改分的方向會縮小。</p>
+<p>第二批 Open Images 有另外 1,024 張照片。主模型 83.8573%，探索版 84.3404%，增加 0.483 點，95% 區間 [+0.193,+0.827]。但無臉誤報圖從 53 增為 64，原版同批達 84.8143%，YOLOv5m-face 為 85.8226%。不能拿第二批的 84.3404 減第一批的 75.5721 宣稱大幅提升。</p></details>
+<details><summary>跟 YOLO 比呢？速度有變快嗎？</summary><p>WIDER Hard 上，主模型 85.6226%，YOLOv5m-face 85.5640%，YOLO11m-face 85.4746%。到了第一批 Open Images，三者是 75.5721%、83.2375%、82.1923%。UFDD 則是 75.7598%、77.9805%、76.1013%。相同輸入尺寸沒有保證相同算量。這批實驗無法支持全面勝過 YOLO 或 OpenCV 的說法。</p>
+<p>純定位和主模型各有 398 個 ONNX 節點，每張 44,875,673,600 次卷積乘加。M1 Pro 上以 Core ML 加 CPU 回退，暖機 10 張後將 160 張輪測 5 次，包含前後處理，排除載入及影像檔案解碼。兩者中位延遲為 53.480、53.466 毫秒。差 0.014 毫秒，沒有可靠的加速結論。訓練成本與能耗沒有用這個數字衡量。</p></details>
+<details class="practice"><summary>練習　UFDD 的同召回結果也比較差嗎？</summary><p>切換到 UFDD 和同召回。兩版都命中 962 張臉，誤報框由 116 降到 102，方向剛好相反。這就是為什麼要測不同來源。</p></details>
+<p class="source">可核對　<a href="../reports/robust/README.md">主報告</a>　·　<a href="../reports/robust/comparison.html">全部消融互動表</a>　·　<a href="../reports/robust/wider.json">WIDER</a>　·　<a href="../reports/robust/oi.json">Open Images</a>　·　<a href="../reports/robust/ufdd.json">UFDD</a>　·　<a href="../reports/robust/diagnostic.json">相同召回診斷</a></p>
+</section>
+<section id="lesson12" data-menu="消融、盲測與信賴區間">
+<div class="tag">12　／　怎麼判斷證據</div>
+<h2>多了 0.0279 點，能宣布成功嗎？</h2>
+<p>如果一個學生反覆拿同一份考卷練習，分數可能真的增加，但我們還想知道換張考卷會如何。研究會先把資料分工，再看換題後的表現。</p>
+<h3>一套資料，四種職責</h3>
+<p>以 AgeDB 為例，分割單位是人。同一人不同年份的照片都留在同一組。<b>341 人訓練</b>用來學權重，<b>56 人調參</b>用來挑設定，<b>57 人校準</b>用來定拒認門檻與年齡區間，<b>113 人測試</b>用來看最後表現。若只打散照片，同一人可能既出現在課本又出現在考卷，造成資料洩漏。</p>
+<p>校準時有 207 次陌生人查詢。若目標誤認比例至多 0.5%，207 × 0.005 = 1.035，所以最多只能錯 1 次。將每次查詢的最高比對分數由大到小排，取比第二名稍高的可表示門檻，連同分都能安全處理。這只限制校準組。</p>
+<p>最新偵測研究用 WIDER 訓練部分 1,024 張擬合、另 1,024 張開發。上輪已看過的 UFDD 兩批 1,024 與 628 張改作訓練和開發，本輪另留未用的 1,024 張。Open Images 主批各 600 張有臉和無臉圖。選好方法後先記錄模型、樣本和評分程式的雜湊，才產生主要留出成績。這是本機封存，沒有第三方保管隱藏標註。</p>
+<h3>配對重抽樣，像把同一疊考卷重新抽很多次</h3>
+<p>假設四個班的新舊版本差值是 +2、+1、−1、−2，平均 0。允許重複抽，有一次抽到第 1、1、2、4 班，平均就變成 (2+2+1−2)/4 = +0.75。抽到第 3、3、4、4 班，平均變為 −1.5。可見結論會受這次碰巧抽到哪些班影響。</p>
+<ol><li>每次抽到哪一張圖，新舊版本就一起取那一張，這叫<b>配對</b>。最新 WIDER 以 61 個事件群組為單位抽，外部資料以圖片抽。</li>
+<li>每次重算兩套模型整批的 AP 再相減。AP 要看整體排序，不能把每張圖的 AP 當普通平均。重複 4,000 次，這就是配對 bootstrap。</li>
+<li>將差值由小排到大，取第 2.5 和 97.5 百分位，得到這份報告的雙側 95% 區間。它描述固定模型因抽到不同樣本的變動，沒涵蓋反覆選模、重訓或換到另一個世界的變動。</li></ol>
+<p>區間跨過零，表示這份證據還分不清小幅進步和小幅退步。不能因此宣布兩法完全等效。若要聲稱很多項都領先，還要防止比得越多、碰巧贏一項的機會越高。這輪用 Bonferroni 把單側錯誤預算 0.05 除以比較項數，再查每項下限。沒有一版全面過關。</p>
+<h3>一次只換一件事，叫消融實驗</h3>
+<p>用四個開關拆開驗證，G 是移中心，H 是多抽與多重視高分誤報，Q 是按定位品質排序，D 是加入第二來源與跨域損失。每個開關有開、關兩種，共 2⁴ = 16 種。固定其他三個，就能做 8 對「只差 G」的比較。把八個差值平均，就得到 G 的主效應。</p>
+<div class="table"><table><thead><tr><th>四項主效應，百分點</th><th>WIDER Hard</th><th>Open Images</th><th>UFDD</th></tr></thead><tbody>
+<tr><td>G 中心修正</td><td>+0.421</td><td>−0.190</td><td>+0.015</td></tr>
+<tr><td>H 困難負例</td><td>−0.018</td><td>−0.198</td><td>−0.018</td></tr>
+<tr><td>Q 品質排序</td><td>−0.012</td><td>−0.283</td><td>+0.040</td></tr>
+<tr><td>D 跨域訓練</td><td>+0.043</td><td>−1.473</td><td>+0.606</td></tr>
+</tbody></table></div>
+<p>G 的 +0.421 是八對平均，第 11 課的 +0.4286 是特定兩版直接相減。兩者本來就可以不同。H 關掉時每張仍取最多 40 個負例，G 關掉時不重建訓練配對，D 同時換了資料與損失。只看這張表，無法把 D 的效果完全算在新公式頭上。</p>
+<details><summary>展開推導　如果兩個開關一起用才有效，怎麼看？</summary><p>用假想成績試試。都關 70，只開 G 是 72，只開 Q 是 71，兩個全開是 76。Q 關閉時 G 多 2，Q 開啟時 G 多 5。相差的 3 就是這個差中之差衡量的交互作用。這也是為何不能把幾個主效應隨便相加，當成指定兩版之間的差距。</p></details>
+<p class="note">WIDER 公開驗證集反覆用於設計，結論偏向解釋機制。舊版雖已產生隱藏測試預測檔，未得到官方分數。檔案去重也無法排除相似照片、同一人或預訓練時看過的內容。無臉與有臉各半的資料，精確率未必等於真實相機環境。</p>
+<details class="practice"><summary>練習　怎麼分辨「訓練照片更多」和「跨域損失更好」？</summary><p>固定兩批訓練圖、配對、特徵、調分增益和評測，單獨把雙域穩健損失換成兩域等權平均。專案已有 pooled 對照，WIDER Hard 為 85.6631%，比主模型高約 0.0405 點，Medium 卻低 0.0331 點。接著可再把平均漂移懲罰與平滑最大值分開測。</p></details>
+<h3>進行中的 Colab 試驗想解決什麼？</h3>
+<p>前一輪只學小幅調分。工作區另有一份<a href="../experiments/colab/protocol.json">試驗計畫</a>，想從 motion 出發，讓梯度一路傳回更多網路層，連特徵本身也能改。這叫端到端微調。計畫每步取 WIDER 和 UFDD 各 4 張，共 256 步，部署仍以一次 640 × 640 推論為目標。這裡說明設計，尚未把它當成有驗收成績的版本。</p>
+<details><summary>展開推導　教學模型、空洞卷積、梯度衝突怎麼理解？</summary>
+<ul><li><b>蒸餾。</b>訓練時多請一個較複雜的模型，根據中心與鄰域的差異，建議每個候選該改幾分。要部署的學生模型同時學標註答案和老師給的調分量，部署時移除老師。像老師說「加 0.2」，學生只加 0.1，模仿損失的一項就是 (0.1−0.2)²。</li>
+<li><b>空洞卷積。</b>同樣取九格，步距 1 看相鄰的 3 × 3，空洞率 2 時隔一格取樣，涵蓋 5 × 5 的範圍。程式在三個尺度上嘗試四種配置，用開發集代理分數篩選。看得遠不保證能找得準。</li>
+<li><b>梯度衝突。</b>假設兩個來源要求的更新方向是 a = [1,0]、b = [−1,1]。內積 −1 代表部分方向相反。PCGrad 在內積為負時用 a′ = a − (a·b/‖b‖²)b 消掉 a 沿 b 的反向分量，得到 [0.5,0.5]。另一邊也用原向量對稱處理，最後平均。這只處理當下局部方向的衝突，無法保證新來源變好。</li></ul>
+<p>計畫同時改動多個環節。就算整套進步，仍要逐項關掉蒸餾、投影或架構選擇，才能判斷誰有貢獻。開發時用的誤差、最高背景分數與漏檢組合沒有直接等於 AP。參見 <a href="../experiments/colab/train.py">train.py</a> 的 targets、objective、project_pair。</p></details>
+<p class="source">對照　<a href="../protocol.py">名冊測試分工</a>　·　<a href="../experiments/robust/protocol.json">事先規則</a>　·　<a href="../experiments/robust/evaluate.py">factorial</a>　·　<a href="../reports/robust/tables.md">差值與區間</a></p>
+</section>
+<section id="lesson13" data-menu="CVRM 跨領域研究">
+<div class="tag">13　／　另一條研究線</div>
+<h2>附近和遠方的線索，該相信哪一邊？</h2>
+<p>想像聽一段引擎聲。中間有一個很短的異音。旁邊幾個時間點可能最能預測現在的聲音，整段的規律也可能很有用。可是，如果把異音抹平，預測一般聲音更準了，反而可能更難判斷引擎有沒有故障。</p>
+<p>這正是 <b>CVRM，交叉驗證殘差混合算子</b>要面對的問題。算子就是一個可放進模型的計算步驟。這條支線曾測手寫數字、口說數字、人體活動、人臉估齡和 FordA 引擎訊號。它沒有接進原生版或最新的偵測器。</p>
+<h3>用邊上兩組資料，各畫一條預測線</h3>
+<ol><li>把一段訊號切成幾塊。目標塊左右相鄰的塊叫近域，其餘非目標塊叫遠域。影像則用上下左右鄰塊。兩路都排除目標塊。</li>
+<li>模型為每個位置產生一個數 k 和一串值 v。分別用近域、遠域去學「已知 k，v 大概是多少？」得到兩條直線。</li>
+<li>把目標塊依奇偶位置分 A、B 兩半。在 B 評估兩條線，選出權重，再用到 A。反過來也做一次。使用的是同一筆輸入的內部特徵，不需要偷看最後分類答案。</li>
+<li>兩個權重都不能小於零，加起來最多為 1，可以都為零。最後把近、遠預測按權重混合，經投影形成更新量。固定各半的對照則永遠用 0.5 與 0.5。</li></ol>
+<figure class="lab">
+<div class="tag">手算 11　／　一個真的會失敗的例子</div>
+<h3>B 覺得近處有用，A 一定也受益嗎？</h3>
+<p>兩半的近域預測都是 1，遠域都是 0。B 的真值是 1，依原型公式挑到約 0.852 的近域權重。現在改 A 的真值。</p>
+<label for="fold">A 的真值<output for="fold" id="foldout"></output></label><input type="range" min="-1" max="1" step="0.05" value="-1" id="fold">
+<div class="response" aria-live="polite" id="gateout"></div>
+<figcaption>同一個權重從 B 借過來，B 自己的預測誤差很小，A 卻可能更差。這裡比較的是內部特徵的平方誤差。</figcaption>
+</figure>
+<details><summary>展開推導　斜率、兩個係數及驗證保證</summary>
+<p>共變異數是兩個量各自減掉平均後，相乘再取平均。同向變化常得正值，反向常得負值。每路直線都用下式，v 若有多個通道就各算一次。加 0.1 可以避免 k 幾乎不變時把很小的差異放得太大。</p>
+<div class="math">斜率 b = (平均 kv − 平均 k × 平均 v) / (變異數 k + 0.1)
+預測 = 平均 v + (目標 k − 平均 k) × b</div>
+<p>例如兩個資料點 (k,v) 是 (−1,2)、(1,6)，平均 k 是 0，平均 v 是 4，平均 kv 是 2，變異數 k 是 1。當目標 k 是 0.55，預測為 4 + 0.55×(2/1.1) = 5。</p>
+<p>把驗證折的兩套預測並排成 D，真正特徵記為 V，E = ‖V‖²，S 是 E 加兩套預測所有元素的平方和再加 0.000001。兩個權重 w 要讓下式盡可能小。</p>
+<div class="math">J(w) = ‖V−Dw‖² + 0.075 S‖w‖² + 0.04 E(w₁+w₂)
+條件為 w₁,w₂ ≥ 0，w₁+w₂ ≤ 1。</div>
+<p>這是只有兩個未知數的凸二次問題，可行範圍是三角形。先看不受限的最低點，如果跑出三角形就查邊界。零權重在可行範圍內，最小值自然不會比選零更糟。但這個保證只涵蓋挑權重的驗證折。上例 w₁ = 0.98/(1+0.075×2.000001)，w₂ = 0。當 A 真值是 −1，平方誤差從 1 變約 3.43。</p>
+<p>進一步把 ‖V‖² − ‖V−Dw‖² 展開，等於 2wᵀDᵀV − wᵀDᵀDw。兩折的 DᵀV 與 DᵀD 越接近，同一權重的收益越可能相近。完整界限見下方設計筆記。這個推論仍不能保證最終分類更準。</p>
+</details>
+<details><summary>展開推導　長序列為何有機會更快？</summary>
+<p>若每個位置都和每個位置比較，完整注意力的配對數約為 N²。位置數從 100 增到 200，配對數變四倍。CVRM 先按區塊累積有效數量、Σk、Σk²、Σv、Σkv，遠域用全體減去目標和近域即可。在通道數、區塊規格與鄰居數固定時，主要計算量隨 N 近似線性增加。它會看完整序列，無法原封不動拿去做只能看過去的串流預測。</p>
+</details>
+<h3>三輪研究，得到兩種不同的答案</h3>
+<ul>
+<li><b>第一輪。</b>5 個任務 × 6 個方法 × 3 個隨機種子 = 90 次訓練。FordA 固定各半 85.56%，交叉決策 80.43%。動態決策在五項都未拿到最高均值。固定用一半也能很有競爭力。</li>
+<li><b>第二輪。</b>15 個新時間序列任務各跑 5 個種子，先在各任務內平均，再給每個任務相同權重。可學習偏移 85.50%，固定各半 85.56%，平均差 −0.056 點，區間 [−0.202,+0.095]。交叉決策 86.18%，對照 MiniRocket 加嶺迴歸 94.31%。另做 10 個新任務、5 個舊任務，分表報告。</li>
+<li><b>第三輪。</b>另找 10 個資料集，改用分類答案學習融合比例。CVRM 殘差方案比加入另一組原訊號高 0.297 點，區間 [−0.026,+0.658]。直接平均 MiniRocket 和 MultiRocket 得 88.80%，是這輪最高的均值。</li></ul>
+<p>速度有比較明確的進步。在 M1 Pro 單執行緒、4,096 個位置、24 通道的固定混合核心，中位耗時由 504.3 降到 202.6 <b>微秒</b>，504.3 ÷ 202.6 ≈ 2.49 倍。1,000 微秒才是 1 毫秒。這是單層運算的成績，無法推成整套人臉程式快了 2.49 倍。</p>
+<details class="practice"><summary>練習　能把一個任務跑五個種子當成五種新任務嗎？</summary><p>不行。種子會改變初始化或取樣順序，同一份測試資料仍被重用。要討論能否跨任務轉移，要讓任務當比較單位。第二輪的主要比較是 5 勝、3 平、7 負，雙尾符號檢定 p 約 0.774。它問在勝負機會各半的假設下，出現如此或更偏的勝負分布有多常見。</p></details>
+<p class="source">對照　<a href="../experiments/cvrm/demo.html">近域與遠域互動示範</a>　·　<a href="../reports/跨領域%20辨識%20算子設計.md">設計與完整推導</a>　·　<a href="../reports/CVRM.md">第一輪</a>　·　<a href="../reports/phase2/README.md">第二輪</a>　·　<a href="../reports/frontier/README.md">分類融合</a></p>
+</section>
+<section id="lesson14" data-menu="結業練習與下一步">
+<div class="tag">14　／　換你當研究員</div>
+<h2>你會怎麼判讀下一份報告？</h2>
+<p>試著口頭說出理由，再點選答案。答錯可以重選。每題都附上能回去重看的課。</p>
+<div id="quiz" style="margin-top:24px"></div>
+<p class="meta" id="quizstatus" aria-live="polite"></p>
+<h3>把研究說給一個沒讀過論文的人聽</h3>
+<p>用自己的話依序回答四個問題。為什麼移動幾個像素對小臉很重要？為什麼我們要固定所有框再改分？兩批外部照片的結果為何不能混在一起？你會提出什麼下一個實驗？</p>
+<details><summary>看一份可以對照的短答</summary>
+<p>小臉的框稍微偏一點，重疊面積就會少很多。我們先學會把框移準，再把位置固定，單獨測讓好框往前排能帶來多少好處。公開集較大的改善來自移中心。改排序後，同來源新照片的成績上升，換來源卻沒有重現。下一步我會先規定要找回幾成真臉、容許多少無臉照片誤報，把選好的方法交給全新照片考一次。</p>
+</details>
+<h3>下一個實驗怎麼設計才有答案？</h3>
+<p>以下是練習設計，尚未實施。目標是分清楚「分數整體偏移」和「好框真的排錯」的差別。</p>
+<ol><li><b>先寫判定規則。</b>例如要求召回至少 80%，在達標版本中比較無臉圖誤報率。同時報完整 AP 和各尺寸表現。80% 是教學例子，實際值要依用途決定。</li>
+<li><b>先用開發集選門檻。</b>固定同一骨幹、輸入和 NMS，比較純定位、只做單調分數校準、加入排序。若分數只經嚴格單調變換且候選完整、沒有截斷或分桶影響，理論排序應不變。</li>
+<li><b>所有設定鎖定後再看新來源。</b>固定門檻與事後相同召回率的診斷分開列。每張圖配對比較，保留所有失敗版本。若想判斷線性形式是否受限，再用相同訓練資料和損失比較非線性方法，並額外報告算量。</li></ol>
+<h3>想打開程式，照這個順序讀</h3>
+<p>在本機專案根目錄可以重看第一課。下列指令使用已有環境、研究權重與測試資料，使用臨時名冊，無需打開相機。</p>
+<pre>./face --native demo</pre>
+<p>依序讀 <a href="../app.py">app.py</a> 的 demo、analyze，再讀 <a href="../engine.py">engine.py</a> 的 aligned、<a href="../model.py">model.py</a> 的 scores。要讀論文，從 <a href="robust_ranking_zh.md">中文草稿</a> 第 3 節開始，接著看 <a href="../experiments/robust/learn.py">learn.py</a> 的 pairs、train 和 <a href="../experiments/robust/head.py">head.py</a> 的 compose。最後用 <a href="../reports/robust/comparison.html">完整實驗互動表</a> 查自己關心的對照組。</p>
+<p class="note">只在取得同意的情況下使用個人照片。原生名冊存的是敏感特徵，檔案沒有加密。系統沒有活體檢測，不應單獨用於門禁、身分核實、年齡核驗或醫療判斷。</p>
+<p class="source">本課依 Project G 的 <a href="../README.md">專案說明</a>、程式及報告整理。已完成的實驗以提交 df77131 為準，另附工作區 Colab 試驗設計。手算為教學例子，實測段落使用專案資料。第一課重跑原生示範，歷次成績採用既有報告。課程內文與小實驗可離線使用，原始碼及報告連結需保留專案目錄，論文連結才需連網。</p>
+<div class="route"><a href="#top">回到開頭 ↑</a><a href="#lesson11">重讀結果</a></div>
+</section>
+</main>
+</div>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const write=(id,s)=>{$(id).textContent=s};
+const sign=(n,k=0)=>n===0?(0).toFixed(k):(n>0?"+":"−")+Math.abs(n).toFixed(k);
+const pc=n=>(100*n).toFixed(2)+"%";
+const react=(id,fn)=>{const el=$(id);el.addEventListener("input",()=>fn(el.valueAsNumber));fn(el.valueAsNumber)};
+function choose(id,key,fn){
+  const buttons=Array.from($(id).querySelectorAll("button"));
+  buttons.forEach(b=>b.addEventListener("click",()=>{
+    buttons.forEach(c=>c.setAttribute("aria-pressed",String(b===c)));
+    fn(b.dataset[key]);
+  }));
+}
+const lessons=Array.from(document.querySelectorAll("section"));
+const chapterTitles={0:"基礎",3:"三種任務",7:"研究與實驗",12:"延伸與驗收"};
+$("jump").add(new Option("前往課程","top"));
+lessons.forEach((s,i)=>{
+  const n=String(i+1).padStart(2,"0");
+  if(chapterTitles[i])$("contents").insertAdjacentHTML("beforeend","<h4>"+chapterTitles[i]+"</h4>");
+  $("contents").insertAdjacentHTML("beforeend",'<a href="#'+s.id+'"><b>'+n+'</b>'+s.dataset.menu+'</a>');
+  $("jump").add(new Option(n+"　"+s.dataset.menu,s.id));
+});
+$("jump").onchange=()=>{location.hash=$("jump").value};
+const nav=Array.from($("contents").querySelectorAll("a"));
+let active=-2;
+function update(){
+  const height=document.documentElement.scrollHeight-window.innerHeight;
+  $("progress").style.width=(100*window.scrollY/Math.max(1,height))+"%";
+  const i=lessons.filter(s=>s.getBoundingClientRect().top<135).length-1;
+  if(i===active)return;
+  active=i;
+  nav.forEach((a,j)=>{a.classList.toggle("on",i===j);if(i===j)a.setAttribute("aria-current","location");else a.removeAttribute("aria-current")});
+  $("jump").selectedIndex=i+1;
+  if(i>=0&&nav[i].offsetParent){
+    const box=nav[i].getBoundingClientRect();
+    const rail=$("contents").parentElement;
+    if(box.bottom>window.innerHeight-18)rail.scrollTop+=box.bottom-window.innerHeight+70;
+    if(box.top<18)rail.scrollTop+=box.top-70;
+  }
+}
+window.addEventListener("scroll",update,{passive:true});
+window.addEventListener("resize",update);
+window.addEventListener("load",update);
+function decision(v){
+  write("cutout",v.toFixed(4));
+  document.querySelectorAll(".track u").forEach(el=>el.style.left=(100*v/.6)+"%");
+  let hit=.4502>=v,wrong=.0837>=v;
+  write("known",hit?"認出 Demo":"本人被拒");
+  write("unknown",wrong?"誤認成 Demo":"回報未知");
+  $("decision").classList.toggle("bad",wrong||!hit);
+  write("decision",wrong?"門檻太低，兩個人都被叫成 Demo。":hit?"甲超過或等於門檻，乙低於門檻。這兩次查詢都答對。":"門檻太高，兩人都回報未知，連本人也被擋下。");
+}
+react("cut",decision);
+document.querySelectorAll("[data-cut]").forEach(el=>el.onclick=()=>{$("cut").value=el.dataset.cut;decision(+$("cut").value)});
+function grid(target,values,weight){
+  $(target).innerHTML=values.map((v,i)=>{
+    let x=(i%3)*48+9,y=Math.floor(i/3)*48+3;
+    const fill=weight?(v>0?"var(--wash)":v<0?"var(--sand)":"var(--soft)"):"rgb("+[v,v,v].join(",")+")";
+    const color=weight?"var(--ink)":v>125?"#101010":"#fff";
+    return '<rect x="'+x+'" y="'+y+'" width="45" height="45" rx="4" fill="'+fill+'"/><text x="'+(x+22.5)+'" y="'+(y+28)+'" font-size="15" font-family="monospace" text-anchor="middle" fill="'+color+'">'+v+'</text>';
+  }).join("");
+  $(target).style.maxWidth="174px";
+}
+grid("kernel",[-1,0,1,-1,0,1,-1,0,1],true);
+react("light",v=>{
+  grid("patch",[60,110,v,60,110,v,60,110,v],false);
+  write("lightout",v);
+  write("filtervalue","右欄總和 − 左欄總和 = 3 × "+v+" − 3 × 60 = "+(3*v-180)+"。若再接 ReLU，輸出為 "+Math.max(0,3*v-180)+"。");
+});
+function overlaps(d){
+  write("shiftout",d+" 像素");
+  let svg="",text="";
+  [8,80].forEach((w,i)=>{
+    const size=w+Number($("endpoint").checked),frac=(size-d)/(size+d);
+    const t=68*d/size,x=80+i*160-34-t/2;
+    svg+='<rect x="'+(x+t)+'" y="12" width="'+(68-t)+'" height="68" fill="var(--wash)"/><rect x="'+x+'" y="12" width="68" height="68" stroke="var(--teal)" stroke-width="2" fill="none"/><rect x="'+(x+t)+'" y="12" width="68" height="68" stroke="var(--rust)" stroke-dasharray="4 3" stroke-width="2" fill="none"/><text text-anchor="middle" fill="var(--ink)" x="'+(80+i*160)+'" y="102" font-size="13">寬度欄位 '+w+'</text>';
+    text+='<div class="reading"><b>寬度欄位 '+w+'　'+(size-d)+' / '+(size+d)+'</b><div class="big '+(frac>=.5?"good":"risk")+'">'+frac.toFixed(3)+(frac>=.5?"　達標":"　未達標")+'</div></div>';
+  });
+  $("boxes").innerHTML=svg;$("iouout").innerHTML=text;
+}
+react("shift",overlaps);$("endpoint").onchange=()=>overlaps(+$("shift").value);
+let order=0;
+function pr(t){
+  write("thresholdout",t.toFixed(2));
+  const hits=[[1,0,1],[1,1,0],[0,1,1]][order],scores=[.9,.8,.4];
+  const n=scores.filter(x=>x>=t).length,a=hits.slice(0,n).reduce((s,x)=>s+x,0);
+  let p=hits.map((_,i)=>hits.slice(0,i+1).reduce((sum,x)=>sum+x,0)/(i+1));
+  const ap=hits.reduce((sum,x,i)=>sum+x*.5*Math.max(...p.slice(i)),0);
+  $("ranklist").innerHTML=scores.map((s,i)=>'<div class="reading blockout"><span class="mono">'+(i+1)+'　'+s.toFixed(2)+'</span><b class="'+(hits[i]?"good":"risk")+'">'+(hits[i]?"真臉":"背景")+'</b><span>'+(i<n?"納入":"低於門檻")+'</span></div>').join("");
+  write("prout","命中 "+a+"，誤報 "+(n-a)+"，漏掉 "+(2-a)+"。精確率 "+(n?pc(a/n):"未定義")+"，召回率 "+pc(a/2)+"，F1 "+pc(2*a/(n+2))+"。完整排序的 AP 為 "+pc(ap)+"。");
+}
+react("threshold",pr);choose("order","order",v=>{order=+v;pr(+$("threshold").value)});
+react("theta",v=>{
+  write("angleout",v+"°");$("arrow").setAttribute("transform","rotate("+(-v)+" 155 107)");
+  const c=Math.cos(v*Math.PI/180);
+  write("simout","兩支單位向量的內積 = cos("+v+"°) = "+c.toFixed(3)+"。"+(v===90?"剛好垂直。":v<90?"方向夾角小於直角。":"夾角大於直角，相似度為負。"));
+});
+react("age",v=>{
+  const e=v-60;
+  write("ageout",v+" 歲");
+  write("mae","三張誤差為 +5、−5、"+sign(e)+" 歲。偏差 "+sign(e/3,2)+" 歲，MAE = (5+5+"+Math.abs(e)+") ÷ 3 = "+((10+Math.abs(e))/3).toFixed(2)+" 歲。");
+});
+react("move",v=>{
+  write("moveout",sign(v)+" 格");
+  $("motionbox").setAttribute("transform","translate("+14*v+" 0)");
+  write("geometry","左距 "+(6-v)+"，右距 "+(4+v)+"。新範圍 "+(94+v)+" 到 "+(104+v)+"，中心 "+(99+v)+"，寬度 "+((6-v)+(4+v))+"。");
+});
+const loss=x=>Math.log1p(Math.exp(-x)),px=x=>160+33*x,py=x=>101-22*loss(x);
+const curve=Array.from({length:81},(_,i)=>[px(i/10-4),py(i/10-4)].join(",")).join(" ");
+react("margin",v=>{
+  write("marginout",sign(v,1));
+  $("lossgraph").innerHTML='<path d="M24 101H300M160 10V102" stroke="var(--edge)" fill="none"/><polyline stroke="var(--teal)" stroke-width="2" fill="none" points="'+curve+'"/><circle cx="'+px(v)+'" cy="'+py(v)+'" r="4.5" fill="var(--rust)"/><g font-size="12" fill="var(--ink)"><text x="24" y="119">−4</text><text x="156" y="119">0</text><text x="284" y="119">+4</text><text x="48" y="15">損失</text></g>';
+  write("lossout",(v===0?"平手":v>0?"順序正確":"順序顛倒")+"，損失 "+loss(v).toFixed(3)+"，斜率 "+(-1/(1+Math.exp(v))).toFixed(3)+"。"+(v<0?"分差往正方向走一小步，損失下降較多。":"差距越往正方向拉大，再多加一點分的幫助越小。"));
+});
+const studies = {
+  "wider": {
+    "ap": [
+      0.8559469421441438,
+      0.856218089760026,
+      0.8562258701593041,
+      0.8550273077056552
+    ]
+  },
+  "oi": {
+    "ap": [
+      0.7802011992708529,
+      0.7679452713194497,
+      0.7557214881845863,
+      0.7307566921194937
+    ],
+    "images": 1200,
+    "faces": 1086,
+    "empty": 600,
+    "half": [
+      [
+        929,
+        402,
+        112
+      ],
+      [
+        919,
+        359,
+        72
+      ]
+    ],
+    "recall": [
+      [
+        652,
+        134
+      ],
+      [
+        652,
+        153
+      ]
+    ]
+  },
+  "ufdd": {
+    "ap": [
+      0.7502853510667118,
+      0.7552815228545855,
+      0.7575981305238395,
+      0.7562289937421693
+    ],
+    "images": 1024,
+    "faces": 1602,
+    "empty": 565,
+    "half": [
+      [
+        1003,
+        154,
+        53
+      ],
+      [
+        1009,
+        139,
+        32
+      ]
+    ],
+    "recall": [
+      [
+        962,
+        116
+      ],
+      [
+        962,
+        102
+      ]
+    ]
+  }
+};
+let cohort="oi",mode="half";
+function evidence(){
+  const data=studies[cohort],pair=data[mode];
+  write("population",data.images+" 張圖　·　"+data.faces+" 張真臉　·　"+data.empty+" 張無臉圖");
+  const rows=[
+    ["命中的臉",a=>a[0]],["誤報框",a=>a[1]],["漏掉的臉",a=>data.faces-a[0]],
+    ["精確率",a=>pc(a[0]/(a[0]+a[1]))],["召回率",a=>pc(a[0]/data.faces)]
+  ];
+  if(mode==="half")rows.push(["無臉誤報圖",a=>a[2]+" / "+data.empty]);
+  $("evidence").innerHTML=rows.map(([name,format])=>"<tr><td>"+name+"</td><td>"+format(pair[0])+"</td><td>"+format(pair[1])+"</td></tr>").join("");
+  const diff=(n,unit)=>(n===0?"相同":(n<0?"少":"多")+Math.abs(n)+unit);
+  write("interpret",mode==="half"?"無臉誤報圖"+diff(pair[1][2]-pair[0][2]," 張")+"，全體照片"+diff(pair[1][0]-pair[0][0]," 張真臉被找到")+"。":"同樣找出 "+pair[0][0]+" 張真臉時，新版"+diff(pair[1][1]-pair[0][1]," 個誤報框")+"。");
+}
+choose("cohort","domain",v=>{cohort=v;evidence()});
+choose("criterion","rule",v=>{mode=v;evidence()});
+evidence();
+function gains(i){
+  write("gainlabel","η = "+[0,.075,.15,.3][i].toFixed(3));
+  $("gainrows").innerHTML=[["wider","WIDER Hard"],["oi","Open Images"],["ufdd","UFDD"]].map(([key,label])=>{
+    const ap=studies[key].ap,d=(ap[i]-ap[0])*100;
+    return "<tr><td>"+label+"</td><td>"+(ap[i]*100).toFixed(4)+'%</td><td class="'+(d>=0?"good":"risk")+'">'+sign(d,4)+" 點</td></tr>";
+  }).join("");
+}
+choose("gains","gain",v=>gains(+v));gains(2);
+react("fold",v=>{
+  write("foldout",sign(v,2));
+  const w=.98/(1+.075*2.000001),a=v*v,b=(v-w)**2;
+  $("gateout").classList.toggle("bad",b>a);
+  write("gateout","原先用零預測，平方誤差是 "+a.toFixed(3)+"。用 B 選的權重後，變成 "+b.toFixed(3)+"，"+(b>a?"更差":"更好")+"。");
+});
+const questions=[
+["偵測分數很高，身分分數沒過門檻。該顯示什麼？",["直接報第一名","找到臉，身分未知"],1,"模型認為這裡有臉，但名冊裡沒有足夠相似的候選。",1],
+["權重是 [2,−1]，輸入 [3,4]，偏置 1，輸出是多少？",["3","11","2"],0,"2×3 − 1×4 + 1 = 3。最後還要加偏置。",2],
+["兩個寬 8 的相同方框水平偏 2 格。用連續座標算 IoU。",["0.75","0.50","0.60"],2,"交集寬 6、聯集寬 10，高度相同可以約掉。",4],
+["有 20 張臉，報了 15 個框，12 個命中。召回率是多少？",["80%","60%","75%"],1,"分母是所有真臉，12/20 = 60%。12/15 = 80% 是精確率。",5],
+["三次估齡分別差 −2、+4、−6 歲，MAE 是多少？",["4 歲","−1.33 歲","12 歲"],0,"先取絕對值，再算 (2+4+6)/3。",7],
+["要測新排序單獨有多少用，robust 應該跟誰比？",["雙骨幹融合","原版 stock","只改位置的 motion"],2,"兩版有相同定位權重，差異來自排序和受分數影響的篩框。",10],
+["差值 +0.0279 點，95% 區間從 −0.0211 到 +0.0699。可以怎麼說？",["已穩定領先","點估計上升，方向仍不確定","兩版完全相等"],1,"區間含零，小幅改善與退步都仍然相容。",12],
+["CVRM 在一半位置選到好權重，可以保證什麼？",["該半的最佳化目標不比選零差","另一半一定更準","最終分類一定更好"],0,"零權重是可行解。這個界線只適用於選權重時的目標。",13]
+];
+const correct=new Set();
+questions.forEach(([q,options,answer,why,lesson],i)=>{
+  const group=document.createElement("div");group.className="quiz";
+  group.innerHTML="<b>"+(i+1)+"　"+q+"</b><div>"+options.map(t=>'<button aria-pressed="false">'+t+'</button>').join("")+'</div><p aria-live="polite"></p>';
+  $("quiz").append(group);
+  const buttons=group.querySelectorAll("button");
+  buttons.forEach((b,k)=>b.onclick=()=>{
+    buttons.forEach(c=>c.setAttribute("aria-pressed",String(c===b)));
+    const ok=k===answer;
+    if(ok)correct.add(i);else correct.delete(i);
+    const reply=group.querySelector("p");
+    reply.className=ok?"response":"response bad";
+    reply.innerHTML=(ok?"答對了。":"再想一次。")+why+'　<a href="#lesson'+lesson+'">回第 '+lesson+" 課</a>";
+    write("quizstatus","目前答對 "+correct.size+" / "+questions.length+" 題。"+(correct.size===questions.length?"試著不看筆記，把下面四個問題講給別人聽。":""));
+  });
+});
+</script>
+</body>
+</html>

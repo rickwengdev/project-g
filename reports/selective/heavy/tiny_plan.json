@@ -1,0 +1,20 @@
+{
+  "primary_view_plan": "c6b890d2f2ffbbe5feda13845d998bbdfdfd79f5da0282e15ceac36acf9fcc24",
+  "count": 48,
+  "eligible": 97,
+  "sampling": "Disjoint old WIDER train-dev with between 1 and 50 valid faces under 10 pixels high. First 48 by SHA256(tiny_sensitivity/24122027/image_key).",
+  "scope": "Post hoc conditional sensitivity. Same graph, thresholds, views and NMS as the previous random panel. No generalization or benchmark claims.",
+  "keys_sha256": "b11c30850a11e9460a5051b136a9451e6dbbbf7a2ab563eb4f22ba26dabed489",
+  "targets": [
+    2739,
+    2185,
+    409
+  ],
+  "largest_image_fraction": [
+    0.19167579408543264,
+    0.2402745995423341,
+    0.12224938875305623
+  ],
+  "bootstrap_images": 4000,
+  "views_code": "4c2431eef0bade740058ddb6f1acc3e148ef29deaec76e1d3c99b206769e0fdf"
+}

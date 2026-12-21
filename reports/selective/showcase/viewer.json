@@ -1,0 +1,8 @@
+{
+  "generator_sha": "a579503212f89e93923df5ce444ba1f44fb902ea34de51609f62df12f1656ddb",
+  "template_sha": "6ad2451a3fe1db6853e1251bbd8c5585dd15be4b083fea33cad123c9194e0874",
+  "content_sha": "04c7078cd9b84f7e6fd0f858fcb569b191e0aea30bbacdb9dae67a97e4b199a7",
+  "local_viewer_sha": "079db39bd50ed97d898ad4c430b85036bd53bead01f140357a27b104a472ce24",
+  "examples": 6,
+  "scope": "Local WIDER public development viewer. Source JPEGs from data/val.zip remain local."
+}

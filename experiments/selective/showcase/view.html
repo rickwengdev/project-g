@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Project G · 小臉偵測實驗室</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#132925;background:#f2f4f0;font:15px/1.58 -apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif;letter-spacing:.005em;font-variant-numeric:tabular-nums}
+:root{--line:#d2dcd7;--muted:#516661;--green:#00664e;--text:#112b26;--accent:#b7f06c;--dark:#132822}
+main,header{width:min(1460px,94vw);margin:auto}
+header{height:62px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.id{display:flex;align-items:center;gap:12px;font-weight:700}.id strong{letter-spacing:.11em;font-size:15px}.id small{font-size:13px;font-weight:500;color:var(--muted);padding-left:12px;border-left:1px solid #a9bab3}
+.mark{width:24px;height:24px;position:relative;border:2px solid var(--green);border-radius:7px;transform:rotate(12deg)}.mark:after{content:"";width:9px;height:9px;background:var(--green);border-radius:50%;position:absolute;top:5px;left:5px}
+.stamp,.eyebrow{font-size:11px;letter-spacing:.14em;font-weight:700;color:#47665a}.stamp{display:flex;align-items:center;gap:10px}.stamp:before{content:"";width:7px;height:7px;border-radius:50%;background:#269c69}
+.intro{display:flex;justify-content:space-between;align-items:center;gap:30px;margin:24px 0}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,2.5vw,39px);letter-spacing:-.042em;line-height:1.26;margin-bottom:7px}p,.sub{color:var(--muted);font-size:14px}
+.filter{flex:none}.switch{display:flex;background:#e2e8e3;padding:4px;border-radius:10px;gap:3px}.filter .sub{font-size:12px;display:block;text-align:right;margin-bottom:4px}
+button,select{font:inherit;cursor:pointer;color:inherit;border:0}button{font-weight:580;transition:background .12s;border-radius:7px;background:transparent}button:focus-visible,select:focus-visible,input:focus-visible,canvas:focus-visible{outline:3px solid #39bd95;outline-offset:2px}
+.switch button{padding:5px 14px;font-size:13px;white-space:nowrap}.switch button:hover{background:#d4dfd8}.switch button.on{color:white;background:#145b48;box-shadow:0 1px 4px #1b544927}
+.kpi{display:grid;grid-template-columns:repeat(3,1fr) 1.12fr;margin-bottom:21px;border:1px solid #cddbd3;border-radius:15px;overflow:hidden;background:white}
+.metric{padding:16px 23px;position:relative}.metric+.metric{border-left:1px solid var(--line)}.metric label{display:block;color:var(--muted);font-size:13px}.metric b{display:block;font-size:clamp(21px,2.3vw,36px);line-height:1.24;letter-spacing:-.035em;margin:3px 0;font-weight:640}.metric small{font-size:12px;color:var(--muted);display:block}
+.metric.em{color:#f7fff9;background:#124d3d}.metric.em b{color:var(--accent)}.metric.em label,.metric.em small{color:#c5e5da}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:0;border-radius:17px;overflow:hidden;box-shadow:0 0 0 1px var(--line)}
+.display{background:var(--dark);min-width:0;display:flex;flex-direction:column}.toolbar,.legend{display:flex;align-items:center;flex-wrap:wrap;gap:8px;color:#ebf4ed;font-size:13px;padding:10px 17px}
+.toolbar .name{font-weight:630}.toolbar button{padding:5px 10px;color:#fff;background:#27433a}.toolbar button:hover,.toolbar button.on{background:#4c6e5e}.toolbar .right{margin-left:auto;display:flex;gap:4px}
+#stage{position:relative;min-height:350px;height:clamp(360px,48vh,575px);overflow:hidden;flex:1;background:#08100e}
+canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}canvas.drag{cursor:grabbing}
+.legend{justify-content:space-between;color:#d8ebe1;gap:6px 13px}.lg{display:inline-flex;gap:6px;align-items:center;white-space:nowrap}.sq{width:10px;height:10px;border-radius:2px;border:2px solid var(--c)}.legend label{font-size:12px;cursor:pointer}.legend input{accent-color:#b7f06c;vertical-align:middle}
+aside{background:white;padding:20px 19px;display:flex;flex-direction:column;gap:12px}
+aside h2{font-size:20px;line-height:1.35;letter-spacing:-.015em}aside .sub{font-size:13px}aside .eyebrow{color:#688075}
+.controls{display:flex;gap:12px;align-items:center}select{background:#f3f7f3;border:1px solid #d9e3dd;border-radius:8px;padding:6px 8px;min-width:0;flex:1;font-size:14px}
+#summary{display:grid;gap:12px}.scoreline{display:flex;justify-content:space-between;font-size:13px;align-items:center}.scoreline b{font-weight:650}.bar{background:#e2ebe6;height:7px;border-radius:5px;margin-top:6px;overflow:hidden}.bar i{background:#71978b;height:100%;display:block}.bar.candidate i{background:#10825d}
+.shift{display:grid;grid-template-columns:1fr 1fr;gap:8px}.shift div{background:#e7f5eb;border-radius:10px;padding:9px 12px;color:#055742;font-size:12px}.shift div+div{background:#fceddd;color:#8c4318}.shift strong{display:block;font-size:23px;font-weight:650;line-height:1.35}
+#caption{margin:0;font-size:13px}#caption small{display:block;margin-top:6px;font-size:11px}.guide{border-top:1px solid #dfebe4;padding-top:11px;font-size:12px;color:#61716c;margin-top:auto}
+#strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:18px;margin-bottom:34px}#strip button{padding:5px;min-width:0;background:transparent;position:relative;border:2px solid transparent;text-align:left;border-radius:12px;overflow:hidden}#strip button.on{border-color:#11795b;background:#fff}#strip img{display:block;width:100%;height:76px;border-radius:7px;object-fit:cover}#strip span{display:block;font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-top:5px;padding:0 3px}
+#strip button:hover{background:#e1e9e2}.foot{padding:24px;background:white;border:1px solid var(--line);border-radius:14px;margin-bottom:22px}
+.foot h2{font-size:21px;letter-spacing:-.02em;margin-bottom:6px}.tablebox{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px;min-width:570px}td,th{text-align:right;padding:11px;border-bottom:1px solid #e2e9e4}th{font-size:12px;color:#49605a}td:first-child,th:first-child{text-align:left}tbody tr:last-child td{color:var(--green);font-weight:650;background:#f2f9ee}
+.foot p{margin-top:12px;max-width:99ch}.foot code{font:12px ui-monospace,monospace;word-break:break-all;color:#4e5e57}footer{margin:15px 0 32px;font-size:12px;color:var(--muted)}.hl{font-weight:620;color:var(--green)}
+@media(max-width:960px){.grid{grid-template-columns:1fr 265px}aside{padding:15px}.metric{padding:12px 15px}.intro{gap:16px}.switch button{padding:6px 9px}.legend{justify-content:flex-start}.intro p{font-size:13px}}
+@media(max-width:770px){main,header{width:94vw}.grid{grid-template-columns:1fr}.intro{display:block;margin:21px 0 13px}.filter{margin-top:13px}.filter .sub{text-align:left}.switch button{flex:1}.kpi{grid-template-columns:1fr 1fr;margin-bottom:16px}.metric{padding:10px 12px}.metric:nth-child(3){border-left:0}.metric:nth-child(n+3){border-top:1px solid var(--line)}.metric small{font-size:11px}.metric label{font-size:12px}#stage{min-height:260px;height:45vh;flex:none}.legend,.toolbar{padding:9px}.toolbar .name{font-size:12px}.toolbar button{font-size:12px;padding:5px 8px}.legend{font-size:12px}.id small{display:none}.stamp{letter-spacing:.04em}.foot{padding:15px}#strip{grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0 22px}aside{padding:16px}.guide{margin:0}.foot p{font-size:13px}header{height:52px}.metric b{font-size:25px}}
+</style>
+</head>
+<body>
+<header><div class="id"><i class="mark"></i><strong>PROJECT G</strong><small>多視角人臉偵測</small></div><div class="stamp">WIDER FACE · HARD　公開驗證集</div></header>
+<main>
+<section class="intro"><div><h1>同樣的誤報預算，多找回多少張臉？</h1><p>3,226 張影像，31,958 個有效人臉框。切換誤報預算，觀察不同方法的取捨。</p></div>
+<div class="filter"><span class="sub">平均每張圖容許的誤報數</span><div class="switch" id="budgets"><button data-b="0.01">0.01 次</button><button data-b="0.1" class="on">0.1 次</button><button data-b="1">1 次</button></div></div></section>
+<section class="kpi" id="top"></section>
+<div class="grid">
+<div class="display">
+<div class="toolbar"><span class="name" id="which"></span><div class="right"><button id="whole">全圖</button><button id="focus">關鍵區</button><button id="down" aria-label="縮小">−</button><button id="up" aria-label="放大">＋</button></div></div>
+<div id="stage"><canvas id="pic" tabindex="0" aria-label="偵測差異，拖曳移動或用加減鍵縮放"></canvas></div>
+<div class="legend">
+<span class="lg"><i class="sq" style="--c:#9aff74"></i>動態版找回</span>
+<span class="lg"><i class="sq" style="--c:#ffac59"></i>只在對照命中</span>
+<span class="lg"><i class="sq" style="--c:#bbdcff"></i>共同命中</span>
+<span class="lg"><i class="sq" style="--c:#ff658c"></i>動態版誤報</span>
+<label><input type="checkbox" id="diff"> 只看差異</label></div>
+</div>
+<aside>
+<div><div class="eyebrow" id="case"></div><h2 id="title"></h2><p class="sub" id="count"></p></div>
+<div class="controls"><label for="compare" class="sub">對照</label><select id="compare"><option value="y7">YOLOv7 單次</option><option value="quartet_vote">四路投票</option></select></div>
+<div id="summary"></div>
+<div class="shift"><div>動態版找回<strong id="gained"></strong></div><div>動態版失去<strong id="lost"></strong></div></div>
+<p id="caption"></p><div class="guide">拖曳照片移動，滾輪縮放。綠、橘、藍框畫在有效標註位置，粉框是動態版實際誤報。忽略目標不參與計數。</div>
+</aside>
+</div>
+<nav aria-label="選取場景" id="strip"></nav>
+<div class="foot">
+<h2>把幾何修正和多看幾次的效果分開</h2>
+<p>兩種四路方法使用完全相同的候選框。動態版依人臉尺寸、來源與候選間的一致性，分別調整位置、尺寸和排序。</p>
+<div class="tablebox"><table><thead><tr><th>方法</th><th>Easy</th><th>Medium</th><th>Hard</th><th>Hard · AP75</th><th id="rec"></th></tr></thead><tbody id="rows"></tbody></table></div>
+<p id="context"></p><p>表格前三欄為 AP50。AP75 對定位精度要求更高。上方數字反映所有影像在指定誤報預算的召回率，分數門檻依方法分開設定。</p>
+</div>
+<div class="foot"><h2>如何閱讀這六個例子</h2><p>這六張照片按已知結果挑選，包含明顯找回、變化很小與退步的情形。整體成績由全數 3,226 張影像計算。研究在公開驗證集上探索，還需要新的保留集檢查是否能泛化。</p>
+<p>四路分別使用 YOLOv7 640、SCRFD-10G 1280、SCRFD-34G 640 和 SCRFD-500M 1920。單次對照只使用 YOLOv7 640。每一路先執行偵測和非極大值抑制。門檻作用於整個資料集，每張圖的誤報數可能不同。</p>
+<p><code id="origin"></code></p></div>
+<footer>Project G · 研究用本機檢視器　｜　資料來源 WIDER FACE validation　｜　所有影像與結果均直接取自本機封存檔，無網路連線。</footer>
+</main>
+<script id="data" type="application/json">__MEASUREMENTS__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), data=JSON.parse($("data").textContent), all=data.examples;
+const canvas=$("pic"), ctx=canvas.getContext("2d"), names=data.methods, dyn="quartet_dynamic", fmt=n=>n.toLocaleString("en-US"), pct=n=>(100*n).toFixed(2)+"%", signed=n=>n>0?"+"+fmt(n):fmt(n);
+let budget="0.1", selected=0, compare="y7", mode="whole", image, press=null, pan={x:0,y:0,z:1};
+const wh=()=>[canvas.clientWidth,canvas.clientHeight], current=()=>all[selected], isOn=($el,on)=>{$el.classList.toggle("on",on);$el.setAttribute("aria-pressed",String(on))};
+function setView(what){
+ mode=what;
+ const e=current(), [w,h]=wh(), [iw,ih]=e.wh, [x,y,xw,yh]=what==="focus"?e.focus_xywh:[0,0,iw,ih];
+ pan={x:x+xw/2,y:y+yh/2,z:Math.min(w/xw,h/yh)};
+ paint()
+}
+function paint(){
+ const [w,h]=wh(), [iw,ih]=current().wh;
+ if(!w||!h)return;
+ const dpr=Math.min(window.devicePixelRatio||1,2.5);
+ if(canvas.width!==Math.round(w*dpr)||canvas.height!==Math.round(h*dpr)){canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr)}
+ ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,w,h);
+ let z=pan.z;
+ pan.x=iw*z<w?iw/2:Math.min(iw-w/(2*z),Math.max(w/(2*z),pan.x));
+ pan.y=ih*z<h?ih/2:Math.min(ih-h/(2*z),Math.max(h/(2*z),pan.y));
+ const ox=w/2-pan.x*z,oy=h/2-pan.y*z;
+ if(image&&image.naturalWidth)ctx.drawImage(image,ox,oy,iw*z,ih*z);
+ const e=current(), a=new Set(e.by_budget[budget][compare].tp_gt),b=new Set(e.by_budget[budget][dyn].tp_gt);
+ function box(coords,color,thick,fill){
+   const [x,y,r,s]=coords, left=ox+x*z,top=oy+y*z,width=Math.max(2,r*z),height=Math.max(2,s*z);
+   if(left+width<0||left>w||top+height<0||top>h)return;
+   ctx.lineWidth=thick;ctx.strokeStyle=color;ctx.strokeRect(left,top,width,height);
+   if(fill){ctx.fillStyle=fill;ctx.fillRect(left,top,width,height)}
+ }
+ if(!$("diff").checked)for(const t of e.gt)if(a.has(t.index)&&b.has(t.index))box(t.xywh,"#bbdcffbf",1.1);
+ for(const t of e.gt)if(t.valid&&a.has(t.index)!==b.has(t.index)){
+   const plus=b.has(t.index);
+   box(t.xywh,plus?"#9aff74":"#ffac59",2,plus?"#a0ff6533":"#ff9f3b44");
+ }
+ for(const p of e.pred[dyn])if(p.status==="fp"&&p.xywhscore[4]>data.cutoffs[dyn][budget])box(p.xywhscore,"#ff658c",2);
+ isOn($("whole"),mode==="whole");isOn($("focus"),mode==="focus")
+}
+function zoom(d,x,y){
+ const [w,h]=wh(),e=current(),start=pan.z,min=Math.min(w/e.wh[0],h/e.wh[1]),scale=Math.min(15*min,Math.max(min,start*d));
+ pan.x+=((x??w/2)-w/2)*(1/start-1/scale);
+ pan.y+=((y??h/2)-h/2)*(1/start-1/scale);pan.z=scale;mode=scale===min?"whole":"custom";paint()
+}
+function update(){
+ const e=current(), a=e.by_budget[budget][compare], b=e.by_budget[budget][dyn],aa=new Set(a.tp_gt),bb=new Set(b.tp_gt);
+ for(const c of $("budgets").children)isOn(c,c.dataset.b===budget);
+ for(const c of $("strip").children)isOn(c,Number(c.dataset.n)===selected);
+ const base=data.summary[compare].totals[budget],now=data.summary[dyn].totals[budget];
+ $("top").innerHTML=names.map((m)=>{const t=data.summary[m].totals[budget];return '<div class="metric"><label>'+data.summary[m].name+'</label><b>'+pct(t.recall)+'</b><small>找到 '+fmt(t.tp)+' 張臉 · 誤報 '+fmt(t.fp)+'</small></div>'}).join("")+'<div class="metric em"><label>動態版相對'+data.summary[compare].name+'</label><b>'+signed(now.tp-base.tp)+' 張</b><small>召回率 '+signed(+((now.recall-base.recall)*100).toFixed(3))+' 個百分點</small></div>';
+ $("which").textContent="範例 "+(selected+1)+" / "+all.length;
+ $("case").textContent="本圖實測 · "+(budget==="1"?"每圖平均 1 次":"平均 "+(budget==="0.1"?"10":"100")+" 張圖 1 次")+"誤報";
+ $("title").textContent=e.title;$("count").textContent=e.valid_faces+" 張有效臉 · "+e.tiny_faces+" 張短邊小於 16 像素";
+ $("summary").innerHTML=[[compare,a],[dyn,b]].map(([key,v],i)=>'<div><div class="scoreline"><b>'+data.summary[key].name+'</b><span>'+v.tp+' 命中 · '+v.fp+' 誤報</span></div><div class="bar '+(i?"candidate":"")+'"><i style="width:'+100*v.tp/e.valid_faces+'%"></i></div></div>').join("");
+ $("gained").textContent=[...bb].filter(j=>!aa.has(j)).length;$("lost").textContent=[...aa].filter(j=>!bb.has(j)).length;
+ $("caption").textContent=budget==="0.1"?e.caption:"這張圖在目前預算下，動態版相對所選對照淨變化 "+signed(b.tp-a.tp)+" 張。各模型皆依全資料集設定門檻。";
+ const sub=document.createElement("small");sub.textContent="對照與動態版的分數門檻分別為 "+data.cutoffs[compare][budget].toFixed(4)+" 和 "+data.cutoffs[dyn][budget].toFixed(4)+"。";$("caption").append(sub);
+ $("origin").textContent=e.id;$("rec").textContent="召回 · "+budget+" FPPI";
+ $("rows").innerHTML=names.map(k=>{const p=data.summary[k];return "<tr><td>"+p.name+"</td>"+[p.ap.easy,p.ap.medium,p.ap.hard,p.strict.hard,p.totals[budget].recall].map(v=>"<td>"+pct(v)+"</td>").join("")+"</tr>"}).join("");
+ const d=now.tp-data.summary.quartet_vote.totals[budget].tp;
+ $("context").textContent="在目前誤報預算下，動態版相對四路投票"+(d===0?"命中數相同":(d>0?"多":"少")+"找回 "+fmt(Math.abs(d))+" 張臉")+"。固定候選來源後，差異來自分組、幾何修正和分數排序。";
+ paint()
+}
+function show(i){
+ selected=i;const img=new Image();image=img;
+ img.onload=()=>{if(img===image)setView("whole")};img.src=current().src;update()
+}
+for(const [n,e] of all.entries()){
+ const btn=document.createElement("button"),img=new Image(),title=document.createElement("span");
+ title.textContent=e.title;btn.dataset.n=String(n);img.src=e.src;img.alt="";btn.append(img,title);btn.onclick=()=>show(n);$("strip").append(btn)
+}
+for(const b of $("budgets").children)b.onclick=()=>{budget=b.dataset.b;update()};
+$("compare").onchange=e=>{compare=e.target.value;update()};
+$("diff").onchange=paint;
+$("focus").onclick=()=>setView("focus");$("whole").onclick=()=>setView("whole");$("up").onclick=()=>zoom(1.6);$("down").onclick=()=>zoom(1/1.6);
+canvas.onwheel=e=>{e.preventDefault();const b=canvas.getBoundingClientRect();zoom(Math.exp(-e.deltaY*.0017),e.clientX-b.left,e.clientY-b.top)};
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);press=[e.clientX,e.clientY,pan.x,pan.y];canvas.classList.add("drag")};
+canvas.onpointermove=e=>{if(!press)return;pan.x=press[2]+(press[0]-e.clientX)/pan.z;pan.y=press[3]+(press[1]-e.clientY)/pan.z;mode="custom";paint()};
+canvas.onlostpointercapture=()=>{press=null;canvas.classList.remove("drag")};canvas.ondblclick=()=>setView(mode==="whole"?"focus":"whole");
+canvas.onkeydown=e=>{if(e.key==="+"||e.key==="=")zoom(1.6);if(e.key==="-")zoom(1/1.6);if(e.key==="0")setView("whole")};
+new ResizeObserver(()=>setView(mode==="focus"?"focus":"whole")).observe($("stage"));show(0)
+</script>
+</body></html>

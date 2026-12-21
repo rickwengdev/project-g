@@ -1,0 +1,147 @@
+{
+  "scope": "Exploratory, old WIDER training development sample only. No validation, test or blind images.",
+  "heavy_lock": "aed5bce87fd1ce4bd4654b5e53433f9de9bcf37347aa00cb05c03e3195b0ff17",
+  "sources": {
+    "m6l": "d6e3bbf180590539d1664d97bf3a2105cdbc22c0a56a1cfa492cd519f248ae3d",
+    "y7": "dfc48fa65e6b8f1ce645f2dc9080bfd993b5df1d5c0708cad057cf632190061d"
+  },
+  "seed": 24122027,
+  "sampling": "first 64 by SHA256(views/24122027/image_key) on old WIDER train-dev list",
+  "count": 64,
+  "keys_sha256": "6d892cde2f4aa09abdafa3342ee3fb7a079507a0ff62a5110fa26fc99e83c650",
+  "graphs": [
+    [
+      640,
+      640,
+      [
+        "s640",
+        "f640",
+        "tile2",
+        "tile3"
+      ]
+    ],
+    [
+      960,
+      960,
+      [
+        "s960"
+      ]
+    ],
+    [
+      1280,
+      1280,
+      [
+        "s1280",
+        "f1280"
+      ]
+    ],
+    [
+      960,
+      1280,
+      [
+        "landscape"
+      ]
+    ],
+    [
+      1280,
+      960,
+      [
+        "portrait"
+      ]
+    ],
+    [
+      1600,
+      1600,
+      [
+        "s1600"
+      ]
+    ]
+  ],
+  "controls": {
+    "s640": [
+      "s640"
+    ],
+    "s640_mirror": [
+      "s640",
+      "f640"
+    ],
+    "s960": [
+      "s960"
+    ],
+    "rect1280": [
+      "rect1280"
+    ],
+    "s1280": [
+      "s1280"
+    ],
+    "tile2": [
+      "tile2"
+    ],
+    "s640_s960": [
+      "s640",
+      "s960"
+    ],
+    "s640_rect1280": [
+      "s640",
+      "rect1280"
+    ],
+    "s640_s1280": [
+      "s640",
+      "s1280"
+    ],
+    "s640_tile2": [
+      "s640",
+      "tile2"
+    ],
+    "s1600": [
+      "s1600"
+    ],
+    "s640_s960_s1280": [
+      "s640",
+      "s960",
+      "s1280"
+    ],
+    "s640_s1600": [
+      "s640",
+      "s1600"
+    ],
+    "s1280_mirror": [
+      "s1280",
+      "f1280"
+    ],
+    "tile2_s1280": [
+      "tile2",
+      "s1280"
+    ],
+    "tile3": [
+      "tile3"
+    ],
+    "s640_tile3": [
+      "s640",
+      "tile3"
+    ],
+    "all_views": [
+      "s640",
+      "f640",
+      "s960",
+      "rect1280",
+      "s1280",
+      "f1280",
+      "s1600",
+      "tile2",
+      "tile3"
+    ]
+  },
+  "overlap": 0.25,
+  "proposal_floor": 0.005,
+  "primary_floor": 0.05,
+  "topk": 5000,
+  "nms": 0.4,
+  "maximum": 750,
+  "display": 0.5,
+  "bootstrap_images": 4000,
+  "strata": "all valid, height <20, height <10 in source pixels",
+  "protocol": "Letterbox centered 114, RGB/255. No score fitting. Project all boxes into original image pixels and run a single common greedy NMS.",
+  "cost": "Two floating operations per convolutional MAC. Includes transposed convolutions, excludes other ops, preprocessing and NMS.",
+  "coverage": "Before NMS, at least one candidate at inclusive IoU >=0.5 per GT, no one-to-one constraint. Report separately from post-NMS recall."
+}

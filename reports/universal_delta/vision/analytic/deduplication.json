@@ -1,0 +1,2414 @@
+{
+  "program": "ccd5e86341b7569af91089de146f97b31a8654ff51a902b94dffa4f36700b522",
+  "csv": "cab02c85793ada93d89d29f1fcaf5fe03c6d18b9f9087080eb3ab611a1c3bb33",
+  "inventory": {
+    "digests": 80736,
+    "total": 87703,
+    "multi_label": 657,
+    "largest_group": 259,
+    "conflict_rows": {
+      "threshold": 0,
+      "r": 184,
+      "sketch": 1581
+    },
+    "kept": {
+      "all": {
+        "threshold": 6814,
+        "r": 30000,
+        "sketch": 50889
+      },
+      "unique_only": {
+        "threshold": 6814,
+        "r": 25283,
+        "sketch": 42485
+      },
+      "drop_conflicts_collapse": {
+        "threshold": 6814,
+        "r": 29769,
+        "sketch": 43496
+      }
+    },
+    "categories": {
+      "all": {
+        "threshold": 999,
+        "r": 200,
+        "sketch": 1000
+      },
+      "unique_only": {
+        "threshold": 999,
+        "r": 200,
+        "sketch": 976
+      },
+      "drop_conflicts_collapse": {
+        "threshold": 999,
+        "r": 200,
+        "sketch": 998
+      }
+    }
+  },
+  "scope": "Supplement after discovering exact pixel repeats across and within public evaluation datasets. Unique_only removes every row in any repeat group. Drop_conflicts_collapse removes all conflicting groups, otherwise takes one copy in fixed threshold, R, sketch order. The observed labels are only used to describe duplicates in unique_only; the removal rule itself is pixel-only. Paired resampling by category, fixed network set. No new blind data or near-duplicate guarantee.",
+  "arms": {
+    "8": {
+      "all": {
+        "mean": {
+          "original": 42.412529318356164,
+          "naive": 37.24520521027915,
+          "analytic": 40.614432727637194,
+          "linear": 36.666880870616765,
+          "spatial": 40.62304874344189,
+          "diag": 37.24520521027915,
+          "mean_diag": 39.302138784571554,
+          "ols": 37.859397149731485,
+          "ridge": 38.08736722556653,
+          "ridge10": 39.330439951579805,
+          "blend": 40.22971322111572,
+          "energy_naive": 37.11682453965029,
+          "energy_ols": 38.61809836891575,
+          "energy_ridge": 38.66826402549366,
+          "energy_analytic": 40.16065089833184,
+          "obs_ols": 38.83052474620607,
+          "obs_ridge": 38.86290087466449
+        },
+        "main": "analytic",
+        "contrasts": {
+          "naive": {
+            "advantage_pp": 3.3692275173580413,
+            "ci95": [
+              3.171176841280834,
+              3.5683308602845454
+            ],
+            "lower4": 3.1423912800818905,
+            "models": {
+              "mobilenet_v3_large": 1.8997099908216626,
+              "mobilenet_v3_small": 8.071562483518157,
+              "efficientnet_b0": 1.1612732091854099,
+              "efficientnet_b1": 0.25671934016994413,
+              "resnet50": 10.89940311012878,
+              "resnet101": 4.503225457202078,
+              "convnext_tiny": 0.03592695139398927,
+              "convnext_small": 0.1259995964443661
+            },
+            "wins": 8,
+            "cells": 23,
+            "negative_cells": 1
+          },
+          "ols": {
+            "advantage_pp": 2.7550355779057085,
+            "ci95": [
+              2.5284130664645863,
+              2.98500535016101
+            ],
+            "lower4": 2.497878508750291,
+            "models": {
+              "mobilenet_v3_large": 5.928212989310701,
+              "mobilenet_v3_small": 3.4080469279880496,
+              "efficientnet_b0": 6.56536326788499,
+              "efficientnet_b1": 3.110454101671536,
+              "resnet50": 1.2902527979440777,
+              "resnet101": 0.9138307719007557,
+              "convnext_tiny": 0.15204635216609574,
+              "convnext_small": 0.6720774143794941
+            },
+            "wins": 8,
+            "cells": 23,
+            "negative_cells": 1
+          },
+          "energy_ols": {
+            "advantage_pp": 1.996334358721441,
+            "ci95": [
+              1.6898832103754182,
+              2.3061369072322795
+            ],
+            "lower4": 1.6451481909525056,
+            "models": {
+              "mobilenet_v3_large": 5.1585623771941265,
+              "mobilenet_v3_small": 4.084631468977044,
+              "efficientnet_b0": 3.4312932366217126,
+              "efficientnet_b1": 2.214427813020741,
+              "resnet50": -0.19185278888798507,
+              "resnet101": 0.030336138572124582,
+              "convnext_tiny": 0.7967095803659276,
+              "convnext_small": 0.44656704390786217
+            },
+            "wins": 7,
+            "cells": 21,
+            "negative_cells": 3
+          },
+          "linear": {
+            "advantage_pp": 3.9475518570204287,
+            "ci95": [
+              3.75911339871234,
+              4.137194036544131
+            ],
+            "lower4": 3.7314261996065934,
+            "models": {
+              "mobilenet_v3_large": -0.359552239375855,
+              "mobilenet_v3_small": 3.2256128495193046,
+              "efficientnet_b0": 1.2563740990059244,
+              "efficientnet_b1": 0.3755211702719521,
+              "resnet50": -0.13329658413164935,
+              "resnet101": 0.10342556020619753,
+              "convnext_tiny": 11.62547232197634,
+              "convnext_small": 15.486857678691244
+            },
+            "wins": 6,
+            "cells": 17,
+            "negative_cells": 6
+          },
+          "ridge10": {
+            "advantage_pp": 1.2839927760573886,
+            "ci95": [
+              1.0775104918830958,
+              1.488339493452157
+            ],
+            "lower4": 1.0489846449444502,
+            "models": {
+              "mobilenet_v3_large": 1.554566214448613,
+              "mobilenet_v3_small": 3.021164819265927,
+              "efficientnet_b0": 2.2326105807820156,
+              "efficientnet_b1": 0.9289385046177188,
+              "resnet50": 1.3789652909340688,
+              "resnet101": 0.8545694354878961,
+              "convnext_tiny": 0.10563049062034224,
+              "convnext_small": 0.19549687230257717
+            },
+            "wins": 8,
+            "cells": 23,
+            "negative_cells": 1
+          },
+          "obs_ridge": {
+            "advantage_pp": 1.751531852972704,
+            "ci95": [
+              1.4455835027487562,
+              2.0642626303876384
+            ],
+            "lower4": 1.405768043348954,
+            "models": {
+              "mobilenet_v3_large": 5.155453249308692,
+              "mobilenet_v3_small": 2.7735685773458094,
+              "efficientnet_b0": 3.0238168271565655,
+              "efficientnet_b1": 1.7439716367205946,
+              "resnet50": -0.08270779067407119,
+              "resnet101": 0.2810344623999086,
+              "convnext_tiny": 0.6755851072038581,
+              "convnext_small": 0.44153275432029204
+            },
+            "wins": 7,
+            "cells": 20,
+            "negative_cells": 4
+          },
+          "mean_diag": {
+            "advantage_pp": 1.3122939430656402,
+            "ci95": [
+              1.2001074926898743,
+              1.4269981897668238
+            ],
+            "lower4": 1.1841942050482495,
+            "models": {
+              "mobilenet_v3_large": 1.783359230632989,
+              "mobilenet_v3_small": 4.835313968957642,
+              "efficientnet_b0": 0.7776376355567507,
+              "efficientnet_b1": 0.12443652271573313,
+              "resnet50": 1.6650131052818082,
+              "resnet101": 1.0949828177689298,
+              "convnext_tiny": -0.04619970225543568,
+              "convnext_small": 0.2638079658667394
+            },
+            "wins": 7,
+            "cells": 21,
+            "negative_cells": 2
+          },
+          "spatial": {
+            "advantage_pp": -0.008616015804697952,
+            "ci95": [
+              -0.02378536585138562,
+              0.006376074708095734
+            ],
+            "lower4": -0.026184050776065247,
+            "models": {
+              "mobilenet_v3_large": -0.0005639074309939929,
+              "mobilenet_v3_small": -0.08717758477342841,
+              "efficientnet_b0": 0.012918182131926415,
+              "efficientnet_b1": 0.005895183634969214,
+              "resnet50": 0.0,
+              "resnet101": 0.0,
+              "convnext_tiny": 0.0,
+              "convnext_small": 0.0
+            },
+            "wins": 2,
+            "cells": 4,
+            "negative_cells": 6
+          },
+          "original": {
+            "advantage_pp": -1.7980965907189699,
+            "ci95": [
+              -1.9637682170503572,
+              -1.6377072979847598
+            ],
+            "lower4": -1.9884772075688044,
+            "models": {
+              "mobilenet_v3_large": -6.528616872334705,
+              "mobilenet_v3_small": -3.446024904110299,
+              "efficientnet_b0": -1.5409421095216445,
+              "efficientnet_b1": -1.2839938982821053,
+              "resnet50": -0.8728201321526612,
+              "resnet101": -0.5893476157504338,
+              "convnext_tiny": -0.46322789915735996,
+              "convnext_small": 0.34020070555752824
+            },
+            "wins": 1,
+            "cells": 4,
+            "negative_cells": 20
+          }
+        },
+        "panels": {
+          "threshold": {
+            "original": 74.59091576166716,
+            "naive": 67.12833871441151,
+            "analytic": 71.70531259172293,
+            "linear": 67.26959201643676,
+            "spatial": 71.71448488406223,
+            "diag": 67.12833871441151,
+            "mean_diag": 69.55899618432639,
+            "ols": 67.673172879366,
+            "ridge": 68.0198855297916,
+            "ridge10": 70.02311417669503,
+            "blend": 71.27054593484004,
+            "energy_naive": 65.98547108893453,
+            "energy_ols": 68.73348987378925,
+            "energy_ridge": 68.81053712943938,
+            "energy_analytic": 71.2356912239507,
+            "obs_ols": 69.12606398591134,
+            "obs_ridge": 69.16642207220428
+          },
+          "r": {
+            "original": 26.011250000000004,
+            "naive": 22.435,
+            "analytic": 25.03875,
+            "linear": 21.40375,
+            "spatial": 25.051250000000003,
+            "diag": 22.435,
+            "mean_diag": 24.285,
+            "ols": 22.743333333333336,
+            "ridge": 22.904166666666665,
+            "ridge10": 23.668749999999996,
+            "blend": 24.512916666666662,
+            "energy_naive": 22.357083333333332,
+            "energy_ols": 23.417500000000004,
+            "energy_ridge": 23.46,
+            "energy_analytic": 24.5,
+            "obs_ols": 23.561249999999998,
+            "obs_ridge": 23.581666666666667
+          },
+          "sketch": {
+            "original": 26.635422193401325,
+            "naive": 22.172276916425947,
+            "analytic": 25.099235591188666,
+            "linear": 21.32730059541355,
+            "spatial": 25.103411346263435,
+            "diag": 22.172276916425947,
+            "mean_diag": 24.062420169388275,
+            "ols": 23.161685236495117,
+            "ridge": 23.33804948024131,
+            "ridge10": 24.29945567804437,
+            "blend": 24.90567706184048,
+            "energy_naive": 23.007919196682977,
+            "energy_ols": 23.70330523295801,
+            "energy_ridge": 23.7342549470416,
+            "energy_analytic": 24.746261471044825,
+            "obs_ols": 23.804260252706875,
+            "obs_ridge": 23.84061388512252
+          }
+        }
+      },
+      "unique_only": {
+        "mean": {
+          "original": 42.29730529741036,
+          "naive": 37.14915034893827,
+          "analytic": 40.52306345183506,
+          "linear": 36.584952404612416,
+          "spatial": 40.533261955364914,
+          "diag": 37.14915034893827,
+          "mean_diag": 39.217329042704584,
+          "ols": 37.74790970193226,
+          "ridge": 37.97622602450578,
+          "ridge10": 39.24436453918947,
+          "blend": 40.13706724040801,
+          "energy_naive": 37.0130010864692,
+          "energy_ols": 38.53431556661326,
+          "energy_ridge": 38.58568896857415,
+          "energy_analytic": 40.06682723836399,
+          "obs_ols": 38.75155642675074,
+          "obs_ridge": 38.786912786991316
+        },
+        "main": "analytic",
+        "contrasts": {
+          "naive": {
+            "advantage_pp": 3.373913102896786,
+            "ci95": [
+              3.1773327975230297,
+              3.570377181966307
+            ],
+            "lower4": 3.1523134821377288,
+            "models": {
+              "mobilenet_v3_large": 1.9494296182227089,
+              "mobilenet_v3_small": 8.127143057412557,
+              "efficientnet_b0": 1.110794029395585,
+              "efficientnet_b1": 0.24814329384429357,
+              "resnet50": 10.852127706704529,
+              "resnet101": 4.562887198133396,
+              "convnext_tiny": 0.02913043389466452,
+              "convnext_small": 0.11164948556653798
+            },
+            "wins": 8,
+            "cells": 22,
+            "negative_cells": 2
+          },
+          "ols": {
+            "advantage_pp": 2.775153749902799,
+            "ci95": [
+              2.5462682064037803,
+              3.006469521765044
+            ],
+            "lower4": 2.5163289191779548,
+            "models": {
+              "mobilenet_v3_large": 6.106394858438907,
+              "mobilenet_v3_small": 3.3759956029522584,
+              "efficientnet_b0": 6.535003825629836,
+              "efficientnet_b1": 3.1614531859366792,
+              "resnet50": 1.2727600942411783,
+              "resnet101": 0.9340790942826231,
+              "convnext_tiny": 0.18946600723993612,
+              "convnext_small": 0.6260773305009408
+            },
+            "wins": 8,
+            "cells": 23,
+            "negative_cells": 1
+          },
+          "energy_ols": {
+            "advantage_pp": 1.9887478852217981,
+            "ci95": [
+              1.685659024613985,
+              2.2916417375461964
+            ],
+            "lower4": 1.6464980726849454,
+            "models": {
+              "mobilenet_v3_large": 5.1905201995291215,
+              "mobilenet_v3_small": 3.9227371481359263,
+              "efficientnet_b0": 3.387512119578851,
+              "efficientnet_b1": 2.2416574789009545,
+              "resnet50": -0.16248160129909905,
+              "resnet101": 0.026357844506961214,
+              "convnext_tiny": 0.8482949926430621,
+              "convnext_small": 0.45538489977860763
+            },
+            "wins": 7,
+            "cells": 21,
+            "negative_cells": 3
+          },
+          "linear": {
+            "advantage_pp": 3.938111047222641,
+            "ci95": [
+              3.7507127906396427,
+              4.127397297454739
+            ],
+            "lower4": 3.724555224513253,
+            "models": {
+              "mobilenet_v3_large": -0.3306468869160817,
+              "mobilenet_v3_small": 3.233567014385727,
+              "efficientnet_b0": 1.2223998562631948,
+              "efficientnet_b1": 0.38813434435169114,
+              "resnet50": -0.14625972951971988,
+              "resnet101": 0.0970681339203665,
+              "convnext_tiny": 11.637542327937453,
+              "convnext_small": 15.403083317358444
+            },
+            "wins": 6,
+            "cells": 17,
+            "negative_cells": 6
+          },
+          "ridge10": {
+            "advantage_pp": 1.2786989126455879,
+            "ci95": [
+              1.0770031245417222,
+              1.4823657883513772
+            ],
+            "lower4": 1.048857628004777,
+            "models": {
+              "mobilenet_v3_large": 1.5899634490845145,
+              "mobilenet_v3_small": 2.9790302304979583,
+              "efficientnet_b0": 2.1516353082883626,
+              "efficientnet_b1": 0.9411676613628686,
+              "resnet50": 1.3978593769564043,
+              "resnet101": 0.8646454314915673,
+              "convnext_tiny": 0.12511599583428534,
+              "convnext_small": 0.18017384764874578
+            },
+            "wins": 8,
+            "cells": 23,
+            "negative_cells": 1
+          },
+          "obs_ridge": {
+            "advantage_pp": 1.7361506648437413,
+            "ci95": [
+              1.4362353861758732,
+              2.0416808338715087
+            ],
+            "lower4": 1.3945270899384794,
+            "models": {
+              "mobilenet_v3_large": 5.14082664218013,
+              "mobilenet_v3_small": 2.660091511961472,
+              "efficientnet_b0": 2.9233290904725138,
+              "efficientnet_b1": 1.7710086796394648,
+              "resnet50": -0.0656380263774281,
+              "resnet101": 0.2854574204606166,
+              "convnext_tiny": 0.740570863164308,
+              "convnext_small": 0.43355913724888495
+            },
+            "wins": 7,
+            "cells": 20,
+            "negative_cells": 4
+          },
+          "mean_diag": {
+            "advantage_pp": 1.3057344091304728,
+            "ci95": [
+              1.1920730965209623,
+              1.4201000783591864
+            ],
+            "lower4": 1.1772973383244631,
+            "models": {
+              "mobilenet_v3_large": 1.8261727473734801,
+              "mobilenet_v3_small": 4.817914015775635,
+              "efficientnet_b0": 0.7253532163906442,
+              "efficientnet_b1": 0.11409516645873197,
+              "resnet50": 1.6154503173892607,
+              "resnet101": 1.103524241663841,
+              "convnext_tiny": -0.046858819348301495,
+              "convnext_small": 0.29022438734049416
+            },
+            "wins": 7,
+            "cells": 22,
+            "negative_cells": 2
+          },
+          "spatial": {
+            "advantage_pp": -0.01019850352985685,
+            "ci95": [
+              -0.025650469232432725,
+              0.00505810611467988
+            ],
+            "lower4": -0.027881831368642727,
+            "models": {
+              "mobilenet_v3_large": 0.003989380126128594,
+              "mobilenet_v3_small": -0.09404277791612614,
+              "efficientnet_b0": 0.0014040537926618413,
+              "efficientnet_b1": 0.007061315758498665,
+              "resnet50": 0.0,
+              "resnet101": 0.0,
+              "convnext_tiny": 0.0,
+              "convnext_small": 0.0
+            },
+            "wins": 3,
+            "cells": 3,
+            "negative_cells": 7
+          },
+          "original": {
+            "advantage_pp": -1.774241845575304,
+            "ci95": [
+              -1.9423907329157994,
+              -1.6156534385877623
+            ],
+            "lower4": -1.962168551314239,
+            "models": {
+              "mobilenet_v3_large": -6.456149216360732,
+              "mobilenet_v3_small": -3.3681982408151576,
+              "efficientnet_b0": -1.5830725803954167,
+              "efficientnet_b1": -1.2808081990660014,
+              "resnet50": -0.8282664103133328,
+              "resnet101": -0.618736001039565,
+              "convnext_tiny": -0.4149177809725728,
+              "convnext_small": 0.35621366436036084
+            },
+            "wins": 1,
+            "cells": 4,
+            "negative_cells": 20
+          }
+        },
+        "panels": {
+          "threshold": {
+            "original": 74.59091576166716,
+            "naive": 67.12833871441151,
+            "analytic": 71.70531259172293,
+            "linear": 67.26959201643676,
+            "spatial": 71.71448488406223,
+            "diag": 67.12833871441151,
+            "mean_diag": 69.55899618432639,
+            "ols": 67.673172879366,
+            "ridge": 68.0198855297916,
+            "ridge10": 70.02311417669503,
+            "blend": 71.27054593484004,
+            "energy_naive": 65.98547108893453,
+            "energy_ols": 68.73348987378925,
+            "energy_ridge": 68.81053712943938,
+            "energy_analytic": 71.2356912239507,
+            "obs_ols": 69.12606398591134,
+            "obs_ridge": 69.16642207220428
+          },
+          "r": {
+            "original": 24.99901119329194,
+            "naive": 21.65140608313887,
+            "analytic": 24.14715421429419,
+            "linear": 20.658149744887872,
+            "spatial": 24.164458331685324,
+            "diag": 21.65140608313887,
+            "mean_diag": 23.45400071194083,
+            "ols": 21.8704267689752,
+            "ridge": 22.02418621207926,
+            "ridge10": 22.80089388126409,
+            "blend": 23.61517620535538,
+            "energy_naive": 21.476387295811417,
+            "energy_ols": 22.580884388719692,
+            "energy_ridge": 22.627358303998733,
+            "energy_analytic": 23.600838508088444,
+            "obs_ols": 22.72969979828343,
+            "obs_ridge": 22.753925562631018
+          },
+          "sketch": {
+            "original": 27.30198893727198,
+            "naive": 22.667706249264448,
+            "analytic": 25.71672354948805,
+            "linear": 21.82711545251265,
+            "spatial": 25.72084265034718,
+            "diag": 22.667706249264448,
+            "mean_diag": 24.638990231846535,
+            "ols": 23.700129457455574,
+            "ridge": 23.88460633164646,
+            "ridge10": 24.909085559609274,
+            "blend": 25.5254795810286,
+            "energy_naive": 23.57714487466164,
+            "energy_ols": 24.288572437330824,
+            "energy_ridge": 24.31917147228434,
+            "energy_analytic": 25.363951983052843,
+            "obs_ols": 24.398905496057434,
+            "obs_ridge": 24.440390726138638
+          }
+        }
+      },
+      "drop_conflicts_collapse": {
+        "mean": {
+          "original": 42.531058559991514,
+          "naive": 37.323673662802484,
+          "analytic": 40.7222788987502,
+          "linear": 36.75357346334979,
+          "spatial": 40.73144376399028,
+          "diag": 37.323673662802484,
+          "mean_diag": 39.39965783501729,
+          "ols": 37.95203260710658,
+          "ridge": 38.18161270953329,
+          "ridge10": 39.44457689734704,
+          "blend": 40.34207781073511,
+          "energy_naive": 37.219711002507054,
+          "energy_ols": 38.722487801056694,
+          "energy_ridge": 38.77255683410711,
+          "energy_analytic": 40.26781863326885,
+          "obs_ols": 38.93912660082226,
+          "obs_ridge": 38.97332037788065
+        },
+        "main": "analytic",
+        "contrasts": {
+          "naive": {
+            "advantage_pp": 3.398605235947713,
+            "ci95": [
+              3.2038045567497444,
+              3.593724750227844
+            ],
+            "lower4": 3.1767638204943127,
+            "models": {
+              "mobilenet_v3_large": 1.9426177830908529,
+              "mobilenet_v3_small": 8.1324356682283,
+              "efficientnet_b0": 1.145367964903592,
+              "efficientnet_b1": 0.25568979774226364,
+              "resnet50": 10.993592544829035,
+              "resnet101": 4.565066646616579,
+              "convnext_tiny": 0.03802395233740441,
+              "convnext_small": 0.11604752983370759
+            },
+            "wins": 8,
+            "cells": 23,
+            "negative_cells": 1
+          },
+          "ols": {
+            "advantage_pp": 2.770246291643616,
+            "ci95": [
+              2.5444508663580985,
+              2.998459818506036
+            ],
+            "lower4": 2.515024690736747,
+            "models": {
+              "mobilenet_v3_large": 6.016217112897966,
+              "mobilenet_v3_small": 3.369274372765531,
+              "efficientnet_b0": 6.609591014992553,
+              "efficientnet_b1": 3.155677751789945,
+              "resnet50": 1.2822995568867697,
+              "resnet101": 0.9036951228016576,
+              "convnext_tiny": 0.15912114238155084,
+              "convnext_small": 0.6660942586330023
+            },
+            "wins": 8,
+            "cells": 23,
+            "negative_cells": 1
+          },
+          "energy_ols": {
+            "advantage_pp": 1.9997910976935032,
+            "ci95": [
+              1.696057921409046,
+              2.304561232713278
+            ],
+            "lower4": 1.6561744600546962,
+            "models": {
+              "mobilenet_v3_large": 5.228917190706127,
+              "mobilenet_v3_small": 4.046931241157001,
+              "efficientnet_b0": 3.4200075103423586,
+              "efficientnet_b1": 2.223846732493641,
+              "resnet50": -0.1772964683944025,
+              "resnet101": 0.01678428481352512,
+              "convnext_tiny": 0.8001226424359942,
+              "convnext_small": 0.4390156479938412
+            },
+            "wins": 7,
+            "cells": 21,
+            "negative_cells": 3
+          },
+          "linear": {
+            "advantage_pp": 3.968705435400409,
+            "ci95": [
+              3.7832189809137615,
+              4.157505772152471
+            ],
+            "lower4": 3.755844265970398,
+            "models": {
+              "mobilenet_v3_large": -0.3473374413937229,
+              "mobilenet_v3_small": 3.229963556147002,
+              "efficientnet_b0": 1.2572136248011816,
+              "efficientnet_b1": 0.3700220835001389,
+              "resnet50": -0.13840382661972228,
+              "resnet101": 0.0883313273182722,
+              "convnext_tiny": 11.711862521670511,
+              "convnext_small": 15.577991637779611
+            },
+            "wins": 6,
+            "cells": 17,
+            "negative_cells": 6
+          },
+          "ridge10": {
+            "advantage_pp": 1.2777020014031564,
+            "ci95": [
+              1.0759556884840744,
+              1.4792270685332038
+            ],
+            "lower4": 1.0457418613823937,
+            "models": {
+              "mobilenet_v3_large": 1.5654027985296608,
+              "mobilenet_v3_small": 2.973528777041153,
+              "efficientnet_b0": 2.2107889395846243,
+              "efficientnet_b1": 0.9424586504732559,
+              "resnet50": 1.3856809118452844,
+              "resnet101": 0.8448857769577742,
+              "convnext_tiny": 0.10678338323587155,
+              "convnext_small": 0.19208677355766923
+            },
+            "wins": 8,
+            "cells": 23,
+            "negative_cells": 1
+          },
+          "obs_ridge": {
+            "advantage_pp": 1.7489585208695502,
+            "ci95": [
+              1.4500257435458725,
+              2.057397305872708
+            ],
+            "lower4": 1.4044450807085904,
+            "models": {
+              "mobilenet_v3_large": 5.194061491206135,
+              "mobilenet_v3_small": 2.7401182172257776,
+              "efficientnet_b0": 2.9998317878268708,
+              "efficientnet_b1": 1.7632076719512781,
+              "resnet50": -0.07255676409358358,
+              "resnet101": 0.26142632761324336,
+              "convnext_tiny": 0.6814141359616741,
+              "convnext_small": 0.4241652992650202
+            },
+            "wins": 7,
+            "cells": 20,
+            "negative_cells": 4
+          },
+          "mean_diag": {
+            "advantage_pp": 1.3226210637329103,
+            "ci95": [
+              1.2109951451005643,
+              1.4357639733808727
+            ],
+            "lower4": 1.195698181673585,
+            "models": {
+              "mobilenet_v3_large": 1.8209635537998743,
+              "mobilenet_v3_small": 4.864325587725208,
+              "efficientnet_b0": 0.7690023622921558,
+              "efficientnet_b1": 0.12561386986364909,
+              "resnet50": 1.665510381917315,
+              "resnet101": 1.1191465458781877,
+              "convnext_tiny": -0.04951924434320176,
+              "convnext_small": 0.2659254527300803
+            },
+            "wins": 7,
+            "cells": 21,
+            "negative_cells": 2
+          },
+          "spatial": {
+            "advantage_pp": -0.009164865240080644,
+            "ci95": [
+              -0.02440240937807836,
+              0.0057660828482642736
+            ],
+            "lower4": -0.026690847871941956,
+            "models": {
+              "mobilenet_v3_large": 0.0028312465661777253,
+              "mobilenet_v3_small": -0.09041287920462793,
+              "efficientnet_b0": 0.007365524769681997,
+              "efficientnet_b1": 0.0068971859481337106,
+              "resnet50": 0.0,
+              "resnet101": 0.0,
+              "convnext_tiny": 0.0,
+              "convnext_small": 0.0
+            },
+            "wins": 3,
+            "cells": 4,
+            "negative_cells": 6
+          },
+          "original": {
+            "advantage_pp": -1.8087796612413172,
+            "ci95": [
+              -1.973805487142187,
+              -1.6506117102926585
+            ],
+            "lower4": -1.9946328860100082,
+            "models": {
+              "mobilenet_v3_large": -6.546802808451172,
+              "mobilenet_v3_small": -3.4468520328237098,
+              "efficientnet_b0": -1.5817467488359895,
+              "efficientnet_b1": -1.303130463552776,
+              "resnet50": -0.8441918938607742,
+              "resnet101": -0.600711643193236,
+              "convnext_tiny": -0.4820824878324501,
+              "convnext_small": 0.33528078861955635
+            },
+            "wins": 1,
+            "cells": 4,
+            "negative_cells": 20
+          }
+        },
+        "panels": {
+          "threshold": {
+            "original": 74.59091576166716,
+            "naive": 67.12833871441151,
+            "analytic": 71.70531259172293,
+            "linear": 67.26959201643676,
+            "spatial": 71.71448488406223,
+            "diag": 67.12833871441151,
+            "mean_diag": 69.55899618432639,
+            "ols": 67.673172879366,
+            "ridge": 68.0198855297916,
+            "ridge10": 70.02311417669503,
+            "blend": 71.27054593484004,
+            "energy_naive": 65.98547108893453,
+            "energy_ols": 68.73348987378925,
+            "energy_ridge": 68.81053712943938,
+            "energy_analytic": 71.2356912239507,
+            "obs_ols": 69.12606398591134,
+            "obs_ridge": 69.16642207220428
+          },
+          "r": {
+            "original": 26.016157747992878,
+            "naive": 22.438610635224563,
+            "analytic": 25.043669589169944,
+            "linear": 21.41069569014747,
+            "spatial": 25.057106385837614,
+            "diag": 22.438610635224563,
+            "mean_diag": 24.292048775571907,
+            "ols": 22.745137559205887,
+            "ridge": 22.90553931942625,
+            "ridge10": 23.67185662937955,
+            "blend": 24.51543552017199,
+            "energy_naive": 22.35715005542679,
+            "energy_ols": 23.41739729248547,
+            "energy_ridge": 23.45980718196782,
+            "energy_analytic": 24.503678323087776,
+            "obs_ols": 23.56352245624643,
+            "obs_ridge": 23.584937350935537
+          },
+          "sketch": {
+            "original": 26.98610217031451,
+            "naive": 22.404071638771384,
+            "analytic": 25.41785451535773,
+            "linear": 21.580432683465148,
+            "spatial": 25.422740022070993,
+            "diag": 22.404071638771384,
+            "mean_diag": 24.347928545153582,
+            "ols": 23.43778738274784,
+            "ridge": 23.61941327938201,
+            "ridge10": 24.638759885966525,
+            "blend": 25.240251977193306,
+            "energy_naive": 23.316511863159832,
+            "energy_ols": 24.016576236895347,
+            "energy_ridge": 24.04732619091411,
+            "energy_analytic": 25.064086352768072,
+            "obs_ols": 24.127793360308996,
+            "obs_ridge": 24.168601710502116
+          }
+        }
+      }
+    },
+    "extra_6": {
+      "all": {
+        "mean": {
+          "original": 40.87630209977642,
+          "neighbor": 28.763369650571423,
+          "udfc": 37.95017608750865,
+          "udfc_ridge": 37.954062094429524,
+          "linear": 37.75466370183515,
+          "quadratic": 38.54912140332285,
+          "analytic": 38.49934451108444,
+          "mean": 38.52189291479966,
+          "joint": 38.49934451108444,
+          "uncertain": 38.49946502337384
+        },
+        "main": "analytic",
+        "contrasts": {
+          "udfc": {
+            "advantage_pp": 0.5491684235757859,
+            "ci95": [
+              0.4293392542018655,
+              0.6714021447860882
+            ],
+            "lower4": 0.41296817535961594,
+            "models": {
+              "mobilenet_v3_large": -0.8469462556758351,
+              "mobilenet_v3_small": 1.8721691807962841,
+              "efficientnet_b0": 0.7425341553583706,
+              "efficientnet_b1": 0.38492097726760477,
+              "resnet50": 0.6922008209541701,
+              "resnet101": 0.45013166275407457
+            },
+            "wins": 5,
+            "cells": 15,
+            "negative_cells": 3
+          },
+          "udfc_ridge": {
+            "advantage_pp": 0.5452824166549135,
+            "ci95": [
+              0.42589848307178946,
+              0.6674508410582619
+            ],
+            "lower4": 0.4085012821552225,
+            "models": {
+              "mobilenet_v3_large": -0.8471451853724936,
+              "mobilenet_v3_small": 1.8578002594738336,
+              "efficientnet_b0": 0.7436366205654394,
+              "efficientnet_b1": 0.37911690660552466,
+              "resnet50": 0.6821598814483494,
+              "resnet101": 0.45612601720876
+            },
+            "wins": 5,
+            "cells": 15,
+            "negative_cells": 3
+          },
+          "quadratic": {
+            "advantage_pp": -0.04977689223841253,
+            "ci95": [
+              -0.08336049596659194,
+              -0.015806424276369847
+            ],
+            "lower4": -0.08832156166670532,
+            "models": {
+              "mobilenet_v3_large": -0.3603289021827827,
+              "mobilenet_v3_small": 0.11275737608393044,
+              "efficientnet_b0": -0.011382685858166042,
+              "efficientnet_b1": 0.0026287275195855386,
+              "resnet50": -0.04317422924250991,
+              "resnet101": 0.0008383602496451203
+            },
+            "wins": 3,
+            "cells": 8,
+            "negative_cells": 10
+          },
+          "linear": {
+            "advantage_pp": 0.7446808092492887,
+            "ci95": [
+              0.6324571608145557,
+              0.8553546228917076
+            ],
+            "lower4": 0.6167840230088021,
+            "models": {
+              "mobilenet_v3_large": -0.359552239375855,
+              "mobilenet_v3_small": 3.2256128495193046,
+              "efficientnet_b0": 1.2563740990059244,
+              "efficientnet_b1": 0.3755211702719521,
+              "resnet50": -0.13329658413164935,
+              "resnet101": 0.10342556020619753
+            },
+            "wins": 4,
+            "cells": 11,
+            "negative_cells": 6
+          },
+          "mean": {
+            "advantage_pp": -0.022548403715219933,
+            "ci95": [
+              -0.06710588270555622,
+              0.022002996094803946
+            ],
+            "lower4": -0.0722358701670787,
+            "models": {
+              "mobilenet_v3_large": -0.36915091385372634,
+              "mobilenet_v3_small": 0.19453857160706178,
+              "efficientnet_b0": 0.026782603451707132,
+              "efficientnet_b1": 0.057768017973764074,
+              "resnet50": -0.07892701253754808,
+              "resnet101": 0.033698311067666964
+            },
+            "wins": 4,
+            "cells": 9,
+            "negative_cells": 8
+          },
+          "joint": {
+            "advantage_pp": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "lower4": 0.0,
+            "models": {
+              "mobilenet_v3_large": 0.0,
+              "mobilenet_v3_small": 0.0,
+              "efficientnet_b0": 0.0,
+              "efficientnet_b1": 0.0,
+              "resnet50": 0.0,
+              "resnet101": 0.0
+            },
+            "wins": 0,
+            "cells": 0,
+            "negative_cells": 0
+          }
+        },
+        "panels": {
+          "threshold": {
+            "original": 73.07014969181098,
+            "neighbor": 53.80099794540652,
+            "udfc": 68.70658448292731,
+            "udfc_ridge": 68.71147637217493,
+            "linear": 68.43019274043637,
+            "quadratic": 69.45993542706195,
+            "analytic": 69.33519225124743,
+            "mean": 69.46238137168575,
+            "joint": 69.33519225124743,
+            "uncertain": 69.31317874963311
+          },
+          "r": {
+            "original": 24.529444444444447,
+            "neighbor": 16.441111111111113,
+            "udfc": 22.50611111111111,
+            "udfc_ridge": 22.51222222222222,
+            "linear": 22.262777777777774,
+            "quadratic": 23.014444444444447,
+            "analytic": 23.025555555555556,
+            "mean": 22.96666666666667,
+            "joint": 23.025555555555556,
+            "uncertain": 23.037777777777777
+          },
+          "sketch": {
+            "original": 25.02931216307388,
+            "neighbor": 16.047999895196735,
+            "udfc": 22.637832668487622,
+            "udfc_ridge": 22.638487688891512,
+            "linear": 22.571020587291297,
+            "quadratic": 23.172984338462143,
+            "analytic": 23.137285726450376,
+            "mean": 23.136630706046493,
+            "joint": 23.137285726450376,
+            "uncertain": 23.147438542710603
+          }
+        }
+      },
+      "unique_only": {
+        "mean": {
+          "original": 40.785122410225135,
+          "neighbor": 28.711637082262566,
+          "udfc": 37.87808813308852,
+          "udfc_ridge": 37.883140171365724,
+          "linear": 37.685206846812605,
+          "quadratic": 38.47491521386082,
+          "analytic": 38.429250635560116,
+          "mean": 38.44704208768883,
+          "joint": 38.429250635560116,
+          "uncertain": 38.42878127731742
+        },
+        "main": "analytic",
+        "contrasts": {
+          "udfc": {
+            "advantage_pp": 0.5511625024715983,
+            "ci95": [
+              0.4333099074420927,
+              0.6701396998375071
+            ],
+            "lower4": 0.4169633174844455,
+            "models": {
+              "mobilenet_v3_large": -0.8149976120947748,
+              "mobilenet_v3_small": 1.8964110561664995,
+              "efficientnet_b0": 0.7141817862926843,
+              "efficientnet_b1": 0.41534298989130036,
+              "resnet50": 0.6957481866882773,
+              "resnet101": 0.4002886078854999
+            },
+            "wins": 5,
+            "cells": 15,
+            "negative_cells": 3
+          },
+          "udfc_ridge": {
+            "advantage_pp": 0.5461104641943919,
+            "ci95": [
+              0.42885410361437853,
+              0.6647275199982476
+            ],
+            "lower4": 0.4118718180904729,
+            "models": {
+              "mobilenet_v3_large": -0.8152483844303653,
+              "mobilenet_v3_small": 1.876929144024576,
+              "efficientnet_b0": 0.7151184487080471,
+              "efficientnet_b1": 0.40806505509108604,
+              "resnet50": 0.6856813622243507,
+              "resnet101": 0.4061171595484936
+            },
+            "wins": 5,
+            "cells": 15,
+            "negative_cells": 3
+          },
+          "quadratic": {
+            "advantage_pp": -0.04566457830070192,
+            "ci95": [
+              -0.07910343608604915,
+              -0.012176441154207398
+            ],
+            "lower4": -0.08364825875639718,
+            "models": {
+              "mobilenet_v3_large": -0.35390270851204164,
+              "mobilenet_v3_small": 0.11582509076206193,
+              "efficientnet_b0": -0.011697418830017625,
+              "efficientnet_b1": 0.0035201090880505603,
+              "resnet50": -0.03822456298857446,
+              "resnet101": 0.010492020676423408
+            },
+            "wins": 3,
+            "cells": 8,
+            "negative_cells": 10
+          },
+          "linear": {
+            "advantage_pp": 0.7440437887475113,
+            "ci95": [
+              0.6307444937164949,
+              0.8548555137607079
+            ],
+            "lower4": 0.6164790828521111,
+            "models": {
+              "mobilenet_v3_large": -0.3306468869160817,
+              "mobilenet_v3_small": 3.233567014385727,
+              "efficientnet_b0": 1.2223998562631948,
+              "efficientnet_b1": 0.38813434435169114,
+              "resnet50": -0.14625972951971988,
+              "resnet101": 0.0970681339203665
+            },
+            "wins": 4,
+            "cells": 11,
+            "negative_cells": 6
+          },
+          "mean": {
+            "advantage_pp": -0.017791452128712137,
+            "ci95": [
+              -0.06177568072484387,
+              0.026345666538345643
+            ],
+            "lower4": -0.06705281282605471,
+            "models": {
+              "mobilenet_v3_large": -0.35929614243082497,
+              "mobilenet_v3_small": 0.20077687376402764,
+              "efficientnet_b0": 0.028835586733507057,
+              "efficientnet_b1": 0.054111897244574436,
+              "resnet50": -0.06965968013664536,
+              "resnet101": 0.0384827520533122
+            },
+            "wins": 4,
+            "cells": 9,
+            "negative_cells": 8
+          },
+          "joint": {
+            "advantage_pp": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "lower4": 0.0,
+            "models": {
+              "mobilenet_v3_large": 0.0,
+              "mobilenet_v3_small": 0.0,
+              "efficientnet_b0": 0.0,
+              "efficientnet_b1": 0.0,
+              "resnet50": 0.0,
+              "resnet101": 0.0
+            },
+            "wins": 0,
+            "cells": 0,
+            "negative_cells": 0
+          }
+        },
+        "panels": {
+          "threshold": {
+            "original": 73.07014969181098,
+            "neighbor": 53.80099794540652,
+            "udfc": 68.70658448292731,
+            "udfc_ridge": 68.71147637217493,
+            "linear": 68.43019274043637,
+            "quadratic": 69.45993542706195,
+            "analytic": 69.33519225124743,
+            "mean": 69.46238137168575,
+            "joint": 69.33519225124743,
+            "uncertain": 69.31317874963311
+          },
+          "r": {
+            "original": 23.619296233305647,
+            "neighbor": 15.931653680338568,
+            "udfc": 21.737926670094527,
+            "udfc_ridge": 21.74583712375905,
+            "linear": 21.47490408574932,
+            "quadratic": 22.2066210497172,
+            "analytic": 22.22771559282258,
+            "mean": 22.15586230536988,
+            "joint": 22.22771559282258,
+            "uncertain": 22.236944455431182
+          },
+          "sketch": {
+            "original": 25.665921305558825,
+            "neighbor": 16.40225962104272,
+            "udfc": 23.18975324624377,
+            "udfc_ridge": 23.192107018163274,
+            "linear": 23.15052371425209,
+            "quadratic": 23.758189164803266,
+            "analytic": 23.72484406261033,
+            "mean": 23.72288258601075,
+            "joint": 23.72484406261033,
+            "uncertain": 23.736220626887917
+          }
+        }
+      },
+      "drop_conflicts_collapse": {
+        "mean": {
+          "original": 40.99128546918535,
+          "neighbor": 28.819736217490888,
+          "udfc": 38.05123264715805,
+          "udfc_ridge": 38.05536812699519,
+          "linear": 37.86074798344025,
+          "quadratic": 38.653694544261775,
+          "analytic": 38.60404620406576,
+          "mean": 38.62626751725324,
+          "joint": 38.60404620406576,
+          "uncertain": 38.60414485801861
+        },
+        "main": "analytic",
+        "contrasts": {
+          "udfc": {
+            "advantage_pp": 0.552813556907708,
+            "ci95": [
+              0.43491503464685016,
+              0.6720960385798131
+            ],
+            "lower4": 0.4208060745781805,
+            "models": {
+              "mobilenet_v3_large": -0.8249767130968202,
+              "mobilenet_v3_small": 1.890212841588781,
+              "efficientnet_b0": 0.7361180957651072,
+              "efficientnet_b1": 0.39278260472930526,
+              "resnet50": 0.6999883900110007,
+              "resnet101": 0.4227561224487175
+            },
+            "wins": 5,
+            "cells": 15,
+            "negative_cells": 3
+          },
+          "udfc_ridge": {
+            "advantage_pp": 0.5486780770705693,
+            "ci95": [
+              0.4308032752756025,
+              0.6673042576718675
+            ],
+            "lower4": 0.41563423694607093,
+            "models": {
+              "mobilenet_v3_large": -0.8253896880296558,
+              "mobilenet_v3_small": 1.8735318771453962,
+              "efficientnet_b0": 0.7376507858458154,
+              "efficientnet_b1": 0.38718395735887157,
+              "resnet50": 0.6902642073871874,
+              "resnet101": 0.42882732271565516
+            },
+            "wins": 5,
+            "cells": 15,
+            "negative_cells": 3
+          },
+          "quadratic": {
+            "advantage_pp": -0.04964834019601483,
+            "ci95": [
+              -0.08269885006614039,
+              -0.016305091940878393
+            ],
+            "lower4": -0.08765876299694302,
+            "models": {
+              "mobilenet_v3_large": -0.35824073805143897,
+              "mobilenet_v3_small": 0.11009969956904797,
+              "efficientnet_b0": -0.013849610430625603,
+              "efficientnet_b1": 0.0026524589518786,
+              "resnet50": -0.04049335587673397,
+              "resnet101": 0.001941504661871818
+            },
+            "wins": 3,
+            "cells": 8,
+            "negative_cells": 10
+          },
+          "linear": {
+            "advantage_pp": 0.7432982206255119,
+            "ci95": [
+              0.6315314195308643,
+              0.8524897826356174
+            ],
+            "lower4": 0.6168439402271796,
+            "models": {
+              "mobilenet_v3_large": -0.3473374413937229,
+              "mobilenet_v3_small": 3.229963556147002,
+              "efficientnet_b0": 1.2572136248011816,
+              "efficientnet_b1": 0.3700220835001389,
+              "resnet50": -0.13840382661972228,
+              "resnet101": 0.0883313273182722
+            },
+            "wins": 4,
+            "cells": 11,
+            "negative_cells": 6
+          },
+          "mean": {
+            "advantage_pp": -0.022221313187479552,
+            "ci95": [
+              -0.06598076720137822,
+              0.0217975074973788
+            ],
+            "lower4": -0.07097691756536495,
+            "models": {
+              "mobilenet_v3_large": -0.3661980432760181,
+              "mobilenet_v3_small": 0.1937389598132384,
+              "efficientnet_b0": 0.02670328759425189,
+              "efficientnet_b1": 0.0558758533734931,
+              "resnet50": -0.07491543985549498,
+              "resnet101": 0.031467503225812266
+            },
+            "wins": 4,
+            "cells": 9,
+            "negative_cells": 8
+          },
+          "joint": {
+            "advantage_pp": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "lower4": 0.0,
+            "models": {
+              "mobilenet_v3_large": 0.0,
+              "mobilenet_v3_small": 0.0,
+              "efficientnet_b0": 0.0,
+              "efficientnet_b1": 0.0,
+              "resnet50": 0.0,
+              "resnet101": 0.0
+            },
+            "wins": 0,
+            "cells": 0,
+            "negative_cells": 0
+          }
+        },
+        "panels": {
+          "threshold": {
+            "original": 73.07014969181098,
+            "neighbor": 53.80099794540652,
+            "udfc": 68.70658448292731,
+            "udfc_ridge": 68.71147637217493,
+            "linear": 68.43019274043637,
+            "quadratic": 69.45993542706195,
+            "analytic": 69.33519225124743,
+            "mean": 69.46238137168575,
+            "joint": 69.33519225124743,
+            "uncertain": 69.31317874963311
+          },
+          "r": {
+            "original": 24.532791382534402,
+            "neighbor": 16.442160189010938,
+            "udfc": 22.5189514819667,
+            "udfc_ridge": 22.5245501472449,
+            "linear": 22.267571410975624,
+            "quadratic": 23.01891229130975,
+            "analytic": 23.028430022282688,
+            "mean": 22.970203903389432,
+            "joint": 23.028430022282688,
+            "uncertain": 23.039627352839087
+          },
+          "sketch": {
+            "original": 25.370915333210718,
+            "neighbor": 16.2160505180553,
+            "udfc": 22.928161976580217,
+            "udfc_ridge": 22.93007786156581,
+            "linear": 22.884479798908714,
+            "quadratic": 23.48223591441359,
+            "analytic": 23.448516338667158,
+            "mean": 23.446217276684447,
+            "joint": 23.448516338667158,
+            "uncertain": 23.459628471583596
+          }
+        }
+      }
+    },
+    "extra_8": {
+      "all": {
+        "mean": {
+          "original": 42.412529318356164,
+          "neighbor": 33.30108934427793,
+          "udfc": 40.107418821458374,
+          "udfc_ridge": 40.10992293166575,
+          "linear": 36.666880870616765,
+          "quadratic": 40.136151068199275,
+          "analytic": 40.614432727637194,
+          "mean": 40.59932230061771,
+          "joint": 40.614432727637194,
+          "uncertain": 40.61229374995526
+        },
+        "main": "joint",
+        "contrasts": {
+          "mean": {
+            "advantage_pp": 0.015110427019486394,
+            "ci95": [
+              -0.023399612093614228,
+              0.053986630072016685
+            ],
+            "lower4": -0.02881548151108273,
+            "models": {
+              "mobilenet_v3_large": -0.36915091385372634,
+              "mobilenet_v3_small": 0.19453857160706178,
+              "efficientnet_b0": 0.026782603451707132,
+              "efficientnet_b1": 0.057768017973764074,
+              "resnet50": -0.07892701253754808,
+              "resnet101": 0.033698311067666964,
+              "convnext_tiny": 0.06733498690707052,
+              "convnext_small": 0.1888388515399413
+            },
+            "wins": 6,
+            "cells": 15,
+            "negative_cells": 8
+          },
+          "uncertain": {
+            "advantage_pp": 0.0021389776819304984,
+            "ci95": [
+              -0.011898780007793874,
+              0.01598642319709586
+            ],
+            "lower4": -0.013879807479617057,
+            "models": {
+              "mobilenet_v3_large": 0.033621085988492894,
+              "mobilenet_v3_small": -0.031209168030859047,
+              "efficientnet_b0": -0.016500618628995767,
+              "efficientnet_b1": -0.02007382116480727,
+              "resnet50": 0.016591143544680165,
+              "resnet101": 0.01684830455523212,
+              "convnext_tiny": 0.02025604711059259,
+              "convnext_small": -0.0024211519188739317
+            },
+            "wins": 4,
+            "cells": 11,
+            "negative_cells": 12
+          },
+          "analytic": {
+            "advantage_pp": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "lower4": 0.0,
+            "models": {
+              "mobilenet_v3_large": 0.0,
+              "mobilenet_v3_small": 0.0,
+              "efficientnet_b0": 0.0,
+              "efficientnet_b1": 0.0,
+              "resnet50": 0.0,
+              "resnet101": 0.0,
+              "convnext_tiny": 0.0,
+              "convnext_small": 0.0
+            },
+            "wins": 0,
+            "cells": 0,
+            "negative_cells": 0
+          }
+        },
+        "panels": {
+          "threshold": {
+            "original": 74.59091576166716,
+            "neighbor": 60.045494570002944,
+            "udfc": 71.1751540945113,
+            "udfc_ridge": 71.17331963604343,
+            "linear": 67.26959201643676,
+            "quadratic": 71.415468153801,
+            "analytic": 71.70531259172293,
+            "mean": 71.75484297035516,
+            "joint": 71.70531259172293,
+            "uncertain": 71.69063692398005
+          },
+          "r": {
+            "original": 26.011250000000004,
+            "neighbor": 20.10375,
+            "udfc": 24.5325,
+            "udfc_ridge": 24.537916666666668,
+            "linear": 21.40375,
+            "quadratic": 24.479583333333334,
+            "analytic": 25.03875,
+            "mean": 24.97041666666667,
+            "joint": 25.03875,
+            "uncertain": 25.0475
+          },
+          "sketch": {
+            "original": 26.635422193401325,
+            "neighbor": 19.75402346283087,
+            "udfc": 24.61460236986382,
+            "udfc_ridge": 24.618532492287137,
+            "linear": 21.32730059541355,
+            "quadratic": 24.513401717463502,
+            "analytic": 25.099235591188666,
+            "mean": 25.072707264831298,
+            "joint": 25.099235591188666,
+            "uncertain": 25.09874432588575
+          }
+        }
+      },
+      "unique_only": {
+        "mean": {
+          "original": 42.29730529741036,
+          "neighbor": 33.226100432626225,
+          "udfc": 40.015979927114564,
+          "udfc_ridge": 40.01842083230038,
+          "linear": 36.584952404612416,
+          "quadratic": 40.05623654496167,
+          "analytic": 40.52306345183506,
+          "mean": 40.508702998484445,
+          "joint": 40.52306345183506,
+          "uncertain": 40.5198903352597
+        },
+        "main": "joint",
+        "contrasts": {
+          "mean": {
+            "advantage_pp": 0.01436045335061209,
+            "ci95": [
+              -0.023276126828659826,
+              0.051894855616309944
+            ],
+            "lower4": -0.02884408489623569,
+            "models": {
+              "mobilenet_v3_large": -0.35929614243082497,
+              "mobilenet_v3_small": 0.20077687376402764,
+              "efficientnet_b0": 0.028835586733507057,
+              "efficientnet_b1": 0.054111897244574436,
+              "resnet50": -0.06965968013664536,
+              "resnet101": 0.0384827520533122,
+              "convnext_tiny": 0.060634380858289205,
+              "convnext_small": 0.16099795871864586
+            },
+            "wins": 6,
+            "cells": 15,
+            "negative_cells": 8
+          },
+          "uncertain": {
+            "advantage_pp": 0.003173116575354129,
+            "ci95": [
+              -0.010860319851523493,
+              0.016877452043518027
+            ],
+            "lower4": -0.012941937805398674,
+            "models": {
+              "mobilenet_v3_large": 0.03823260485951607,
+              "mobilenet_v3_small": -0.02767729143590003,
+              "efficientnet_b0": -0.02715464918233579,
+              "efficientnet_b1": -0.01776065908672564,
+              "resnet50": 0.016877367886849015,
+              "resnet101": 0.020298776414847453,
+              "convnext_tiny": 0.021250374202459454,
+              "convnext_small": 0.0013184089440869684
+            },
+            "wins": 5,
+            "cells": 11,
+            "negative_cells": 11
+          },
+          "analytic": {
+            "advantage_pp": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "lower4": 0.0,
+            "models": {
+              "mobilenet_v3_large": 0.0,
+              "mobilenet_v3_small": 0.0,
+              "efficientnet_b0": 0.0,
+              "efficientnet_b1": 0.0,
+              "resnet50": 0.0,
+              "resnet101": 0.0,
+              "convnext_tiny": 0.0,
+              "convnext_small": 0.0
+            },
+            "wins": 0,
+            "cells": 0,
+            "negative_cells": 0
+          }
+        },
+        "panels": {
+          "threshold": {
+            "original": 74.59091576166716,
+            "neighbor": 60.045494570002944,
+            "udfc": 71.1751540945113,
+            "udfc_ridge": 71.17331963604343,
+            "linear": 67.26959201643676,
+            "quadratic": 71.415468153801,
+            "analytic": 71.70531259172293,
+            "mean": 71.75484297035516,
+            "joint": 71.70531259172293,
+            "uncertain": 71.69063692398005
+          },
+          "r": {
+            "original": 24.99901119329194,
+            "neighbor": 19.434501443657794,
+            "udfc": 23.671538187715065,
+            "udfc_ridge": 23.67598781790136,
+            "linear": 20.658149744887872,
+            "quadratic": 23.636435549578767,
+            "analytic": 24.14715421429419,
+            "mean": 24.08337618162402,
+            "joint": 24.14715421429419,
+            "uncertain": 24.15407586125064
+          },
+          "sketch": {
+            "original": 27.30198893727198,
+            "neighbor": 20.19830528421796,
+            "udfc": 25.201247499117336,
+            "udfc_ridge": 25.205955042956337,
+            "linear": 21.82711545251265,
+            "quadratic": 25.116805931505237,
+            "analytic": 25.71672354948805,
+            "mean": 25.687889843474167,
+            "joint": 25.71672354948805,
+            "uncertain": 25.714958220548425
+          }
+        }
+      },
+      "drop_conflicts_collapse": {
+        "mean": {
+          "original": 42.531058559991514,
+          "neighbor": 33.37328074119336,
+          "udfc": 40.21225059307226,
+          "udfc_ridge": 40.21475562023897,
+          "linear": 36.75357346334979,
+          "quadratic": 40.242887044221085,
+          "analytic": 40.7222788987502,
+          "mean": 40.70772125954638,
+          "joint": 40.7222788987502,
+          "uncertain": 40.719611576645995
+        },
+        "main": "joint",
+        "contrasts": {
+          "mean": {
+            "advantage_pp": 0.014557639203815143,
+            "ci95": [
+              -0.02307734586766248,
+              0.0524122418666737
+            ],
+            "lower4": -0.02821639806831717,
+            "models": {
+              "mobilenet_v3_large": -0.3661980432760181,
+              "mobilenet_v3_small": 0.1937389598132384,
+              "efficientnet_b0": 0.02670328759425189,
+              "efficientnet_b1": 0.0558758533734931,
+              "resnet50": -0.07491543985549498,
+              "resnet101": 0.031467503225812266,
+              "convnext_tiny": 0.06595330761212637,
+              "convnext_small": 0.18383568514312287
+            },
+            "wins": 6,
+            "cells": 15,
+            "negative_cells": 8
+          },
+          "uncertain": {
+            "advantage_pp": 0.0026673221042017303,
+            "ci95": [
+              -0.011106955086971659,
+              0.016311909896913866
+            ],
+            "lower4": -0.013122642304335574,
+            "models": {
+              "mobilenet_v3_large": 0.03713406717098877,
+              "mobilenet_v3_small": -0.031535491431633034,
+              "efficientnet_b0": -0.020866167199272923,
+              "efficientnet_b1": -0.018507473529595586,
+              "resnet50": 0.015088660583472802,
+              "resnet101": 0.01809448068898689,
+              "convnext_tiny": 0.02305023360631253,
+              "convnext_small": -0.0011197330556385054
+            },
+            "wins": 4,
+            "cells": 11,
+            "negative_cells": 11
+          },
+          "analytic": {
+            "advantage_pp": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "lower4": 0.0,
+            "models": {
+              "mobilenet_v3_large": 0.0,
+              "mobilenet_v3_small": 0.0,
+              "efficientnet_b0": 0.0,
+              "efficientnet_b1": 0.0,
+              "resnet50": 0.0,
+              "resnet101": 0.0,
+              "convnext_tiny": 0.0,
+              "convnext_small": 0.0
+            },
+            "wins": 0,
+            "cells": 0,
+            "negative_cells": 0
+          }
+        },
+        "panels": {
+          "threshold": {
+            "original": 74.59091576166716,
+            "neighbor": 60.045494570002944,
+            "udfc": 71.1751540945113,
+            "udfc_ridge": 71.17331963604343,
+            "linear": 67.26959201643676,
+            "quadratic": 71.415468153801,
+            "analytic": 71.70531259172293,
+            "mean": 71.75484297035516,
+            "joint": 71.70531259172293,
+            "uncertain": 71.69063692398005
+          },
+          "r": {
+            "original": 26.016157747992878,
+            "neighbor": 20.109006012966507,
+            "udfc": 24.546088212570123,
+            "udfc_ridge": 24.551127011320503,
+            "linear": 21.41069569014747,
+            "quadratic": 24.485622627565586,
+            "analytic": 25.043669589169944,
+            "mean": 24.976905505727437,
+            "joint": 25.043669589169944,
+            "uncertain": 25.05206758708724
+          },
+          "sketch": {
+            "original": 26.98610217031451,
+            "neighbor": 19.96534164061063,
+            "udfc": 24.915509472135366,
+            "udfc_ridge": 24.91982021335295,
+            "linear": 21.580432683465148,
+            "quadratic": 24.82757035129667,
+            "analytic": 25.41785451535773,
+            "mean": 25.391415302556556,
+            "joint": 25.41785451535773,
+            "uncertain": 25.4161302188707
+          }
+        }
+      }
+    },
+    "direction_6": {
+      "all": {
+        "mean": {
+          "original": 40.87630209977642,
+          "analytic": 38.49934451108444,
+          "udfc": 37.95017608750865,
+          "directed": 38.32385217591491,
+          "half": 38.39651399537802,
+          "naive_half": 38.44494325663212,
+          "quadratic_half": 38.46723824265243
+        },
+        "main": "half",
+        "contrasts": {
+          "udfc": {
+            "advantage_pp": 0.44633790786937055,
+            "ci95": [
+              0.3745649158162664,
+              0.5211303184346536
+            ],
+            "lower4": 0.36337784197857753,
+            "models": {
+              "mobilenet_v3_large": 0.006136766483869849,
+              "mobilenet_v3_small": 1.4882543759876228,
+              "efficientnet_b0": 0.29530324681002185,
+              "efficientnet_b1": 0.33601303239900204,
+              "resnet50": 0.33633018889510424,
+              "resnet101": 0.21598983664035387
+            },
+            "wins": 6,
+            "cells": 16,
+            "negative_cells": 2
+          },
+          "naive_half": {
+            "advantage_pp": -0.04842926125409974,
+            "ci95": [
+              -0.10376886656238789,
+              0.00667354269731532
+            ],
+            "lower4": -0.11176707345019973,
+            "models": {
+              "mobilenet_v3_large": 0.2517761013408162,
+              "mobilenet_v3_small": -0.19019382382510486,
+              "efficientnet_b0": -0.2494748781785603,
+              "efficientnet_b1": 0.04926605255975858,
+              "resnet50": -0.08421617312128404,
+              "resnet101": -0.06773284630038745
+            },
+            "wins": 2,
+            "cells": 5,
+            "negative_cells": 13
+          },
+          "quadratic_half": {
+            "advantage_pp": -0.07072424727440563,
+            "ci95": [
+              -0.12349047639515405,
+              -0.017312072438174134
+            ],
+            "lower4": -0.1317197945759891,
+            "models": {
+              "mobilenet_v3_large": 0.10073985139080577,
+              "mobilenet_v3_small": -0.14220958434659892,
+              "efficientnet_b0": -0.23050352222082182,
+              "efficientnet_b1": 0.03893565844159497,
+              "resnet50": -0.1364522832372259,
+              "resnet101": -0.05485560367426956
+            },
+            "wins": 2,
+            "cells": 4,
+            "negative_cells": 13
+          },
+          "analytic": {
+            "advantage_pp": -0.10283051570641533,
+            "ci95": [
+              -0.19153073322270125,
+              -0.015220359627483939
+            ],
+            "lower4": -0.2037651312116119,
+            "models": {
+              "mobilenet_v3_large": 0.853083022159705,
+              "mobilenet_v3_small": -0.38391480480866136,
+              "efficientnet_b0": -0.4472309085483488,
+              "efficientnet_b1": -0.048907944868602726,
+              "resnet50": -0.3558706320590659,
+              "resnet101": -0.2341418261137207
+            },
+            "wins": 1,
+            "cells": 4,
+            "negative_cells": 14
+          }
+        },
+        "panels": {
+          "threshold": {
+            "original": 73.07014969181098,
+            "analytic": 69.33519225124743,
+            "udfc": 68.70658448292731,
+            "directed": 69.33519225124743,
+            "half": 69.42080031308092,
+            "naive_half": 69.42813814695235,
+            "quadratic_half": 69.50640837491439
+          },
+          "r": {
+            "original": 24.529444444444447,
+            "analytic": 23.025555555555556,
+            "udfc": 22.50611111111111,
+            "directed": 22.697222222222223,
+            "half": 22.788333333333338,
+            "naive_half": 22.892222222222227,
+            "quadratic_half": 22.87166666666667
+          },
+          "sketch": {
+            "original": 25.02931216307388,
+            "analytic": 23.137285726450376,
+            "udfc": 22.637832668487622,
+            "directed": 22.939142054274992,
+            "half": 22.980408339719784,
+            "naive_half": 23.014469400721833,
+            "quadratic_half": 23.023639686376228
+          }
+        }
+      },
+      "unique_only": {
+        "mean": {
+          "original": 40.785122410225135,
+          "analytic": 38.429250635560116,
+          "udfc": 37.87808813308852,
+          "directed": 38.25913816196436,
+          "half": 38.3238456016378,
+          "naive_half": 38.375043310255506,
+          "quadratic_half": 38.40074523374026
+        },
+        "main": "half",
+        "contrasts": {
+          "udfc": {
+            "advantage_pp": 0.44575746854928155,
+            "ci95": [
+              0.3752364867829341,
+              0.5188470747198254
+            ],
+            "lower4": 0.3657219149348072,
+            "models": {
+              "mobilenet_v3_large": 0.0047464986746774684,
+              "mobilenet_v3_small": 1.4659300209955646,
+              "efficientnet_b0": 0.28769253413648244,
+              "efficientnet_b1": 0.3949696385291972,
+              "resnet50": 0.31881233168278555,
+              "resnet101": 0.2023937872768613
+            },
+            "wins": 6,
+            "cells": 16,
+            "negative_cells": 2
+          },
+          "naive_half": {
+            "advantage_pp": -0.051197708617706894,
+            "ci95": [
+              -0.10623690065638644,
+              0.003809144377435516
+            ],
+            "lower4": -0.11415932684276334,
+            "models": {
+              "mobilenet_v3_large": 0.23884111080741377,
+              "mobilenet_v3_small": -0.206903929995768,
+              "efficientnet_b0": -0.23853393922594535,
+              "efficientnet_b1": 0.062325239941188215,
+              "resnet50": -0.09700671659852134,
+              "resnet101": -0.06590801663462287
+            },
+            "wins": 2,
+            "cells": 5,
+            "negative_cells": 13
+          },
+          "quadratic_half": {
+            "advantage_pp": -0.0768996321024602,
+            "ci95": [
+              -0.12990844106008215,
+              -0.02292835449120914
+            ],
+            "lower4": -0.13700144408513798,
+            "models": {
+              "mobilenet_v3_large": 0.08077795131784882,
+              "mobilenet_v3_small": -0.16810021935836872,
+              "efficientnet_b0": -0.22488057874701894,
+              "efficientnet_b1": 0.058361971237992805,
+              "resnet50": -0.1603573979834252,
+              "resnet101": -0.04719951908183617
+            },
+            "wins": 2,
+            "cells": 6,
+            "negative_cells": 12
+          },
+          "analytic": {
+            "advantage_pp": -0.1054050339223167,
+            "ci95": [
+              -0.1923320997696015,
+              -0.017946056812961998
+            ],
+            "lower4": -0.20561140045945053,
+            "models": {
+              "mobilenet_v3_large": 0.8197441107694523,
+              "mobilenet_v3_small": -0.43048103517093494,
+              "efficientnet_b0": -0.4264892521562018,
+              "efficientnet_b1": -0.020373351362103165,
+              "resnet50": -0.37693585500549176,
+              "resnet101": -0.1978948206086386
+            },
+            "wins": 1,
+            "cells": 4,
+            "negative_cells": 14
+          }
+        },
+        "panels": {
+          "threshold": {
+            "original": 73.07014969181098,
+            "analytic": 69.33519225124743,
+            "udfc": 68.70658448292731,
+            "directed": 69.33519225124743,
+            "half": 69.42080031308092,
+            "naive_half": 69.42813814695235,
+            "quadratic_half": 69.50640837491439
+          },
+          "r": {
+            "original": 23.619296233305647,
+            "analytic": 22.22771559282258,
+            "udfc": 21.737926670094527,
+            "directed": 21.91195665071392,
+            "half": 22.00556368574404,
+            "naive_half": 22.109058787854817,
+            "quadratic_half": 22.094556289469867
+          },
+          "sketch": {
+            "original": 25.665921305558825,
+            "analytic": 23.72484406261033,
+            "udfc": 23.18975324624377,
+            "directed": 23.530265583931584,
+            "half": 23.545172806088427,
+            "naive_half": 23.587932995959353,
+            "quadratic_half": 23.601271036836533
+          }
+        }
+      },
+      "drop_conflicts_collapse": {
+        "mean": {
+          "original": 40.99128546918535,
+          "analytic": 38.60404620406576,
+          "udfc": 38.05123264715805,
+          "directed": 38.43423163850503,
+          "half": 38.50069309013531,
+          "naive_half": 38.54835406200757,
+          "quadratic_half": 38.571891722764384
+        },
+        "main": "half",
+        "contrasts": {
+          "udfc": {
+            "advantage_pp": 0.44946044297725507,
+            "ci95": [
+              0.37885564995451376,
+              0.5231507851927016
+            ],
+            "lower4": 0.3690445403976296,
+            "models": {
+              "mobilenet_v3_large": 0.013087058632734738,
+              "mobilenet_v3_small": 1.4911250283516644,
+              "efficientnet_b0": 0.29459110046781944,
+              "efficientnet_b1": 0.36243036977545984,
+              "resnet50": 0.33148683787637623,
+              "resnet101": 0.20404226275933013
+            },
+            "wins": 6,
+            "cells": 16,
+            "negative_cells": 2
+          },
+          "naive_half": {
+            "advantage_pp": -0.04766097187226137,
+            "ci95": [
+              -0.10276132300690825,
+              0.006877453230043239
+            ],
+            "lower4": -0.1101065794815808,
+            "models": {
+              "mobilenet_v3_large": 0.2461953913766024,
+              "mobilenet_v3_small": -0.18795298923201642,
+              "efficientnet_b0": -0.24796255530009148,
+              "efficientnet_b1": 0.05983086799261628,
+              "resnet50": -0.08817755553723572,
+              "resnet101": -0.06789899053343618
+            },
+            "wins": 2,
+            "cells": 5,
+            "negative_cells": 13
+          },
+          "quadratic_half": {
+            "advantage_pp": -0.071198632629077,
+            "ci95": [
+              -0.1236323283666568,
+              -0.018024303710819655
+            ],
+            "lower4": -0.1301089233321904,
+            "models": {
+              "mobilenet_v3_large": 0.09212419572973118,
+              "mobilenet_v3_small": -0.14227388928661,
+              "efficientnet_b0": -0.2306343927898027,
+              "efficientnet_b1": 0.05199282614196221,
+              "resnet50": -0.14623740368670468,
+              "resnet101": -0.05216313188304866
+            },
+            "wins": 2,
+            "cells": 4,
+            "negative_cells": 13
+          },
+          "analytic": {
+            "advantage_pp": -0.10335311393045288,
+            "ci95": [
+              -0.19047294216439975,
+              -0.017082197923202893
+            ],
+            "lower4": -0.20331723423120004,
+            "models": {
+              "mobilenet_v3_large": 0.8380637717295549,
+              "mobilenet_v3_small": -0.3990878132371165,
+              "efficientnet_b0": -0.4415269952972878,
+              "efficientnet_b1": -0.030352234953845425,
+              "resnet50": -0.36850155213462443,
+              "resnet101": -0.2187138596893874
+            },
+            "wins": 1,
+            "cells": 4,
+            "negative_cells": 14
+          }
+        },
+        "panels": {
+          "threshold": {
+            "original": 73.07014969181098,
+            "analytic": 69.33519225124743,
+            "udfc": 68.70658448292731,
+            "directed": 69.33519225124743,
+            "half": 69.42080031308092,
+            "naive_half": 69.42813814695235,
+            "quadratic_half": 69.50640837491439
+          },
+          "r": {
+            "original": 24.532791382534402,
+            "analytic": 23.028430022282688,
+            "udfc": 22.5189514819667,
+            "directed": 22.70482716920286,
+            "half": 22.799444612404404,
+            "naive_half": 22.90022058741196,
+            "quadratic_half": 22.878385792826993
+          },
+          "sketch": {
+            "original": 25.370915333210718,
+            "analytic": 23.448516338667158,
+            "udfc": 22.928161976580217,
+            "directed": 23.262675495064684,
+            "half": 23.281834344920608,
+            "naive_half": 23.316703451658388,
+            "quadratic_half": 23.330881000551773
+          }
+        }
+      }
+    },
+    "direction_8": {
+      "all": {
+        "mean": {
+          "original": 42.412529318356164,
+          "analytic": 40.614432727637194,
+          "udfc": 40.107418821458374,
+          "directed": 39.56780165478312,
+          "half": 40.25414538231504,
+          "naive_half": 40.534867703174356,
+          "quadratic_half": 40.368545354800915
+        },
+        "main": "half",
+        "contrasts": {
+          "analytic": {
+            "advantage_pp": -0.3602873453221562,
+            "ci95": [
+              -0.4401398113877152,
+              -0.28105136833909655
+            ],
+            "lower4": -0.4496916126883345,
+            "models": {
+              "mobilenet_v3_large": 0.853083022159705,
+              "mobilenet_v3_small": -0.38391480480866136,
+              "efficientnet_b0": -0.4472309085483488,
+              "efficientnet_b1": -0.048907944868602726,
+              "resnet50": -0.3558706320590659,
+              "resnet101": -0.2341418261137207,
+              "convnext_tiny": -1.5434082317538866,
+              "convnext_small": -0.7219074365846936
+            },
+            "wins": 1,
+            "cells": 4,
+            "negative_cells": 20
+          },
+          "udfc": {
+            "advantage_pp": 0.14672656085666347,
+            "ci95": [
+              0.07651649063037702,
+              0.21679590156596742
+            ],
+            "lower4": 0.06574017187239764,
+            "models": {
+              "mobilenet_v3_large": 0.006136766483869849,
+              "mobilenet_v3_small": 1.4882543759876228,
+              "efficientnet_b0": 0.29530324681002185,
+              "efficientnet_b1": 0.33601303239900204,
+              "resnet50": 0.33633018889510424,
+              "resnet101": 0.21598983664035387,
+              "convnext_tiny": -0.9945696455096993,
+              "convnext_small": -0.5096453148529463
+            },
+            "wins": 6,
+            "cells": 16,
+            "negative_cells": 8
+          },
+          "quadratic_half": {
+            "advantage_pp": -0.1143999724858773,
+            "ci95": [
+              -0.1684802966836207,
+              -0.05930918760597755
+            ],
+            "lower4": -0.1767311092858872,
+            "models": {
+              "mobilenet_v3_large": 0.10073985139080577,
+              "mobilenet_v3_small": -0.14220958434659892,
+              "efficientnet_b0": -0.23050352222082182,
+              "efficientnet_b1": 0.03893565844159497,
+              "resnet50": -0.1364522832372259,
+              "resnet101": -0.05485560367426956,
+              "convnext_tiny": -1.1461520357650556,
+              "convnext_small": 0.6552977395245776
+            },
+            "wins": 3,
+            "cells": 6,
+            "negative_cells": 16
+          }
+        },
+        "panels": {
+          "threshold": {
+            "original": 74.59091576166716,
+            "analytic": 71.70531259172293,
+            "udfc": 71.1751540945113,
+            "directed": 70.78441444085706,
+            "half": 71.53470795421192,
+            "naive_half": 71.74750513648371,
+            "quadratic_half": 71.6924713824479
+          },
+          "r": {
+            "original": 26.011250000000004,
+            "analytic": 25.03875,
+            "udfc": 24.5325,
+            "directed": 23.91208333333333,
+            "half": 24.573333333333334,
+            "naive_half": 24.89541666666667,
+            "quadratic_half": 24.670833333333334
+          },
+          "sketch": {
+            "original": 26.635422193401325,
+            "analytic": 25.099235591188666,
+            "udfc": 24.61460236986382,
+            "directed": 24.006907190158973,
+            "half": 24.654394859399872,
+            "naive_half": 24.961681306372693,
+            "quadratic_half": 24.74233134862151
+          }
+        }
+      },
+      "unique_only": {
+        "mean": {
+          "original": 42.29730529741036,
+          "analytic": 40.52306345183506,
+          "udfc": 40.015979927114564,
+          "directed": 39.4888982962423,
+          "half": 40.162106605868026,
+          "naive_half": 40.44606643333963,
+          "quadratic_half": 40.28448384268702
+        },
+        "main": "half",
+        "contrasts": {
+          "analytic": {
+            "advantage_pp": -0.36095684596703137,
+            "ci95": [
+              -0.44045406463070425,
+              -0.2818329458879605
+            ],
+            "lower4": -0.45070069405726293,
+            "models": {
+              "mobilenet_v3_large": 0.8197441107694523,
+              "mobilenet_v3_small": -0.43048103517093494,
+              "efficientnet_b0": -0.4264892521562018,
+              "efficientnet_b1": -0.020373351362103165,
+              "resnet50": -0.37693585500549176,
+              "resnet101": -0.1978948206086386,
+              "convnext_tiny": -1.5552417621206587,
+              "convnext_small": -0.6999828020816139
+            },
+            "wins": 1,
+            "cells": 4,
+            "negative_cells": 20
+          },
+          "udfc": {
+            "advantage_pp": 0.1461266787534612,
+            "ci95": [
+              0.07528098839407527,
+              0.21611341013685015
+            ],
+            "lower4": 0.06534485325807138,
+            "models": {
+              "mobilenet_v3_large": 0.0047464986746774684,
+              "mobilenet_v3_small": 1.4659300209955646,
+              "efficientnet_b0": 0.28769253413648244,
+              "efficientnet_b1": 0.3949696385291972,
+              "resnet50": 0.31881233168278555,
+              "resnet101": 0.2023937872768613,
+              "convnext_tiny": -0.9998834941952168,
+              "convnext_small": -0.5056478870726195
+            },
+            "wins": 6,
+            "cells": 16,
+            "negative_cells": 8
+          },
+          "quadratic_half": {
+            "advantage_pp": -0.12237723681899126,
+            "ci95": [
+              -0.17721812321351055,
+              -0.06672201283505785
+            ],
+            "lower4": -0.18471492398397754,
+            "models": {
+              "mobilenet_v3_large": 0.08077795131784882,
+              "mobilenet_v3_small": -0.16810021935836872,
+              "efficientnet_b0": -0.22488057874701894,
+              "efficientnet_b1": 0.058361971237992805,
+              "resnet50": -0.1603573979834252,
+              "resnet101": -0.04719951908183617,
+              "convnext_tiny": -1.1557849581157456,
+              "convnext_small": 0.6381648561786903
+            },
+            "wins": 3,
+            "cells": 8,
+            "negative_cells": 15
+          }
+        },
+        "panels": {
+          "threshold": {
+            "original": 74.59091576166716,
+            "analytic": 71.70531259172293,
+            "udfc": 71.1751540945113,
+            "directed": 70.78441444085706,
+            "half": 71.53470795421192,
+            "naive_half": 71.74750513648371,
+            "quadratic_half": 71.6924713824479
+          },
+          "r": {
+            "original": 24.99901119329194,
+            "analytic": 24.14715421429419,
+            "udfc": 23.671538187715065,
+            "directed": 23.08418700312463,
+            "half": 23.716528892932004,
+            "naive_half": 24.021081359015938,
+            "quadratic_half": 23.822331210694934
+          },
+          "sketch": {
+            "original": 27.30198893727198,
+            "analytic": 25.71672354948805,
+            "udfc": 25.201247499117336,
+            "directed": 24.598093444745206,
+            "half": 25.235082970460166,
+            "naive_half": 25.569612804519238,
+            "quadratic_half": 25.338648934918208
+          }
+        }
+      },
+      "drop_conflicts_collapse": {
+        "mean": {
+          "original": 42.531058559991514,
+          "analytic": 40.7222788987502,
+          "udfc": 40.21225059307226,
+          "directed": 39.6749090043834,
+          "half": 40.35799192871316,
+          "naive_half": 40.64216862238683,
+          "quadratic_half": 40.474708795904554
+        },
+        "main": "half",
+        "contrasts": {
+          "analytic": {
+            "advantage_pp": -0.3642869700370355,
+            "ci95": [
+              -0.44266031742452494,
+              -0.2857294105080285
+            ],
+            "lower4": -0.4529929686653267,
+            "models": {
+              "mobilenet_v3_large": 0.8380637717295549,
+              "mobilenet_v3_small": -0.3990878132371165,
+              "efficientnet_b0": -0.4415269952972878,
+              "efficientnet_b1": -0.030352234953845425,
+              "resnet50": -0.36850155213462443,
+              "resnet101": -0.2187138596893874,
+              "convnext_tiny": -1.56234676985612,
+              "convnext_small": -0.7318303068574679
+            },
+            "wins": 1,
+            "cells": 4,
+            "negative_cells": 20
+          },
+          "udfc": {
+            "advantage_pp": 0.1457413356408992,
+            "ci95": [
+              0.07583800850610381,
+              0.2152855882138203
+            ],
+            "lower4": 0.06608627104227001,
+            "models": {
+              "mobilenet_v3_large": 0.013087058632734738,
+              "mobilenet_v3_small": 1.4911250283516644,
+              "efficientnet_b0": 0.29459110046781944,
+              "efficientnet_b1": 0.36243036977545984,
+              "resnet50": 0.33148683787637623,
+              "resnet101": 0.20404226275933013,
+              "convnext_tiny": -1.0084718942043338,
+              "convnext_small": -0.522360078531868
+            },
+            "wins": 6,
+            "cells": 16,
+            "negative_cells": 8
+          },
+          "quadratic_half": {
+            "advantage_pp": -0.11671686719139274,
+            "ci95": [
+              -0.17099528818621418,
+              -0.061873551838498395
+            ],
+            "lower4": -0.17812175205215697,
+            "models": {
+              "mobilenet_v3_large": 0.09212419572973118,
+              "mobilenet_v3_small": -0.14227388928661,
+              "efficientnet_b0": -0.2306343927898027,
+              "efficientnet_b1": 0.05199282614196221,
+              "resnet50": -0.14623740368670468,
+              "resnet101": -0.05216313188304866,
+              "convnext_tiny": -1.1641487522465894,
+              "convnext_small": 0.6576056104899237
+            },
+            "wins": 3,
+            "cells": 6,
+            "negative_cells": 16
+          }
+        },
+        "panels": {
+          "threshold": {
+            "original": 74.59091576166716,
+            "analytic": 71.70531259172293,
+            "udfc": 71.1751540945113,
+            "directed": 70.78441444085706,
+            "half": 71.53470795421192,
+            "naive_half": 71.74750513648371,
+            "quadratic_half": 71.6924713824479
+          },
+          "r": {
+            "original": 26.016157747992878,
+            "analytic": 25.043669589169944,
+            "udfc": 24.546088212570123,
+            "directed": 23.921697067419128,
+            "half": 24.586398602573148,
+            "naive_half": 24.90426282374282,
+            "quadratic_half": 24.67877657966341
+          },
+          "sketch": {
+            "original": 26.98610217031451,
+            "analytic": 25.41785451535773,
+            "udfc": 24.915509472135366,
+            "directed": 24.318615504874014,
+            "half": 24.952869229354423,
+            "naive_half": 25.27473790693397,
+            "quadratic_half": 25.052878425602355
+          }
+        }
+      }
+    }
+  }
+}

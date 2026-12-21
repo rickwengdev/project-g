@@ -1,0 +1,41 @@
+{
+  "token": {
+    "parent": "c71b739753eadc1697ec61a076efd65d3dd5c0244669e792eba1c15c5d78d624",
+    "domain": "field",
+    "model": "m6m",
+    "model_sha256": "300938c36922003a556924db6b4dc7949d23d25337f6dc29a07fd3f6fef1fa11",
+    "images": 384,
+    "order_sha256": "5be2480429c07feb7f676092cad21fff428ec17de0e642874a8a74d71f5f4788",
+    "scripts": {
+      "calibration.py": "162b8118b3b4778f3f1f7485050bcf6c04e215fad41a923f547cc55a47d383ea",
+      "models.py": "e889c26065e65b3a6d5ba48a05f6b85abe3d9e981df1a2ffe08b622ff2906e81"
+    },
+    "preselection": 0.005,
+    "n_columns": 75
+  },
+  "input_bgr_sha256": "4b9f648cf698a9f084dce7280db06575ab64c1deb843b958b7889f026ad713d2",
+  "sha256": "75af67e3782edfef94c48e106a2c5da5b25ae0432c7f0e8d0474ff2feb47668a",
+  "bytes": 426953762,
+  "rows": 1567879,
+  "runtime": {
+    "file_sha256": "300938c36922003a556924db6b4dc7949d23d25337f6dc29a07fd3f6fef1fa11",
+    "runtime_sha256": "a3acdb72edebcc16c41ee37a896040f3e948856c522f5172f7d26010b7829a8b",
+    "nodes": 377,
+    "probe": true,
+    "outputs": [
+      "outputs",
+      "onnx::Slice_581",
+      "onnx::Slice_648",
+      "onnx::Slice_715"
+    ],
+    "renamed_tensor": true,
+    "onnx": "1.24.0",
+    "ort": "1.32.0",
+    "providers": [
+      "CoreMLExecutionProvider",
+      "CPUExecutionProvider"
+    ]
+  },
+  "runtime_version": "1.32.0",
+  "storage": "NPZ float32 lossless, photo and label free"
+}

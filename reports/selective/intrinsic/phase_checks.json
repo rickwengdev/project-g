@@ -1,0 +1,6473 @@
+{
+  "scope": "Independent mathematical probes only. Every method is scored against the joint target. No fitting.",
+  "weights_sha256": "3665e645e0fe5f13b0314174c614835ab5f4c3159ae7f76832ae7b680ad2bf5f",
+  "models": 26,
+  "math_forwards": 26,
+  "vjp": 846,
+  "stats": {
+    "raw": {
+      "active": 140,
+      "insufficient": 90,
+      "pass": 44,
+      "invalid": 6,
+      "all_rows_positive": 35,
+      "all_uniform_levels_positive": 49
+    },
+    "theta": {
+      "active": 37,
+      "pass": 26,
+      "insufficient": 11,
+      "all_rows_positive": 20,
+      "all_uniform_levels_positive": 28
+    },
+    "pixel_safe": {
+      "active": 35,
+      "pass": 25,
+      "insufficient": 10,
+      "all_rows_positive": 20,
+      "all_uniform_levels_positive": 27
+    },
+    "strict": {
+      "active": 15,
+      "pass": 13,
+      "insufficient": 2,
+      "all_rows_positive": 12,
+      "all_uniform_levels_positive": 14
+    },
+    "score": {
+      "active": 90,
+      "insufficient": 52,
+      "pass": 38,
+      "all_rows_positive": 29,
+      "all_uniform_levels_positive": 40
+    },
+    "regression": {
+      "active": 74,
+      "pass": 33,
+      "insufficient": 41,
+      "all_rows_positive": 27,
+      "all_uniform_levels_positive": 37
+    },
+    "grid": {
+      "active": 57,
+      "insufficient": 43,
+      "pass": 14,
+      "all_rows_positive": 12,
+      "all_uniform_levels_positive": 17
+    },
+    "absolute": {
+      "active": 56,
+      "insufficient": 28,
+      "pass": 28,
+      "all_rows_positive": 22,
+      "all_uniform_levels_positive": 30
+    },
+    "channels": {
+      "active": 33,
+      "pass": 25,
+      "insufficient": 8,
+      "all_rows_positive": 20,
+      "all_uniform_levels_positive": 26
+    }
+  },
+  "file_hashes": {
+    "scrfd05": "8cbf4fcbc769fdbaba3e587150c9093df0f92410f870394f184626ef9eb5d000",
+    "scrfd25": "5178890b0a3ac319adcf6df7e7492989764462a3c12efe111e9a246c43520e98",
+    "scrfd10": "c426b039a93f43e72c396f0b9064467b257877db811af688688fdb69283651fd",
+    "scrfd34": "f002aa8bbdb578043947e0691a50947a8f43021c626dda421971bf364af594c3",
+    "scrfd34plain": "f258cfa745849a31ff1c3767bf5b079e1871801faa43fe3f22c22939d58ee5f9",
+    "scrfd1g": "5fcffe10266970ef2abea98606e4173a0bd7ae2550824efd91ce2c4ee02065dc",
+    "scrfd05plain": "9c84cda664f06b931a313bdb86b5ec7ae0d02cb1bc077ec84d2633c8031cc379",
+    "yolo8n": "0aa7242d0633ead1c660ee7d717d2a755bf6a67cbd561c9ceb90a860ab889b0d",
+    "yolo11n": "886f77282ebf7a404d62cf5e3fb53ad10f5bf83d123e3c6aa31ad48eda3fdb5d",
+    "yolo11s": "ae0f325d28c8888cd781987d766f1085b0a4b07aaae5e3161d90c90c943eac03",
+    "yolo11m": "488de5b25b0936420135e73271848bbe80234a98bfd40ca83f8533dd6d5fe28b",
+    "yolo12s": "8073b4a1b7a219ab3a115999bf1340df74b43a1e5e5efa1a5837463aedd294c4",
+    "yolo12m": "25b4557dd9ba21f99db8fb2705d74393a26a9321c2f4b8ad2a007a42be6d10b5",
+    "y7s": "d175128192e0f52662028a0888cba1f04c559fedef9fd5c099f226e8dab376a0",
+    "y7": "56b83866572e8fe8f16fc349a6ce0282e44866b63c283d3ac0b890d0d2a520c6",
+    "yolo5m": "0a08de388209c1a3b8cb791562eaee58125af3a4034652a3a738094074f5df57",
+    "y5n": "5f07f2e8172806e05a0fece253f8f67f219e8b2ec86392b99ce6f3c785baf477",
+    "y5s": "4ed53d15a61be9e7cff410206edfd1aab1225176b27e4482367992969c9897be",
+    "yunet": "de6e0bcc8dbace3e35da2a233ae21fe1e7e540605f6f3e8a7229de5f87400d28",
+    "retina50": "dc58059a1d990c84c57919d21bdc9b960f6adec005cbea6cbca07495cd27bcee",
+    "yolo12l": "4ad5926c9969e7eee53e9f259f28d175902c8d96ddec16a3ce99ac6fb15ad65b",
+    "m6n": "494ab85c316b293f1341792d1f80378d4f634c6fee9b2aa25f6cf6951db4b1b6",
+    "m6s": "163c638eb92a53f11fcee78471560b8069bfff7065e1453121e0f154854ea118",
+    "ys05": "c371272578c4796a3dbd938f51a4cb4c9aae43aa170303cdf7facded8fda56fd",
+    "ys25": "94905aa888c2b2647040bd897caaaf17ea8de70145c023f15fb6f75170f5758a",
+    "ys10": "933a12ec6d950ae13d96117f3371828858fad7b852d9acaf9bbb6f7b1045d286"
+  },
+  "checks": {
+    "scrfd05": {
+      "raw": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.001481163374094707,
+          "worst_row": -0.002776650662865348,
+          "worst_uniform_level": -0.00017149980315906988,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.013173700738412173,
+          "worst_row": -0.01623679035039174,
+          "worst_uniform_level": -0.010876383529427498,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": 0.004044501798382259,
+          "worst_row": 0.0032434951291972487,
+          "worst_uniform_level": 0.005037263125763147,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 3.236653514301808e-05,
+          "worst_row": -0.002597206697615107,
+          "worst_uniform_level": 0.003134192730999847,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": 177.2325555758414,
+          "worst_row": 0.0019780633845060984,
+          "worst_uniform_level": 443.0767694294441,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 221.60030732605173,
+          "worst_row": -0.0038135212714206484,
+          "worst_uniform_level": 554.005538575936,
+          "reason": "pass"
+        }
+      ],
+      "theta": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": 0.004044501798382259,
+          "worst_row": 0.0032434951291972487,
+          "worst_uniform_level": 0.005037263125763147,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 3.236653514301808e-05,
+          "worst_row": -0.002597206697615107,
+          "worst_uniform_level": 0.003134192730999847,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 221.60030732605173,
+          "worst_row": -0.0038135212714206484,
+          "worst_uniform_level": 554.005538575936,
+          "reason": "pass"
+        }
+      ],
+      "pixel_safe": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": 0.004044501798382259,
+          "worst_row": 0.0032434951291972487,
+          "worst_uniform_level": 0.005037263125763147,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 3.236653514301808e-05,
+          "worst_row": -0.002597206697615107,
+          "worst_uniform_level": 0.003134192730999847,
+          "reason": "pass"
+        }
+      ],
+      "strict": [],
+      "score": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.001481163374094707,
+          "worst_row": -0.002776650662865348,
+          "worst_uniform_level": -0.00017149980315906988,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": 0.004044501798382259,
+          "worst_row": 0.0032434951291972487,
+          "worst_uniform_level": 0.005037263125763147,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 3.236653514301808e-05,
+          "worst_row": -0.002597206697615107,
+          "worst_uniform_level": 0.003134192730999847,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": 177.2325555758414,
+          "worst_row": 0.0019780633845060984,
+          "worst_uniform_level": 443.0767694294441,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 221.60030732605173,
+          "worst_row": -0.0038135212714206484,
+          "worst_uniform_level": 554.005538575936,
+          "reason": "pass"
+        }
+      ],
+      "regression": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": 0.004044501798382259,
+          "worst_row": 0.0032434951291972487,
+          "worst_uniform_level": 0.005037263125763147,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 3.236653514301808e-05,
+          "worst_row": -0.002597206697615107,
+          "worst_uniform_level": 0.003134192730999847,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 221.60030732605173,
+          "worst_row": -0.0038135212714206484,
+          "worst_uniform_level": 554.005538575936,
+          "reason": "pass"
+        }
+      ],
+      "grid": [],
+      "absolute": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.001481163374094707,
+          "worst_row": -0.002776650662865348,
+          "worst_uniform_level": -0.00017149980315906988,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": 0.004044501798382259,
+          "worst_row": 0.0032434951291972487,
+          "worst_uniform_level": 0.005037263125763147,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 3.236653514301808e-05,
+          "worst_row": -0.002597206697615107,
+          "worst_uniform_level": 0.003134192730999847,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 221.60030732605173,
+          "worst_row": -0.0038135212714206484,
+          "worst_uniform_level": 554.005538575936,
+          "reason": "pass"
+        }
+      ],
+      "channels": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": 0.004044501798382259,
+          "worst_row": 0.0032434951291972487,
+          "worst_uniform_level": 0.005037263125763147,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 3.236653514301808e-05,
+          "worst_row": -0.002597206697615107,
+          "worst_uniform_level": 0.003134192730999847,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 221.60030732605173,
+          "worst_row": -0.0038135212714206484,
+          "worst_uniform_level": 554.005538575936,
+          "reason": "pass"
+        }
+      ]
+    },
+    "scrfd25": {
+      "raw": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0020046387628476657,
+          "worst_row": -0.003034999061882146,
+          "worst_uniform_level": -0.0007568347480680549,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.0026833378255081085,
+          "worst_row": -0.0043415436303387836,
+          "worst_uniform_level": -0.001143279747735868,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.0010237922344818252,
+          "worst_row": 0.00024290926146688967,
+          "worst_uniform_level": 0.002127886440718078,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.00489870398820815,
+          "worst_row": -0.005865736160199434,
+          "worst_uniform_level": -0.004173429859214686,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "reason": "invalid",
+          "invalid": 2
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "reason": "invalid",
+          "invalid": 2
+        }
+      ],
+      "theta": [],
+      "pixel_safe": [],
+      "strict": [],
+      "score": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0020046387628476657,
+          "worst_row": -0.003034999061882146,
+          "worst_uniform_level": -0.0007568347480680549,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.0026833378255081085,
+          "worst_row": -0.0043415436303387836,
+          "worst_uniform_level": -0.001143279747735868,
+          "reason": "insufficient"
+        }
+      ],
+      "regression": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": 0.009,
+          "worst_mixture": -0.012471290889839849,
+          "worst_row": -0.013350780000158444,
+          "worst_uniform_level": -0.011720666220415413,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.0026833378255081085,
+          "worst_row": -0.0043415436303387836,
+          "worst_uniform_level": -0.001143279747735868,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.0010237922344818252,
+          "worst_row": 0.00024290926146688967,
+          "worst_uniform_level": 0.002127886440718078,
+          "reason": "pass"
+        }
+      ],
+      "grid": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.0039619470776537605,
+          "worst_mixture": -0.004111280269431258,
+          "worst_row": -0.004678388134330297,
+          "worst_uniform_level": -0.0033001080070073504,
+          "reason": "insufficient"
+        }
+      ],
+      "absolute": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.0026833378255081085,
+          "worst_row": -0.0043415436303387836,
+          "worst_uniform_level": -0.001143279747735868,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.0010237922344818252,
+          "worst_row": 0.00024290926146688967,
+          "worst_uniform_level": 0.002127886440718078,
+          "reason": "pass"
+        }
+      ],
+      "channels": []
+    },
+    "scrfd10": {
+      "raw": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.00890044388823463,
+          "worst_row": -0.014132944409039876,
+          "worst_uniform_level": -0.004976068497630693,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.013204191566646695,
+          "worst_row": -0.015882702115308164,
+          "worst_uniform_level": -0.010095319610601377,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0010122597592818147,
+          "worst_row": -0.0014892230838544896,
+          "worst_uniform_level": -0.0003406656863088631,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.00012536553502342045,
+          "worst_row": -0.0016869281916185117,
+          "worst_uniform_level": 0.0014845858300048698,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "reason": "invalid",
+          "invalid": 2
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "reason": "invalid",
+          "invalid": 2
+        }
+      ],
+      "theta": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.00012536553502342045,
+          "worst_row": -0.0016869281916185117,
+          "worst_uniform_level": 0.0014845858300048698,
+          "reason": "pass"
+        }
+      ],
+      "pixel_safe": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.00012536553502342045,
+          "worst_row": -0.0016869281916185117,
+          "worst_uniform_level": 0.0014845858300048698,
+          "reason": "pass"
+        }
+      ],
+      "strict": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.00012536553502342045,
+          "worst_row": -0.0016869281916185117,
+          "worst_uniform_level": 0.0014845858300048698,
+          "reason": "pass"
+        }
+      ],
+      "score": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.00890044388823463,
+          "worst_row": -0.014132944409039876,
+          "worst_uniform_level": -0.004976068497630693,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0010122597592818147,
+          "worst_row": -0.0014892230838544896,
+          "worst_uniform_level": -0.0003406656863088631,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.00012536553502342045,
+          "worst_row": -0.0016869281916185117,
+          "worst_uniform_level": 0.0014845858300048698,
+          "reason": "pass"
+        }
+      ],
+      "regression": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.013204191566646695,
+          "worst_row": -0.015882702115308164,
+          "worst_uniform_level": -0.010095319610601377,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.00012536553502342045,
+          "worst_row": -0.0016869281916185117,
+          "worst_uniform_level": 0.0014845858300048698,
+          "reason": "pass"
+        }
+      ],
+      "grid": [],
+      "absolute": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.00890044388823463,
+          "worst_row": -0.014132944409039876,
+          "worst_uniform_level": -0.004976068497630693,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.00012536553502342045,
+          "worst_row": -0.0016869281916185117,
+          "worst_uniform_level": 0.0014845858300048698,
+          "reason": "pass"
+        }
+      ],
+      "channels": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.00012536553502342045,
+          "worst_row": -0.0016869281916185117,
+          "worst_uniform_level": 0.0014845858300048698,
+          "reason": "pass"
+        }
+      ]
+    },
+    "scrfd34": {
+      "raw": [
+        {
+          "levels": [
+            0,
+            1,
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.002391509132089935,
+          "worst_row": -0.005505264059514436,
+          "worst_uniform_level": 0.005231857227979956,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            0,
+            1,
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.09746230194841436,
+          "worst_row": -0.13353755491248423,
+          "worst_uniform_level": -0.07040586222536198,
+          "reason": "insufficient"
+        }
+      ],
+      "theta": [],
+      "pixel_safe": [],
+      "strict": [],
+      "score": [
+        {
+          "levels": [
+            0,
+            1,
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.002391509132089935,
+          "worst_row": -0.005505264059514436,
+          "worst_uniform_level": 0.005231857227979956,
+          "reason": "pass"
+        }
+      ],
+      "regression": [],
+      "grid": [],
+      "absolute": [],
+      "channels": []
+    },
+    "scrfd34plain": {
+      "raw": [
+        {
+          "levels": [
+            0,
+            1,
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.014824039544268858,
+          "worst_row": -0.017516005566785127,
+          "worst_uniform_level": -0.01087844964473294,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0,
+            1,
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.006947276053604461,
+          "worst_row": -0.009122779819195626,
+          "worst_uniform_level": -0.004341816704964132,
+          "reason": "insufficient"
+        }
+      ],
+      "theta": [],
+      "pixel_safe": [],
+      "strict": [],
+      "score": [],
+      "regression": [],
+      "grid": [],
+      "absolute": [],
+      "channels": []
+    },
+    "scrfd1g": {
+      "raw": [
+        {
+          "levels": [
+            0,
+            1,
+            2
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.001815700152316457,
+          "worst_row": -0.006217394321786347,
+          "worst_uniform_level": -0.0013451917070510387,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0,
+            1,
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.005952161427615773,
+          "worst_row": -0.008069729288642554,
+          "worst_uniform_level": -0.004363985531845686,
+          "reason": "insufficient"
+        }
+      ],
+      "theta": [],
+      "pixel_safe": [],
+      "strict": [],
+      "score": [],
+      "regression": [
+        {
+          "levels": [
+            0,
+            1,
+            2
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.001815700152316457,
+          "worst_row": -0.006217394321786347,
+          "worst_uniform_level": -0.0013451917070510387,
+          "reason": "insufficient"
+        }
+      ],
+      "grid": [],
+      "absolute": [],
+      "channels": []
+    },
+    "scrfd05plain": {
+      "raw": [
+        {
+          "levels": [
+            0,
+            1,
+            2
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": 0.0010426063917281538,
+          "worst_row": 0.0006306147813896824,
+          "worst_uniform_level": 0.0014781284290200768,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            0,
+            1,
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.007477573772297819,
+          "worst_row": -0.009857966484465214,
+          "worst_uniform_level": -0.004512565774262082,
+          "reason": "insufficient"
+        }
+      ],
+      "theta": [],
+      "pixel_safe": [],
+      "strict": [],
+      "score": [],
+      "regression": [
+        {
+          "levels": [
+            0,
+            1,
+            2
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": 0.0010426063917281538,
+          "worst_row": 0.0006306147813896824,
+          "worst_uniform_level": 0.0014781284290200768,
+          "reason": "pass"
+        }
+      ],
+      "grid": [],
+      "absolute": [
+        {
+          "levels": [
+            0,
+            1,
+            2
+          ],
+          "axis": 0,
+          "step": 0.00225,
+          "worst_mixture": 0.00016551146022743485,
+          "worst_row": 0.0001140726010603226,
+          "worst_uniform_level": 0.0002198881906711169,
+          "reason": "pass"
+        }
+      ],
+      "channels": []
+    },
+    "yolo8n": {
+      "raw": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.01151867561564299,
+          "worst_row": -0.012429522792183815,
+          "worst_uniform_level": -0.010152404850831754,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.00989211743353587,
+          "worst_row": -0.01102432197020417,
+          "worst_uniform_level": -0.008193810628533417,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.01247882655947273,
+          "worst_row": -0.014454137563594946,
+          "worst_uniform_level": -0.009515860053289409,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.012513053991286306,
+          "worst_mixture": -0.020538097339050036,
+          "worst_row": -0.024436018402230572,
+          "worst_uniform_level": -0.014691215744279234,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.012567649680496281,
+          "worst_row": -0.016484026176720505,
+          "worst_uniform_level": -0.006693084936159947,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.005283354858981802,
+          "worst_row": -0.0059834490630500965,
+          "worst_uniform_level": -0.004233213552879359,
+          "reason": "insufficient"
+        }
+      ],
+      "theta": [],
+      "pixel_safe": [],
+      "strict": [],
+      "score": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.01151867561564299,
+          "worst_row": -0.012429522792183815,
+          "worst_uniform_level": -0.010152404850831754,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.01247882655947273,
+          "worst_row": -0.014454137563594946,
+          "worst_uniform_level": -0.009515860053289409,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.0045,
+          "worst_mixture": -0.0030609930921902035,
+          "worst_row": -0.004037160392613351,
+          "worst_uniform_level": -0.0015967421415554817,
+          "reason": "insufficient"
+        }
+      ],
+      "regression": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.0045,
+          "worst_mixture": -0.002306039009998123,
+          "worst_row": -0.00258792592686801,
+          "worst_uniform_level": -0.0018832086346932926,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.005283354858981802,
+          "worst_row": -0.0059834490630500965,
+          "worst_uniform_level": -0.004233213552879359,
+          "reason": "insufficient"
+        }
+      ],
+      "grid": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.00989211743353587,
+          "worst_row": -0.01102432197020417,
+          "worst_uniform_level": -0.008193810628533417,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.009470303506803937,
+          "worst_row": -0.00986543060971488,
+          "worst_uniform_level": -0.008877612852437523,
+          "reason": "insufficient"
+        }
+      ],
+      "absolute": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.01151867561564299,
+          "worst_row": -0.012429522792183815,
+          "worst_uniform_level": -0.010152404850831754,
+          "reason": "insufficient"
+        }
+      ],
+      "channels": []
+    },
+    "yolo11n": {
+      "raw": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.004813843428079924,
+          "worst_row": -0.004817315837707706,
+          "worst_uniform_level": -0.004808634813638251,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0036688826198941977,
+          "worst_row": 0.0032000514467935798,
+          "worst_uniform_level": 0.004372129379545124,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.00867616677934501,
+          "worst_row": -0.008865677725020634,
+          "worst_uniform_level": -0.008391900360831575,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.0024630661752935534,
+          "worst_row": -0.003713003672433031,
+          "worst_uniform_level": -0.0005881599295843368,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0012679002900744245,
+          "worst_row": -0.001353506853158494,
+          "worst_uniform_level": -0.0011394904454483203,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0042656911398983935,
+          "worst_row": 0.003976057838441925,
+          "worst_uniform_level": 0.004700141092083095,
+          "reason": "pass"
+        }
+      ],
+      "theta": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0036688826198941977,
+          "worst_row": 0.0032000514467935798,
+          "worst_uniform_level": 0.004372129379545124,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.00225,
+          "worst_mixture": -9.191426382887558e-05,
+          "worst_row": -0.00024879210115111457,
+          "worst_uniform_level": 0.0001434024921544829,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0042656911398983935,
+          "worst_row": 0.003976057838441925,
+          "worst_uniform_level": 0.004700141092083095,
+          "reason": "pass"
+        }
+      ],
+      "pixel_safe": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0036688826198941977,
+          "worst_row": 0.0032000514467935798,
+          "worst_uniform_level": 0.004372129379545124,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.00225,
+          "worst_mixture": -9.191426382887558e-05,
+          "worst_row": -0.00024879210115111457,
+          "worst_uniform_level": 0.0001434024921544829,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0042656911398983935,
+          "worst_row": 0.003976057838441925,
+          "worst_uniform_level": 0.004700141092083095,
+          "reason": "pass"
+        }
+      ],
+      "strict": [
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0042656911398983935,
+          "worst_row": 0.003976057838441925,
+          "worst_uniform_level": 0.004700141092083095,
+          "reason": "pass"
+        }
+      ],
+      "score": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0036688826198941977,
+          "worst_row": 0.0032000514467935798,
+          "worst_uniform_level": 0.004372129379545124,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.00867616677934501,
+          "worst_row": -0.008865677725020634,
+          "worst_uniform_level": -0.008391900360831575,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.0024630661752935534,
+          "worst_row": -0.003713003672433031,
+          "worst_uniform_level": -0.0005881599295843368,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0012679002900744245,
+          "worst_row": -0.001353506853158494,
+          "worst_uniform_level": -0.0011394904454483203,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0042656911398983935,
+          "worst_row": 0.003976057838441925,
+          "worst_uniform_level": 0.004700141092083095,
+          "reason": "pass"
+        }
+      ],
+      "regression": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0036688826198941977,
+          "worst_row": 0.0032000514467935798,
+          "worst_uniform_level": 0.004372129379545124,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.00225,
+          "worst_mixture": -9.191426382887558e-05,
+          "worst_row": -0.00024879210115111457,
+          "worst_uniform_level": 0.0001434024921544829,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0042656911398983935,
+          "worst_row": 0.003976057838441925,
+          "worst_uniform_level": 0.004700141092083095,
+          "reason": "pass"
+        }
+      ],
+      "grid": [
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.011365791567295454,
+          "worst_mixture": -0.0007755954490101394,
+          "worst_row": -0.0008302136448835906,
+          "worst_uniform_level": -0.0006936681551999627,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0042656911398983935,
+          "worst_row": 0.003976057838441925,
+          "worst_uniform_level": 0.004700141092083095,
+          "reason": "pass"
+        }
+      ],
+      "absolute": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.04379648328967546,
+          "worst_row": -0.04561515436701147,
+          "worst_uniform_level": -0.041068476673671445,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.009,
+          "worst_mixture": -0.0006067496404141778,
+          "worst_row": -0.0006501526991888612,
+          "worst_uniform_level": -0.0005416450522521527,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0042656911398983935,
+          "worst_row": 0.003976057838441925,
+          "worst_uniform_level": 0.004700141092083095,
+          "reason": "pass"
+        }
+      ],
+      "channels": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.009,
+          "worst_mixture": 0.001996326302827544,
+          "worst_row": 0.001761941526310226,
+          "worst_uniform_level": 0.0023479034676035203,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0042656911398983935,
+          "worst_row": 0.003976057838441925,
+          "worst_uniform_level": 0.004700141092083095,
+          "reason": "pass"
+        }
+      ]
+    },
+    "yolo11s": {
+      "raw": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.006836765322373091,
+          "worst_row": -0.007561828565166532,
+          "worst_uniform_level": -0.005749170458182929,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.004520288905823866,
+          "worst_row": 0.0044262004749126,
+          "worst_uniform_level": 0.004661421552190766,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.004566016880331127,
+          "worst_row": -0.006228479091074603,
+          "worst_uniform_level": -0.00207232356421591,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.0008363109372458383,
+          "worst_row": -0.0024848371897240214,
+          "worst_uniform_level": 0.0016364784414714365,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.351237446282135,
+          "worst_row": -0.4261265765603914,
+          "worst_uniform_level": -0.23890375086475046,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.010599899882776681,
+          "worst_row": 0.008307684342038458,
+          "worst_uniform_level": 0.014038223193884015,
+          "reason": "pass"
+        }
+      ],
+      "theta": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.0008363109372458383,
+          "worst_row": -0.0024848371897240214,
+          "worst_uniform_level": 0.0016364784414714365,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.010599899882776681,
+          "worst_row": 0.008307684342038458,
+          "worst_uniform_level": 0.014038223193884015,
+          "reason": "pass"
+        }
+      ],
+      "pixel_safe": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.0008363109372458383,
+          "worst_row": -0.0024848371897240214,
+          "worst_uniform_level": 0.0016364784414714365,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.010599899882776681,
+          "worst_row": 0.008307684342038458,
+          "worst_uniform_level": 0.014038223193884015,
+          "reason": "pass"
+        }
+      ],
+      "strict": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.0008363109372458383,
+          "worst_row": -0.0024848371897240214,
+          "worst_uniform_level": 0.0016364784414714365,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.010599899882776681,
+          "worst_row": 0.008307684342038458,
+          "worst_uniform_level": 0.014038223193884015,
+          "reason": "pass"
+        }
+      ],
+      "score": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.0045,
+          "worst_mixture": 0.0011977034583002563,
+          "worst_row": 0.0011744678585887851,
+          "worst_uniform_level": 0.0012325568578674632,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.004566016880331127,
+          "worst_row": -0.006228479091074603,
+          "worst_uniform_level": -0.00207232356421591,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.0008363109372458383,
+          "worst_row": -0.0024848371897240214,
+          "worst_uniform_level": 0.0016364784414714365,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.010599899882776681,
+          "worst_row": 0.008307684342038458,
+          "worst_uniform_level": 0.014038223193884015,
+          "reason": "pass"
+        }
+      ],
+      "regression": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.004520288905823866,
+          "worst_row": 0.0044262004749126,
+          "worst_uniform_level": 0.004661421552190766,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.0008363109372458383,
+          "worst_row": -0.0024848371897240214,
+          "worst_uniform_level": 0.0016364784414714365,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.010599899882776681,
+          "worst_row": 0.008307684342038458,
+          "worst_uniform_level": 0.014038223193884015,
+          "reason": "pass"
+        }
+      ],
+      "grid": [
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.0045,
+          "worst_mixture": 0.0037312574167197013,
+          "worst_row": 0.003132596809125883,
+          "worst_uniform_level": 0.0046292483281104285,
+          "reason": "pass"
+        }
+      ],
+      "absolute": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.004520288905823866,
+          "worst_row": 0.0044262004749126,
+          "worst_uniform_level": 0.004661421552190766,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.004566016880331127,
+          "worst_row": -0.006228479091074603,
+          "worst_uniform_level": -0.00207232356421591,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.0008363109372458383,
+          "worst_row": -0.0024848371897240214,
+          "worst_uniform_level": 0.0016364784414714365,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.01378711736875996,
+          "worst_row": -0.01480228236566909,
+          "worst_uniform_level": -0.012264369873396262,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.010599899882776681,
+          "worst_row": 0.008307684342038458,
+          "worst_uniform_level": 0.014038223193884015,
+          "reason": "pass"
+        }
+      ],
+      "channels": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.0008363109372458383,
+          "worst_row": -0.0024848371897240214,
+          "worst_uniform_level": 0.0016364784414714365,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.010599899882776681,
+          "worst_row": 0.008307684342038458,
+          "worst_uniform_level": 0.014038223193884015,
+          "reason": "pass"
+        }
+      ]
+    },
+    "yolo11m": {
+      "raw": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.005965850060956228,
+          "worst_row": -0.006585244327164652,
+          "worst_uniform_level": -0.005036758661643592,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.031343743673679425,
+          "worst_row": 0.030634564352515353,
+          "worst_uniform_level": 0.032407512655425526,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.0032617182737102583,
+          "worst_row": 0.0031365325788011724,
+          "worst_uniform_level": 0.003449496816073888,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.002483113976211715,
+          "worst_row": 0.0024763039312638265,
+          "worst_uniform_level": 0.002493329043633547,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.0006848278506194269,
+          "worst_row": -0.0006930872632605801,
+          "worst_uniform_level": -0.0006724387316576973,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.007489702251151288,
+          "worst_mixture": -0.0010270030733243243,
+          "worst_row": -0.0012130357150213849,
+          "worst_uniform_level": -0.0007479541107787334,
+          "reason": "insufficient"
+        }
+      ],
+      "theta": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.0032617182737102583,
+          "worst_row": 0.0031365325788011724,
+          "worst_uniform_level": 0.003449496816073888,
+          "reason": "pass"
+        }
+      ],
+      "pixel_safe": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.0032617182737102583,
+          "worst_row": 0.0031365325788011724,
+          "worst_uniform_level": 0.003449496816073888,
+          "reason": "pass"
+        }
+      ],
+      "strict": [],
+      "score": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.005965850060956228,
+          "worst_row": -0.006585244327164652,
+          "worst_uniform_level": -0.005036758661643592,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.031343743673679425,
+          "worst_row": 0.030634564352515353,
+          "worst_uniform_level": 0.032407512655425526,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.0032617182737102583,
+          "worst_row": 0.0031365325788011724,
+          "worst_uniform_level": 0.003449496816073888,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.002483113976211715,
+          "worst_row": 0.0024763039312638265,
+          "worst_uniform_level": 0.002493329043633547,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.0006848278506194269,
+          "worst_row": -0.0006930872632605801,
+          "worst_uniform_level": -0.0006724387316576973,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.002519425638832625,
+          "worst_row": -0.002965488133674714,
+          "worst_uniform_level": -0.0018503318965694905,
+          "reason": "insufficient"
+        }
+      ],
+      "regression": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.041607899016077095,
+          "worst_row": -0.04192885453288459,
+          "worst_uniform_level": -0.04112646574086584,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.0032617182737102583,
+          "worst_row": 0.0031365325788011724,
+          "worst_uniform_level": 0.003449496816073888,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.0006848278506194269,
+          "worst_row": -0.0006930872632605801,
+          "worst_uniform_level": -0.0006724387316576973,
+          "reason": "insufficient"
+        }
+      ],
+      "grid": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.00832667439192116,
+          "worst_row": -0.00923056926174169,
+          "worst_uniform_level": -0.0069708320871903675,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.002483113976211715,
+          "worst_row": 0.0024763039312638265,
+          "worst_uniform_level": 0.002493329043633547,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.0006848278506194269,
+          "worst_row": -0.0006930872632605801,
+          "worst_uniform_level": -0.0006724387316576973,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.002519425638832625,
+          "worst_row": -0.002965488133674714,
+          "worst_uniform_level": -0.0018503318965694905,
+          "reason": "insufficient"
+        }
+      ],
+      "absolute": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.031343743673679425,
+          "worst_row": 0.030634564352515353,
+          "worst_uniform_level": 0.032407512655425526,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.0032617182737102583,
+          "worst_row": 0.0031365325788011724,
+          "worst_uniform_level": 0.003449496816073888,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.0006848278506194269,
+          "worst_row": -0.0006930872632605801,
+          "worst_uniform_level": -0.0006724387316576973,
+          "reason": "insufficient"
+        }
+      ],
+      "channels": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.0045,
+          "worst_mixture": 0.0008728865031978883,
+          "worst_row": 0.0008419841165804518,
+          "worst_uniform_level": 0.000919240083124043,
+          "reason": "pass"
+        }
+      ]
+    },
+    "yolo12s": {
+      "raw": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0037857377876350496,
+          "worst_row": -0.0037963052273674116,
+          "worst_uniform_level": -0.0037698866280365066,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.0036163727431069354,
+          "worst_row": 0.003387207916882559,
+          "worst_uniform_level": 0.003960119982443499,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.0036962563603039496,
+          "worst_row": -0.004014223163826467,
+          "worst_uniform_level": -0.003219306155020173,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.0054852446973322495,
+          "worst_row": -0.005536648343437515,
+          "worst_uniform_level": -0.005408139228174349,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.004038688955829191,
+          "worst_row": -0.0048116118929629565,
+          "worst_uniform_level": -0.002879304550128544,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0011460929500497021,
+          "worst_row": 0.0009644546039106107,
+          "worst_uniform_level": 0.001418550469258339,
+          "reason": "pass"
+        }
+      ],
+      "theta": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.009,
+          "worst_mixture": -0.0019173603044054786,
+          "worst_row": -0.0019232000961133685,
+          "worst_uniform_level": -0.0019086006168436442,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.0036163727431069354,
+          "worst_row": 0.003387207916882559,
+          "worst_uniform_level": 0.003960119982443499,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.0036962563603039496,
+          "worst_row": -0.004014223163826467,
+          "worst_uniform_level": -0.003219306155020173,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0011460929500497021,
+          "worst_row": 0.0009644546039106107,
+          "worst_uniform_level": 0.001418550469258339,
+          "reason": "pass"
+        }
+      ],
+      "pixel_safe": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.009,
+          "worst_mixture": -0.0019173603044054786,
+          "worst_row": -0.0019232000961133685,
+          "worst_uniform_level": -0.0019086006168436442,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.0036163727431069354,
+          "worst_row": 0.003387207916882559,
+          "worst_uniform_level": 0.003960119982443499,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.0036962563603039496,
+          "worst_row": -0.004014223163826467,
+          "worst_uniform_level": -0.003219306155020173,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0011460929500497021,
+          "worst_row": 0.0009644546039106107,
+          "worst_uniform_level": 0.001418550469258339,
+          "reason": "pass"
+        }
+      ],
+      "strict": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.0036163727431069354,
+          "worst_row": 0.003387207916882559,
+          "worst_uniform_level": 0.003960119982443499,
+          "reason": "pass"
+        }
+      ],
+      "score": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0037857377876350496,
+          "worst_row": -0.0037963052273674116,
+          "worst_uniform_level": -0.0037698866280365066,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.0036163727431069354,
+          "worst_row": 0.003387207916882559,
+          "worst_uniform_level": 0.003960119982443499,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.0036962563603039496,
+          "worst_row": -0.004014223163826467,
+          "worst_uniform_level": -0.003219306155020173,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.0054852446973322495,
+          "worst_row": -0.005536648343437515,
+          "worst_uniform_level": -0.005408139228174349,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.009,
+          "worst_mixture": -0.0016932030423650692,
+          "worst_row": -0.0020212928691896994,
+          "worst_uniform_level": -0.0012010683021281233,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0011460929500497021,
+          "worst_row": 0.0009644546039106107,
+          "worst_uniform_level": 0.001418550469258339,
+          "reason": "pass"
+        }
+      ],
+      "regression": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.009,
+          "worst_mixture": -0.0019173603044054786,
+          "worst_row": -0.0019232000961133685,
+          "worst_uniform_level": -0.0019086006168436442,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.0036163727431069354,
+          "worst_row": 0.003387207916882559,
+          "worst_uniform_level": 0.003960119982443499,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.0036962563603039496,
+          "worst_row": -0.004014223163826467,
+          "worst_uniform_level": -0.003219306155020173,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.0045,
+          "worst_mixture": 0.00021182019519926033,
+          "worst_row": 0.0001858930534715464,
+          "worst_uniform_level": 0.00025071090779083124,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.004038688955829191,
+          "worst_row": -0.0048116118929629565,
+          "worst_uniform_level": -0.002879304550128544,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0011460929500497021,
+          "worst_row": 0.0009644546039106107,
+          "worst_uniform_level": 0.001418550469258339,
+          "reason": "pass"
+        }
+      ],
+      "grid": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.0045,
+          "worst_mixture": -0.0009482434566743456,
+          "worst_row": -0.0009513038805483464,
+          "worst_uniform_level": -0.0009436528208633446,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.0036163727431069354,
+          "worst_row": 0.003387207916882559,
+          "worst_uniform_level": 0.003960119982443499,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.0036962563603039496,
+          "worst_row": -0.004014223163826467,
+          "worst_uniform_level": -0.003219306155020173,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.0054852446973322495,
+          "worst_row": -0.005536648343437515,
+          "worst_uniform_level": -0.005408139228174349,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.003679148479025772,
+          "worst_mixture": 0.0002617279658452196,
+          "worst_row": 0.00022194701480271364,
+          "worst_uniform_level": 0.00032139939240897857,
+          "reason": "pass"
+        }
+      ],
+      "absolute": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.00225,
+          "worst_mixture": -0.00046932591166512423,
+          "worst_row": -0.00047089139740395705,
+          "worst_uniform_level": -0.00046697768305687504,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.0036163727431069354,
+          "worst_row": 0.003387207916882559,
+          "worst_uniform_level": 0.003960119982443499,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.0036962563603039496,
+          "worst_row": -0.004014223163826467,
+          "worst_uniform_level": -0.003219306155020173,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.0054852446973322495,
+          "worst_row": -0.005536648343437515,
+          "worst_uniform_level": -0.005408139228174349,
+          "reason": "insufficient"
+        }
+      ],
+      "channels": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.0045,
+          "worst_mixture": -0.0009482434566743456,
+          "worst_row": -0.0009513038805483464,
+          "worst_uniform_level": -0.0009436528208633446,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.0036163727431069354,
+          "worst_row": 0.003387207916882559,
+          "worst_uniform_level": 0.003960119982443499,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.0045,
+          "worst_mixture": -0.0006317249124569876,
+          "worst_row": -0.0007024100061258421,
+          "worst_uniform_level": -0.000525697271953706,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0011460929500497021,
+          "worst_row": 0.0009644546039106107,
+          "worst_uniform_level": 0.001418550469258339,
+          "reason": "pass"
+        }
+      ]
+    },
+    "yolo12m": {
+      "raw": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.004371211129139797,
+          "worst_mixture": -0.0006891767507500384,
+          "worst_row": -0.0007562178629351606,
+          "worst_uniform_level": -0.0005886150824723552,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.00023567330669797148,
+          "worst_row": -0.00034455944395295836,
+          "worst_uniform_level": -7.234410081549118e-05,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.001890657527305582,
+          "worst_row": -0.0019309606622042435,
+          "worst_uniform_level": -0.0018302028249575896,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.0008894015511708523,
+          "worst_row": -0.0009540945738187463,
+          "worst_uniform_level": -0.0007923620171990112,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0004887195220983152,
+          "worst_row": -0.0009099662676865874,
+          "worst_uniform_level": 0.00014315059628409316,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0002527467760733959,
+          "worst_row": 0.00020517384079857492,
+          "worst_uniform_level": 0.00032410617898562743,
+          "reason": "pass"
+        }
+      ],
+      "theta": [],
+      "pixel_safe": [],
+      "strict": [],
+      "score": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.003089853464005792,
+          "worst_row": -0.0033669851444514693,
+          "worst_uniform_level": -0.0026741559433372765,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.0045,
+          "worst_mixture": -0.0007911576451686773,
+          "worst_row": -0.0007978280331554981,
+          "worst_uniform_level": -0.0007811520631884461,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.0008894015511708523,
+          "worst_row": -0.0009540945738187463,
+          "worst_uniform_level": -0.0007923620171990112,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0002527467760733959,
+          "worst_row": 0.00020517384079857492,
+          "worst_uniform_level": 0.00032410617898562743,
+          "reason": "pass"
+        }
+      ],
+      "regression": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.002516971445659734,
+          "worst_row": -0.0025634570352182696,
+          "worst_uniform_level": -0.002447243061321931,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.00023567330669797148,
+          "worst_row": -0.00034455944395295836,
+          "worst_uniform_level": -7.234410081549118e-05,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.001890657527305582,
+          "worst_row": -0.0019309606622042435,
+          "worst_uniform_level": -0.0018302028249575896,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.004121797326269736,
+          "worst_row": -0.0041527575929686195,
+          "worst_uniform_level": -0.004075356926221411,
+          "reason": "insufficient"
+        }
+      ],
+      "grid": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": 0.00202860141873275,
+          "worst_mixture": -0.0002560466769864888,
+          "worst_row": -0.00026126622884280453,
+          "worst_uniform_level": -0.00024821734920201514,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.0029518539883358,
+          "worst_row": -0.002962586715055796,
+          "worst_uniform_level": -0.0029357548982558053,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.0035932710962613924,
+          "worst_row": -0.0036198755059742875,
+          "worst_uniform_level": -0.0035533644816920507,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.004121797326269736,
+          "worst_row": -0.0041527575929686195,
+          "worst_uniform_level": -0.004075356926221411,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.0029343567559841736,
+          "worst_row": -0.0035909120933527725,
+          "worst_uniform_level": -0.0019495237499312754,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.0034288627644191495,
+          "worst_mixture": -0.00018528244726298264,
+          "worst_row": -0.00019719476654129426,
+          "worst_uniform_level": -0.0001674139683455152,
+          "reason": "insufficient"
+        }
+      ],
+      "absolute": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.0029518539883358,
+          "worst_row": -0.002962586715055796,
+          "worst_uniform_level": -0.0029357548982558053,
+          "reason": "insufficient"
+        }
+      ],
+      "channels": []
+    },
+    "y7s": {
+      "raw": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.009143230444997668,
+          "worst_mixture": -0.0016594964181686229,
+          "worst_row": -0.002073844954058582,
+          "worst_uniform_level": -0.0014387120362395324,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.0006566181454927702,
+          "worst_row": -0.0008655230183856234,
+          "worst_uniform_level": -0.0005220700448862719,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.0067602326790881274,
+          "worst_row": -0.008358233235793324,
+          "worst_uniform_level": -0.004734890984946745,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.003242076589123769,
+          "worst_row": 0.0021758692023683595,
+          "worst_uniform_level": 0.004368626141656298,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.005108295924116786,
+          "worst_row": -0.005974932669590495,
+          "worst_uniform_level": -0.004671868106043126,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.003708078037192295,
+          "worst_row": -0.004106907445129212,
+          "worst_uniform_level": -0.0034493974129417918,
+          "reason": "insufficient"
+        }
+      ],
+      "theta": [],
+      "pixel_safe": [],
+      "strict": [],
+      "score": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.0006566181454927702,
+          "worst_row": -0.0008655230183856234,
+          "worst_uniform_level": -0.0005220700448862719,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.0067602326790881274,
+          "worst_row": -0.008358233235793324,
+          "worst_uniform_level": -0.004734890984946745,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.003242076589123769,
+          "worst_row": 0.0021758692023683595,
+          "worst_uniform_level": 0.004368626141656298,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.005108295924116786,
+          "worst_row": -0.005974932669590495,
+          "worst_uniform_level": -0.004671868106043126,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.003708078037192295,
+          "worst_row": -0.004106907445129212,
+          "worst_uniform_level": -0.0034493974129417918,
+          "reason": "insufficient"
+        }
+      ],
+      "regression": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.003242076589123769,
+          "worst_row": 0.0021758692023683595,
+          "worst_uniform_level": 0.004368626141656298,
+          "reason": "pass"
+        }
+      ],
+      "grid": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.00225,
+          "worst_mixture": -4.621126502130792e-05,
+          "worst_row": -6.773677660990463e-05,
+          "worst_uniform_level": -2.9953723533583137e-05,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.0067602326790881274,
+          "worst_row": -0.008358233235793324,
+          "worst_uniform_level": -0.004734890984946745,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.012549704191427502,
+          "worst_row": -0.013556989546656852,
+          "worst_uniform_level": -0.011656596607331446,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.009,
+          "worst_mixture": 5.3008506052123117e-05,
+          "worst_row": -0.00018215482473439595,
+          "worst_uniform_level": 0.00023755732924476798,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.009,
+          "worst_mixture": -0.0017308093983885373,
+          "worst_row": -0.001934665663833265,
+          "worst_uniform_level": -0.0015971087691144077,
+          "reason": "insufficient"
+        }
+      ],
+      "absolute": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.0006566181454927702,
+          "worst_row": -0.0008655230183856234,
+          "worst_uniform_level": -0.0005220700448862719,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.003242076589123769,
+          "worst_row": 0.0021758692023683595,
+          "worst_uniform_level": 0.004368626141656298,
+          "reason": "pass"
+        }
+      ],
+      "channels": []
+    },
+    "y7": {
+      "raw": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.005417913291967464,
+          "worst_row": -0.006050290722256826,
+          "worst_uniform_level": -0.0051017245768227824,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0024381853142725553,
+          "worst_row": 0.00147452838495518,
+          "worst_uniform_level": 0.003181766110714463,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0010347987919736943,
+          "worst_row": -0.0023348644274173995,
+          "worst_uniform_level": -7.12168316367633e-05,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.009901784514863734,
+          "worst_row": -0.016227149171777557,
+          "worst_uniform_level": -0.006210049708949599,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.04249014666590536,
+          "worst_row": -0.06690271762534432,
+          "worst_uniform_level": -0.02949584032519077,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.014119415508822003,
+          "worst_row": -0.02224684332431644,
+          "worst_uniform_level": -0.008536080974224898,
+          "reason": "insufficient"
+        }
+      ],
+      "theta": [],
+      "pixel_safe": [],
+      "strict": [],
+      "score": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.005417913291967464,
+          "worst_row": -0.006050290722256826,
+          "worst_uniform_level": -0.0051017245768227824,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0010347987919736943,
+          "worst_row": -0.0023348644274173995,
+          "worst_uniform_level": -7.12168316367633e-05,
+          "reason": "insufficient"
+        }
+      ],
+      "regression": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.009901784514863734,
+          "worst_row": -0.016227149171777557,
+          "worst_uniform_level": -0.006210049708949599,
+          "reason": "insufficient"
+        }
+      ],
+      "grid": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0010347987919736943,
+          "worst_row": -0.0023348644274173995,
+          "worst_uniform_level": -7.12168316367633e-05,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.003406511645949328,
+          "worst_row": -0.005259458122735965,
+          "worst_uniform_level": -0.002256877714543139,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.015697729045554634,
+          "worst_row": -0.02687964807254092,
+          "worst_uniform_level": -0.008835727525838154,
+          "reason": "insufficient"
+        }
+      ],
+      "absolute": [],
+      "channels": []
+    },
+    "yolo5m": {
+      "raw": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0029370366973629747,
+          "worst_row": -0.004842030889073418,
+          "worst_uniform_level": -0.0019845396015077533,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0005299979101224692,
+          "worst_row": 7.054816691537509e-05,
+          "worst_uniform_level": 0.0009371962709016951,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.0037093701376826483,
+          "worst_row": -0.007558437307067147,
+          "worst_uniform_level": -0.001784836552990399,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0007746370709701244,
+          "worst_row": -0.00028034975100492177,
+          "worst_uniform_level": 0.001411404323719771,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0009806250735817114,
+          "worst_row": -0.0012734102867691583,
+          "worst_uniform_level": -0.0007709310552648117,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.003652594548099174,
+          "worst_mixture": -0.0002462142303988892,
+          "worst_row": -0.00031690885842278866,
+          "worst_uniform_level": -0.00017708920673532535,
+          "reason": "insufficient"
+        }
+      ],
+      "theta": [],
+      "pixel_safe": [],
+      "strict": [],
+      "score": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.009,
+          "worst_mixture": -0.0013633224384859094,
+          "worst_row": -0.0022970231666658127,
+          "worst_uniform_level": -0.000896472074395958,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0005299979101224692,
+          "worst_row": 7.054816691537509e-05,
+          "worst_uniform_level": 0.0009371962709016951,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0007746370709701244,
+          "worst_row": -0.00028034975100492177,
+          "worst_uniform_level": 0.001411404323719771,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.0020437650724664186,
+          "worst_row": -0.0028055729235903397,
+          "worst_uniform_level": -0.0016628611469044579,
+          "reason": "insufficient"
+        }
+      ],
+      "regression": [
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.009,
+          "worst_mixture": -0.00040885414920991276,
+          "worst_row": -0.0005554392605443551,
+          "worst_uniform_level": -0.0002961108239708526,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.0015506420437146993,
+          "worst_row": -0.0019374729822814053,
+          "worst_uniform_level": -0.001171483908494331,
+          "reason": "insufficient"
+        }
+      ],
+      "grid": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0007746370709701244,
+          "worst_row": -0.00028034975100492177,
+          "worst_uniform_level": 0.001411404323719771,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.008953581436315201,
+          "worst_mixture": -0.0009195323231129328,
+          "worst_row": -0.0012785837715328409,
+          "worst_uniform_level": -0.0007382407900138298,
+          "reason": "insufficient"
+        }
+      ],
+      "absolute": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.008617114572426523,
+          "worst_row": -0.011671542780512363,
+          "worst_uniform_level": -0.0067989502970618705,
+          "reason": "insufficient"
+        }
+      ],
+      "channels": []
+    },
+    "y5n": {
+      "raw": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.004671399186994415,
+          "worst_row": 0.003212989405699917,
+          "worst_uniform_level": 0.005859359050800158,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.009178317667276758,
+          "worst_row": -0.011282861111171747,
+          "worst_uniform_level": -0.007592365541857396,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0001682071149382412,
+          "worst_row": -0.0009253126536034283,
+          "worst_uniform_level": 0.0008473075864977091,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.002470157502470848,
+          "worst_row": 0.0018628109653340706,
+          "worst_uniform_level": 0.002994698068908742,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 9.499920640937817e-05,
+          "worst_row": 4.095015383065891e-05,
+          "worst_uniform_level": 0.0001470695400008328,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.01347050948130726,
+          "worst_mixture": -0.00021093305813143774,
+          "worst_row": -0.0003632829377331239,
+          "worst_uniform_level": -9.322054423982084e-05,
+          "reason": "insufficient"
+        }
+      ],
+      "theta": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.004671399186994415,
+          "worst_row": 0.003212989405699917,
+          "worst_uniform_level": 0.005859359050800158,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.002470157502470848,
+          "worst_row": 0.0018628109653340706,
+          "worst_uniform_level": 0.002994698068908742,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 9.499920640937817e-05,
+          "worst_row": 4.095015383065891e-05,
+          "worst_uniform_level": 0.0001470695400008328,
+          "reason": "pass"
+        }
+      ],
+      "pixel_safe": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.004671399186994415,
+          "worst_row": 0.003212989405699917,
+          "worst_uniform_level": 0.005859359050800158,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.002470157502470848,
+          "worst_row": 0.0018628109653340706,
+          "worst_uniform_level": 0.002994698068908742,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 9.499920640937817e-05,
+          "worst_row": 4.095015383065891e-05,
+          "worst_uniform_level": 0.0001470695400008328,
+          "reason": "pass"
+        }
+      ],
+      "strict": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.004671399186994415,
+          "worst_row": 0.003212989405699917,
+          "worst_uniform_level": 0.005859359050800158,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.002470157502470848,
+          "worst_row": 0.0018628109653340706,
+          "worst_uniform_level": 0.002994698068908742,
+          "reason": "pass"
+        }
+      ],
+      "score": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.004671399186994415,
+          "worst_row": 0.003212989405699917,
+          "worst_uniform_level": 0.005859359050800158,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.009178317667276758,
+          "worst_row": -0.011282861111171747,
+          "worst_uniform_level": -0.007592365541857396,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0001682071149382412,
+          "worst_row": -0.0009253126536034283,
+          "worst_uniform_level": 0.0008473075864977091,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.002470157502470848,
+          "worst_row": 0.0018628109653340706,
+          "worst_uniform_level": 0.002994698068908742,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.017353168518300075,
+          "worst_mixture": 9.316146819876825e-05,
+          "worst_row": 4.03739106394098e-05,
+          "worst_uniform_level": 0.00014418837740643435,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.0003147656784825309,
+          "worst_row": -0.0004973650664292764,
+          "worst_uniform_level": -0.00017515820228802698,
+          "reason": "insufficient"
+        }
+      ],
+      "regression": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.004671399186994415,
+          "worst_row": 0.003212989405699917,
+          "worst_uniform_level": 0.005859359050800158,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.02413331546186778,
+          "worst_row": -0.03323707519254497,
+          "worst_uniform_level": -0.019581435596529185,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.002470157502470848,
+          "worst_row": 0.0018628109653340706,
+          "worst_uniform_level": 0.002994698068908742,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 9.499920640937817e-05,
+          "worst_row": 4.095015383065891e-05,
+          "worst_uniform_level": 0.0001470695400008328,
+          "reason": "pass"
+        }
+      ],
+      "grid": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.0045,
+          "worst_mixture": -0.005953572613978072,
+          "worst_row": -0.008212288569225887,
+          "worst_uniform_level": -0.004824214636354166,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0001682071149382412,
+          "worst_row": -0.0009253126536034283,
+          "worst_uniform_level": 0.0008473075864977091,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.0009667462843266295,
+          "worst_row": -0.0013415008764929362,
+          "worst_uniform_level": -0.0006551247134958466,
+          "reason": "insufficient"
+        }
+      ],
+      "absolute": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.004671399186994415,
+          "worst_row": 0.003212989405699917,
+          "worst_uniform_level": 0.005859359050800158,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.002470157502470848,
+          "worst_row": 0.0018628109653340706,
+          "worst_uniform_level": 0.002994698068908742,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.0038493095445692113,
+          "worst_mixture": 3.0479263760878065e-05,
+          "worst_row": 1.5005298271077279e-05,
+          "worst_uniform_level": 4.690779591261469e-05,
+          "reason": "pass"
+        }
+      ],
+      "channels": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.004671399186994415,
+          "worst_row": 0.003212989405699917,
+          "worst_uniform_level": 0.005859359050800158,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.002470157502470848,
+          "worst_row": 0.0018628109653340706,
+          "worst_uniform_level": 0.002994698068908742,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 9.499920640937817e-05,
+          "worst_row": 4.095015383065891e-05,
+          "worst_uniform_level": 0.0001470695400008328,
+          "reason": "pass"
+        }
+      ]
+    },
+    "y5s": {
+      "raw": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": 0.002679429181965664,
+          "worst_row": 0.0013748339251164388,
+          "worst_uniform_level": 0.004452093175347262,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.0052544836570287525,
+          "worst_row": -0.006027128932190797,
+          "worst_uniform_level": -0.004860594269292796,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0010711239114416604,
+          "worst_row": -0.00123539664322032,
+          "worst_uniform_level": -0.0009541688097486926,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.002068758354961119,
+          "worst_row": 0.0016748049756221788,
+          "worst_uniform_level": 0.002422504708955713,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0019035525661429808,
+          "worst_row": -0.0021098856867447207,
+          "worst_uniform_level": -0.0017176933683151544,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.0012262417395021716,
+          "worst_row": -0.0012739818835856927,
+          "worst_uniform_level": -0.0011947636140975258,
+          "reason": "insufficient"
+        }
+      ],
+      "theta": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0010711239114416604,
+          "worst_row": -0.00123539664322032,
+          "worst_uniform_level": -0.0009541688097486926,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.002068758354961119,
+          "worst_row": 0.0016748049756221788,
+          "worst_uniform_level": 0.002422504708955713,
+          "reason": "pass"
+        }
+      ],
+      "pixel_safe": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0010711239114416604,
+          "worst_row": -0.00123539664322032,
+          "worst_uniform_level": -0.0009541688097486926,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.002068758354961119,
+          "worst_row": 0.0016748049756221788,
+          "worst_uniform_level": 0.002422504708955713,
+          "reason": "pass"
+        }
+      ],
+      "strict": [],
+      "score": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.0052544836570287525,
+          "worst_row": -0.006027128932190797,
+          "worst_uniform_level": -0.004860594269292796,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0010711239114416604,
+          "worst_row": -0.00123539664322032,
+          "worst_uniform_level": -0.0009541688097486926,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.002068758354961119,
+          "worst_row": 0.0016748049756221788,
+          "worst_uniform_level": 0.002422504708955713,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.0012262417395021716,
+          "worst_row": -0.0012739818835856927,
+          "worst_uniform_level": -0.0011947636140975258,
+          "reason": "insufficient"
+        }
+      ],
+      "regression": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": 0.002679429181965664,
+          "worst_row": 0.0013748339251164388,
+          "worst_uniform_level": 0.004452093175347262,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.011161406716342623,
+          "worst_row": -0.020655212084288613,
+          "worst_uniform_level": -0.004977827587365975,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0010711239114416604,
+          "worst_row": -0.00123539664322032,
+          "worst_uniform_level": -0.0009541688097486926,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.002068758354961119,
+          "worst_row": 0.0016748049756221788,
+          "worst_uniform_level": 0.002422504708955713,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.009,
+          "worst_mixture": -0.000928701302628596,
+          "worst_row": -0.0010394000154625425,
+          "worst_uniform_level": -0.0008285813555476045,
+          "reason": "insufficient"
+        }
+      ],
+      "grid": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": 0.002679429181965664,
+          "worst_row": 0.0013748339251164388,
+          "worst_uniform_level": 0.004452093175347262,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.0008714102009397796,
+          "worst_row": -0.0018096816732200607,
+          "worst_uniform_level": -0.00028849040328175567,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.002068758354961119,
+          "worst_row": 0.0016748049756221788,
+          "worst_uniform_level": 0.002422504708955713,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.0002868855542432666,
+          "worst_row": -0.0006878329685006425,
+          "worst_uniform_level": 2.9581500742879304e-05,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.001527834481785237,
+          "worst_mixture": -8.914264689536125e-05,
+          "worst_row": -0.00012815424255399523,
+          "worst_uniform_level": -6.0407466790854294e-05,
+          "reason": "insufficient"
+        }
+      ],
+      "absolute": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.0052544836570287525,
+          "worst_row": -0.006027128932190797,
+          "worst_uniform_level": -0.004860594269292796,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0010711239114416604,
+          "worst_row": -0.00123539664322032,
+          "worst_uniform_level": -0.0009541688097486926,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.002068758354961119,
+          "worst_row": 0.0016748049756221788,
+          "worst_uniform_level": 0.002422504708955713,
+          "reason": "pass"
+        }
+      ],
+      "channels": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0010711239114416604,
+          "worst_row": -0.00123539664322032,
+          "worst_uniform_level": -0.0009541688097486926,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.002068758354961119,
+          "worst_row": 0.0016748049756221788,
+          "worst_uniform_level": 0.002422504708955713,
+          "reason": "pass"
+        }
+      ]
+    },
+    "yunet": {
+      "raw": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.004160330316009285,
+          "worst_row": -0.00429835504817938,
+          "worst_uniform_level": -0.003953293217754143,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.008049201580352893,
+          "worst_row": 0.007205558141788822,
+          "worst_uniform_level": 0.009314666738199003,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.004626752485557668,
+          "worst_mixture": -0.013503629574644549,
+          "worst_row": -0.016136492625663593,
+          "worst_uniform_level": -0.009554334998115982,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.007415657745784713,
+          "worst_row": -0.008669861629531803,
+          "worst_uniform_level": -0.005534351920164078,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.00010902104460997592,
+          "worst_row": 0.00010746751272092304,
+          "worst_uniform_level": 0.00011135134244355523,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.00011606026927368774,
+          "worst_row": 0.00011517444177471629,
+          "worst_uniform_level": 0.00011738901052214492,
+          "reason": "pass"
+        }
+      ],
+      "theta": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.008049201580352893,
+          "worst_row": 0.007205558141788822,
+          "worst_uniform_level": 0.009314666738199003,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.00010902104460997592,
+          "worst_row": 0.00010746751272092304,
+          "worst_uniform_level": 0.00011135134244355523,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.00011606026927368774,
+          "worst_row": 0.00011517444177471629,
+          "worst_uniform_level": 0.00011738901052214492,
+          "reason": "pass"
+        }
+      ],
+      "pixel_safe": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.008049201580352893,
+          "worst_row": 0.007205558141788822,
+          "worst_uniform_level": 0.009314666738199003,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.00010902104460997592,
+          "worst_row": 0.00010746751272092304,
+          "worst_uniform_level": 0.00011135134244355523,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.00011606026927368774,
+          "worst_row": 0.00011517444177471629,
+          "worst_uniform_level": 0.00011738901052214492,
+          "reason": "pass"
+        }
+      ],
+      "strict": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.008049201580352893,
+          "worst_row": 0.007205558141788822,
+          "worst_uniform_level": 0.009314666738199003,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.00010902104460997592,
+          "worst_row": 0.00010746751272092304,
+          "worst_uniform_level": 0.00011135134244355523,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.00011606026927368774,
+          "worst_row": 0.00011517444177471629,
+          "worst_uniform_level": 0.00011738901052214492,
+          "reason": "pass"
+        }
+      ],
+      "score": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.008049201580352893,
+          "worst_row": 0.007205558141788822,
+          "worst_uniform_level": 0.009314666738199003,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.05312453773525368,
+          "worst_row": -0.06336433212412007,
+          "worst_uniform_level": -0.03776484615195408,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.007415657745784713,
+          "worst_row": -0.008669861629531803,
+          "worst_uniform_level": -0.005534351920164078,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.00010902104460997592,
+          "worst_row": 0.00010746751272092304,
+          "worst_uniform_level": 0.00011135134244355523,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.00011606026927368774,
+          "worst_row": 0.00011517444177471629,
+          "worst_uniform_level": 0.00011738901052214492,
+          "reason": "pass"
+        }
+      ],
+      "regression": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.004160330316009285,
+          "worst_row": -0.00429835504817938,
+          "worst_uniform_level": -0.003953293217754143,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.008049201580352893,
+          "worst_row": 0.007205558141788822,
+          "worst_uniform_level": 0.009314666738199003,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.021062991035018505,
+          "worst_row": -0.025596329595826427,
+          "worst_uniform_level": -0.014262983193806623,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.0421411866894946,
+          "worst_row": -0.046326374819544276,
+          "worst_uniform_level": -0.035863404494420076,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.00010902104460997592,
+          "worst_row": 0.00010746751272092304,
+          "worst_uniform_level": 0.00011135134244355523,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.00011606026927368774,
+          "worst_row": 0.00011517444177471629,
+          "worst_uniform_level": 0.00011738901052214492,
+          "reason": "pass"
+        }
+      ],
+      "grid": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.004160330316009285,
+          "worst_row": -0.00429835504817938,
+          "worst_uniform_level": -0.003953293217754143,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.013705228355346882,
+          "worst_row": -0.013890440558005378,
+          "worst_uniform_level": -0.013427410051359143,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.05312453773525368,
+          "worst_row": -0.06336433212412007,
+          "worst_uniform_level": -0.03776484615195408,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.0421411866894946,
+          "worst_row": -0.046326374819544276,
+          "worst_uniform_level": -0.035863404494420076,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.00010902104460997592,
+          "worst_row": 0.00010746751272092304,
+          "worst_uniform_level": 0.00011135134244355523,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.010788085965400493,
+          "worst_mixture": 6.991276339859216e-05,
+          "worst_row": 6.938264913036923e-05,
+          "worst_uniform_level": 7.070793480092657e-05,
+          "reason": "pass"
+        }
+      ],
+      "absolute": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.008049201580352893,
+          "worst_row": 0.007205558141788822,
+          "worst_uniform_level": 0.009314666738199003,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.00010902104460997592,
+          "worst_row": 0.00010746751272092304,
+          "worst_uniform_level": 0.00011135134244355523,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.00011606026927368774,
+          "worst_row": 0.00011517444177471629,
+          "worst_uniform_level": 0.00011738901052214492,
+          "reason": "pass"
+        }
+      ],
+      "channels": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.008049201580352893,
+          "worst_row": 0.007205558141788822,
+          "worst_uniform_level": 0.009314666738199003,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.00010902104460997592,
+          "worst_row": 0.00010746751272092304,
+          "worst_uniform_level": 0.00011135134244355523,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.00011606026927368774,
+          "worst_row": 0.00011517444177471629,
+          "worst_uniform_level": 0.00011738901052214492,
+          "reason": "pass"
+        }
+      ]
+    },
+    "retina50": {
+      "raw": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.009569621589660139,
+          "worst_row": -0.01799105265967888,
+          "worst_uniform_level": -0.0032535482871460797,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0015236004468685471,
+          "worst_row": -0.008946574900325894,
+          "worst_uniform_level": 0.009376231957264378,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0028329653720296478,
+          "worst_row": -0.003550041254322251,
+          "worst_uniform_level": -0.0019795651844770673,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0016865522934526706,
+          "worst_row": -0.0009406065200354663,
+          "worst_uniform_level": 0.0042189281574007,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.004360452207537373,
+          "worst_row": -0.005130120127125634,
+          "worst_uniform_level": -0.0035746427267429517,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0005028117834026305,
+          "worst_row": -0.0004816556173343677,
+          "worst_uniform_level": 0.001241162333955379,
+          "reason": "pass"
+        }
+      ],
+      "theta": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0015236004468685471,
+          "worst_row": -0.008946574900325894,
+          "worst_uniform_level": 0.009376231957264378,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.009,
+          "worst_mixture": 0.0009339233706044878,
+          "worst_row": -0.00037968784723659487,
+          "worst_uniform_level": 0.0022001409645665882,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.00225,
+          "worst_mixture": 0.00010297120242097418,
+          "worst_row": -1.959261569093444e-05,
+          "worst_uniform_level": 0.00019489406600490562,
+          "reason": "pass"
+        }
+      ],
+      "pixel_safe": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0015236004468685471,
+          "worst_row": -0.008946574900325894,
+          "worst_uniform_level": 0.009376231957264378,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.009,
+          "worst_mixture": 0.0009339233706044878,
+          "worst_row": -0.00037968784723659487,
+          "worst_uniform_level": 0.0022001409645665882,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.00225,
+          "worst_mixture": 0.00010297120242097418,
+          "worst_row": -1.959261569093444e-05,
+          "worst_uniform_level": 0.00019489406600490562,
+          "reason": "pass"
+        }
+      ],
+      "strict": [],
+      "score": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0015236004468685471,
+          "worst_row": -0.008946574900325894,
+          "worst_uniform_level": 0.009376231957264378,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0028329653720296478,
+          "worst_row": -0.003550041254322251,
+          "worst_uniform_level": -0.0019795651844770673,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0016865522934526706,
+          "worst_row": -0.0009406065200354663,
+          "worst_uniform_level": 0.0042189281574007,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.009,
+          "worst_mixture": 0.0003434338716249114,
+          "worst_row": -0.00014787945929916355,
+          "worst_uniform_level": 0.0007119188698179677,
+          "reason": "pass"
+        }
+      ],
+      "regression": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0015236004468685471,
+          "worst_row": -0.008946574900325894,
+          "worst_uniform_level": 0.009376231957264378,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0028329653720296478,
+          "worst_row": -0.003550041254322251,
+          "worst_uniform_level": -0.0019795651844770673,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0016865522934526706,
+          "worst_row": -0.0009406065200354663,
+          "worst_uniform_level": 0.0042189281574007,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.004360452207537373,
+          "worst_row": -0.005130120127125634,
+          "worst_uniform_level": -0.0035746427267429517,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.009,
+          "worst_mixture": 0.0003434338716249114,
+          "worst_row": -0.00014787945929916355,
+          "worst_uniform_level": 0.0007119188698179677,
+          "reason": "pass"
+        }
+      ],
+      "grid": [
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": 0.0019298290129556783,
+          "worst_mixture": -9.01126961122591e-05,
+          "worst_row": -0.0001576931156671843,
+          "worst_uniform_level": -3.942738144606519e-05,
+          "reason": "insufficient"
+        }
+      ],
+      "absolute": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0015236004468685471,
+          "worst_row": -0.008946574900325894,
+          "worst_uniform_level": 0.009376231957264378,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.0045,
+          "worst_mixture": -0.0006384247786459489,
+          "worst_row": -0.0008177271839584972,
+          "worst_uniform_level": -0.0004249839897025425,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0016865522934526706,
+          "worst_row": -0.0009406065200354663,
+          "worst_uniform_level": 0.0042189281574007,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.00225,
+          "worst_mixture": 0.00010297120242097418,
+          "worst_row": -1.959261569093444e-05,
+          "worst_uniform_level": 0.00019489406600490562,
+          "reason": "pass"
+        }
+      ],
+      "channels": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0015236004468685471,
+          "worst_row": -0.008946574900325894,
+          "worst_uniform_level": 0.009376231957264378,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.009,
+          "worst_mixture": 0.0009339233706044878,
+          "worst_row": -0.00037968784723659487,
+          "worst_uniform_level": 0.0022001409645665882,
+          "reason": "pass"
+        }
+      ]
+    },
+    "yolo12l": {
+      "raw": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.010839784040285868,
+          "worst_row": 0.010267563051802462,
+          "worst_uniform_level": 0.011698115523010977,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.014668809729116132,
+          "worst_mixture": -0.0022052572999773238,
+          "worst_row": -0.0022516575784187927,
+          "worst_uniform_level": -0.0021356568823151195,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.0008941011465148221,
+          "worst_row": 0.0008912380158076847,
+          "worst_uniform_level": 0.0008983958425755283,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0010438949536640963,
+          "worst_row": 0.000738204824754915,
+          "worst_uniform_level": 0.0015024301470278683,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": 0.017024960500854152,
+          "worst_mixture": -0.0003472348682563937,
+          "worst_row": -0.0004387202308629785,
+          "worst_uniform_level": -0.00021000682434651647,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.004226121776021441,
+          "worst_row": 0.0038706319557234936,
+          "worst_uniform_level": 0.0047593565064683605,
+          "reason": "pass"
+        }
+      ],
+      "theta": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.010839784040285868,
+          "worst_row": 0.010267563051802462,
+          "worst_uniform_level": 0.011698115523010977,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.0008941011465148221,
+          "worst_row": 0.0008912380158076847,
+          "worst_uniform_level": 0.0008983958425755283,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0010438949536640963,
+          "worst_row": 0.000738204824754915,
+          "worst_uniform_level": 0.0015024301470278683,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.004226121776021441,
+          "worst_row": 0.0038706319557234936,
+          "worst_uniform_level": 0.0047593565064683605,
+          "reason": "pass"
+        }
+      ],
+      "pixel_safe": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.010839784040285868,
+          "worst_row": 0.010267563051802462,
+          "worst_uniform_level": 0.011698115523010977,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.0008941011465148221,
+          "worst_row": 0.0008912380158076847,
+          "worst_uniform_level": 0.0008983958425755283,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0010438949536640963,
+          "worst_row": 0.000738204824754915,
+          "worst_uniform_level": 0.0015024301470278683,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.004226121776021441,
+          "worst_row": 0.0038706319557234936,
+          "worst_uniform_level": 0.0047593565064683605,
+          "reason": "pass"
+        }
+      ],
+      "strict": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.010839784040285868,
+          "worst_row": 0.010267563051802462,
+          "worst_uniform_level": 0.011698115523010977,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.0008941011465148221,
+          "worst_row": 0.0008912380158076847,
+          "worst_uniform_level": 0.0008983958425755283,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.004226121776021441,
+          "worst_row": 0.0038706319557234936,
+          "worst_uniform_level": 0.0047593565064683605,
+          "reason": "pass"
+        }
+      ],
+      "score": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.010839784040285868,
+          "worst_row": 0.010267563051802462,
+          "worst_uniform_level": 0.011698115523010977,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.0008941011465148221,
+          "worst_row": 0.0008912380158076847,
+          "worst_uniform_level": 0.0008983958425755283,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0010438949536640963,
+          "worst_row": 0.000738204824754915,
+          "worst_uniform_level": 0.0015024301470278683,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.004226121776021441,
+          "worst_row": 0.0038706319557234936,
+          "worst_uniform_level": 0.0047593565064683605,
+          "reason": "pass"
+        }
+      ],
+      "regression": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.010839784040285868,
+          "worst_row": 0.010267563051802462,
+          "worst_uniform_level": 0.011698115523010977,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.0008941011465148221,
+          "worst_row": 0.0008912380158076847,
+          "worst_uniform_level": 0.0008983958425755283,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0010438949536640963,
+          "worst_row": 0.000738204824754915,
+          "worst_uniform_level": 0.0015024301470278683,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.004226121776021441,
+          "worst_row": 0.0038706319557234936,
+          "worst_uniform_level": 0.0047593565064683605,
+          "reason": "pass"
+        }
+      ],
+      "grid": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.010839784040285868,
+          "worst_row": 0.010267563051802462,
+          "worst_uniform_level": 0.011698115523010977,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.00015167566754362683,
+          "worst_row": -0.0002584851688282212,
+          "worst_uniform_level": 8.538584383264725e-06,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.0008941011465148221,
+          "worst_row": 0.0008912380158076847,
+          "worst_uniform_level": 0.0008983958425755283,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.009,
+          "worst_mixture": -0.008635453032056116,
+          "worst_row": -0.009308323731570504,
+          "worst_uniform_level": -0.0076261469827845355,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.0003728942443431254,
+          "worst_row": -0.00046948457383755413,
+          "worst_uniform_level": -0.00022800875010148226,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.004226121776021441,
+          "worst_row": 0.0038706319557234936,
+          "worst_uniform_level": 0.0047593565064683605,
+          "reason": "pass"
+        }
+      ],
+      "absolute": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.009,
+          "worst_mixture": 0.004926023127330128,
+          "worst_row": 0.004693265487487826,
+          "worst_uniform_level": 0.00527515958709358,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.0028348547237946704,
+          "worst_row": -0.00289279555500176,
+          "worst_uniform_level": -0.0027479434769840366,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.0008941011465148221,
+          "worst_row": 0.0008912380158076847,
+          "worst_uniform_level": 0.0008983958425755283,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0010438949536640963,
+          "worst_row": 0.000738204824754915,
+          "worst_uniform_level": 0.0015024301470278683,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.004226121776021441,
+          "worst_row": 0.0038706319557234936,
+          "worst_uniform_level": 0.0047593565064683605,
+          "reason": "pass"
+        }
+      ],
+      "channels": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.010839784040285868,
+          "worst_row": 0.010267563051802462,
+          "worst_uniform_level": 0.011698115523010977,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.0008941011465148221,
+          "worst_row": 0.0008912380158076847,
+          "worst_uniform_level": 0.0008983958425755283,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.0010438949536640963,
+          "worst_row": 0.000738204824754915,
+          "worst_uniform_level": 0.0015024301470278683,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": 0.004226121776021441,
+          "worst_row": 0.0038706319557234936,
+          "worst_uniform_level": 0.0047593565064683605,
+          "reason": "pass"
+        }
+      ]
+    },
+    "m6n": {
+      "raw": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.002811408209226922,
+          "worst_row": -0.003012986933739699,
+          "worst_uniform_level": -0.002509040122457756,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.002663988624389242,
+          "worst_row": -0.002929299923320636,
+          "worst_uniform_level": -0.0022660216759921507,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.00469378318069818,
+          "worst_row": -0.005871966146705002,
+          "worst_uniform_level": -0.002926508731687948,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.0026595217071234854,
+          "worst_row": -0.00272815033356365,
+          "worst_uniform_level": -0.002556578767463239,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.007202934746297957,
+          "worst_row": -0.008303827579218914,
+          "worst_uniform_level": -0.00555159549691652,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.0038744387920108966,
+          "worst_row": -0.00543789878467454,
+          "worst_uniform_level": -0.0015292488030154332,
+          "reason": "insufficient"
+        }
+      ],
+      "theta": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.00469378318069818,
+          "worst_row": -0.005871966146705002,
+          "worst_uniform_level": -0.002926508731687948,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.0038744387920108966,
+          "worst_row": -0.00543789878467454,
+          "worst_uniform_level": -0.0015292488030154332,
+          "reason": "insufficient"
+        }
+      ],
+      "pixel_safe": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.00469378318069818,
+          "worst_row": -0.005871966146705002,
+          "worst_uniform_level": -0.002926508731687948,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.0038744387920108966,
+          "worst_row": -0.00543789878467454,
+          "worst_uniform_level": -0.0015292488030154332,
+          "reason": "insufficient"
+        }
+      ],
+      "strict": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.00469378318069818,
+          "worst_row": -0.005871966146705002,
+          "worst_uniform_level": -0.002926508731687948,
+          "reason": "insufficient"
+        }
+      ],
+      "score": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0024887013552498836,
+          "worst_row": -0.002916114739751609,
+          "worst_uniform_level": -0.0018475812784972956,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.00469378318069818,
+          "worst_row": -0.005871966146705002,
+          "worst_uniform_level": -0.002926508731687948,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.009,
+          "worst_mixture": -0.001248985442939107,
+          "worst_row": -0.0012833054742583763,
+          "worst_uniform_level": -0.0011975053959602032,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.0038744387920108966,
+          "worst_row": -0.00543789878467454,
+          "worst_uniform_level": -0.0015292488030154332,
+          "reason": "insufficient"
+        }
+      ],
+      "regression": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.002811408209226922,
+          "worst_row": -0.003012986933739699,
+          "worst_uniform_level": -0.002509040122457756,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.002663988624389242,
+          "worst_row": -0.002929299923320636,
+          "worst_uniform_level": -0.0022660216759921507,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.00469378318069818,
+          "worst_row": -0.005871966146705002,
+          "worst_uniform_level": -0.002926508731687948,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.007202934746297957,
+          "worst_row": -0.008303827579218914,
+          "worst_uniform_level": -0.00555159549691652,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.0038744387920108966,
+          "worst_row": -0.00543789878467454,
+          "worst_uniform_level": -0.0015292488030154332,
+          "reason": "insufficient"
+        }
+      ],
+      "grid": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.0034630440154235125,
+          "worst_row": -0.0036340677814230334,
+          "worst_uniform_level": -0.0032065083664242306,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.007321123551549633,
+          "worst_row": -0.00884809269354935,
+          "worst_uniform_level": -0.005030669838550059,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.0045,
+          "worst_mixture": -0.0008990245122022407,
+          "worst_row": -0.0009328636816479201,
+          "worst_uniform_level": -0.0008482657580337219,
+          "reason": "insufficient"
+        }
+      ],
+      "absolute": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.009,
+          "worst_mixture": -0.0012512192737530597,
+          "worst_row": -0.001383897028809403,
+          "worst_uniform_level": -0.001052202641168545,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.00469378318069818,
+          "worst_row": -0.005871966146705002,
+          "worst_uniform_level": -0.002926508731687948,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.009,
+          "worst_mixture": -0.0018566353269773,
+          "worst_row": -0.0026384054745556117,
+          "worst_uniform_level": -0.0006839801056098325,
+          "reason": "insufficient"
+        }
+      ],
+      "channels": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -0.00469378318069818,
+          "worst_row": -0.005871966146705002,
+          "worst_uniform_level": -0.002926508731687948,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.0038744387920108966,
+          "worst_row": -0.00543789878467454,
+          "worst_uniform_level": -0.0015292488030154332,
+          "reason": "insufficient"
+        }
+      ]
+    },
+    "m6s": {
+      "raw": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.013385398236743498,
+          "worst_row": -0.013884324708442482,
+          "worst_uniform_level": -0.012637008529195021,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.0056471913579041145,
+          "worst_row": -0.006821065787688596,
+          "worst_uniform_level": -0.0038863797132273935,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.010135289565890304,
+          "worst_row": -0.010997836749126301,
+          "worst_uniform_level": -0.008841468791036308,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -1.088487510266296e-05,
+          "worst_row": -0.000162966321035095,
+          "worst_uniform_level": 0.00021723729379598508,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.0032073682146085644,
+          "worst_row": -0.004846884412861711,
+          "worst_uniform_level": -0.0007480939172288439,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.0046569562900798936,
+          "worst_row": -0.0049233126402811475,
+          "worst_uniform_level": -0.004257421764778013,
+          "reason": "insufficient"
+        }
+      ],
+      "theta": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.0056471913579041145,
+          "worst_row": -0.006821065787688596,
+          "worst_uniform_level": -0.0038863797132273935,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.0046569562900798936,
+          "worst_row": -0.0049233126402811475,
+          "worst_uniform_level": -0.004257421764778013,
+          "reason": "insufficient"
+        }
+      ],
+      "pixel_safe": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.0056471913579041145,
+          "worst_row": -0.006821065787688596,
+          "worst_uniform_level": -0.0038863797132273935,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.0046569562900798936,
+          "worst_row": -0.0049233126402811475,
+          "worst_uniform_level": -0.004257421764778013,
+          "reason": "insufficient"
+        }
+      ],
+      "strict": [],
+      "score": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.013385398236743498,
+          "worst_row": -0.013884324708442482,
+          "worst_uniform_level": -0.012637008529195021,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.0056471913579041145,
+          "worst_row": -0.006821065787688596,
+          "worst_uniform_level": -0.0038863797132273935,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.010135289565890304,
+          "worst_row": -0.010997836749126301,
+          "worst_uniform_level": -0.008841468791036308,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.0046569562900798936,
+          "worst_row": -0.0049233126402811475,
+          "worst_uniform_level": -0.004257421764778013,
+          "reason": "insufficient"
+        }
+      ],
+      "regression": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.0056471913579041145,
+          "worst_row": -0.006821065787688596,
+          "worst_uniform_level": -0.0038863797132273935,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -1.088487510266296e-05,
+          "worst_row": -0.000162966321035095,
+          "worst_uniform_level": 0.00021723729379598508,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.0046569562900798936,
+          "worst_row": -0.0049233126402811475,
+          "worst_uniform_level": -0.004257421764778013,
+          "reason": "insufficient"
+        }
+      ],
+      "grid": [
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.002423348502331575,
+          "worst_row": -0.002980603752149267,
+          "worst_uniform_level": -0.0015874656276050364,
+          "reason": "insufficient"
+        }
+      ],
+      "absolute": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.0056471913579041145,
+          "worst_row": -0.006821065787688596,
+          "worst_uniform_level": -0.0038863797132273935,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -1.088487510266296e-05,
+          "worst_row": -0.000162966321035095,
+          "worst_uniform_level": 0.00021723729379598508,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.0046569562900798936,
+          "worst_row": -0.0049233126402811475,
+          "worst_uniform_level": -0.004257421764778013,
+          "reason": "insufficient"
+        }
+      ],
+      "channels": []
+    },
+    "ys05": {
+      "raw": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": 0.00415034826446652,
+          "worst_row": 0.0030717710543768308,
+          "worst_uniform_level": 0.0054687535485604295,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.00033628724744233014,
+          "worst_row": -0.001067952457796435,
+          "worst_uniform_level": 0.00021246166032324844,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": 0.00400277429046509,
+          "worst_row": 0.0034797497722280964,
+          "worst_uniform_level": 0.00468462016610933,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.0020432918170660568,
+          "worst_row": 0.0013474367291088068,
+          "worst_uniform_level": 0.002565183133033994,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 1.7563330763640057,
+          "worst_row": -0.009303085142922739,
+          "worst_uniform_level": 4.397978907294261,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.4772739499483681,
+          "worst_row": 0.0035173637787711863,
+          "worst_uniform_level": 1.1836713041619749,
+          "reason": "pass"
+        }
+      ],
+      "theta": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": 0.00400277429046509,
+          "worst_row": 0.0034797497722280964,
+          "worst_uniform_level": 0.00468462016610933,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.0020432918170660568,
+          "worst_row": 0.0013474367291088068,
+          "worst_uniform_level": 0.002565183133033994,
+          "reason": "pass"
+        }
+      ],
+      "pixel_safe": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": 0.00400277429046509,
+          "worst_row": 0.0034797497722280964,
+          "worst_uniform_level": 0.00468462016610933,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.0020432918170660568,
+          "worst_row": 0.0013474367291088068,
+          "worst_uniform_level": 0.002565183133033994,
+          "reason": "pass"
+        }
+      ],
+      "strict": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.0020432918170660568,
+          "worst_row": 0.0013474367291088068,
+          "worst_uniform_level": 0.002565183133033994,
+          "reason": "pass"
+        }
+      ],
+      "score": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": 0.00415034826446652,
+          "worst_row": 0.0030717710543768308,
+          "worst_uniform_level": 0.0054687535485604295,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": 0.00400277429046509,
+          "worst_row": 0.0034797497722280964,
+          "worst_uniform_level": 0.00468462016610933,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.0020432918170660568,
+          "worst_row": 0.0013474367291088068,
+          "worst_uniform_level": 0.002565183133033994,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 1.7563330763640057,
+          "worst_row": -0.009303085142922739,
+          "worst_uniform_level": 4.397978907294261,
+          "reason": "pass"
+        }
+      ],
+      "regression": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": -0.00033628724744233014,
+          "worst_row": -0.001067952457796435,
+          "worst_uniform_level": 0.00021246166032324844,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": 0.00400277429046509,
+          "worst_row": 0.0034797497722280964,
+          "worst_uniform_level": 0.00468462016610933,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.0020432918170660568,
+          "worst_row": 0.0013474367291088068,
+          "worst_uniform_level": 0.002565183133033994,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.4772739499483681,
+          "worst_row": 0.0035173637787711863,
+          "worst_uniform_level": 1.1836713041619749,
+          "reason": "pass"
+        }
+      ],
+      "grid": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.007885690971350648,
+          "worst_row": -0.009694310278977521,
+          "worst_uniform_level": -0.006529226490630494,
+          "reason": "insufficient"
+        }
+      ],
+      "absolute": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.0020432918170660568,
+          "worst_row": 0.0013474367291088068,
+          "worst_uniform_level": 0.002565183133033994,
+          "reason": "pass"
+        }
+      ],
+      "channels": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": 0.00400277429046509,
+          "worst_row": 0.0034797497722280964,
+          "worst_uniform_level": 0.00468462016610933,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": 0.018,
+          "worst_mixture": 0.0020432918170660568,
+          "worst_row": 0.0013474367291088068,
+          "worst_uniform_level": 0.002565183133033994,
+          "reason": "pass"
+        }
+      ]
+    },
+    "ys25": {
+      "raw": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.003758067394355434,
+          "worst_row": -0.004654719474910288,
+          "worst_uniform_level": -0.0030855783339392927,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.0046572450584404426,
+          "worst_mixture": -0.0002446917235475063,
+          "worst_row": -0.00045356231424885504,
+          "worst_uniform_level": -8.803878052149482e-05,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.00130994995005763,
+          "worst_row": -0.001983074850420415,
+          "worst_uniform_level": -0.0008051062747855414,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.001199391747695032,
+          "worst_row": -0.0019487291548959753,
+          "worst_uniform_level": -0.00029275535863412545,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -51.068125049603374,
+          "worst_row": -68.39519154053524,
+          "worst_uniform_level": -31.920257522240966,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -11.130754677557402,
+          "worst_row": -15.654057499404374,
+          "worst_uniform_level": -6.953416535558341,
+          "reason": "insufficient"
+        }
+      ],
+      "theta": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.001199391747695032,
+          "worst_row": -0.0019487291548959753,
+          "worst_uniform_level": -0.00029275535863412545,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -51.068125049603374,
+          "worst_row": -68.39519154053524,
+          "worst_uniform_level": -31.920257522240966,
+          "reason": "insufficient"
+        }
+      ],
+      "pixel_safe": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.001199391747695032,
+          "worst_row": -0.0019487291548959753,
+          "worst_uniform_level": -0.00029275535863412545,
+          "reason": "insufficient"
+        }
+      ],
+      "strict": [],
+      "score": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.00130994995005763,
+          "worst_row": -0.001983074850420415,
+          "worst_uniform_level": -0.0008051062747855414,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.001199391747695032,
+          "worst_row": -0.0019487291548959753,
+          "worst_uniform_level": -0.00029275535863412545,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -51.068125049603374,
+          "worst_row": -68.39519154053524,
+          "worst_uniform_level": -31.920257522240966,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -11.130754677557402,
+          "worst_row": -15.654057499404374,
+          "worst_uniform_level": -6.953416535558341,
+          "reason": "insufficient"
+        }
+      ],
+      "regression": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.001199391747695032,
+          "worst_row": -0.0019487291548959753,
+          "worst_uniform_level": -0.00029275535863412545,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -51.068125049603374,
+          "worst_row": -68.39519154053524,
+          "worst_uniform_level": -31.920257522240966,
+          "reason": "insufficient"
+        }
+      ],
+      "grid": [],
+      "absolute": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": -0.00130994995005763,
+          "worst_row": -0.001983074850420415,
+          "worst_uniform_level": -0.0008051062747855414,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.001199391747695032,
+          "worst_row": -0.0019487291548959753,
+          "worst_uniform_level": -0.00029275535863412545,
+          "reason": "insufficient"
+        }
+      ],
+      "channels": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.001199391747695032,
+          "worst_row": -0.0019487291548959753,
+          "worst_uniform_level": -0.00029275535863412545,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": -51.068125049603374,
+          "worst_row": -68.39519154053524,
+          "worst_uniform_level": -31.920257522240966,
+          "reason": "insufficient"
+        }
+      ]
+    },
+    "ys10": {
+      "raw": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": 0.005500780960106921,
+          "worst_row": 0.004851484468488281,
+          "worst_uniform_level": 0.005987753328820902,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            0
+          ],
+          "axis": 1,
+          "step": -0.01185826273153897,
+          "worst_mixture": -0.0019124605772297583,
+          "worst_row": -0.0025558913980260798,
+          "worst_uniform_level": -0.0012062386151961914,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 0,
+          "step": -0.018,
+          "worst_mixture": 0.006773742970004486,
+          "worst_row": 0.006214128656197173,
+          "worst_uniform_level": 0.007381835608163832,
+          "reason": "pass"
+        },
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.004673565867958214,
+          "worst_row": -0.005500963876437775,
+          "worst_uniform_level": -0.004053017361598543,
+          "reason": "insufficient"
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "reason": "invalid",
+          "invalid": 2
+        },
+        {
+          "levels": [
+            2
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "reason": "invalid",
+          "invalid": 2
+        }
+      ],
+      "theta": [],
+      "pixel_safe": [],
+      "strict": [],
+      "score": [
+        {
+          "levels": [
+            0
+          ],
+          "axis": 0,
+          "step": 0.018,
+          "worst_mixture": 0.005500780960106921,
+          "worst_row": 0.004851484468488281,
+          "worst_uniform_level": 0.005987753328820902,
+          "reason": "pass"
+        }
+      ],
+      "regression": [
+        {
+          "levels": [
+            1
+          ],
+          "axis": 1,
+          "step": -0.018,
+          "worst_mixture": -0.004673565867958214,
+          "worst_row": -0.005500963876437775,
+          "worst_uniform_level": -0.004053017361598543,
+          "reason": "insufficient"
+        }
+      ],
+      "grid": [],
+      "absolute": [],
+      "channels": []
+    }
+  }
+}

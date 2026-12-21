@@ -1,0 +1,68 @@
+{
+  "version": "heavy-extension-v1",
+  "parent_sha256": "c71b739753eadc1697ec61a076efd65d3dd5c0244669e792eba1c15c5d78d624",
+  "scope": "Separate 17-bin DFL extension. No post-score parameter selection.",
+  "models": {
+    "m6m": {
+      "url": "https://github.com/meituan/YOLOv6/releases/download/0.3.1/yolov6m_face.onnx",
+      "sha256": "300938c36922003a556924db6b4dc7949d23d25337f6dc29a07fd3f6fef1fa11",
+      "bytes": 99788187
+    },
+    "m6l": {
+      "url": "https://github.com/meituan/YOLOv6/releases/download/0.3.1/yolov6l_face.onnx",
+      "sha256": "d6e3bbf180590539d1664d97bf3a2105cdbc22c0a56a1cfa492cd519f248ae3d",
+      "bytes": 227474875
+    }
+  },
+  "files": {
+    "models.py": "e889c26065e65b3a6d5ba48a05f6b85abe3d9e981df1a2ffe08b622ff2906e81",
+    "calibration.py": "162b8118b3b4778f3f1f7485050bcf6c04e215fad41a923f547cc55a47d383ea",
+    "cert17.py": "980927739cdcd495174272f1c930fb2b31aed548f5b96ccde81c9444d143eb97",
+    "peers.py": "26700cd61c4a40a744bde305334916344143c2e059ab2e24aa4444430977f73d",
+    "study.py": "26aeef92bfff313b9425975f1775cd702e50b1fe0c7c52fb87513a530d006938",
+    "verify.py": "94556e4f6986a394ee3525cb35730fdb92ddd8a3f80171c8ea8085a2e6162f12"
+  },
+  "A": "Pure graph weights. response-envelope-2 with native 17-bin DFL and the actual common classification/regression cut. Only center translation, per-axis abstention.",
+  "B": "384 analytic fields. Same frozen peer procedure.",
+  "C": "320 WIDER train fit photos, first fixed entries, no annotations. Same peer procedure.",
+  "projection": "Existing deterministic paired-edge basis with 17 instead of 16 bins. XYWH motion only. Score and landmark heads fixed.",
+  "methods": [
+    "cert",
+    "field",
+    "real"
+  ],
+  "reference": {
+    "m6m": [
+      "y5s",
+      "y7s",
+      "yolo11s",
+      "yolo12s",
+      "yolo8n",
+      "scrfd10",
+      "yunet",
+      "retina50"
+    ],
+    "m6l": [
+      "y5s",
+      "y7s",
+      "yolo11s",
+      "yolo12s",
+      "yolo8n",
+      "scrfd10",
+      "yunet",
+      "retina50"
+    ]
+  },
+  "calibration": {
+    "field": {
+      "count": 384,
+      "order": "5be2480429c07feb7f676092cad21fff428ec17de0e642874a8a74d71f5f4788"
+    },
+    "real": {
+      "count": 320,
+      "order": "3b39c70b72df196e8cda1ad6329cef671526b3e60aca6663b119098a10c53cd9"
+    }
+  },
+  "deployment": "Original native 640 square, one call, score>0.05, top 5000, greedy IoU 0.4 NMS, at most 750. Exact release reuse only for a complete abstention.",
+  "evaluation": "WIDER public validation is development. No independent or blind images, no claim that certificates imply AP."
+}

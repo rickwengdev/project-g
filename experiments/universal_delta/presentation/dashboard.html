@@ -14,7 +14,7 @@
 <header><div class="brand"><span class="logo">δ</span> PROJECT G</div><div class="tag">RESEARCH NOTE　/　2026.12</div></header>
 <nav aria-label="研究主題"></nav>
 <main id="main"></main>
-<footer><span>離線報告　·　只含彙總數據，不含原始影像</span><a href="README.md">判讀與證據索引</a><a href="../../output/pdf/delta-study-zh.pdf">中文研究報告</a><a href="../../output/universal_delta/project-g-delta.zip">離線實驗套件</a></footer>
+<footer><span>離線報告　·　只含彙總數據，不含原始影像</span><a href="README.md">判讀與證據索引</a><a href="../../output/pdf/delta-study-zh.pdf">中文研究報告</a><a href="../../output/universal_delta/project-g-delta.zip">δ 工具包</a><a href="../../output/universal_delta/coordinate-delta.zip">座標版</a><a href="../../output/universal_delta/weight-only.zip">只讀權重版</a><a href="theory.md">數學推導</a></footer>
 <script>
 const D=DATA_OBJECT;
 const T=['人臉偵測','外部盲測','標註敏感度','結構剪枝','影像分類','數學界限'];
@@ -56,7 +56,12 @@ function line(data,lo,hi,xname,title,focus,band=0){
  return view(650,320,s,title)
 }
 let tab=Math.max(0,ids.indexOf(location.hash.slice(1)));
-let model='all',metric=0,arm='folded',stage=D.external.confirm?'confirm':'primary',externalArm='folded',axis='x',cut=75,risk=5,slot=100;
+let model='all',metric=0,arm=D.rows.all.relocated?'relocated':'folded',stage=D.external.confirm?'confirm':'primary',externalArm='folded',axis='x',cut=75,risk=5,slot=100;
+function times(){
+ if(!D.timing||!D.timing.models[model])return '';
+ const v=D.timing.models[model], rows=Object.entries(v).map(([k,x])=>[({base:'原版',static_post:'固定修正',folded:'寫入權重',relocated:'改寫座標常數'})[k],...['preprocess','network','decode_nms','total'].map(a=>fmt(x.median_ms[a])),fmt(x.p95_ms),fmt(x.paired_ratio,3)]);
+ return card('實測 CPU 延遲 · '+model,D.timing.host.chip+'，單執行緒，每個版本 16 幀 × 3 次，毫秒。各欄中位數分別計算。',table(['版本','前處理','網路','解碼與抑制','總時間','P95','配對時間比'],rows))
+}
 function face(){
  const pool=D.rows[model],p=pool.base[metric];
  const opts=Object.fromEntries(['folded','average','relocated','constant4','worst4','mean4','canvas4','frozen_members','ideal_before'].filter(k=>pool[k]).map(k=>[k,col[k]]));
@@ -74,9 +79,25 @@ function face(){
  wrap(card(label,'色條表示相對原版的百分點變化。',rowChart(d.map((x,i)=>[['Easy','Medium','Hard'][i],x]),'各難度 AP 差值')+footer+note('外部盲測初測的平均 AP50 下降 1.267 點，AP75 差值區間含零。請同時查看「外部盲測」分頁。',true)),
  card('與固定修正比較','同一份權重的 Hard 分數',table(['方法','AP50','AP75'],['base',...Object.keys(opts)].map(k=>[col[k],...pool[k].map(v=>fmt(v[2]))]),1+Object.keys(opts).indexOf(arm))))+
  card('逐模型結果','點選模型代號查看細項。表中顯示 '+col[arm]+' 的 AP'+(metric?75:50)+'，末欄為相對原版的百分點差。',table(['模型','家族','G MAC','Easy','Medium','Hard','Δ Hard'],rows,list.indexOf(model))+note('只有 Hard 兩項在主要 26 份權重中均比原版提高。改寫權重相對固定四參數修正的 Hard AP75 仍低 0.153 點，95% 配對區間為 -0.226 至 -0.041。',true))+
- '<div class="foot">G MAC 是單次神經網路乘加量，十億次為一單位。數字沒有計入解碼、資料搬移及離線校準。缺少的補充組對照以橫線表示。</div>');
+ times()+'<div class="foot">G MAC 是單次神經網路乘加量，十億次為一單位。數字沒有計入解碼、資料搬移及離線校準。缺少的補充組對照以橫線表示。</div>');
  bind('model',v=>model=v);bind('metric',v=>metric=+v);bind('arm',v=>arm=v);
  document.querySelectorAll('[data-model]').forEach(b=>b.onclick=()=>{model=b.dataset.model;face();scrollTo(0,0);id('model').focus()})
+}
+let dose='4',cohort='average';
+function drawSamples(){
+ if(!D.repeats||stage!=='confirm')return '';
+ let r=D.repeats;
+ let rows=cohort==='average'?r.averages:r.details[cohort].scores;
+ let selected=rows.direct[+dose];
+ let low=selected.random_calibration[1];
+ let extra=D.guard?(cohort==='average'?D.guard.aggregate:D.guard.details[cohort]).values:null;
+ let checks=D.presence?(cohort==='average'?D.presence.summary:D.presence.details[cohort]).values:null;
+ const chartRows=r.budgets.map((n,i)=>[String(n),fmt(rows.direct[i].average[1]),fmt(rows.peer_after[i].average[1]),fmt(rows.direct_one[i].average[1]),extra&&i>=2?fmt(extra.certified[i-2].average[1]):'—',checks&&i>=2?fmt(checks.any_direct[i-2].average[1]):'—']);
+ return card('換一批校準照片，結論還會一樣嗎？','同一複驗集，256 組不同的校準抽樣。數字是平均 AP75，第一欄的張數對四個來源各自計算。',
+ box([sel('測試來源','cohort',{average:'四來源等權平均',...D.domains},cohort),sel('每來源校準量','dose',Object.fromEntries(r.budgets.map((n,i)=>[i,n+' 張'])),dose)])+
+ stats(stat('原版',fmt(rows.base[0].average[1],2)+'%','完全不調整'),stat('直接中位數',fmt(selected.average[1],2)+'%','抽樣範圍 '+fmt(low[0],2)+' 至 '+fmt(low[1],2)),stat('直接估計的增益',signed(selected.average[1]-rows.base[0].average[1],2),'相對原版，百分點',cls(selected.average[1]-rows.base[0].average[1])))+
+ table(['每來源張數','直接中位數','跨家族轉移','只需一組配對','整體收益篩選','檢出偏差'],chartRows,+dose)+
+ '<p class="fine">直接中位數需要四組有效配對。跨家族方案先按 WIDER 校正，再用其他家族在同一批標註照片上的偏移。抽樣範圍為 2.5% 和 97.5% 分位數。最右兩欄是看過複驗結果後的拒絕規則，只作探索。</p>')
 }
 function transfer(){
  const d=D.external[stage],orig=d.averages.base;
@@ -84,13 +105,20 @@ function transfer(){
  const keys=Object.keys(col).filter(k=>d.averages[k]),q=d.averages[externalArm],active=keys.filter(k=>['base','constant4','worst4','folded','direct16','direct64','peers_after16','peers_after64','joint64','median4','median16','robust64',externalArm].includes(k));
  const tableRows=active.map(k=>[col[k],fmt(d.averages[k][0]),fmt(d.averages[k][1]),diff(d.averages[k][1]-orig[1])]);
  const names=Object.keys(D.domains),changes=j=>names.map(k=>[D.domains[k],d.panels[k].averages[externalArm][j]-d.panels[k].averages.base[j]]);
- setMain(head('02　/　外部驗證','換一套人臉框定義，收益還在嗎？','影像依場景分組。四個來源等權，來源內先平均各家族。數字標註的方案使用第一批每個資料來源的標註影像，只在第二批評估。')+
+ setMain(head('02　/　外部驗證','換一套人臉框定義，收益還在嗎？','影像依場景分組。四個來源等權，來源內先平均各家族。數字標註的方案使用第一批每個資料來源的標註影像，只在第二批評估。初測和複驗的四項零目標標註條件都未通過。')+
  box([sel('批次','stage',Object.fromEntries(Object.keys(D.external).map(k=>[k,k==='primary'?'初測 · 3,827 張':'複驗 · 1,640 張'])),stage),sel('方法','externalArm',Object.fromEntries(keys.map(k=>[k,col[k]])),externalArm)])+
  stats(stat('AP50 差值',signed(q[0]-orig[0]),fmt(orig[0])+'% → '+fmt(q[0])+'%',cls(q[0]-orig[0])),stat('AP75 差值',signed(q[1]-orig[1]),fmt(orig[1])+'% → '+fmt(q[1])+'%',cls(q[1]-orig[1])),stat('原始預設檢驗',Object.values(d.decision).filter(v=>v.pass).length+' / 4','僅計四組零目標標註假設'))+
  wrap(card('各資料來源的 AP75 變化','百分點，右側為正收益',rowChart(changes(1),'不同來源 AP75')+note('同一張臉可有不同的標註範圍。分數量出框與標註的一致性，無法證明框在生理上更精確。')),
  card('各資料來源的 AP50 變化','百分點，各圖橫軸獨立縮放',rowChart(changes(0),'不同來源 AP50')))+
- card('整體平均','下表保留所有拒絕更新，沒有只看勝出的模型。',table(['候選','AP50','AP75','Δ AP75'],tableRows,active.indexOf(externalArm))+note('只讀模型權重、使用無標註照片、借用其他模型的來源標註、讀取目標域標註，代表不同資訊預算。這裡的 WIDER 修正用過其他家族的來源標註。',true)));
- bind('stage',v=>stage=v);bind('externalArm',v=>externalArm=v)
+ card('整體平均','下表保留所有拒絕更新，沒有只看勝出的模型。',table(['候選','AP50','AP75','Δ AP75'],tableRows,active.indexOf(externalArm))+note('只讀模型權重、使用無標註照片、借用其他模型的來源標註、讀取目標域標註，代表不同資訊預算。這裡的 WIDER 修正用過其他家族的來源標註。',true))+drawSamples());
+ bind('stage',v=>stage=v);bind('externalArm',v=>externalArm=v);if(id('cohort')){bind('cohort',v=>cohort=v);bind('dose',v=>dose=v)}
+}
+function revisions(){
+ if(!D.matching)return '';
+ const t=D.matching.results;
+ const rows=['afw','pascal'].map(k=>{let z=t[k][String(cut)];return [D.domains[k],z.geometry.both_changed,z.geometry.same_reversal,z.geometry.same_reversal_material,z.geometry.verified_both,z.old_all.same_reversal]});
+ return card('同一張臉，兩版真實標註','共 325 組模型配對。只替換可一對一對應的早期與修訂框，未配對者、忽略旗標與全部模型輸出不變。',
+ table(['資料來源','兩批均翻轉','兩批方向一致','雙方差距都 ≥ 1 點','同時帶支持','整套舊標註同向翻轉'],rows)+note('最後一欄另用完整舊版標註，目標集合也隨之改變。有重複翻轉的點估計，未找到同時通過所有區間檢查的模型配對。',true))
 }
 function drift(){
  const v=D.sweep[axis][cut],data=v.plot,band=v.bonferroni_sup95;
@@ -102,7 +130,7 @@ function drift(){
  '<div id="driftStats" aria-live="polite"></div>'+
  wrap(card('共同位移下的 AP 差','百分點。綠色線顯示觀察值，色帶為校正四組比較後的探索性同時帶。','<div id="sweepChart"></div><div class="range"><label for="bias">位移</label><input id="bias" type="range" min="0" max="200" value="'+slot+'"><output id="biasText"></output></div><button id="reset">回到原始標註</button>'),
  card('界限如何判讀','以完整事件序列計算，互動圖每 0.01 像素取一點。',table(['項目','估計'],[['事件狀態',v.observed_states.toLocaleString()],['原始差值',signed(v.nominal)],['最壞差值',signed(v.minimum)],['最佳差值',signed(v.maximum)],['同時帶半寬',fmt(band)],['翻轉距離範圍',r[0]+' 至 '+r[1]]])+note('這項壓力測試沒有量測真實標註誤差。範圍按 61 個事件類別配對重抽 4,000 次，對完整曲線取最大絕對偏差。',true)))+
- card('用相同方法直接求位移','在 160 張訓練圖上，要求共同標註位移不超過半像素時，任何位置都要有正收益。', '<p>52 組單軸校準只有 3 組能證明存在改善方向，全部是垂直修正。搬到 WIDER 驗證集後，這三組在整段垂直位移的 Hard AP75 差值仍全為正。跨資料集時，這條保證不再成立。</p><div class="eq">max<sub>d</sub> min<sub>|b| ≤ 0.5</sub> [ AP(b − d) − AP(b) ]</div>'));
+ card('用相同方法直接求位移','在 160 張訓練圖上，要求共同標註位移不超過半像素時，任何位置都要有正收益。', '<p>52 組單軸校準只有 3 組能證明存在改善方向，全部是垂直修正。搬到 WIDER 驗證集後，這三組在整段垂直位移的 Hard AP75 差值仍全為正。跨資料集時，這條保證不再成立。</p><div class="eq">max<sub>d</sub> min<sub>|b| ≤ 0.5</sub> [ AP(b − d) − AP(b) ]</div>')+revisions());
  function render(){
   const [x,q]=data[slot];
   id('sweepChart').innerHTML=line(data,lower,upper,'共同標註位移（像素）','V2 相對動態版的 AP 點差',slot,band);
@@ -155,12 +183,42 @@ function vision(){
  card('低標註分類','四種骨幹、三輪不重複的每類 10 筆標籤。',box([sel('資料集','dataset',choices,dataset)])+table(['方法','準確率 %','相對基準'],[['原始讀出','base'],['單一平均方向','guard_mean'],['三方向平均解','pooled_multi'],['三方向多情境解','joint_multi'],['三網路集成','three']].map(([k,a])=>[k,fmt(q[a]),diff(q[a]-q.base)]),3)+note('前三種調整仍只部署一個分類器。末列集成需要三個網路，算力不同。'))));
  bind('img',v=>img=v);bind('dataset',v=>dataset=v);if(analytical)bind('analyticNet',v=>analyticNet=v)
 }
+let toy='same',radius=35;
+function theoryPlot(){
+ const sets={same:[[.94,.2],[.72,.9],[.52,-.78]],opposed:[[1,.1],[-.82,.55],[-.45,-.74]],weak:[[.8,.26],[.13,.93],[.1,-.97]]};
+ const pts=sets[toy],den=radius/100;
+ function project(a,b){
+  let u=b[0]-a[0],v=b[1]-a[1],t=Math.max(0,Math.min(1,-(a[0]*u+a[1]*v)/(u*u+v*v)));
+  return [a[0]+t*u,a[1]+t*v]
+ }
+ const edges=pts.map((a,i)=>[a,pts[(i+1)%3]]);
+ const signedareas=edges.map(([a,b])=>a[0]*b[1]-a[1]*b[0]);
+ const inside=signedareas.every(x=>x>=0)||signedareas.every(x=>x<=0);
+ const convex=inside?[0,0]:edges.map(([a,b])=>project(a,b)).sort((a,b)=>Math.hypot(...a)-Math.hypot(...b))[0];
+ const critical=Math.hypot(...convex),norm=Math.max(0,critical-den),value=norm*norm/2;
+ const d=convex.map(v=>critical===0?0:v*norm/critical);
+ const X=v=>310+145*v,Y=v=>194-145*v;
+ const circles=pts.map(([x,y],i)=>'<circle cx="'+X(x)+'" cy="'+Y(y)+'" r="5" fill="#176961"/><text x="'+(X(x)+10)+'" y="'+(Y(y)-8)+'" style="font-weight:600">g'+(i+1)+'</text>').join('');
+ let chart='<path stroke="#abbbb3" d="M40,194 H585 M310,15 V375"/><text x="580" y="216" text-anchor="end">gₓ</text><text x="320" y="27">gᵧ</text>';
+ chart+='<polygon points="'+pts.map(([x,y])=>X(x)+','+Y(y)).join(' ')+'" stroke="#167367" stroke-width="2" fill="#c6e5da" fill-opacity=".75"/>';
+ chart+='<circle cx="310" cy="194" r="'+(den*145)+'" stroke="#bb633e" stroke-width="1.8" stroke-dasharray="6 4" fill="#e7bd96" fill-opacity=".27"/>'+circles;
+ chart+='<path d="M310 194 L'+X(convex[0])+' '+Y(convex[1])+'" stroke="#006d62" stroke-dasharray="4 3" stroke-width="2"/><circle cx="'+X(convex[0])+'" cy="'+Y(convex[1])+'" r="6" fill="white" stroke="#006d62" stroke-width="2"/>';
+ chart+='<path d="M310 194 L'+X(d[0])+' '+Y(d[1])+'" stroke="#15384b" stroke-width="4"/><circle cx="'+X(d[0])+'" cy="'+Y(d[1])+'" r="5.4" fill="#15384b"/>';
+ id('hull').innerHTML=view(620,390,chart,'三個情境的梯度凸包、共同誤差半徑與求出的修正');
+ id('hullNumbers').innerHTML=table(['合成例的量','數值'],[['臨界半徑 ρ*',fmt(critical,4)],['假設誤差半徑 ρ',fmt(den,2)],['修正長度 ‖δ‖',fmt(norm,4)],['最差局部收益',fmt(value,5)]])+note(norm>0?'仍有共同改善方向。修正會隨誤差半徑增加而縮短。':'保留原始值。存在一個共同偏差可以抵消加權梯度。',norm===0);
+ id('rhoValue').textContent=fmt(den,2)
+}
+function toyCard(){
+ return wrap(card('把不確定性加進公式','合成例，三個情境的曲率均為單位矩陣。綠色是梯度凸包，虛線圓是可容忍的共同誤差，深色線段為求出的修正。','<div id="hull"></div>'),card('改變共同偏差上限','拖動滑桿，或切換三組梯度。',box([sel('情境','toy',{same:'有共同方向',weak:'接近互相抵消',opposed:'方向衝突'},toy)])+'<div class="range"><label for="rho">半徑</label><input id="rho" type="range" min="0" max="120" value="'+radius+'"><output id="rhoValue"></output></div><div id="hullNumbers" aria-live="polite"></div>'))
+}
+
 function math(){
  setMain(head('06　/　可辨識性','何時應拒絕修改權重？','參照模型之間的共識無法排除共同偏差。想判斷更新值不值得，先說清楚能觀察到什麼，再給出對應的條件界限。')+
- wrap(card('連續算子','把 δ 寫回既有參數，保留原輸入與輸出形狀。','<p class="eq">qᵢ(δ) = gᵢᵀ δ − ½ δᵀ Hᵢ δ</p><p>每個情境提供殘差、敏感度及局部曲率。求最大的最差二次收益，並用對偶問題檢查解的上界。若所有情境曲率相同，可把各梯度放在同一度量下比較。</p><p class="eq">δ = (Σ αᵢ Hᵢ)⁻¹ Σ αᵢ gᵢ</p><p>係數 α 非負、和為 1，由有限情境的對偶最小化決定。若下界不為正，或真實輸出檢查失敗，保留原值。</p>'),
+ toyCard()+wrap(card('連續算子','把 δ 寫回既有參數，保留原輸入與輸出形狀。','<p class="eq">qᵢ(δ) = gᵢᵀ δ − ½ δᵀ Hᵢ δ</p><p>每個情境提供殘差、敏感度及局部曲率。求最大的最差二次收益，並用對偶問題檢查解的上界。若所有情境曲率相同，可把各梯度放在同一度量下比較。</p><p class="eq">δ = (Σ αᵢ Hᵢ)⁻¹ Σ αᵢ gᵢ</p><p>係數 α 非負、和為 1，由有限情境的對偶最小化決定。若下界不為正，或真實輸出檢查失敗，保留原值。</p>'),
  card('共同偏差下的臨界半徑','假設未知梯度誤差受逆度量範數限制。','<p class="eq">ρ* = min<sub>α</sub> ‖Σ αᵢ gᵢ‖<sub>M⁻¹</sub></p><p>如果誤差可以大到 ρ*，就存在一個共同偏差把加權梯度完全抵消，任何非零修正都無法保證正收益。若誤差嚴格小於 ρ*，正定二次情境中至少存在一個共同上升方向。</p>'+note('估計 ρ* 不等於知道真實偏差大小。需要外部資訊才能把條件式結論變成部署判斷。',true)))+
  card('資訊預算','資料不同，研究問題也不同。',table(['實驗','校準訊號','推論情形'],[['原始偵測權重改寫','其他家族的來源標註與未標註影像','改寫單一偵測頭'],['跨域標註慣例','少量新資料來源的標註','額外逐框校準'],['時序剪枝','完整模型在訓練輸入上的輸出','實體窄模型'],['解析通道修復','權重和正規化統計','實體窄模型'],['低標註讀出','少量標籤、未標註輸入與其他骨幹','單一仿射讀出']]))+
- '<p class="foot">模型分數、測試風險與吞吐量必須分開判讀。沒有任何一條局部界限直接保證新圖的 AP、分類準確率或真實延遲。所有結果均為研究用途。</p>')
+ '<p class="foot">模型分數、測試風險與吞吐量必須分開判讀。沒有任何一條局部界限直接保證新圖的 AP、分類準確率或真實延遲。所有結果均為研究用途。</p>');
+ id('rho').oninput=e=>{radius=+e.target.value;theoryPlot()};bind('toy',v=>toy=v);theoryPlot()
 }
 function bind(k,set){id(k).onchange=e=>{set(e.target.value);render();id(k)?.focus({preventScroll:true})}}
 function render(){

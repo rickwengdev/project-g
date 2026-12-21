@@ -1,0 +1,10 @@
+{
+  "id":"rank-v1",
+  "stage":"Exploratory scores only. Frozen main and reserve estimators untouched. New conditional claim requires fresh independent images.",
+  "objective":"Can different slope changes between pyramid levels improve detector ranking, while leaving the geometry undisturbed and introducing no new inference computation?",
+  "reference":"The same eight predeclared peer checkpoints, excluding the entire target family. No annotations. Each target output after fixed NMS with score >=0.12 is retained up to 180 per image. Per peer, use mutual best IoU >=0.45 and peer score >=0.40. Utility score equals IoU times the square root of peer score on a supported pair, otherwise zero. This is a proxy for localization and support, not a correctness label.",
+  "proposals":"Logit slopes in {1,0.97,0.94,0.88} per untied level, pivot fixed at the original admission boundary, max slope 1, no positive boost. Keep classification weight sharing intact. Tune on fit images, then choose full, half or quarter on new selection images, then validate on an independent witness. Distinct studies for analytic signals and for 320 unlabelled WIDER training images.",
+  "guard":"Rank original calibration predictions without repeating NMS. Weight of rank j proportional to (j/n+0.01)^-1/2, normalized to one. Evaluate the worst possible discounted utility after deletion of any one family (or none), independent per-prediction deviations of 0.025 and multiplicative weights in [1,1.1] per frame. Require >1e-6 on both non-fit folds, >=8 images with changed ranks, >=16 images total. Reject if no supported proposal. This is not an AP guarantee; true NMS, threshold crossings, new images and unsupported reliance on a consensus can invalidate it.",
+  "training":"Split each calibration set by six-image scale blocks for analytic signals or by photograph for natural images into 3 folds. Keep the original 26 model population with no compute limit. y5p and yv2 are separate.",
+  "ablation":"Unchanged, fitted before rejection, accepted, geometric proposals alone, and confidence plus geometry. Compare observed ordering using both fixed thresholds and all distinct scores."
+}

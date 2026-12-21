@@ -1,0 +1,2287 @@
+{
+  "freeze": "c71b739753eadc1697ec61a076efd65d3dd5c0244669e792eba1c15c5d78d624",
+  "method": "Synthetic [1,3,640,640] shape taps on a disposable graph; multiply-accumulates counted once.",
+  "ort": "1.32.0",
+  "models": {
+    "y5n": {
+      "family": "YOLOv5",
+      "graphs": {
+        "base": "c42beee6b9c3d3081de6545c0f18bae3dff0604638a63bee3eefe5f3813a2f7c",
+        "cert": "6e58990b7a4402d93e5d1683b13b04ea74ef2cb0161c1588a280e61efe16e4c8",
+        "field": "ef41cdf89d9a48b778c7a07e93710533859d7e2387be5ecf1c5a21b276ec21e9",
+        "real": "5e35439ac1a4cbeae4761e4bf18d5891877fdfb70b4a5eba2adee340abd83ae0"
+      },
+      "cost": {
+        "nodes": 556,
+        "conv": 88,
+        "convtranspose": 0,
+        "matmul": 0,
+        "standard_mac": 2770521600,
+        "convtranspose_mac": 0,
+        "conv_mac": 2770521600,
+        "matmul_mac": 0,
+        "total_mac": 2770521600,
+        "all_shape_digest": "e791f2bfb2c40c9a147d4e788c87a75360503c701ffe5b8f634dfffa9bfceef2",
+        "matmul_or_transpose_detail": []
+      }
+    },
+    "yolo11n": {
+      "family": "YOLO11",
+      "graphs": {
+        "base": "50a7bd72ef7eede3f0948eab1ea4b8dc0f8fc9dae01774e41bf437cf611204a5",
+        "cert": "43f5c1d6e65f57866011b7a3dee1a93c0ef6e25ec8c2075b91818c63fd8b7b36",
+        "field": "4a0419b2c3ad8c8820412b8e4eb2292fc200a2f9648d0a6635e3d9cd0ca70b24",
+        "real": "5f20b9c4384f2cd0049d7813f314becf7893d345c16c8fcbcae73e2e2f29ba90"
+      },
+      "cost": {
+        "nodes": 439,
+        "conv": 88,
+        "convtranspose": 0,
+        "matmul": 2,
+        "standard_mac": 3155276800,
+        "convtranspose_mac": 0,
+        "conv_mac": 3155276800,
+        "matmul_mac": 30720000,
+        "total_mac": 3185996800,
+        "all_shape_digest": "b28e8a611738b217aee7b4c1d05893b6b332c5c1074f9cf4bfb107163ba0baaa",
+        "matmul_or_transpose_detail": [
+          [
+            "/model/10/m/0/attn/MatMul",
+            "MatMul",
+            [
+              1,
+              2,
+              400,
+              32
+            ],
+            [
+              1,
+              2,
+              32,
+              400
+            ],
+            [
+              1,
+              2,
+              400,
+              400
+            ],
+            10240000
+          ],
+          [
+            "/model/10/m/0/attn/MatMul_1",
+            "MatMul",
+            [
+              1,
+              2,
+              64,
+              400
+            ],
+            [
+              1,
+              2,
+              400,
+              400
+            ],
+            [
+              1,
+              2,
+              64,
+              400
+            ],
+            20480000
+          ]
+        ]
+      }
+    },
+    "yolo8n": {
+      "family": "YOLOv8",
+      "graphs": {
+        "base": "821cdbb1e65fbbabdde7dd0933f754797a343e56fd962729c61ffcefcd135929",
+        "cert": "0872e38489c5f0f178464560cdbcd5570576c1ab67808a941dc801eb7132b4e6",
+        "real": "a94455f8f4eabd115f8f4cfa7b71df3485c29652f608b251a718f04228549f3c"
+      },
+      "cost": {
+        "nodes": 350,
+        "conv": 73,
+        "convtranspose": 0,
+        "matmul": 0,
+        "standard_mac": 4165958400,
+        "convtranspose_mac": 0,
+        "conv_mac": 4165958400,
+        "matmul_mac": 0,
+        "total_mac": 4165958400,
+        "all_shape_digest": "dcca292c9ae76bfb222f9ffbb1d4a09056e2fa0b14906be3c18cd3fc0237af51",
+        "matmul_or_transpose_detail": []
+      }
+    },
+    "m6n": {
+      "family": "YOLOv6",
+      "graphs": {
+        "base": "3378fdbb0c7e8b7057a8f8e2c3be9dfa5c7519b73f9399fc979ca45167f87445",
+        "field": "331d1c9ab9e092cb52df9028002e7b45c7be814428241ce5bb1e74041fa206d6"
+      },
+      "cost": {
+        "nodes": 200,
+        "conv": 69,
+        "convtranspose": 2,
+        "matmul": 0,
+        "standard_mac": 5620172800,
+        "convtranspose_mac": 13107200,
+        "conv_mac": 5633280000,
+        "matmul_mac": 0,
+        "total_mac": 5633280000,
+        "all_shape_digest": "3b50e77cc8fd7ce57d1cd8cdbbb51f871e641c1afd918123ed118efdbc94dd22",
+        "matmul_or_transpose_detail": [
+          [
+            "ConvTranspose_59",
+            "ConvTranspose",
+            [
+              1,
+              64,
+              20,
+              20
+            ],
+            [
+              64,
+              64,
+              2,
+              2
+            ],
+            [
+              1,
+              64,
+              40,
+              40
+            ],
+            6553600
+          ],
+          [
+            "ConvTranspose_79",
+            "ConvTranspose",
+            [
+              1,
+              32,
+              40,
+              40
+            ],
+            [
+              32,
+              32,
+              2,
+              2
+            ],
+            [
+              1,
+              32,
+              80,
+              80
+            ],
+            6553600
+          ]
+        ]
+      }
+    },
+    "y5s": {
+      "family": "YOLOv5",
+      "graphs": {
+        "base": "9d8f8755b1fd6e5716d44fea7ae36b5fc252cc5309f81531ce766417dcf11719",
+        "cert": "ccc43f476e28da5429db5d31784d28229bf4e4d98430e41ed695ce8181789572",
+        "real": "f6e2909146a2605db713fde770678999a123b02bfff46ec97df055c2532d93d6"
+      },
+      "cost": {
+        "nodes": 268,
+        "conv": 67,
+        "convtranspose": 0,
+        "matmul": 0,
+        "standard_mac": 7622540800,
+        "convtranspose_mac": 0,
+        "conv_mac": 7622540800,
+        "matmul_mac": 0,
+        "total_mac": 7622540800,
+        "all_shape_digest": "d71c93c1efa863085e3298d0474988712af0364adf2de4440619793fdfdf1307",
+        "matmul_or_transpose_detail": []
+      }
+    },
+    "y7s": {
+      "family": "YOLOv7",
+      "graphs": {
+        "base": "df058f9346d534403dfc0e64360be99f5e7afe8b408c6707c98c78f70babbf65",
+        "field": "1ef4afaa4488dd6206c4442876c32e6ea3aaf0c435f81b07d41d54ad4261e9e0",
+        "real": "8e9553d9d8e3428f052cccb0c52c4938eabe0fecc0670ad5b88184bc98238e2d"
+      },
+      "cost": {
+        "nodes": 357,
+        "conv": 92,
+        "convtranspose": 0,
+        "matmul": 0,
+        "standard_mac": 8264591200,
+        "convtranspose_mac": 0,
+        "conv_mac": 8264591200,
+        "matmul_mac": 0,
+        "total_mac": 8264591200,
+        "all_shape_digest": "61b1637165830038de2e17fd8fb4cac107621daac811fd89f7f302389ef76ee7",
+        "matmul_or_transpose_detail": []
+      }
+    },
+    "yolo11s": {
+      "family": "YOLO11",
+      "graphs": {
+        "base": "f32d722e99d818c35d04a650a27f98e7f42a7010290542eb263fd79ae4bb148e",
+        "cert": "251d0990a6adedcd86ac2eeda965816d81b4730edb89d56d054ac766c935ae21",
+        "field": "3718b6b29fbda8b74c276089fc526857e71d444738c365a85387d44a6d914611",
+        "real": "b67eda6d2a02330b1ac7b079f645a1930afd920d0b42b7ed5e83180e2e0e9636"
+      },
+      "cost": {
+        "nodes": 439,
+        "conv": 88,
+        "convtranspose": 0,
+        "matmul": 2,
+        "standard_mac": 10648499200,
+        "convtranspose_mac": 0,
+        "conv_mac": 10648499200,
+        "matmul_mac": 61440000,
+        "total_mac": 10709939200,
+        "all_shape_digest": "c4ed3d8c7e09525dcb21979fd641efb6d11b1e1f32828d5d8d26f81939d483ba",
+        "matmul_or_transpose_detail": [
+          [
+            "/model/10/m/0/attn/MatMul",
+            "MatMul",
+            [
+              1,
+              4,
+              400,
+              32
+            ],
+            [
+              1,
+              4,
+              32,
+              400
+            ],
+            [
+              1,
+              4,
+              400,
+              400
+            ],
+            20480000
+          ],
+          [
+            "/model/10/m/0/attn/MatMul_1",
+            "MatMul",
+            [
+              1,
+              4,
+              64,
+              400
+            ],
+            [
+              1,
+              4,
+              400,
+              400
+            ],
+            [
+              1,
+              4,
+              64,
+              400
+            ],
+            40960000
+          ]
+        ]
+      }
+    },
+    "yolo12s": {
+      "family": "YOLO12",
+      "graphs": {
+        "base": "eda67a31b399d663edb490f107ff72927ea56c8af263bccd6c9a432cc3d88b4e",
+        "cert": "6cb3b3fc499b9f28b37f39387c92c5b5cd2b6ee9d30a48c0f09355b382358849"
+      },
+      "cost": {
+        "nodes": 1071,
+        "conv": 120,
+        "convtranspose": 0,
+        "matmul": 16,
+        "standard_mac": 10602931200,
+        "convtranspose_mac": 0,
+        "conv_mac": 10602931200,
+        "matmul_mac": 983040000,
+        "total_mac": 11585971200,
+        "all_shape_digest": "a418abf07e7ea6155912a9e5ea4e7b9c7b604830e4921ad1d3fa938649f6e1ba",
+        "matmul_or_transpose_detail": [
+          [
+            "/model/6/0/0/attn/MatMul",
+            "MatMul",
+            [
+              4,
+              4,
+              400,
+              32
+            ],
+            [
+              4,
+              4,
+              32,
+              400
+            ],
+            [
+              4,
+              4,
+              400,
+              400
+            ],
+            81920000
+          ],
+          [
+            "/model/6/0/0/attn/MatMul_1",
+            "MatMul",
+            [
+              4,
+              4,
+              32,
+              400
+            ],
+            [
+              4,
+              4,
+              400,
+              400
+            ],
+            [
+              4,
+              4,
+              32,
+              400
+            ],
+            81920000
+          ],
+          [
+            "/model/6/0/1/attn/MatMul",
+            "MatMul",
+            [
+              4,
+              4,
+              400,
+              32
+            ],
+            [
+              4,
+              4,
+              32,
+              400
+            ],
+            [
+              4,
+              4,
+              400,
+              400
+            ],
+            81920000
+          ],
+          [
+            "/model/6/0/1/attn/MatMul_1",
+            "MatMul",
+            [
+              4,
+              4,
+              32,
+              400
+            ],
+            [
+              4,
+              4,
+              400,
+              400
+            ],
+            [
+              4,
+              4,
+              32,
+              400
+            ],
+            81920000
+          ],
+          [
+            "/model/6/1/0/attn/MatMul",
+            "MatMul",
+            [
+              4,
+              4,
+              400,
+              32
+            ],
+            [
+              4,
+              4,
+              32,
+              400
+            ],
+            [
+              4,
+              4,
+              400,
+              400
+            ],
+            81920000
+          ],
+          [
+            "/model/6/1/0/attn/MatMul_1",
+            "MatMul",
+            [
+              4,
+              4,
+              32,
+              400
+            ],
+            [
+              4,
+              4,
+              400,
+              400
+            ],
+            [
+              4,
+              4,
+              32,
+              400
+            ],
+            81920000
+          ],
+          [
+            "/model/6/1/1/attn/MatMul",
+            "MatMul",
+            [
+              4,
+              4,
+              400,
+              32
+            ],
+            [
+              4,
+              4,
+              32,
+              400
+            ],
+            [
+              4,
+              4,
+              400,
+              400
+            ],
+            81920000
+          ],
+          [
+            "/model/6/1/1/attn/MatMul_1",
+            "MatMul",
+            [
+              4,
+              4,
+              32,
+              400
+            ],
+            [
+              4,
+              4,
+              400,
+              400
+            ],
+            [
+              4,
+              4,
+              32,
+              400
+            ],
+            81920000
+          ],
+          [
+            "/model/8/0/0/attn/MatMul",
+            "MatMul",
+            [
+              1,
+              8,
+              400,
+              32
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            40960000
+          ],
+          [
+            "/model/8/0/0/attn/MatMul_1",
+            "MatMul",
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            40960000
+          ],
+          [
+            "/model/8/0/1/attn/MatMul",
+            "MatMul",
+            [
+              1,
+              8,
+              400,
+              32
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            40960000
+          ],
+          [
+            "/model/8/0/1/attn/MatMul_1",
+            "MatMul",
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            40960000
+          ],
+          [
+            "/model/8/1/0/attn/MatMul",
+            "MatMul",
+            [
+              1,
+              8,
+              400,
+              32
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            40960000
+          ],
+          [
+            "/model/8/1/0/attn/MatMul_1",
+            "MatMul",
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            40960000
+          ],
+          [
+            "/model/8/1/1/attn/MatMul",
+            "MatMul",
+            [
+              1,
+              8,
+              400,
+              32
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            40960000
+          ],
+          [
+            "/model/8/1/1/attn/MatMul_1",
+            "MatMul",
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            40960000
+          ]
+        ]
+      }
+    },
+    "m6s": {
+      "family": "YOLOv6",
+      "graphs": {
+        "base": "6d062e273bb411f6f5d169a4bb1d47bb6df897a380af63c0839f155b58e54660",
+        "field": "f97b9e25fd2082da4d1a8e93b8533d941232cf1372f5cf622d1098cffa8e1995"
+      },
+      "cost": {
+        "nodes": 376,
+        "conv": 123,
+        "convtranspose": 2,
+        "matmul": 0,
+        "standard_mac": 16016742400,
+        "convtranspose_mac": 52428800,
+        "conv_mac": 16069171200,
+        "matmul_mac": 0,
+        "total_mac": 16069171200,
+        "all_shape_digest": "f05522a1fef28045a40b9bb274f9059c4833ccde09d0abc41474b444bce3f03f",
+        "matmul_or_transpose_detail": [
+          [
+            "ConvTranspose_143",
+            "ConvTranspose",
+            [
+              1,
+              128,
+              20,
+              20
+            ],
+            [
+              128,
+              128,
+              2,
+              2
+            ],
+            [
+              1,
+              128,
+              40,
+              40
+            ],
+            26214400
+          ],
+          [
+            "ConvTranspose_186",
+            "ConvTranspose",
+            [
+              1,
+              64,
+              40,
+              40
+            ],
+            [
+              64,
+              64,
+              2,
+              2
+            ],
+            [
+              1,
+              64,
+              80,
+              80
+            ],
+            26214400
+          ]
+        ]
+      }
+    },
+    "y5p": {
+      "family": "YOLOv5",
+      "graphs": {
+        "base": "668dc6e5bb84f646f39b6d8ae6679452703d52b7f7e066af60dc7efeb9a83e5a",
+        "cert": "64c3ab09491cf9a8abf573eaa77748179eaf784ebeaccb370adc90373e9ccdf2"
+      },
+      "cost": {
+        "nodes": 342,
+        "conv": 88,
+        "convtranspose": 0,
+        "matmul": 0,
+        "standard_mac": 23999385600,
+        "convtranspose_mac": 0,
+        "conv_mac": 23999385600,
+        "matmul_mac": 0,
+        "total_mac": 23999385600,
+        "all_shape_digest": "a30d443cab5c32d997c7c2a434c795948c900b362cf04c5ef89ea82afb2ba34b",
+        "matmul_or_transpose_detail": []
+      }
+    },
+    "yolo5m": {
+      "family": "YOLOv5",
+      "graphs": {
+        "base": "034013964231fc6d9f14b1a03bab9986747ec8cc1c9c22ea8f50cdbf3455baa2",
+        "cert": "47f04e7e316b8b31fb9346cf4b91eb6c03c329b5f50b433a65ceb063cdfb2bb4"
+      },
+      "cost": {
+        "nodes": 347,
+        "conv": 91,
+        "convtranspose": 0,
+        "matmul": 0,
+        "standard_mac": 24101568000,
+        "convtranspose_mac": 0,
+        "conv_mac": 24101568000,
+        "matmul_mac": 0,
+        "total_mac": 24101568000,
+        "all_shape_digest": "a7603428285093593396d6965d1f2ee4f0e1ccec5ab256c176cc102e74b7de78",
+        "matmul_or_transpose_detail": []
+      }
+    },
+    "yolo11m": {
+      "family": "YOLO11",
+      "graphs": {
+        "base": "0c8d44c97d890fb3f199a818abf510c48fc0a937f0c3daec26c221ec802123f5",
+        "cert": "ab91ce4a47a22d1de03777aa52f6b9d50844e0f0963ec284a81be5172d4fd3d8",
+        "field": "9c52dabfb9cfb5896f6983f5dcd6205d9a0d9ae04d4a9bd9d110eb6186cd6cc7"
+      },
+      "cost": {
+        "nodes": 506,
+        "conv": 113,
+        "convtranspose": 0,
+        "matmul": 2,
+        "standard_mac": 33820902400,
+        "convtranspose_mac": 0,
+        "conv_mac": 33820902400,
+        "matmul_mac": 61440000,
+        "total_mac": 33882342400,
+        "all_shape_digest": "d435cb696feb70ba0a9ceeccbdb0021a2402bbc8c492e7a10c6360f121b57404",
+        "matmul_or_transpose_detail": [
+          [
+            "/model.10/m/m.0/attn/MatMul",
+            "MatMul",
+            [
+              1,
+              4,
+              400,
+              32
+            ],
+            [
+              1,
+              4,
+              32,
+              400
+            ],
+            [
+              1,
+              4,
+              400,
+              400
+            ],
+            20480000
+          ],
+          [
+            "/model.10/m/m.0/attn/MatMul_1",
+            "MatMul",
+            [
+              1,
+              4,
+              64,
+              400
+            ],
+            [
+              1,
+              4,
+              400,
+              400
+            ],
+            [
+              1,
+              4,
+              64,
+              400
+            ],
+            40960000
+          ]
+        ]
+      }
+    },
+    "yolo12m": {
+      "family": "YOLO12",
+      "graphs": {
+        "base": "293aaf9fd1498ff82fc3e3e166aecd152647c63669f1736c4d40879dda3b9cbd",
+        "field": "27dea6c1d0c3bd9a5038ebd80ffa1eafff74dbab766f2df280f64929fc193595"
+      },
+      "cost": {
+        "nodes": 1105,
+        "conv": 130,
+        "convtranspose": 0,
+        "matmul": 16,
+        "standard_mac": 33553331200,
+        "convtranspose_mac": 0,
+        "conv_mac": 33553331200,
+        "matmul_mac": 1638400000,
+        "total_mac": 35191731200,
+        "all_shape_digest": "158df7e3192762b2d6465ef9feddae599af17124fb45fb7c5620d93859deb3da",
+        "matmul_or_transpose_detail": [
+          [
+            "/model/6/0/0/attn/MatMul",
+            "MatMul",
+            [
+              4,
+              8,
+              400,
+              32
+            ],
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            [
+              4,
+              8,
+              400,
+              400
+            ],
+            163840000
+          ],
+          [
+            "/model/6/0/0/attn/MatMul_1",
+            "MatMul",
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            [
+              4,
+              8,
+              400,
+              400
+            ],
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            163840000
+          ],
+          [
+            "/model/6/0/1/attn/MatMul",
+            "MatMul",
+            [
+              4,
+              8,
+              400,
+              32
+            ],
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            [
+              4,
+              8,
+              400,
+              400
+            ],
+            163840000
+          ],
+          [
+            "/model/6/0/1/attn/MatMul_1",
+            "MatMul",
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            [
+              4,
+              8,
+              400,
+              400
+            ],
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            163840000
+          ],
+          [
+            "/model/6/1/0/attn/MatMul",
+            "MatMul",
+            [
+              4,
+              8,
+              400,
+              32
+            ],
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            [
+              4,
+              8,
+              400,
+              400
+            ],
+            163840000
+          ],
+          [
+            "/model/6/1/0/attn/MatMul_1",
+            "MatMul",
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            [
+              4,
+              8,
+              400,
+              400
+            ],
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            163840000
+          ],
+          [
+            "/model/6/1/1/attn/MatMul",
+            "MatMul",
+            [
+              4,
+              8,
+              400,
+              32
+            ],
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            [
+              4,
+              8,
+              400,
+              400
+            ],
+            163840000
+          ],
+          [
+            "/model/6/1/1/attn/MatMul_1",
+            "MatMul",
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            [
+              4,
+              8,
+              400,
+              400
+            ],
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            163840000
+          ],
+          [
+            "/model/8/0/0/attn/MatMul",
+            "MatMul",
+            [
+              1,
+              8,
+              400,
+              32
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            40960000
+          ],
+          [
+            "/model/8/0/0/attn/MatMul_1",
+            "MatMul",
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            40960000
+          ],
+          [
+            "/model/8/0/1/attn/MatMul",
+            "MatMul",
+            [
+              1,
+              8,
+              400,
+              32
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            40960000
+          ],
+          [
+            "/model/8/0/1/attn/MatMul_1",
+            "MatMul",
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            40960000
+          ],
+          [
+            "/model/8/1/0/attn/MatMul",
+            "MatMul",
+            [
+              1,
+              8,
+              400,
+              32
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            40960000
+          ],
+          [
+            "/model/8/1/0/attn/MatMul_1",
+            "MatMul",
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            40960000
+          ],
+          [
+            "/model/8/1/1/attn/MatMul",
+            "MatMul",
+            [
+              1,
+              8,
+              400,
+              32
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            40960000
+          ],
+          [
+            "/model/8/1/1/attn/MatMul_1",
+            "MatMul",
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            40960000
+          ]
+        ]
+      }
+    },
+    "yolo12l": {
+      "family": "YOLO12",
+      "graphs": {
+        "base": "de1959f477fa21471ec36173f3e0b4e3c9dee179aa20d0e461645bb963f51c1b",
+        "cert": "9fe696b0c53dec768cca38fa283b148b8a562ba11b8c30c7373704ff0a9cde36",
+        "field": "a851d19be916c7dac940aac083f2b4128c8fc89437f72247e91ce91bec8debbc"
+      },
+      "cost": {
+        "nodes": 1965,
+        "conv": 212,
+        "convtranspose": 0,
+        "matmul": 32,
+        "standard_mac": 44268876800,
+        "convtranspose_mac": 0,
+        "conv_mac": 44268876800,
+        "matmul_mac": 3276800000,
+        "total_mac": 47545676800,
+        "all_shape_digest": "2c7d36d0070037b705bd42087a878aec40bfe80f2d39a7a05101276b6f478cc3",
+        "matmul_or_transpose_detail": [
+          [
+            "/model/6/0/0/attn/MatMul",
+            "MatMul",
+            [
+              4,
+              8,
+              400,
+              32
+            ],
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            [
+              4,
+              8,
+              400,
+              400
+            ],
+            163840000
+          ],
+          [
+            "/model/6/0/0/attn/MatMul_1",
+            "MatMul",
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            [
+              4,
+              8,
+              400,
+              400
+            ],
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            163840000
+          ],
+          [
+            "/model/6/0/1/attn/MatMul",
+            "MatMul",
+            [
+              4,
+              8,
+              400,
+              32
+            ],
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            [
+              4,
+              8,
+              400,
+              400
+            ],
+            163840000
+          ],
+          [
+            "/model/6/0/1/attn/MatMul_1",
+            "MatMul",
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            [
+              4,
+              8,
+              400,
+              400
+            ],
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            163840000
+          ],
+          [
+            "/model/6/1/0/attn/MatMul",
+            "MatMul",
+            [
+              4,
+              8,
+              400,
+              32
+            ],
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            [
+              4,
+              8,
+              400,
+              400
+            ],
+            163840000
+          ],
+          [
+            "/model/6/1/0/attn/MatMul_1",
+            "MatMul",
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            [
+              4,
+              8,
+              400,
+              400
+            ],
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            163840000
+          ],
+          [
+            "/model/6/1/1/attn/MatMul",
+            "MatMul",
+            [
+              4,
+              8,
+              400,
+              32
+            ],
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            [
+              4,
+              8,
+              400,
+              400
+            ],
+            163840000
+          ],
+          [
+            "/model/6/1/1/attn/MatMul_1",
+            "MatMul",
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            [
+              4,
+              8,
+              400,
+              400
+            ],
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            163840000
+          ],
+          [
+            "/model/6/2/0/attn/MatMul",
+            "MatMul",
+            [
+              4,
+              8,
+              400,
+              32
+            ],
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            [
+              4,
+              8,
+              400,
+              400
+            ],
+            163840000
+          ],
+          [
+            "/model/6/2/0/attn/MatMul_1",
+            "MatMul",
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            [
+              4,
+              8,
+              400,
+              400
+            ],
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            163840000
+          ],
+          [
+            "/model/6/2/1/attn/MatMul",
+            "MatMul",
+            [
+              4,
+              8,
+              400,
+              32
+            ],
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            [
+              4,
+              8,
+              400,
+              400
+            ],
+            163840000
+          ],
+          [
+            "/model/6/2/1/attn/MatMul_1",
+            "MatMul",
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            [
+              4,
+              8,
+              400,
+              400
+            ],
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            163840000
+          ],
+          [
+            "/model/6/3/0/attn/MatMul",
+            "MatMul",
+            [
+              4,
+              8,
+              400,
+              32
+            ],
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            [
+              4,
+              8,
+              400,
+              400
+            ],
+            163840000
+          ],
+          [
+            "/model/6/3/0/attn/MatMul_1",
+            "MatMul",
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            [
+              4,
+              8,
+              400,
+              400
+            ],
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            163840000
+          ],
+          [
+            "/model/6/3/1/attn/MatMul",
+            "MatMul",
+            [
+              4,
+              8,
+              400,
+              32
+            ],
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            [
+              4,
+              8,
+              400,
+              400
+            ],
+            163840000
+          ],
+          [
+            "/model/6/3/1/attn/MatMul_1",
+            "MatMul",
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            [
+              4,
+              8,
+              400,
+              400
+            ],
+            [
+              4,
+              8,
+              32,
+              400
+            ],
+            163840000
+          ],
+          [
+            "/model/8/0/0/attn/MatMul",
+            "MatMul",
+            [
+              1,
+              8,
+              400,
+              32
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            40960000
+          ],
+          [
+            "/model/8/0/0/attn/MatMul_1",
+            "MatMul",
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            40960000
+          ],
+          [
+            "/model/8/0/1/attn/MatMul",
+            "MatMul",
+            [
+              1,
+              8,
+              400,
+              32
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            40960000
+          ],
+          [
+            "/model/8/0/1/attn/MatMul_1",
+            "MatMul",
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            40960000
+          ],
+          [
+            "/model/8/1/0/attn/MatMul",
+            "MatMul",
+            [
+              1,
+              8,
+              400,
+              32
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            40960000
+          ],
+          [
+            "/model/8/1/0/attn/MatMul_1",
+            "MatMul",
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            40960000
+          ],
+          [
+            "/model/8/1/1/attn/MatMul",
+            "MatMul",
+            [
+              1,
+              8,
+              400,
+              32
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            40960000
+          ],
+          [
+            "/model/8/1/1/attn/MatMul_1",
+            "MatMul",
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            40960000
+          ],
+          [
+            "/model/8/2/0/attn/MatMul",
+            "MatMul",
+            [
+              1,
+              8,
+              400,
+              32
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            40960000
+          ],
+          [
+            "/model/8/2/0/attn/MatMul_1",
+            "MatMul",
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            40960000
+          ],
+          [
+            "/model/8/2/1/attn/MatMul",
+            "MatMul",
+            [
+              1,
+              8,
+              400,
+              32
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            40960000
+          ],
+          [
+            "/model/8/2/1/attn/MatMul_1",
+            "MatMul",
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            40960000
+          ],
+          [
+            "/model/8/3/0/attn/MatMul",
+            "MatMul",
+            [
+              1,
+              8,
+              400,
+              32
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            40960000
+          ],
+          [
+            "/model/8/3/0/attn/MatMul_1",
+            "MatMul",
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            40960000
+          ],
+          [
+            "/model/8/3/1/attn/MatMul",
+            "MatMul",
+            [
+              1,
+              8,
+              400,
+              32
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            40960000
+          ],
+          [
+            "/model/8/3/1/attn/MatMul_1",
+            "MatMul",
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            [
+              1,
+              8,
+              400,
+              400
+            ],
+            [
+              1,
+              8,
+              32,
+              400
+            ],
+            40960000
+          ]
+        ]
+      }
+    },
+    "y7": {
+      "family": "YOLOv7",
+      "graphs": {
+        "base": "dfc48fa65e6b8f1ce645f2dc9080bfd993b5df1d5c0708cad057cf632190061d",
+        "field": "ef0115800550cf7edbfd3a78345b5499a78f3028d19cf7c0fe4f1cc15bef3910",
+        "real": "bd507754a92897bafdc88926b29facb6034f331474adc25b61b833b834b7dff1"
+      },
+      "cost": {
+        "nodes": 376,
+        "conv": 98,
+        "convtranspose": 0,
+        "matmul": 0,
+        "standard_mac": 51714562400,
+        "convtranspose_mac": 0,
+        "conv_mac": 51714562400,
+        "matmul_mac": 0,
+        "total_mac": 51714562400,
+        "all_shape_digest": "9a0abe5fa37cedee8caf0e9d53c25bf5fad86f297b719bdafa01b0db35b8ae99",
+        "matmul_or_transpose_detail": []
+      }
+    },
+    "scrfd05plain": {
+      "family": "SCRFD",
+      "graphs": {
+        "base": "72ce8732254ed6678d78e8a8c4b8bf2d4258128afe714edec877eaa90f7b7958",
+        "field": "cb89fa00c9a265248ae28c0488f2500599c20496487e88e827ecf3960ce2f51e"
+      },
+      "cost": {
+        "nodes": 182,
+        "conv": 57,
+        "convtranspose": 0,
+        "matmul": 0,
+        "standard_mac": 636777600,
+        "convtranspose_mac": 0,
+        "conv_mac": 636777600,
+        "matmul_mac": 0,
+        "total_mac": 636777600,
+        "all_shape_digest": "97215e4b4fbf3e3cd9f09a41221cf2f66c2e6e35d092e83025ae7680df9d5f53",
+        "matmul_or_transpose_detail": []
+      }
+    },
+    "scrfd05": {
+      "family": "SCRFD",
+      "graphs": {
+        "base": "5e4447f50245bbd7966bd6c0fa52938c61474a04ec7def48753668a9d8b4ea3a",
+        "cert": "04443171c63b257c65c50c7287e7bd227d5ec4daadde70e1ddff1909996436be",
+        "field": "2a963ef5c3b15cb14da262985104595d4a24e78cd5cf17514b2cde689e6545a6",
+        "real": "9393a5d4896af6e1a4cd7f9bd7e722c84c2eb894f05d246013d8560d13bcc0ac"
+      },
+      "cost": {
+        "nodes": 146,
+        "conv": 60,
+        "convtranspose": 0,
+        "matmul": 0,
+        "standard_mac": 733545600,
+        "convtranspose_mac": 0,
+        "conv_mac": 733545600,
+        "matmul_mac": 0,
+        "total_mac": 733545600,
+        "all_shape_digest": "294cd1d8688d9e8f02ec97aeef3780e7e1aa11ffb7af992c082105d6d31e993e",
+        "matmul_or_transpose_detail": []
+      }
+    },
+    "ys05": {
+      "family": "SCRFD",
+      "graphs": {
+        "base": "ab65b098c3cf4f41d77b64ee8b4364166f981392820011137bd53b5e5e091925",
+        "cert": "0d973620c663ec050253a2284fcb102b3b333812c524ca012d8cc969eee53c85",
+        "field": "672bf008284eb6d285d66fef7049064e2d96929fab9dcf5ceb451577d178880f",
+        "real": "68395f438fea801e146cf3acf58063e16fbc7d21c4d938c4359fc202fbd4190e"
+      },
+      "cost": {
+        "nodes": 239,
+        "conv": 60,
+        "convtranspose": 0,
+        "matmul": 0,
+        "standard_mac": 733545600,
+        "convtranspose_mac": 0,
+        "conv_mac": 733545600,
+        "matmul_mac": 0,
+        "total_mac": 733545600,
+        "all_shape_digest": "ec3fdc09ffd0f864e8162b2ae4dc1f41d6e08dee94b856bd298d04fefe787684",
+        "matmul_or_transpose_detail": []
+      }
+    },
+    "scrfd1g": {
+      "family": "SCRFD",
+      "graphs": {
+        "base": "17c53cd387483b5b14f342568b1f23d9f15ee89b460e432c96dc1f273dc0ec92",
+        "cert": "2ed339b7b5cfe229ad3e23079fbd3e3d18a719660e38d7dd857f3bb7e0a0a8b1",
+        "field": "a8e39c6bce89b62a41039b7d8f94015a627d839af18710e16aaa2569c43a296c"
+      },
+      "cost": {
+        "nodes": 174,
+        "conv": 53,
+        "convtranspose": 0,
+        "matmul": 0,
+        "standard_mac": 1234489600,
+        "convtranspose_mac": 0,
+        "conv_mac": 1234489600,
+        "matmul_mac": 0,
+        "total_mac": 1234489600,
+        "all_shape_digest": "e915d2a05137455d6ff56ec7300e284e751941c81de86004ae77b2970fd82cb8",
+        "matmul_or_transpose_detail": []
+      }
+    },
+    "scrfd25": {
+      "family": "SCRFD",
+      "graphs": {
+        "base": "3f1ac54e769cb5fd76eda11ac3c088eed78d1f51a935a839d04d49b0e770219e",
+        "cert": "8dbc0165aa1c0fea780694808c844494c35108e72070fe1809897f0b2f07cdf0",
+        "field": "0f4c98c258fcdae130f69769892a37d027f7209356eaa1f68e6935e1145bb3e5",
+        "real": "5464c282aace2fc96880745cac32aece53749a2e1a0b23f86aed4952565bee23"
+      },
+      "cost": {
+        "nodes": 139,
+        "conv": 57,
+        "convtranspose": 0,
+        "matmul": 0,
+        "standard_mac": 3428121600,
+        "convtranspose_mac": 0,
+        "conv_mac": 3428121600,
+        "matmul_mac": 0,
+        "total_mac": 3428121600,
+        "all_shape_digest": "fbf7190d6681562d9845b959aef9dc6f6cf3b0a456a14323c2407aeace7a045f",
+        "matmul_or_transpose_detail": []
+      }
+    },
+    "ys25": {
+      "family": "SCRFD",
+      "graphs": {
+        "base": "f1a55fb4f7406ddcfdf8e781eae232a518d449329f60ae5e4f169fbadbf6e333",
+        "cert": "d8fe87f46034321ef04057763d2411e0a9f87f05ede57fa3d709504e13e78cfd",
+        "field": "f2886d1e479a516d8f4af538640916ed67f602ebe0fe50eea549060e472b15e5",
+        "real": "b8506738df4aeea30fe7160c19cbd2b94afb28df42f723bc9ecfa07edc9b9b38"
+      },
+      "cost": {
+        "nodes": 250,
+        "conv": 57,
+        "convtranspose": 0,
+        "matmul": 0,
+        "standard_mac": 3428121600,
+        "convtranspose_mac": 0,
+        "conv_mac": 3428121600,
+        "matmul_mac": 0,
+        "total_mac": 3428121600,
+        "all_shape_digest": "1b40f37f4c50487357881cf222f916d9807cba8a1f9106be79b55942f5577a6e",
+        "matmul_or_transpose_detail": []
+      }
+    },
+    "scrfd10": {
+      "family": "SCRFD",
+      "graphs": {
+        "base": "5838f7fe053675b1c7a08b633df49e7af5495cee0493c7dcf6697200b85b5b91",
+        "cert": "4ded776b0fff2128544e1970d826be82919cf5037688b276ea3c3881edb64299",
+        "field": "45a0b44b14c8f4e98d003d44bea8e40065ed1fd9551e3cbbe56e24616aea2ef9",
+        "real": "009d8735186ba4385d4db76a1b0338ce41eea5a32b2eaaff65ec42cf05b95677"
+      },
+      "cost": {
+        "nodes": 158,
+        "conv": 58,
+        "convtranspose": 0,
+        "matmul": 0,
+        "standard_mac": 13340684800,
+        "convtranspose_mac": 0,
+        "conv_mac": 13340684800,
+        "matmul_mac": 0,
+        "total_mac": 13340684800,
+        "all_shape_digest": "4927fd018f9890e88f22bf68a9812fd36ea1baec81acf7e4d6e21b667e0c79f2",
+        "matmul_or_transpose_detail": []
+      }
+    },
+    "ys10": {
+      "family": "SCRFD",
+      "graphs": {
+        "base": "479027021e80ac9d99ec8dd55ad0acf474d019a5550a9aef40d433e22a269e9b",
+        "cert": "d1cfa542ba2634f61d83210c79461cde66532baeb5ed76300b1c5749d322cc5d",
+        "field": "856ad514ed1fad6d1e2084c19dbd7b54f6d13cfa7c214907bd69a32bd3778d00",
+        "real": "7661de1060dc6e5509c438826c033a8424a82be6b26e16aff5c2644daadd2b76"
+      },
+      "cost": {
+        "nodes": 251,
+        "conv": 58,
+        "convtranspose": 0,
+        "matmul": 0,
+        "standard_mac": 13340684800,
+        "convtranspose_mac": 0,
+        "conv_mac": 13340684800,
+        "matmul_mac": 0,
+        "total_mac": 13340684800,
+        "all_shape_digest": "2e6d9914044e544154807f88712e66c9c61c2eac69ebd2b5ddf0a5e04b1f71a4",
+        "matmul_or_transpose_detail": []
+      }
+    },
+    "scrfd34plain": {
+      "family": "SCRFD",
+      "graphs": {
+        "base": "5fb6dce6dbdb3a2866ec401297fca008fbd48ea768ed2edb33546a8d7c3ae39d",
+        "field": "bf989e76fe4e0f8f026dd8310a73765365385b47b6b552670d802bc40efcab22"
+      },
+      "cost": {
+        "nodes": 398,
+        "conv": 158,
+        "convtranspose": 0,
+        "matmul": 0,
+        "standard_mac": 44875673600,
+        "convtranspose_mac": 0,
+        "conv_mac": 44875673600,
+        "matmul_mac": 0,
+        "total_mac": 44875673600,
+        "all_shape_digest": "e1f1014c0e977eeec50ad9e6845cdedeeef565447ff3db51b05c3afe48f0de80",
+        "matmul_or_transpose_detail": []
+      }
+    },
+    "scrfd34": {
+      "family": "SCRFD",
+      "graphs": {
+        "base": "aa19f0e7f4d120d4cf990086639ab74a0136adceaebd232e0dc4745e0cfd4257",
+        "cert": "966dd83bddcaa855448c8edf3a4448f514cd84e78b0c82a7a95012e526dc778d",
+        "field": "e38a687610a70369b24a1fd751590953a733fc8617fefaaf4d2b5ad85d8994ec"
+      },
+      "cost": {
+        "nodes": 407,
+        "conv": 161,
+        "convtranspose": 0,
+        "matmul": 0,
+        "standard_mac": 45262745600,
+        "convtranspose_mac": 0,
+        "conv_mac": 45262745600,
+        "matmul_mac": 0,
+        "total_mac": 45262745600,
+        "all_shape_digest": "591921538ea6810c5a15173a9aac736724c2c827b0f4ca48b716d2bada8b3877",
+        "matmul_or_transpose_detail": []
+      }
+    },
+    "yunet": {
+      "family": "YuNet",
+      "graphs": {
+        "base": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+        "cert": "84dd3725153b4aa961addb704c0fe47c6acb863a2dab582a87ede9f20c874eac",
+        "field": "8396c8d83375b0711842deac99d92aacc6962afd62ea3d55e8fc001fb0e811e6",
+        "real": "3aa106c790db9e23669ac950618cfe57b88379adc2442891e3e0813833edc5ae"
+      },
+      "cost": {
+        "nodes": 106,
+        "conv": 53,
+        "convtranspose": 0,
+        "matmul": 0,
+        "standard_mac": 344224000,
+        "convtranspose_mac": 0,
+        "conv_mac": 344224000,
+        "matmul_mac": 0,
+        "total_mac": 344224000,
+        "all_shape_digest": "423d04c15be2d4dcf3af4fd6fd5ef9c55899374c2067e54df0694dea69cd8ec6",
+        "matmul_or_transpose_detail": []
+      }
+    },
+    "retina50": {
+      "family": "RetinaFace",
+      "graphs": {
+        "base": "ea3f7d12894980d52d3fd7f3f5cab463d48e9cfbcc06f40616bdeeab3e3f31d1",
+        "cert": "7719f6fd760e2d6d9ecaea1eaca0a6017aaa8ff01f8c87e6169f6d5ac30860a3",
+        "field": "eed25033bc5a46899b70548d94a5907edc29209954c9ba769c76f415ae96944c",
+        "real": "d24a2c0ca3bb30244b76ddc852f67573ae9e5003891a9dcd1ceea83f9cc3ae25"
+      },
+      "cost": {
+        "nodes": 290,
+        "conv": 82,
+        "convtranspose": 0,
+        "matmul": 0,
+        "standard_mac": 44264652800,
+        "convtranspose_mac": 0,
+        "conv_mac": 44264652800,
+        "matmul_mac": 0,
+        "total_mac": 44264652800,
+        "all_shape_digest": "98d6ede3297d5f66bd220a2409dd5995fdefd9f5bc15b4ae902d356c98ee28e5",
+        "matmul_or_transpose_detail": []
+      }
+    }
+  }
+}

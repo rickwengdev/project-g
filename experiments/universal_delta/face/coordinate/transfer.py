@@ -15,6 +15,7 @@ if __package__:
     from experiments.frontier.runtime import Session
     from experiments.l4.common import finish
     from experiments.selective import models
+    from experiments.selective.frontier import six
     from experiments.selective.public import pg_models as pg
 
     from ...common import BASE, DATA
@@ -87,8 +88,14 @@ def resolve(key):
     return dest
 
 
+def session(key, file, coreml):
+    if key in six.KEYS:
+        return six.session(key, coreml, path=file)
+    return Session(key, 640, coreml, file=file)
+
+
 def detector(key, coreml=False):
-    net = Session(key, 640, coreml, file=resolve(key))
+    net = session(key, resolve(key), coreml)
 
     def run(image):
         blob, info = inputs(key, image)

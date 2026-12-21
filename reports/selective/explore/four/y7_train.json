@@ -1,0 +1,10 @@
+{
+  "ids": "b023c3ab3e04797002ea0756a1e72ff990181168cd45f3f899268c2074001283",
+  "model": "dfc48fa65e6b8f1ce645f2dc9080bfd993b5df1d5c0708cad057cf632190061d",
+  "predictions": "7b665ef09853082caf4ac3b2ab284a2601ea9a7dab62a6ccdbd571001463ee2a",
+  "frames": 2048,
+  "rows": 35213,
+  "seconds": 384.2879332911689,
+  "coreml": true,
+  "monitored": false
+}

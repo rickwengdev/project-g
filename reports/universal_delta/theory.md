@@ -131,3 +131,23 @@ $$
 對固定 $d$ 合併兩條曲線的全部斷點，即得真實最差值。對有限個假設 $b$ 取下包絡，再對 $d$ 最大化，得原最大最小問題的上界。加入真實最差 $b$ 並更新界限，或在計算上限回傳已知間隙。$d=0$ 始終可行。若不確定區間已經包含一個原 AP 的全域最高點，任何修正的最壞相對收益至多為零。校準時 52 組實例都能使觀測上下界一致，沒有宣稱每個連續實例都能在固定輪數內收斂。[求解器](../../experiments/universal_delta/ranking/optimize.py)
 
 [Perturbation sensitivity，2022](https://arxiv.org/abs/2206.10107) 與 [Noise-Aware Evaluation，WACV 2025](https://openaccess.thecvf.com/content/WACV2025/papers/Llerena_Noise-Aware_Evaluation_of_Object_Detectors_WACV_2025_paper.pdf) 提醒評測受到標註干擾。此處聚焦同一條標註規則下兩模型的差值。臉框定義轉換可追溯到 [Mathias 等人，ECCV 2014](https://projet.liris.cnrs.fr/imagine/pub/proceedings/ECCV-2014/papers/8692/86920720.pdf#page=5) 和 [WIDER FACE 第 5.1 節](https://arxiv.org/pdf/1511.06523#page=6)。固定平移、縮放以及框回歸都已有前例。尚無真實雙標註證據支持半像素或一像素是特定資料集的真實標註分布。
+
+## 7　有少量標註時，從場景而非人臉數計算可信度
+
+同一張照片內多張臉通常有關聯。先在每張圖對配對人臉的四維偏移取中位數，再把同一場景合併。四個座標為相對寬、高的中心偏移與寬、高的對數比。令 $z_{(k),j}$ 為第 $j$ 軸的第 $k$ 個次序統計量，對 $n$ 個有支援的場景選擇最大可用的 $k$，滿足
+
+$$
+2p\sum_{i=0}^{k-1}\binom ni\, 2^{-n}\le \alpha,\qquad p=4.
+$$
+
+在匹配後的場景樣本獨立同分布、每軸有固定母體中位數的假設下，符號檢驗與聯集界給出同時中位數區間 $B=\prod_j[z_{(k),j},z_{(n+1-k),j}]$。$\alpha=0.05$ 時至少要有 8 個場景才有有限的四維區間。此處的機率敘述只對單一偵測器、單一來源和既定的匹配程序成立。
+
+在此框內，最差平方距離改善是
+
+$$
+L(d)=\min_{b\in B}\left(2b^\top d-\lVert d\rVert^2\right).
+$$
+
+逐軸取最近於零的端點，若包含零就取零，得到 $d_*=\operatorname{proj}_{B}(0)$。由投影最優條件，$b^\top d_*\ge\|d_*\|^2$。反方向固定 $b=d_*$ 即得上界，故 $\max_d L(d)=\|d_*\|^2$。這個結果與命題一的凸包分離使用相同幾何事實。
+
+三個決定有不同意義。[整體收益篩選](../../experiments/universal_delta/face/guard.py) 要求經驗中位數向量本身滿足 $L(d)>0$。[檢出偏差](../../experiments/universal_delta/face/presence.py) 只檢驗零向量是否落在 $B$，若排除零再採用完整經驗中位數，後一動作沒有最差收益保證。[保守投影](../../experiments/universal_delta/median.py) 直接使用 $d_*$。這些決定都無法把匹配樣本的統計界限直接推到 AP。當低分、小臉、遮擋或框習慣影響匹配，匹配後的臉也未必代表整個目標分布。

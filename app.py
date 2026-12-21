@@ -429,7 +429,7 @@ def main():
             "scrfd05", "scrfd25", "scrfd1g", "scrfd05plain", "yolo8n", "yolo11n",
             "yolo11m", "yolo12s", "yolo12m", "yolo12l", "y7s", "y7", "y5p", "y5n", "y5s", "yunet", "retina50",
         ),
-        default="scrfd34",
+        default=None,
     )
     detect.add_argument(
         "--variant",
@@ -468,17 +468,37 @@ def main():
             "nodistill",
             "guard",
         ),
-        default="center",
+        default=None,
     )
     detect.add_argument("--threshold", type=float, default=0.5, help="顯示門檻，預設 0.5")
+    detect.add_argument("--box-rule", type=Path, help="使用 calibrate-boxes 建立的本機框校準，會自動選用規則中的骨幹")
+    calibrate = sub.add_parser("calibrate-boxes", help="用少量標註估計本機偵測框的中心和尺寸校準量")
+    calibrate.add_argument("manifest", type=Path, help="每行一筆 JSON，包含 image 與 boxes_xywh")
+    calibrate.add_argument("--backbone", default="scrfd34", help="delta-base 所支援的骨幹")
+    calibrate.add_argument("--method", choices=("direct", "presence", "projection", "certified"), default="direct")
+    calibrate.add_argument("--out", type=Path, required=True, help="新的本機 JSON 規則檔")
     args = p.parse_args()
     try:
-        if args.command == "detect":
+        if args.command == "calibrate-boxes":
+            from experiments.universal_delta.face.box_rule import fit
+
+            if any((args.frontier, args.portrait, args.native, args.fp32, args.precise_age, args.db)):
+                p.error("calibrate-boxes 只接受 --coreml 及其子命令選項。")
+            result = fit(args.manifest, args.out, args.backbone, args.method, read_image, args.coreml)
+        elif args.command == "detect":
             if any((args.frontier, args.portrait, args.native, args.fp32, args.precise_age, args.db)):
                 p.error("detect 只支援 --coreml 及其子命令選項。")
             if args.camera is not None and args.out:
                 p.error("--out 只適用於照片。")
-            detection = DetectionOnly(args.backbone, args.variant, args.threshold, args.coreml)
+            rule = None
+            if args.box_rule:
+                from experiments.universal_delta.face import box_rule
+
+                rule = box_rule.load(args.box_rule, args.backbone, args.variant)
+                args.backbone, args.variant = rule["backbone"], rule["variant"]
+            detection = DetectionOnly(args.backbone or "scrfd34", args.variant or "center", args.threshold, args.coreml)
+            if rule is not None:
+                detection.det = box_rule.adapt(detection.det, rule)
             if args.camera is not None:
                 return live(detection, args.camera)
             result = scan_photo(detection, args)

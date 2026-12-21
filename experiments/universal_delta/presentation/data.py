@@ -125,6 +125,28 @@ def data():
         "datasets": DSETS,
         "testsets": SPLITS,
         "scalar": result("ranking/scalar")["certificates"],
+        "repeats": result("face/outside/calibration_sensitivity")
+        if exists("face/outside/calibration_sensitivity")
+        else None,
+        "matching": result("ranking/same_pairs")
+        if exists("ranking/same_pairs")
+        else None,
+        "presence": result("face/outside/presence")
+        if exists("face/outside/presence")
+        else None,
+        "guard": result("face/outside/gate_sensitivity")
+        if exists("face/outside/gate_sensitivity")
+        else None,
+        "timing": result("face/coordinate/timing")
+        if exists("face/coordinate/timing")
+        else None,
+        "analytic_control": result("vision/analytic/controls_result")
+        if exists("vision/analytic/controls_result")
+        else None,
+        "directed": result("vision/analytic/directed_result")
+        if exists("vision/analytic/directed_result")
+        else None,
+        "mobile_controls": result("vision/spectrum/controls")["scores"],
         "sweep": sensitivity,
         "risk": frontier["arms"],
         "matched": frontier["matched"],

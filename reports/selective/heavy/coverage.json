@@ -1,0 +1,49 @@
+{
+  "scope": "Calibration proposal coverage, no labels. First four synthetic fields with a nonzero step for direct CPU parity.",
+  "freeze": "aed5bce87fd1ce4bd4654b5e53433f9de9bcf37347aa00cb05c03e3195b0ff17",
+  "models": {
+    "m6m": {
+      "accepted": []
+    },
+    "m6l": {
+      "accepted": [
+        "cert"
+      ],
+      "calibration": {
+        "field": {
+          "cert": {
+            "frames": 384,
+            "admitted": 134636,
+            "moved_rows": 227,
+            "active_frames": 71,
+            "max_xywh_px": 9.099884033203125
+          }
+        },
+        "real": {
+          "cert": {
+            "frames": 320,
+            "admitted": 42025,
+            "moved_rows": 74,
+            "active_frames": 8,
+            "max_xywh_px": 10.320877075195312
+          }
+        }
+      },
+      "direct": {
+        "cert": {
+          "synthetic_indices": [
+            5,
+            11,
+            27,
+            29
+          ],
+          "active_rows": 13,
+          "max_xywh_score_error": [
+            9.1552734375e-05,
+            0.0
+          ]
+        }
+      }
+    }
+  }
+}

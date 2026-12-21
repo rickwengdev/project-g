@@ -1,0 +1,179 @@
+{
+  "scope": "Exploratory WIDER Hard AP75, artificial box-definition sensitivity, not independent evidence. Same labels including ignore flags for both competitors, separate precomputed predictions and score bins per model. 4000 paired event resamples. Centered maximum-deviation bands within each method comparison only.",
+  "code": "851193b2ab506718259bcee2deab62c24784d15fe419bbccc269105cc8a308fd",
+  "scoring": "814aee2fb6e8be94ec4b4c3e88e9c78a27456f9402a40f09ccd9978ac535d654",
+  "input_sha256": [
+    "b6ff3a4f2d4fabc94e18eee4d588669c74d01fbba8cd267b7e120fd0d139b137",
+    "bfd35646fd08b6f3ed2ae436697800c755e283d60745d35b6802368cb185107b",
+    "52ecd9cc7e1ff6d81893c10faba050dbb1bf5aa70ef503395733d7bafb6ebf77"
+  ],
+  "single": {
+    "paired_pp": [
+      -0.041078134239945996,
+      0.31715921917457024
+    ],
+    "independent_extrema_pp": [
+      -6.886962847599719,
+      7.183079003178982
+    ],
+    "positive": 8,
+    "negative": 3
+  },
+  "fusion": {
+    "paired_pp": [
+      -4.814323686052056,
+      8.736817158374656
+    ],
+    "independent_extrema_pp": [
+      -7.5159073943472166,
+      17.193885160165344
+    ],
+    "positive": 9,
+    "negative": 2
+  },
+  "fusion_conditions": {
+    "original": {
+      "first_pct": 57.96716808208575,
+      "second_pct": 61.24906210817941,
+      "delta_pp": 3.28189402609366,
+      "ci95_pp": [
+        2.517910729074502,
+        3.8491314467557425
+      ],
+      "simultaneous_band_pp": [
+        1.9261222563110083,
+        4.637665795876312
+      ]
+    },
+    "x-1px": {
+      "first_pct": 44.055176948014065,
+      "second_pct": 52.79199410638872,
+      "delta_pp": 8.736817158374656,
+      "ci95_pp": [
+        7.369537544317248,
+        9.622679920480245
+      ],
+      "simultaneous_band_pp": [
+        7.381045388592004,
+        10.092588928157308
+      ]
+    },
+    "x-0.5px": {
+      "first_pct": 52.02772523648698,
+      "second_pct": 58.85282368251916,
+      "delta_pp": 6.825098446032179,
+      "ci95_pp": [
+        5.350591332915003,
+        7.867952374709273
+      ],
+      "simultaneous_band_pp": [
+        5.469326676249527,
+        8.180870215814831
+      ]
+    },
+    "x+0.5px": {
+      "first_pct": 60.30790150073594,
+      "second_pct": 59.396147457835745,
+      "delta_pp": -0.911754042900192,
+      "ci95_pp": [
+        -1.2716877109028424,
+        -0.49620218203158895
+      ],
+      "simultaneous_band_pp": [
+        -2.2675258126828437,
+        0.44401772688245966
+      ]
+    },
+    "x+1px": {
+      "first_pct": 58.52389075935395,
+      "second_pct": 53.70956707330189,
+      "delta_pp": -4.814323686052056,
+      "ci95_pp": [
+        -5.528219179215173,
+        -3.7431244258984564
+      ],
+      "simultaneous_band_pp": [
+        -6.170095455834708,
+        -3.4585519162694043
+      ]
+    },
+    "y-1px": {
+      "first_pct": 53.806413171368625,
+      "second_pct": 56.266444628868726,
+      "delta_pp": 2.4600314575001008,
+      "ci95_pp": [
+        1.865238914174872,
+        3.038322867653718
+      ],
+      "simultaneous_band_pp": [
+        1.104259687717449,
+        3.8158032272827525
+      ]
+    },
+    "y-0.5px": {
+      "first_pct": 56.89097238707458,
+      "second_pct": 60.035687088077594,
+      "delta_pp": 3.144714701003018,
+      "ci95_pp": [
+        2.2495242213760744,
+        3.859831805396508
+      ],
+      "simultaneous_band_pp": [
+        1.7889429312203662,
+        4.5004864707856695
+      ]
+    },
+    "y+0.5px": {
+      "first_pct": 56.269603726788475,
+      "second_pct": 59.81324144155439,
+      "delta_pp": 3.5436377147659144,
+      "ci95_pp": [
+        2.7694222988385873,
+        4.237384525281434
+      ],
+      "simultaneous_band_pp": [
+        2.1878659449832627,
+        4.899409484548566
+      ]
+    },
+    "y+1px": {
+      "first_pct": 52.21573452472401,
+      "second_pct": 55.84294994471063,
+      "delta_pp": 3.6272154199866193,
+      "ci95_pp": [
+        2.9134344105423104,
+        4.244811362261031
+      ],
+      "simultaneous_band_pp": [
+        2.2714436502039677,
+        4.982987189769271
+      ]
+    },
+    "size0.95": {
+      "first_pct": 50.10665016672714,
+      "second_pct": 53.58702534099271,
+      "delta_pp": 3.4803751742655678,
+      "ci95_pp": [
+        2.7999949791626277,
+        3.8840400026487716
+      ],
+      "simultaneous_band_pp": [
+        2.124603404482916,
+        4.836146944048219
+      ]
+    },
+    "size1.05": {
+      "first_pct": 57.08165490020796,
+      "second_pct": 59.831566265782754,
+      "delta_pp": 2.749911365574796,
+      "ci95_pp": [
+        1.8727684102674937,
+        3.467335329412446
+      ],
+      "simultaneous_band_pp": [
+        1.3941395957921445,
+        4.105683135357448
+      ]
+    }
+  }
+}

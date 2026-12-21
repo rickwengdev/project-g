@@ -1,0 +1,7 @@
+{
+  "tests": 11,
+  "failures": 0,
+  "script_sha256": "cd74701384adb89bbcdd1c3d271b632d5b00cb377ab2676f8f160e08b2eba440",
+  "freeze_sha256": "aed5bce87fd1ce4bd4654b5e53433f9de9bcf37347aa00cb05c03e3195b0ff17",
+  "scope": "Synthetic and structural checks only."
+}

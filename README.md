@@ -1,5 +1,21 @@
 # Project G｜本機人臉辨識與外觀年齡估計
 
+## 共用 δ 與可驗證的拒絕條件
+
+[中文研究總結](reports/universal_delta/README.md)　[離線互動報告](reports/universal_delta/index.html)　[數學推導](reports/universal_delta/theory.md)　[程式與重現](experiments/universal_delta/README.md)
+
+共用求解器支援既有線性層、卷積、注意力與多種人臉偵測讀出。WIDER 公開驗證的 26 份權重在 Hard AP50、Hard AP75 都比原版改善。改寫網格或配套解碼能補回非線性投影的誤差。兩批外部測試中，零目標標註的主判定都沒有通過。請按使用場景另行驗證。預設的辨識、估齡與相機行為維持原設定。
+
+```sh
+./face detect photo.jpg --backbone y7 --variant delta-base
+./face detect photo.jpg --backbone y7 --variant delta-folded
+./face --coreml detect photo.jpg --backbone yolo8n --variant delta-grid
+./face calibrate-boxes examples.jsonl --backbone y7 --out local-rule.json
+./face detect photo.jpg --box-rule local-rule.json
+```
+
+[校準格式與相機使用](experiments/universal_delta/face/BOX.md)　[28 份偵測器權重變換與通用求解器](output/universal_delta/project-g-delta.zip)　[26 份固定座標方案](output/universal_delta/coordinate-delta.zip)　[八份影像模型的只讀權重壓縮器](output/universal_delta/weight-only.zip)
+
 ## 只讀權重的人臉偵測自適應
 
 [研究結果](reports/adapt/README.md)　[八個架構系列互動比較](reports/adapt/comparison.html)　[離線轉換器](output/adapt/weight-transfer.zip)　[方法與重現](experiments/adapt/README.md)

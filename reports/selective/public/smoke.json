@@ -1,0 +1,1592 @@
+{
+  "scope": "CPU-only synthetic arrays. Public annotations used solely for synthetic metric equivalence.",
+  "protocol_sha256": "4febb64493d36b104c21fd23504287e854296e5e90a7c34f60b68f9f35ae4569",
+  "freeze": "c71b739753eadc1697ec61a076efd65d3dd5c0244669e792eba1c15c5d78d624",
+  "ort": "1.32.0",
+  "opencv": "4.14.0",
+  "postprocess_sizes": [
+    0,
+    1,
+    47,
+    48,
+    49,
+    750,
+    5000,
+    5001,
+    12000
+  ],
+  "metrics": {
+    "images": 3226,
+    "order_sha256": "96c7c726c21f3b274a84ee947ff88d135ceac30f5cccb18154f0a0a2e2dea854",
+    "rows": 16786,
+    "ap50_75_reference_agreement": true,
+    "paired_samples": [
+      [
+        "event",
+        50,
+        17
+      ],
+      [
+        "event",
+        75,
+        17
+      ],
+      [
+        "image",
+        50,
+        17
+      ],
+      [
+        "image",
+        75,
+        17
+      ]
+    ],
+    "rejected_corrupt_masks_and_scores": true
+  },
+  "decoders": {
+    "anchors": 184,
+    "dfl": 62,
+    "meituan": 62,
+    "scrfd": 124,
+    "yakhyo": 123,
+    "yunet": 62,
+    "retina": 123
+  },
+  "models": {
+    "y5n": {
+      "family": "YOLOv5",
+      "decoder": "anchors",
+      "input_sha256": "dd2dd81f8d13995c37bc80a891791782da060a2e60691ba7cb989b3b863e0a1d",
+      "arms": {
+        "base": {
+          "verified_sha256": "c42beee6b9c3d3081de6545c0f18bae3dff0604638a63bee3eefe5f3813a2f7c",
+          "images": 3,
+          "before": [
+            3,
+            0,
+            11
+          ],
+          "after": [
+            1,
+            0,
+            1
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "cert": {
+          "verified_sha256": "6e58990b7a4402d93e5d1683b13b04ea74ef2cb0161c1588a280e61efe16e4c8",
+          "images": 3,
+          "before": [
+            3,
+            0,
+            11
+          ],
+          "after": [
+            1,
+            0,
+            1
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "field": {
+          "verified_sha256": "ef41cdf89d9a48b778c7a07e93710533859d7e2387be5ecf1c5a21b276ec21e9",
+          "images": 3,
+          "before": [
+            3,
+            0,
+            11
+          ],
+          "after": [
+            1,
+            0,
+            1
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "real": {
+          "verified_sha256": "5e35439ac1a4cbeae4761e4bf18d5891877fdfb70b4a5eba2adee340abd83ae0",
+          "images": 3,
+          "before": [
+            3,
+            0,
+            11
+          ],
+          "after": [
+            1,
+            0,
+            1
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        }
+      }
+    },
+    "yolo11n": {
+      "family": "YOLO11",
+      "decoder": "dfl",
+      "input_sha256": "dd2dd81f8d13995c37bc80a891791782da060a2e60691ba7cb989b3b863e0a1d",
+      "arms": {
+        "base": {
+          "verified_sha256": "50a7bd72ef7eede3f0948eab1ea4b8dc0f8fc9dae01774e41bf437cf611204a5",
+          "images": 3,
+          "before": [
+            1458,
+            0,
+            1952
+          ],
+          "after": [
+            750,
+            0,
+            750
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "cert": {
+          "verified_sha256": "43f5c1d6e65f57866011b7a3dee1a93c0ef6e25ec8c2075b91818c63fd8b7b36",
+          "images": 3,
+          "before": [
+            1458,
+            0,
+            1952
+          ],
+          "after": [
+            750,
+            0,
+            750
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "field": {
+          "verified_sha256": "4a0419b2c3ad8c8820412b8e4eb2292fc200a2f9648d0a6635e3d9cd0ca70b24",
+          "images": 3,
+          "before": [
+            1458,
+            0,
+            1952
+          ],
+          "after": [
+            750,
+            0,
+            750
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "real": {
+          "verified_sha256": "5f20b9c4384f2cd0049d7813f314becf7893d345c16c8fcbcae73e2e2f29ba90",
+          "images": 3,
+          "before": [
+            1458,
+            0,
+            1952
+          ],
+          "after": [
+            750,
+            0,
+            750
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        }
+      }
+    },
+    "yolo8n": {
+      "family": "YOLOv8",
+      "decoder": "dfl",
+      "input_sha256": "dd2dd81f8d13995c37bc80a891791782da060a2e60691ba7cb989b3b863e0a1d",
+      "arms": {
+        "base": {
+          "verified_sha256": "821cdbb1e65fbbabdde7dd0933f754797a343e56fd962729c61ffcefcd135929",
+          "images": 3,
+          "before": [
+            24,
+            0,
+            11
+          ],
+          "after": [
+            24,
+            0,
+            11
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "cert": {
+          "verified_sha256": "0872e38489c5f0f178464560cdbcd5570576c1ab67808a941dc801eb7132b4e6",
+          "images": 3,
+          "before": [
+            24,
+            0,
+            11
+          ],
+          "after": [
+            24,
+            0,
+            11
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "real": {
+          "verified_sha256": "a94455f8f4eabd115f8f4cfa7b71df3485c29652f608b251a718f04228549f3c",
+          "images": 3,
+          "before": [
+            24,
+            0,
+            11
+          ],
+          "after": [
+            24,
+            0,
+            11
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        }
+      }
+    },
+    "m6n": {
+      "family": "YOLOv6",
+      "decoder": "meituan",
+      "input_sha256": "dd2dd81f8d13995c37bc80a891791782da060a2e60691ba7cb989b3b863e0a1d",
+      "arms": {
+        "base": {
+          "verified_sha256": "3378fdbb0c7e8b7057a8f8e2c3be9dfa5c7519b73f9399fc979ca45167f87445",
+          "images": 3,
+          "before": [
+            3954,
+            0,
+            4821
+          ],
+          "after": [
+            750,
+            0,
+            750
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "field": {
+          "verified_sha256": "331d1c9ab9e092cb52df9028002e7b45c7be814428241ce5bb1e74041fa206d6",
+          "images": 3,
+          "before": [
+            3954,
+            0,
+            4821
+          ],
+          "after": [
+            750,
+            0,
+            750
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        }
+      },
+      "roundtrip_group_and_reject_incomplete": true
+    },
+    "y5s": {
+      "family": "YOLOv5",
+      "decoder": "anchors",
+      "input_sha256": "dd2dd81f8d13995c37bc80a891791782da060a2e60691ba7cb989b3b863e0a1d",
+      "arms": {
+        "base": {
+          "verified_sha256": "9d8f8755b1fd6e5716d44fea7ae36b5fc252cc5309f81531ce766417dcf11719",
+          "images": 3,
+          "before": [
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "cert": {
+          "verified_sha256": "ccc43f476e28da5429db5d31784d28229bf4e4d98430e41ed695ce8181789572",
+          "images": 3,
+          "before": [
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "real": {
+          "verified_sha256": "f6e2909146a2605db713fde770678999a123b02bfff46ec97df055c2532d93d6",
+          "images": 3,
+          "before": [
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        }
+      }
+    },
+    "y7s": {
+      "family": "YOLOv7",
+      "decoder": "anchors",
+      "input_sha256": "dd2dd81f8d13995c37bc80a891791782da060a2e60691ba7cb989b3b863e0a1d",
+      "arms": {
+        "base": {
+          "verified_sha256": "df058f9346d534403dfc0e64360be99f5e7afe8b408c6707c98c78f70babbf65",
+          "images": 3,
+          "before": [
+            1,
+            0,
+            0
+          ],
+          "after": [
+            1,
+            0,
+            0
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "field": {
+          "verified_sha256": "1ef4afaa4488dd6206c4442876c32e6ea3aaf0c435f81b07d41d54ad4261e9e0",
+          "images": 3,
+          "before": [
+            1,
+            0,
+            0
+          ],
+          "after": [
+            1,
+            0,
+            0
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "real": {
+          "verified_sha256": "8e9553d9d8e3428f052cccb0c52c4938eabe0fecc0670ad5b88184bc98238e2d",
+          "images": 3,
+          "before": [
+            1,
+            0,
+            0
+          ],
+          "after": [
+            1,
+            0,
+            0
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        }
+      }
+    },
+    "yolo11s": {
+      "family": "YOLO11",
+      "decoder": "dfl",
+      "input_sha256": "dd2dd81f8d13995c37bc80a891791782da060a2e60691ba7cb989b3b863e0a1d",
+      "arms": {
+        "base": {
+          "verified_sha256": "f32d722e99d818c35d04a650a27f98e7f42a7010290542eb263fd79ae4bb148e",
+          "images": 3,
+          "before": [
+            1852,
+            0,
+            15
+          ],
+          "after": [
+            750,
+            0,
+            15
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "cert": {
+          "verified_sha256": "251d0990a6adedcd86ac2eeda965816d81b4730edb89d56d054ac766c935ae21",
+          "images": 3,
+          "before": [
+            1852,
+            0,
+            15
+          ],
+          "after": [
+            750,
+            0,
+            15
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "field": {
+          "verified_sha256": "3718b6b29fbda8b74c276089fc526857e71d444738c365a85387d44a6d914611",
+          "images": 3,
+          "before": [
+            1852,
+            0,
+            15
+          ],
+          "after": [
+            750,
+            0,
+            15
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "real": {
+          "verified_sha256": "b67eda6d2a02330b1ac7b079f645a1930afd920d0b42b7ed5e83180e2e0e9636",
+          "images": 3,
+          "before": [
+            1852,
+            0,
+            15
+          ],
+          "after": [
+            750,
+            0,
+            15
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        }
+      }
+    },
+    "yolo12s": {
+      "family": "YOLO12",
+      "decoder": "dfl",
+      "input_sha256": "dd2dd81f8d13995c37bc80a891791782da060a2e60691ba7cb989b3b863e0a1d",
+      "arms": {
+        "base": {
+          "verified_sha256": "eda67a31b399d663edb490f107ff72927ea56c8af263bccd6c9a432cc3d88b4e",
+          "images": 3,
+          "before": [
+            1373,
+            0,
+            450
+          ],
+          "after": [
+            750,
+            0,
+            450
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "cert": {
+          "verified_sha256": "6cb3b3fc499b9f28b37f39387c92c5b5cd2b6ee9d30a48c0f09355b382358849",
+          "images": 3,
+          "before": [
+            1373,
+            0,
+            450
+          ],
+          "after": [
+            750,
+            0,
+            450
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        }
+      }
+    },
+    "m6s": {
+      "family": "YOLOv6",
+      "decoder": "meituan",
+      "input_sha256": "dd2dd81f8d13995c37bc80a891791782da060a2e60691ba7cb989b3b863e0a1d",
+      "arms": {
+        "base": {
+          "verified_sha256": "6d062e273bb411f6f5d169a4bb1d47bb6df897a380af63c0839f155b58e54660",
+          "images": 3,
+          "before": [
+            3685,
+            0,
+            438
+          ],
+          "after": [
+            750,
+            0,
+            438
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "field": {
+          "verified_sha256": "f97b9e25fd2082da4d1a8e93b8533d941232cf1372f5cf622d1098cffa8e1995",
+          "images": 3,
+          "before": [
+            3685,
+            0,
+            438
+          ],
+          "after": [
+            750,
+            0,
+            438
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        }
+      }
+    },
+    "y5p": {
+      "family": "YOLOv5",
+      "decoder": "anchors",
+      "input_sha256": "dd2dd81f8d13995c37bc80a891791782da060a2e60691ba7cb989b3b863e0a1d",
+      "arms": {
+        "base": {
+          "verified_sha256": "668dc6e5bb84f646f39b6d8ae6679452703d52b7f7e066af60dc7efeb9a83e5a",
+          "images": 3,
+          "before": [
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "cert": {
+          "verified_sha256": "64c3ab09491cf9a8abf573eaa77748179eaf784ebeaccb370adc90373e9ccdf2",
+          "images": 3,
+          "before": [
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        }
+      }
+    },
+    "yolo5m": {
+      "family": "YOLOv5",
+      "decoder": "anchors",
+      "input_sha256": "dd2dd81f8d13995c37bc80a891791782da060a2e60691ba7cb989b3b863e0a1d",
+      "arms": {
+        "base": {
+          "verified_sha256": "034013964231fc6d9f14b1a03bab9986747ec8cc1c9c22ea8f50cdbf3455baa2",
+          "images": 3,
+          "before": [
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "cert": {
+          "verified_sha256": "47f04e7e316b8b31fb9346cf4b91eb6c03c329b5f50b433a65ceb063cdfb2bb4",
+          "images": 3,
+          "before": [
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        }
+      }
+    },
+    "yolo11m": {
+      "family": "YOLO11",
+      "decoder": "dfl",
+      "input_sha256": "dd2dd81f8d13995c37bc80a891791782da060a2e60691ba7cb989b3b863e0a1d",
+      "arms": {
+        "base": {
+          "verified_sha256": "0c8d44c97d890fb3f199a818abf510c48fc0a937f0c3daec26c221ec802123f5",
+          "images": 3,
+          "before": [
+            402,
+            0,
+            24
+          ],
+          "after": [
+            402,
+            0,
+            24
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "cert": {
+          "verified_sha256": "ab91ce4a47a22d1de03777aa52f6b9d50844e0f0963ec284a81be5172d4fd3d8",
+          "images": 3,
+          "before": [
+            402,
+            0,
+            24
+          ],
+          "after": [
+            402,
+            0,
+            24
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "field": {
+          "verified_sha256": "9c52dabfb9cfb5896f6983f5dcd6205d9a0d9ae04d4a9bd9d110eb6186cd6cc7",
+          "images": 3,
+          "before": [
+            402,
+            0,
+            24
+          ],
+          "after": [
+            402,
+            0,
+            24
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        }
+      }
+    },
+    "yolo12m": {
+      "family": "YOLO12",
+      "decoder": "dfl",
+      "input_sha256": "dd2dd81f8d13995c37bc80a891791782da060a2e60691ba7cb989b3b863e0a1d",
+      "arms": {
+        "base": {
+          "verified_sha256": "293aaf9fd1498ff82fc3e3e166aecd152647c63669f1736c4d40879dda3b9cbd",
+          "images": 3,
+          "before": [
+            8,
+            0,
+            1
+          ],
+          "after": [
+            8,
+            0,
+            1
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "field": {
+          "verified_sha256": "27dea6c1d0c3bd9a5038ebd80ffa1eafff74dbab766f2df280f64929fc193595",
+          "images": 3,
+          "before": [
+            8,
+            0,
+            1
+          ],
+          "after": [
+            8,
+            0,
+            1
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        }
+      }
+    },
+    "yolo12l": {
+      "family": "YOLO12",
+      "decoder": "dfl",
+      "input_sha256": "dd2dd81f8d13995c37bc80a891791782da060a2e60691ba7cb989b3b863e0a1d",
+      "arms": {
+        "base": {
+          "verified_sha256": "de1959f477fa21471ec36173f3e0b4e3c9dee179aa20d0e461645bb963f51c1b",
+          "images": 3,
+          "before": [
+            0,
+            3,
+            0
+          ],
+          "after": [
+            0,
+            1,
+            0
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "cert": {
+          "verified_sha256": "9fe696b0c53dec768cca38fa283b148b8a562ba11b8c30c7373704ff0a9cde36",
+          "images": 3,
+          "before": [
+            0,
+            3,
+            0
+          ],
+          "after": [
+            0,
+            1,
+            0
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "field": {
+          "verified_sha256": "a851d19be916c7dac940aac083f2b4128c8fc89437f72247e91ce91bec8debbc",
+          "images": 3,
+          "before": [
+            0,
+            3,
+            0
+          ],
+          "after": [
+            0,
+            1,
+            0
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        }
+      }
+    },
+    "y7": {
+      "family": "YOLOv7",
+      "decoder": "anchors",
+      "input_sha256": "dd2dd81f8d13995c37bc80a891791782da060a2e60691ba7cb989b3b863e0a1d",
+      "arms": {
+        "base": {
+          "verified_sha256": "dfc48fa65e6b8f1ce645f2dc9080bfd993b5df1d5c0708cad057cf632190061d",
+          "images": 3,
+          "before": [
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "field": {
+          "verified_sha256": "ef0115800550cf7edbfd3a78345b5499a78f3028d19cf7c0fe4f1cc15bef3910",
+          "images": 3,
+          "before": [
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "real": {
+          "verified_sha256": "bd507754a92897bafdc88926b29facb6034f331474adc25b61b833b834b7dff1",
+          "images": 3,
+          "before": [
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        }
+      }
+    },
+    "scrfd05plain": {
+      "family": "SCRFD",
+      "decoder": "scrfd",
+      "input_sha256": "7f813c79318ba117d75539a0d589e0007e18905fa08c6105a3dbf709e8d7e39d",
+      "arms": {
+        "base": {
+          "verified_sha256": "72ce8732254ed6678d78e8a8c4b8bf2d4258128afe714edec877eaa90f7b7958",
+          "images": 3,
+          "before": [
+            2743,
+            216,
+            1095
+          ],
+          "after": [
+            750,
+            22,
+            750
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "field": {
+          "verified_sha256": "cb89fa00c9a265248ae28c0488f2500599c20496487e88e827ecf3960ce2f51e",
+          "images": 3,
+          "before": [
+            2743,
+            216,
+            1095
+          ],
+          "after": [
+            750,
+            22,
+            750
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        }
+      }
+    },
+    "scrfd05": {
+      "family": "SCRFD",
+      "decoder": "scrfd",
+      "input_sha256": "7f813c79318ba117d75539a0d589e0007e18905fa08c6105a3dbf709e8d7e39d",
+      "arms": {
+        "base": {
+          "verified_sha256": "5e4447f50245bbd7966bd6c0fa52938c61474a04ec7def48753668a9d8b4ea3a",
+          "images": 3,
+          "before": [
+            1610,
+            0,
+            1086
+          ],
+          "after": [
+            750,
+            0,
+            750
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "cert": {
+          "verified_sha256": "04443171c63b257c65c50c7287e7bd227d5ec4daadde70e1ddff1909996436be",
+          "images": 3,
+          "before": [
+            1610,
+            0,
+            1086
+          ],
+          "after": [
+            750,
+            0,
+            750
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "field": {
+          "verified_sha256": "2a963ef5c3b15cb14da262985104595d4a24e78cd5cf17514b2cde689e6545a6",
+          "images": 3,
+          "before": [
+            1610,
+            0,
+            1086
+          ],
+          "after": [
+            750,
+            0,
+            750
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "real": {
+          "verified_sha256": "9393a5d4896af6e1a4cd7f9bd7e722c84c2eb894f05d246013d8560d13bcc0ac",
+          "images": 3,
+          "before": [
+            1610,
+            0,
+            1086
+          ],
+          "after": [
+            750,
+            0,
+            750
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        }
+      }
+    },
+    "ys05": {
+      "family": "SCRFD",
+      "decoder": "yakhyo",
+      "input_sha256": "7f813c79318ba117d75539a0d589e0007e18905fa08c6105a3dbf709e8d7e39d",
+      "arms": {
+        "base": {
+          "verified_sha256": "ab65b098c3cf4f41d77b64ee8b4364166f981392820011137bd53b5e5e091925",
+          "images": 3,
+          "before": [
+            933,
+            0,
+            1718
+          ],
+          "after": [
+            750,
+            0,
+            750
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "cert": {
+          "verified_sha256": "0d973620c663ec050253a2284fcb102b3b333812c524ca012d8cc969eee53c85",
+          "images": 3,
+          "before": [
+            933,
+            0,
+            1718
+          ],
+          "after": [
+            750,
+            0,
+            750
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "field": {
+          "verified_sha256": "672bf008284eb6d285d66fef7049064e2d96929fab9dcf5ceb451577d178880f",
+          "images": 3,
+          "before": [
+            933,
+            0,
+            1718
+          ],
+          "after": [
+            750,
+            0,
+            750
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "real": {
+          "verified_sha256": "68395f438fea801e146cf3acf58063e16fbc7d21c4d938c4359fc202fbd4190e",
+          "images": 3,
+          "before": [
+            933,
+            0,
+            1718
+          ],
+          "after": [
+            750,
+            0,
+            750
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        }
+      }
+    },
+    "scrfd1g": {
+      "family": "SCRFD",
+      "decoder": "scrfd",
+      "input_sha256": "7f813c79318ba117d75539a0d589e0007e18905fa08c6105a3dbf709e8d7e39d",
+      "arms": {
+        "base": {
+          "verified_sha256": "17c53cd387483b5b14f342568b1f23d9f15ee89b460e432c96dc1f273dc0ec92",
+          "images": 3,
+          "before": [
+            354,
+            135,
+            1636
+          ],
+          "after": [
+            268,
+            10,
+            750
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "cert": {
+          "verified_sha256": "2ed339b7b5cfe229ad3e23079fbd3e3d18a719660e38d7dd857f3bb7e0a0a8b1",
+          "images": 3,
+          "before": [
+            354,
+            135,
+            1636
+          ],
+          "after": [
+            268,
+            10,
+            750
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "field": {
+          "verified_sha256": "a8e39c6bce89b62a41039b7d8f94015a627d839af18710e16aaa2569c43a296c",
+          "images": 3,
+          "before": [
+            354,
+            135,
+            1636
+          ],
+          "after": [
+            268,
+            11,
+            750
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        }
+      }
+    },
+    "scrfd25": {
+      "family": "SCRFD",
+      "decoder": "scrfd",
+      "input_sha256": "7f813c79318ba117d75539a0d589e0007e18905fa08c6105a3dbf709e8d7e39d",
+      "arms": {
+        "base": {
+          "verified_sha256": "3f1ac54e769cb5fd76eda11ac3c088eed78d1f51a935a839d04d49b0e770219e",
+          "images": 3,
+          "before": [
+            17,
+            0,
+            38
+          ],
+          "after": [
+            17,
+            0,
+            27
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "cert": {
+          "verified_sha256": "8dbc0165aa1c0fea780694808c844494c35108e72070fe1809897f0b2f07cdf0",
+          "images": 3,
+          "before": [
+            17,
+            0,
+            38
+          ],
+          "after": [
+            17,
+            0,
+            27
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "field": {
+          "verified_sha256": "0f4c98c258fcdae130f69769892a37d027f7209356eaa1f68e6935e1145bb3e5",
+          "images": 3,
+          "before": [
+            17,
+            0,
+            38
+          ],
+          "after": [
+            17,
+            0,
+            27
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "real": {
+          "verified_sha256": "5464c282aace2fc96880745cac32aece53749a2e1a0b23f86aed4952565bee23",
+          "images": 3,
+          "before": [
+            17,
+            0,
+            38
+          ],
+          "after": [
+            17,
+            0,
+            27
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        }
+      }
+    },
+    "ys25": {
+      "family": "SCRFD",
+      "decoder": "yakhyo",
+      "input_sha256": "7f813c79318ba117d75539a0d589e0007e18905fa08c6105a3dbf709e8d7e39d",
+      "arms": {
+        "base": {
+          "verified_sha256": "f1a55fb4f7406ddcfdf8e781eae232a518d449329f60ae5e4f169fbadbf6e333",
+          "images": 3,
+          "before": [
+            23,
+            0,
+            12
+          ],
+          "after": [
+            2,
+            0,
+            1
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "cert": {
+          "verified_sha256": "d8fe87f46034321ef04057763d2411e0a9f87f05ede57fa3d709504e13e78cfd",
+          "images": 3,
+          "before": [
+            23,
+            0,
+            12
+          ],
+          "after": [
+            2,
+            0,
+            1
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "field": {
+          "verified_sha256": "f2886d1e479a516d8f4af538640916ed67f602ebe0fe50eea549060e472b15e5",
+          "images": 3,
+          "before": [
+            23,
+            0,
+            12
+          ],
+          "after": [
+            2,
+            0,
+            1
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "real": {
+          "verified_sha256": "b8506738df4aeea30fe7160c19cbd2b94afb28df42f723bc9ecfa07edc9b9b38",
+          "images": 3,
+          "before": [
+            23,
+            0,
+            12
+          ],
+          "after": [
+            2,
+            0,
+            1
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        }
+      }
+    },
+    "scrfd10": {
+      "family": "SCRFD",
+      "decoder": "scrfd",
+      "input_sha256": "7f813c79318ba117d75539a0d589e0007e18905fa08c6105a3dbf709e8d7e39d",
+      "arms": {
+        "base": {
+          "verified_sha256": "5838f7fe053675b1c7a08b633df49e7af5495cee0493c7dcf6697200b85b5b91",
+          "images": 3,
+          "before": [
+            12,
+            0,
+            4
+          ],
+          "after": [
+            12,
+            0,
+            4
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "cert": {
+          "verified_sha256": "4ded776b0fff2128544e1970d826be82919cf5037688b276ea3c3881edb64299",
+          "images": 3,
+          "before": [
+            12,
+            0,
+            4
+          ],
+          "after": [
+            12,
+            0,
+            4
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "field": {
+          "verified_sha256": "45a0b44b14c8f4e98d003d44bea8e40065ed1fd9551e3cbbe56e24616aea2ef9",
+          "images": 3,
+          "before": [
+            12,
+            0,
+            4
+          ],
+          "after": [
+            12,
+            0,
+            4
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "real": {
+          "verified_sha256": "009d8735186ba4385d4db76a1b0338ce41eea5a32b2eaaff65ec42cf05b95677",
+          "images": 3,
+          "before": [
+            12,
+            0,
+            4
+          ],
+          "after": [
+            12,
+            0,
+            4
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        }
+      }
+    },
+    "ys10": {
+      "family": "SCRFD",
+      "decoder": "yakhyo",
+      "input_sha256": "7f813c79318ba117d75539a0d589e0007e18905fa08c6105a3dbf709e8d7e39d",
+      "arms": {
+        "base": {
+          "verified_sha256": "479027021e80ac9d99ec8dd55ad0acf474d019a5550a9aef40d433e22a269e9b",
+          "images": 3,
+          "before": [
+            106,
+            0,
+            18
+          ],
+          "after": [
+            73,
+            0,
+            9
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "cert": {
+          "verified_sha256": "d1cfa542ba2634f61d83210c79461cde66532baeb5ed76300b1c5749d322cc5d",
+          "images": 3,
+          "before": [
+            106,
+            0,
+            18
+          ],
+          "after": [
+            73,
+            0,
+            9
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "field": {
+          "verified_sha256": "856ad514ed1fad6d1e2084c19dbd7b54f6d13cfa7c214907bd69a32bd3778d00",
+          "images": 3,
+          "before": [
+            106,
+            0,
+            18
+          ],
+          "after": [
+            73,
+            0,
+            9
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "real": {
+          "verified_sha256": "7661de1060dc6e5509c438826c033a8424a82be6b26e16aff5c2644daadd2b76",
+          "images": 3,
+          "before": [
+            106,
+            0,
+            18
+          ],
+          "after": [
+            73,
+            0,
+            9
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        }
+      }
+    },
+    "scrfd34plain": {
+      "family": "SCRFD",
+      "decoder": "scrfd",
+      "input_sha256": "7f813c79318ba117d75539a0d589e0007e18905fa08c6105a3dbf709e8d7e39d",
+      "arms": {
+        "base": {
+          "verified_sha256": "5fb6dce6dbdb3a2866ec401297fca008fbd48ea768ed2edb33546a8d7c3ae39d",
+          "images": 3,
+          "before": [
+            484,
+            132,
+            114
+          ],
+          "after": [
+            416,
+            5,
+            52
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "field": {
+          "verified_sha256": "bf989e76fe4e0f8f026dd8310a73765365385b47b6b552670d802bc40efcab22",
+          "images": 3,
+          "before": [
+            484,
+            132,
+            114
+          ],
+          "after": [
+            416,
+            5,
+            52
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        }
+      }
+    },
+    "scrfd34": {
+      "family": "SCRFD",
+      "decoder": "scrfd",
+      "input_sha256": "7f813c79318ba117d75539a0d589e0007e18905fa08c6105a3dbf709e8d7e39d",
+      "arms": {
+        "base": {
+          "verified_sha256": "aa19f0e7f4d120d4cf990086639ab74a0136adceaebd232e0dc4745e0cfd4257",
+          "images": 3,
+          "before": [
+            844,
+            243,
+            547
+          ],
+          "after": [
+            750,
+            9,
+            547
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "cert": {
+          "verified_sha256": "966dd83bddcaa855448c8edf3a4448f514cd84e78b0c82a7a95012e526dc778d",
+          "images": 3,
+          "before": [
+            844,
+            243,
+            547
+          ],
+          "after": [
+            750,
+            9,
+            547
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "field": {
+          "verified_sha256": "e38a687610a70369b24a1fd751590953a733fc8617fefaaf4d2b5ad85d8994ec",
+          "images": 3,
+          "before": [
+            844,
+            243,
+            547
+          ],
+          "after": [
+            750,
+            9,
+            547
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        }
+      }
+    },
+    "yunet": {
+      "family": "YuNet",
+      "decoder": "yunet",
+      "input_sha256": "52688b17a5e770b555ca3e1661775dc0c927c4525d31ae02439048624bf1a063",
+      "arms": {
+        "base": {
+          "verified_sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+          "images": 3,
+          "before": [
+            1135,
+            0,
+            466
+          ],
+          "after": [
+            750,
+            0,
+            458
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "cert": {
+          "verified_sha256": "84dd3725153b4aa961addb704c0fe47c6acb863a2dab582a87ede9f20c874eac",
+          "images": 3,
+          "before": [
+            1135,
+            0,
+            466
+          ],
+          "after": [
+            750,
+            0,
+            460
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "field": {
+          "verified_sha256": "8396c8d83375b0711842deac99d92aacc6962afd62ea3d55e8fc001fb0e811e6",
+          "images": 3,
+          "before": [
+            1135,
+            0,
+            466
+          ],
+          "after": [
+            750,
+            0,
+            458
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "real": {
+          "verified_sha256": "3aa106c790db9e23669ac950618cfe57b88379adc2442891e3e0813833edc5ae",
+          "images": 3,
+          "before": [
+            1135,
+            0,
+            466
+          ],
+          "after": [
+            750,
+            0,
+            458
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        }
+      }
+    },
+    "retina50": {
+      "family": "RetinaFace",
+      "decoder": "retina",
+      "input_sha256": "9505c565735a14c075bc33d54d2cff81e05f45f6a97268869b5a81bcc1448d27",
+      "arms": {
+        "base": {
+          "verified_sha256": "ea3f7d12894980d52d3fd7f3f5cab463d48e9cfbcc06f40616bdeeab3e3f31d1",
+          "images": 3,
+          "before": [
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "cert": {
+          "verified_sha256": "7719f6fd760e2d6d9ecaea1eaca0a6017aaa8ff01f8c87e6169f6d5ac30860a3",
+          "images": 3,
+          "before": [
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "field": {
+          "verified_sha256": "eed25033bc5a46899b70548d94a5907edc29209954c9ba769c76f415ae96944c",
+          "images": 3,
+          "before": [
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        },
+        "real": {
+          "verified_sha256": "d24a2c0ca3bb30244b76ddc852f67573ae9e5003891a9dcd1ceea83f9cc3ae25",
+          "images": 3,
+          "before": [
+            0,
+            0,
+            0
+          ],
+          "after": [
+            0,
+            0,
+            0
+          ],
+          "provider": "CPUExecutionProvider",
+          "bitwise_equal": true
+        }
+      }
+    }
+  }
+}

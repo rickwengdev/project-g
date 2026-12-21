@@ -1,0 +1,827 @@
+{
+  "lock": "808888f4f27d19ec980d8b8a19f385bee2e24b1eba552dd3f47997fe00755af1",
+  "record": {
+    "worker": "6fc56b4a0470119733a2a7d99c919cbfc74fa5eafaf74ea1f10f4ce66420b81b",
+    "engine": "b49803cc25f991abdb85762bd469acbeb973ac39540b8d9fe2c1ea6977fdaa05",
+    "models": {
+      "mobilenet_v3_large": {
+        "control": {
+          "input_type": "batchnorm",
+          "coefficients": {
+            "mean": [
+              0.10795372501398685,
+              0.753948420612882,
+              0.1399229439266773
+            ],
+            "joint": [
+              -2.5913643056320707e-06,
+              3.633053681109681e-05,
+              0.9999656586308493
+            ],
+            "uncertain": [
+              0.0028174713649358175,
+              0.05304157247405158,
+              0.8845312963002437
+            ]
+          },
+          "lower": 0.3703216198909702,
+          "upper": 0.3703216198909702,
+          "radius": 0.04809965866805814,
+          "threshold": [
+            0.8265728003046936,
+            0.8265728003046936
+          ],
+          "robust_status": "accepted",
+          "robust_lower": 0.32831087842073353
+        },
+        "weights": {
+          "neighbor": "2261273245a41cd3a58c604c89fce29e0f3df8de27ca2f07f3f8e84f2d18d216",
+          "udfc": "66ff73d45a2e20e5eaa73144e570923ab7fc09e20a2d7e9c26906bb7edec6d55",
+          "udfc_ridge": "d0a4fb1cd0b064106c508cb792deaeae7c733acbd7720e86e32e4f93d126c892",
+          "linear": "4aac45c6e43bd12e185947e47eade4426b43d1e8ba06cb9409d2ce7b380647be",
+          "quadratic": "f0f1a08b0ceb0458432831bb16546571b4532767ef54487cf5c5450f49a36a6c",
+          "analytic": "be40b7507a8ac2cb441c99b21a4214e074d885d04a3a991d42e9698a175cc1ad",
+          "mean": "86fdcb40cfa0d6e5ed4bb21e1e4a6427334125a05b36eed5225c0dd1070dc6b2",
+          "joint": "c48b6abddf5aae37c2a23527c26f3e6f67018c3febb1be2a7ee0eb8108a83752",
+          "uncertain": "d97b20d8cee066649ab9ca424ea42348f4b8f1a701b71f6818e6362dc10bdc97"
+        },
+        "physical": {
+          "original": {
+            "mac": 216589760,
+            "parameters": 5483032,
+            "max_error": 1.341104507446289e-06
+          },
+          "neighbor": {
+            "mac": 212212160,
+            "parameters": 4790872,
+            "max_error": 9.5367431640625e-07
+          },
+          "udfc": {
+            "mac": 212212160,
+            "parameters": 4790872,
+            "max_error": 9.5367431640625e-07
+          },
+          "udfc_ridge": {
+            "mac": 212212160,
+            "parameters": 4790872,
+            "max_error": 7.152557373046875e-07
+          },
+          "linear": {
+            "mac": 212212160,
+            "parameters": 4790872,
+            "max_error": 9.5367431640625e-07
+          },
+          "quadratic": {
+            "mac": 212212160,
+            "parameters": 4790872,
+            "max_error": 9.5367431640625e-07
+          },
+          "analytic": {
+            "mac": 212212160,
+            "parameters": 4790872,
+            "max_error": 9.5367431640625e-07
+          },
+          "mean": {
+            "mac": 212212160,
+            "parameters": 4790872,
+            "max_error": 7.152557373046875e-07
+          },
+          "joint": {
+            "mac": 212212160,
+            "parameters": 4790872,
+            "max_error": 9.5367431640625e-07
+          },
+          "uncertain": {
+            "mac": 212212160,
+            "parameters": 4790872,
+            "max_error": 9.5367431640625e-07
+          }
+        }
+      },
+      "mobilenet_v3_small": {
+        "control": {
+          "input_type": "batchnorm",
+          "coefficients": {
+            "mean": [
+              0.12840094726624773,
+              0.9429365430923664,
+              -0.07014527353163315
+            ],
+            "joint": [
+              -5.154579811473431e-06,
+              0.0001069169506116255,
+              0.9998974535397676
+            ],
+            "uncertain": [
+              0.0010657425247716024,
+              0.026628422897653537,
+              0.9496708870436517
+            ]
+          },
+          "lower": 0.4291261389982436,
+          "upper": 0.42912613899824353,
+          "radius": 0.020447901117287514,
+          "threshold": [
+            0.9166437990284759,
+            0.916643799028476
+          ],
+          "robust_status": "accepted",
+          "robust_lower": 0.4101618502026002
+        },
+        "weights": {
+          "neighbor": "03a361edffea8785b60ee1e351847c7737b0ad5ccba370b6473d7cc665deac53",
+          "udfc": "ede627d2415a722757a6433d4391d809a43d881f615b702a708ee39e5d2b4e48",
+          "udfc_ridge": "1fead622c9ad201426dc62a35162d9169e4607be29bf75983733f953f05f1520",
+          "linear": "034a2bf0566b8f9d1e3c41ce767cb09d266ff48faaf9d69b034c2207f38d88bf",
+          "quadratic": "2f8264839c3104063d419ecbcdfaf824501cb6cd53616a6292518d7b50044d50",
+          "analytic": "b42f01bc5506db757c9158bf0917c65cbe56db12e62b9883407317e169798347",
+          "mean": "39b705e0068d89c6cd00e007afaf7393f1a5e0130a89d33bba0b9825a8263260",
+          "joint": "1f7d04faee2142cfc4b2f584d55abf37ff55f7bedbd51c2cca1733932f233876",
+          "uncertain": "0f5fa44e562113c0262455cd9bae61c96df99da609350686b1113f7496005ad6"
+        },
+        "physical": {
+          "original": {
+            "mac": 56510400,
+            "parameters": 2542856,
+            "max_error": 2.86102294921875e-06
+          },
+          "neighbor": {
+            "mac": 54860736,
+            "parameters": 2219720,
+            "max_error": 2.86102294921875e-06
+          },
+          "udfc": {
+            "mac": 54860736,
+            "parameters": 2219720,
+            "max_error": 2.86102294921875e-06
+          },
+          "udfc_ridge": {
+            "mac": 54860736,
+            "parameters": 2219720,
+            "max_error": 2.86102294921875e-06
+          },
+          "linear": {
+            "mac": 54860736,
+            "parameters": 2219720,
+            "max_error": 3.814697265625e-06
+          },
+          "quadratic": {
+            "mac": 54860736,
+            "parameters": 2219720,
+            "max_error": 2.86102294921875e-06
+          },
+          "analytic": {
+            "mac": 54860736,
+            "parameters": 2219720,
+            "max_error": 2.86102294921875e-06
+          },
+          "mean": {
+            "mac": 54860736,
+            "parameters": 2219720,
+            "max_error": 2.384185791015625e-06
+          },
+          "joint": {
+            "mac": 54860736,
+            "parameters": 2219720,
+            "max_error": 1.9073486328125e-06
+          },
+          "uncertain": {
+            "mac": 54860736,
+            "parameters": 2219720,
+            "max_error": 2.86102294921875e-06
+          }
+        }
+      },
+      "efficientnet_b0": {
+        "control": {
+          "input_type": "batchnorm",
+          "coefficients": {
+            "mean": [
+              0.05127447285104955,
+              1.4569671185429507,
+              -0.5064568185633688
+            ],
+            "joint": [
+              -7.308365397742623e-06,
+              9.739213059362685e-05,
+              0.9999086340497867
+            ],
+            "uncertain": [
+              0.00041985793153096965,
+              0.0851424690116308,
+              0.8454461437521122
+            ]
+          },
+          "lower": 0.2930080036194817,
+          "upper": 0.2930080036194818,
+          "radius": 0.04868737136551277,
+          "threshold": [
+            0.7421390235262671,
+            0.7421390235262677
+          ],
+          "robust_status": "accepted",
+          "robust_lower": 0.25554287104583334
+        },
+        "weights": {
+          "neighbor": "12ad58677f7408b3b60ed2391d961260489666d450cb31821c6c8fdf67ba1d56",
+          "udfc": "d360ac500c959e73f3381d3f60ee198a7a3a3b5fff01734e46944ec33f074a32",
+          "udfc_ridge": "7259640fed8f0841b29ee5a6dcc24796bee814481f586059b2f0eb974450c9d7",
+          "linear": "b4990634214f3ac399e478cb602ac57fc9f442c48d07e061d9793ad96d79eb32",
+          "quadratic": "c68cd850ad158dd16a77157d1b6f92f749655899b2b5a87328a4e8f7d964b0c9",
+          "analytic": "ddfd7b2d996e14497099f7b408cc021dce2a1a8f1d2cd18eb9ac7d19812b6a52",
+          "mean": "3a37dbf2f6ca5d7b5c666db1e196e8097416b4191faa5102439510690b9d6d75",
+          "joint": "cf9acc5a4f27d124deab231c752179526b03a696633771efa70a8e024d567d37",
+          "uncertain": "9106c5d8aa041568a08d62112f50ef16c7d32cc35959139fbe1d51b516bf08ef"
+        },
+        "physical": {
+          "original": {
+            "mac": 385814752,
+            "parameters": 5288548,
+            "max_error": 1.430511474609375e-06
+          },
+          "neighbor": {
+            "mac": 375139552,
+            "parameters": 4442468,
+            "max_error": 7.152557373046875e-07
+          },
+          "udfc": {
+            "mac": 375139552,
+            "parameters": 4442468,
+            "max_error": 1.1920928955078125e-06
+          },
+          "udfc_ridge": {
+            "mac": 375139552,
+            "parameters": 4442468,
+            "max_error": 1.3113021850585938e-06
+          },
+          "linear": {
+            "mac": 375139552,
+            "parameters": 4442468,
+            "max_error": 1.430511474609375e-06
+          },
+          "quadratic": {
+            "mac": 375139552,
+            "parameters": 4442468,
+            "max_error": 1.1920928955078125e-06
+          },
+          "analytic": {
+            "mac": 375139552,
+            "parameters": 4442468,
+            "max_error": 9.5367431640625e-07
+          },
+          "mean": {
+            "mac": 375139552,
+            "parameters": 4442468,
+            "max_error": 1.0728836059570312e-06
+          },
+          "joint": {
+            "mac": 375139552,
+            "parameters": 4442468,
+            "max_error": 9.5367431640625e-07
+          },
+          "uncertain": {
+            "mac": 375139552,
+            "parameters": 4442468,
+            "max_error": 9.5367431640625e-07
+          }
+        }
+      },
+      "efficientnet_b1": {
+        "control": {
+          "input_type": "batchnorm",
+          "coefficients": {
+            "mean": [
+              0.06852271523148802,
+              1.5192078277401782,
+              -0.5860829959980328
+            ],
+            "joint": [
+              -1.8332191458042305e-05,
+              0.00025156837836802065,
+              0.99976507070116
+            ],
+            "uncertain": [
+              0.0005014311180080123,
+              0.07615716551140544,
+              0.8795723636555403
+            ]
+          },
+          "lower": 0.3549640355048889,
+          "upper": 0.35496403550488903,
+          "radius": 0.03478513375447356,
+          "threshold": [
+            0.8266177370219001,
+            0.8266177370219006
+          ],
+          "robust_status": "accepted",
+          "robust_lower": 0.3255806422009669
+        },
+        "weights": {
+          "neighbor": "e37ef11ad5b5e8d66f8e62b328828efc8396c3cc1fc923013330be335321c6ad",
+          "udfc": "62166cf0a3cf12704e8029a7bb6ad0cb6546580646c781b884b52736387ade28",
+          "udfc_ridge": "030b3fd614065835e3cac5439b8975b40f57677508fc2a6ac70f84b71bac2bc3",
+          "linear": "24272bb8ee923586a53c8ef0b33cab4dc514eb6904fd1e0ad7056b55e0ef230a",
+          "quadratic": "09b2c818f77ffa3baf48617c6c362d24c74610368ab4063b42f695eb30e14052",
+          "analytic": "188936be488282ac41b630408e6cefb5d8e1600b0313baca6a2ee98c437541ed",
+          "mean": "8f446e98f0ae6e5bd4e28b6a3abf3c5654ee7f0741eaf329ca3a8296f1ffefca",
+          "joint": "867a28a0ba65d2c62b719638baacce4e3b9c0b94452502a2ef0e85976a765233",
+          "uncertain": "1a81f6d0205718c6f22ccc55d62e7d1e2104735ce0484ec8cbe282feb2352dd6"
+        },
+        "physical": {
+          "original": {
+            "mac": 569651680,
+            "parameters": 7794184,
+            "max_error": 9.5367431640625e-07
+          },
+          "neighbor": {
+            "mac": 558976480,
+            "parameters": 6948104,
+            "max_error": 7.152557373046875e-07
+          },
+          "udfc": {
+            "mac": 558976480,
+            "parameters": 6948104,
+            "max_error": 1.430511474609375e-06
+          },
+          "udfc_ridge": {
+            "mac": 558976480,
+            "parameters": 6948104,
+            "max_error": 2.384185791015625e-06
+          },
+          "linear": {
+            "mac": 558976480,
+            "parameters": 6948104,
+            "max_error": 1.1920928955078125e-06
+          },
+          "quadratic": {
+            "mac": 558976480,
+            "parameters": 6948104,
+            "max_error": 9.5367431640625e-07
+          },
+          "analytic": {
+            "mac": 558976480,
+            "parameters": 6948104,
+            "max_error": 9.5367431640625e-07
+          },
+          "mean": {
+            "mac": 558976480,
+            "parameters": 6948104,
+            "max_error": 1.0728836059570312e-06
+          },
+          "joint": {
+            "mac": 558976480,
+            "parameters": 6948104,
+            "max_error": 1.430511474609375e-06
+          },
+          "uncertain": {
+            "mac": 558976480,
+            "parameters": 6948104,
+            "max_error": 7.152557373046875e-07
+          }
+        }
+      },
+      "resnet50": {
+        "control": {
+          "input_type": "batchnorm",
+          "coefficients": {
+            "mean": [
+              0.10913060654891618,
+              0.7450836101849598,
+              0.14637007156272866
+            ],
+            "joint": [
+              -5.99998626888356e-05,
+              0.0005892564591839194,
+              0.9994702462502018
+            ],
+            "uncertain": [
+              0.0007600325334421254,
+              0.003590774049787672,
+              0.9883509069180155
+            ]
+          },
+          "lower": 0.4461021102573788,
+          "upper": 0.44610211025737884,
+          "radius": 0.006835619966660303,
+          "threshold": [
+            0.9407618812151759,
+            0.9407618812151759
+          ],
+          "robust_status": "accepted",
+          "robust_lower": 0.4396389983722189
+        },
+        "weights": {
+          "neighbor": "4ead3a588417504c6b52ef6c4e307aa8d2b94430c3d22bde6bfb314ddd98d264",
+          "udfc": "366c7fbd8f922de98dbcae4e800c1837abbbe9308c7dc17e5f8fa29011c7276d",
+          "udfc_ridge": "e44befc3020da1fa889ac4ca8c253e81a3ff92796b1c50ccbe4c80aed70ff8f4",
+          "linear": "fe2cb2d574247f1f5a65585523f543caa84f6c48bbafb09b6ff63da8a9e87ce0",
+          "quadratic": "595b19c39d46ea3e33783f1c30680a4185da89ec6d38fa88c3db644e85a249c2",
+          "analytic": "a97fbca8602695e751111565a68fd5acd4fa1e51c2cd67248b5a445498b26c9a",
+          "mean": "6cf15570dfb07a094fc9d5ca0e11ab6390ea3d3d126dc177fd2f755437f79e4f",
+          "joint": "ed80e078bb5523bb8678940847fb8cc8d97591dabc648f89b8e95128fa6ebae1",
+          "uncertain": "53c2545c32911ea630c5b4258343279f8be539418d26aa2c87f3e350e873edde"
+        },
+        "physical": {
+          "original": {
+            "mac": 4089184256,
+            "parameters": 25557032,
+            "max_error": 9.5367431640625e-07
+          },
+          "neighbor": {
+            "mac": 4005691392,
+            "parameters": 23852584,
+            "max_error": 2.980232238769531e-07
+          },
+          "udfc": {
+            "mac": 4005691392,
+            "parameters": 23852584,
+            "max_error": 2.384185791015625e-07
+          },
+          "udfc_ridge": {
+            "mac": 4005691392,
+            "parameters": 23852584,
+            "max_error": 2.384185791015625e-07
+          },
+          "linear": {
+            "mac": 4005691392,
+            "parameters": 23852584,
+            "max_error": 4.76837158203125e-07
+          },
+          "quadratic": {
+            "mac": 4005691392,
+            "parameters": 23852584,
+            "max_error": 3.5762786865234375e-07
+          },
+          "analytic": {
+            "mac": 4005691392,
+            "parameters": 23852584,
+            "max_error": 4.76837158203125e-07
+          },
+          "mean": {
+            "mac": 4005691392,
+            "parameters": 23852584,
+            "max_error": 3.5762786865234375e-07
+          },
+          "joint": {
+            "mac": 4005691392,
+            "parameters": 23852584,
+            "max_error": 4.76837158203125e-07
+          },
+          "uncertain": {
+            "mac": 4005691392,
+            "parameters": 23852584,
+            "max_error": 4.76837158203125e-07
+          }
+        }
+      },
+      "resnet101": {
+        "control": {
+          "input_type": "batchnorm",
+          "coefficients": {
+            "mean": [
+              0.11258002631417907,
+              0.9664473091890241,
+              -0.07854628937198961
+            ],
+            "joint": [
+              -0.0001710631928212501,
+              0.001773380754291801,
+              0.9983965909538
+            ],
+            "uncertain": [
+              0.00015669157594492612,
+              0.01281924025986741,
+              0.9785106759058234
+            ]
+          },
+          "lower": 0.4359809046159958,
+          "upper": 0.43598090461599576,
+          "radius": 0.007864720567433042,
+          "threshold": [
+            0.9294806556338238,
+            0.9294806556338241
+          ],
+          "robust_status": "accepted",
+          "robust_lower": 0.4286287920271467
+        },
+        "weights": {
+          "neighbor": "e7d4fc6978cc42f8f4378f5392f988fe174ae6ce5e95182caaecf3ad5f98ed8a",
+          "udfc": "bc03cb8eeeeb61ba2a5d956a8cc2c4ade419b4091bbd6fc659b6212afa2f09f4",
+          "udfc_ridge": "e095f1490c8fca8d5a4c59c27673dbc9f35d6573fa3b13ed8c86b123a65018be",
+          "linear": "8de2620a3a3cbd789c129ade495e012343a3fe262b6ed0db28dc1c1e4ad0cdcd",
+          "quadratic": "23c5ad9cdcadff24925a26ba73bf41d53aced0a2905b047943404c039ebaa2d9",
+          "analytic": "23d116585475142ea462f15a55ea3ab2d8499a7ec0d88533cbf6c30306bda744",
+          "mean": "3887b96d1c1bfd60b902174459dd84c4686f1803063a315aca1405298f8e6ea8",
+          "joint": "56d618c604bba68ed55da832e8183a3912c26633c4a4ec464acafb6fdcfb4449",
+          "uncertain": "38fb13ec6e4b3adeb5e33376d3501e50e9e23dc6d11beb0726ff2ab2303ea867"
+        },
+        "physical": {
+          "original": {
+            "mac": 7801405440,
+            "parameters": 44549160,
+            "max_error": 9.5367431640625e-07
+          },
+          "neighbor": {
+            "mac": 7717912576,
+            "parameters": 42844712,
+            "max_error": 9.5367431640625e-07
+          },
+          "udfc": {
+            "mac": 7717912576,
+            "parameters": 42844712,
+            "max_error": 4.172325134277344e-07
+          },
+          "udfc_ridge": {
+            "mac": 7717912576,
+            "parameters": 42844712,
+            "max_error": 4.76837158203125e-07
+          },
+          "linear": {
+            "mac": 7717912576,
+            "parameters": 42844712,
+            "max_error": 7.152557373046875e-07
+          },
+          "quadratic": {
+            "mac": 7717912576,
+            "parameters": 42844712,
+            "max_error": 9.5367431640625e-07
+          },
+          "analytic": {
+            "mac": 7717912576,
+            "parameters": 42844712,
+            "max_error": 4.76837158203125e-07
+          },
+          "mean": {
+            "mac": 7717912576,
+            "parameters": 42844712,
+            "max_error": 5.960464477539062e-07
+          },
+          "joint": {
+            "mac": 7717912576,
+            "parameters": 42844712,
+            "max_error": 4.76837158203125e-07
+          },
+          "uncertain": {
+            "mac": 7717912576,
+            "parameters": 42844712,
+            "max_error": 4.76837158203125e-07
+          }
+        }
+      },
+      "convnext_tiny": {
+        "control": {
+          "input_type": "affine_only",
+          "coefficients": {
+            "mean": [
+              0.009196313372570895,
+              0.45532895143890656,
+              0.7986018441420877
+            ],
+            "joint": [
+              -9.255407569641909e-09,
+              1.0959431480661427e-06,
+              0.9999948076895137
+            ],
+            "uncertain": [
+              0.0004825797902692082,
+              0.04307450134985796,
+              0.18924570991798598
+            ]
+          },
+          "lower": 0.019117636805271385,
+          "upper": 0.019117636805271385,
+          "radius": 0.11686723886709152,
+          "threshold": [
+            0.18080014978632253,
+            0.18080014978632253
+          ],
+          "robust_status": "accepted",
+          "robust_lower": 0.0019050553009942158
+        },
+        "weights": {
+          "neighbor": "156bf1ae160de225fa89438b585b613f1f197012de70a5d8d2f771497485f88d",
+          "udfc": "fa4e60ff7f4848f91b89d302a4c6cf87cfaf92038a761cea2219f439e93fa729",
+          "udfc_ridge": "1669b1ca13e45ff5de9595c3555fde626d4779a7b7dae5798a5edf817c4522bd",
+          "linear": "502068a2aee4caaf84f7ebb07ca6f3cfa1b40309c330155fda82ba5ce6538aba",
+          "quadratic": "816c465492db86f5f0726a45f6ac9f29ddd3ff8a550fa4dff8a5c170c7d77769",
+          "analytic": "5d4bdeb9f05fc8792275fc2a0b8ea035cc0592ec204192eaf118b4cfdf6dd50b",
+          "mean": "ecf21cd551c2f460dce5c472c6e411198599e10437565ec09d4b57a7c161aa06",
+          "joint": "95d69f901cee9727064eb7ba713b295a123c0b9f32180ed94b563163d63a2adf",
+          "uncertain": "057992ae7adba233799f07783523c23a6e1dd9ebb7579e226b591d95f51c28f5"
+        },
+        "physical": {
+          "original": {
+            "mac": 4455531264,
+            "parameters": 28589128,
+            "max_error": 9.5367431640625e-07
+          },
+          "neighbor": {
+            "mac": 4339925760,
+            "parameters": 26228296,
+            "max_error": 1.430511474609375e-06
+          },
+          "udfc": {
+            "mac": 4339925760,
+            "parameters": 26228296,
+            "max_error": 1.430511474609375e-06
+          },
+          "udfc_ridge": {
+            "mac": 4339925760,
+            "parameters": 26228296,
+            "max_error": 1.9073486328125e-06
+          },
+          "linear": {
+            "mac": 4339925760,
+            "parameters": 26228296,
+            "max_error": 1.430511474609375e-06
+          },
+          "quadratic": {
+            "mac": 4339925760,
+            "parameters": 26228296,
+            "max_error": 1.430511474609375e-06
+          },
+          "analytic": {
+            "mac": 4339925760,
+            "parameters": 26228296,
+            "max_error": 1.9073486328125e-06
+          },
+          "mean": {
+            "mac": 4339925760,
+            "parameters": 26228296,
+            "max_error": 9.5367431640625e-07
+          },
+          "joint": {
+            "mac": 4339925760,
+            "parameters": 26228296,
+            "max_error": 9.5367431640625e-07
+          },
+          "uncertain": {
+            "mac": 4339925760,
+            "parameters": 26228296,
+            "max_error": 9.5367431640625e-07
+          }
+        }
+      },
+      "convnext_small": {
+        "control": {
+          "input_type": "affine_only",
+          "coefficients": {
+            "mean": [
+              0.026948230595443746,
+              0.10920740302868386,
+              0.869496291338448
+            ],
+            "joint": [
+              1.088554657277152e-09,
+              1.8419808761562872e-07,
+              0.9999996490857539
+            ],
+            "uncertain": [
+              0.00017032167977790662,
+              0.000616883189539405,
+              0.9840280518399962
+            ]
+          },
+          "lower": 0.3330161886460208,
+          "upper": 0.3330161886460208,
+          "radius": 0.012159220943609134,
+          "threshold": [
+            0.8099695017319107,
+            0.809969501731911
+          ],
+          "robust_status": "accepted",
+          "robust_lower": 0.3230464772085439
+        },
+        "weights": {
+          "neighbor": "e1d1c0cdc6e0ead24ef2145806689553b5a69b665472cbf81be7e0a84eb4d99c",
+          "udfc": "9e80bef2887497e2082ac6680b53b145c1171d4de363458c93f21cd825113e2a",
+          "udfc_ridge": "f2176805a6460c812d47eef8859084f497b6be23c050315593b2cad5e5ba5b41",
+          "linear": "75f3313869e7cadd8ecd6c59d423a077672faf7548f4334685176f2864439a5f",
+          "quadratic": "06e54b22d3c27311eb3fe7d7d7c6592f2a953a2600373874bde30b3c3b218bc1",
+          "analytic": "2144c38b84165e214ea2b70bf9c639d2dba01bd005fd1b69e23f1c33b8fddf98",
+          "mean": "c09e30ab99326ddd2a494a8eb1a8f686c7bdc129b297469e57d96a2928c94030",
+          "joint": "9182e7f2ce924d91f067e45d54bef07f4b22a1d96e7837262dcf8101d89e4db6",
+          "uncertain": "e28344627501bd8fa36b9d75b662d56475619dc7bb1a69a0fc62b4f2f64938b3"
+        },
+        "physical": {
+          "original": {
+            "mac": 8683712256,
+            "parameters": 50223688,
+            "max_error": 9.5367431640625e-07
+          },
+          "neighbor": {
+            "mac": 8568106752,
+            "parameters": 47862856,
+            "max_error": 1.9073486328125e-06
+          },
+          "udfc": {
+            "mac": 8568106752,
+            "parameters": 47862856,
+            "max_error": 1.9073486328125e-06
+          },
+          "udfc_ridge": {
+            "mac": 8568106752,
+            "parameters": 47862856,
+            "max_error": 1.9073486328125e-06
+          },
+          "linear": {
+            "mac": 8568106752,
+            "parameters": 47862856,
+            "max_error": 1.430511474609375e-06
+          },
+          "quadratic": {
+            "mac": 8568106752,
+            "parameters": 47862856,
+            "max_error": 1.430511474609375e-06
+          },
+          "analytic": {
+            "mac": 8568106752,
+            "parameters": 47862856,
+            "max_error": 7.152557373046875e-07
+          },
+          "mean": {
+            "mac": 8568106752,
+            "parameters": 47862856,
+            "max_error": 1.9073486328125e-06
+          },
+          "joint": {
+            "mac": 8568106752,
+            "parameters": 47862856,
+            "max_error": 9.5367431640625e-07
+          },
+          "uncertain": {
+            "mac": 8568106752,
+            "parameters": 47862856,
+            "max_error": 9.5367431640625e-07
+          }
+        }
+      }
+    },
+    "arms": [
+      "original",
+      "neighbor",
+      "udfc",
+      "udfc_ridge",
+      "linear",
+      "quadratic",
+      "analytic",
+      "mean",
+      "joint",
+      "uncertain"
+    ],
+    "scores": {
+      "threshold/mobilenet_v3_large": "extra_threshold_mobilenet_v3_large.npz",
+      "threshold/mobilenet_v3_small": "extra_threshold_mobilenet_v3_small.npz",
+      "threshold/efficientnet_b0": "extra_threshold_efficientnet_b0.npz",
+      "threshold/efficientnet_b1": "extra_threshold_efficientnet_b1.npz",
+      "threshold/resnet50": "extra_threshold_resnet50.npz",
+      "threshold/resnet101": "extra_threshold_resnet101.npz",
+      "threshold/convnext_tiny": "extra_threshold_convnext_tiny.npz",
+      "threshold/convnext_small": "extra_threshold_convnext_small.npz",
+      "r/mobilenet_v3_large": "extra_r_mobilenet_v3_large.npz",
+      "r/mobilenet_v3_small": "extra_r_mobilenet_v3_small.npz",
+      "r/efficientnet_b0": "extra_r_efficientnet_b0.npz",
+      "r/efficientnet_b1": "extra_r_efficientnet_b1.npz",
+      "r/resnet50": "extra_r_resnet50.npz",
+      "r/resnet101": "extra_r_resnet101.npz",
+      "r/convnext_tiny": "extra_r_convnext_tiny.npz",
+      "r/convnext_small": "extra_r_convnext_small.npz",
+      "sketch/mobilenet_v3_large": "extra_sketch_mobilenet_v3_large.npz",
+      "sketch/mobilenet_v3_small": "extra_sketch_mobilenet_v3_small.npz",
+      "sketch/efficientnet_b0": "extra_sketch_efficientnet_b0.npz",
+      "sketch/efficientnet_b1": "extra_sketch_efficientnet_b1.npz",
+      "sketch/resnet50": "extra_sketch_resnet50.npz",
+      "sketch/resnet101": "extra_sketch_resnet101.npz",
+      "sketch/convnext_tiny": "extra_sketch_convnext_tiny.npz",
+      "sketch/convnext_small": "extra_sketch_convnext_small.npz"
+    },
+    "primary": "595fcc8ca7fb8e36acd7f194581212ddc881879c7967d4eb8a38d8ee86e2b921",
+    "files": {
+      "extra_threshold_mobilenet_v3_large.npz": "ee23174d52c351a5b3409708161c9141ff90470fc75675b38024d06e8cd6d928",
+      "extra_threshold_mobilenet_v3_small.npz": "48ec1db814a2a629b11fde95686c421ea603942b349b70738aa63ac2dc86bdce",
+      "extra_threshold_efficientnet_b0.npz": "6e101aa0fac9cda3af176e9ce4519d68ac543d6dd459d6f6e6baf46948475af8",
+      "extra_threshold_efficientnet_b1.npz": "6408deae57698b4cb6cce1a034a7398e9ea140c6ec75003edf2824d7c4695919",
+      "extra_threshold_resnet50.npz": "d3d55af1bb5ddb64f3f59a48f30228d2d255e72f4b77cec4643d720a0143fcc2",
+      "extra_threshold_resnet101.npz": "60fa0d781f6fa92c4f6901ed70d877c592523c92ae7f92e1e1c19f005a209020",
+      "extra_threshold_convnext_tiny.npz": "e1f7b5a610623f0ce66fb111d25b0c0cfd514f364dc9bd571ba5255cc80e0ef0",
+      "extra_threshold_convnext_small.npz": "7b8ffc80a66d8c0134b90a6f0295543210bc8b2881ac0afcd0f4d9ad19846936",
+      "extra_r_mobilenet_v3_large.npz": "87ba6a998abf609a4e97ca0e2f056710f7dc9517843425dadff1cb43e06daaa0",
+      "extra_r_mobilenet_v3_small.npz": "dc801e5e36ceb9cd00be936a36cc54c30fedbb7b4a16f5819b60dcbf2150c191",
+      "extra_r_efficientnet_b0.npz": "268c92e5e8d6f7bdd43bac56bf5e01c9b5525d5cdcce02a1bd8a83960819974b",
+      "extra_r_efficientnet_b1.npz": "bb77e07a63380d98c562b344aa1740b2f2ba5d7fe508e1670099bcb5fa2f7a1c",
+      "extra_r_resnet50.npz": "0777239e7baeee65567f0ba21b59fc50f880a6fcb9eb11f50f769b6cb34f03c5",
+      "extra_r_resnet101.npz": "147c2711477f759056bb9e89b1393a81a519c2ec42caf149ccd449b7cce15130",
+      "extra_r_convnext_tiny.npz": "52861ede0ce05b04b9c61c382c9acde550f14aeda53bbf8b3fbf61139f2c2f8a",
+      "extra_r_convnext_small.npz": "75aac8ae21b19ffb7dc8d66b456a439e1567270415fdbbfbae8c3c72134c4dab",
+      "extra_sketch_mobilenet_v3_large.npz": "11652a9def7d31fb784c658206d52ba3b703a6c914bf29a2d0b7d5aa960abc63",
+      "extra_sketch_mobilenet_v3_small.npz": "f5334e93761365a9afd8aa43fa33b8862fe10594d78980d78f580dcbda79ae35",
+      "extra_sketch_efficientnet_b0.npz": "31409be202c5b855ff7d23325fd6a75e0d1224e463813bb11bc505cc60f8f72c",
+      "extra_sketch_efficientnet_b1.npz": "3d59e6364abd2c52e4ecc5070e44b262e6860f7c41b08f4d7c3cc0b782a541dc",
+      "extra_sketch_resnet50.npz": "b86136a2335d66069577246d537b7c29d58aef067c74593343ce89a30c75b9cf",
+      "extra_sketch_resnet101.npz": "6a08fc1af7baed7e5f63009b3892f5987273303ef0350dcc10d269aa0345ca9a",
+      "extra_sketch_convnext_tiny.npz": "f6e511c6133039c1cf2a8036f8d69cf220db3e535dadc87cc09e00804804a3bc",
+      "extra_sketch_convnext_small.npz": "76738ff5a7fdee7e762ace218e74c78eee0c28c499eabe8b6d817414d5508973"
+    }
+  },
+  "archive": "797dc6efc15ea8b457ce3f89583d5e7fcffaf281f3bf209d0834b12a0b891b68"
+}

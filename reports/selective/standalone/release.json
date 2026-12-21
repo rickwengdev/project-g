@@ -1,0 +1,60 @@
+{
+  "bundle_sha256": "fca44295431e1b363b13ba2845870ced605d688ab8aa259e4579784b0e15c995",
+  "zip_sha256": "9f8db20b8c3530d0185d92b294ff1ccc5ff6007b1eb77dd2fcecc4bf55ca9f48",
+  "zip_bytes": 40182,
+  "contents_sha256": {
+    "face-cert.pyz": "fca44295431e1b363b13ba2845870ced605d688ab8aa259e4579784b0e15c995",
+    "requirements.txt": "751e6b25fde1985ce074b48a7f769f549f49ed9a0b7a134279caea6f23e1b973",
+    "README.md": "faf57e8c09623d0f01676790fa4248dc8631fbfa962fc2d2871db214a7eb2d7a",
+    "bundle.json": "82aa1898ae6e8f35dc48004f539a07ea9ccbbb5c90378c32d80283500f1b7deb"
+  },
+  "smoke_sha256": "98f223f179d867009d1e79d3c1bb05bec6e3488c460497b7f0de16ac51bea0b6",
+  "smoke_cases": 35,
+  "minimal": {
+    "scenarios": {
+      "scrfd05": "04443171c63b257c65c50c7287e7bd227d5ec4daadde70e1ddff1909996436be",
+      "ys05": "0d973620c663ec050253a2284fcb102b3b333812c524ca012d8cc969eee53c85",
+      "y5n": "6e58990b7a4402d93e5d1683b13b04ea74ef2cb0161c1588a280e61efe16e4c8",
+      "m6n": "3378fdbb0c7e8b7057a8f8e2c3be9dfa5c7519b73f9399fc979ca45167f87445",
+      "y7s": "df058f9346d534403dfc0e64360be99f5e7afe8b408c6707c98c78f70babbf65",
+      "yolo8n": "0872e38489c5f0f178464560cdbcd5570576c1ab67808a941dc801eb7132b4e6",
+      "yolo11n": "43f5c1d6e65f57866011b7a3dee1a93c0ef6e25ec8c2075b91818c63fd8b7b36",
+      "yolo12s": "6cb3b3fc499b9f28b37f39387c92c5b5cd2b6ee9d30a48c0f09355b382358849",
+      "yunet": "84dd3725153b4aa961addb704c0fe47c6acb863a2dab582a87ede9f20c874eac",
+      "retina50": "7719f6fd760e2d6d9ecaea1eaca0a6017aaa8ff01f8c87e6169f6d5ac30860a3",
+      "yv2": "39ee258dd509ece3faa9ebbb0d967df1988aff461e68d9352bdb037819b694ff",
+      "slim1": "4ec588f62793675bc98c16e24639fb403d4678dfc65c7842f402b71cf7454c3f"
+    },
+    "versions": {
+      "numpy": "2.2.6",
+      "scipy": "1.18.1",
+      "onnx": "1.24.0",
+      "protobuf": "7.37.1",
+      "ml_dtypes": "0.7.0"
+    },
+    "isolated_no_site": true,
+    "run_and_verify": true
+  },
+  "tests_passed": 19,
+  "tests": [
+    "test_archive_only_python",
+    "test_cli_end_to_end",
+    "test_corrupted_model_cli",
+    "test_invalid_receipt",
+    "test_mismatched_arch_names",
+    "test_no_overwrite_or_partial_artifacts",
+    "test_nonfinite_parameter",
+    "test_preissued_marker",
+    "test_receipt_bound_to_program_version",
+    "test_refusal_exact_bytes",
+    "test_refuse_changed_source_even_with_same_layout",
+    "test_refuse_other_converter_marker",
+    "test_reject_external_parameters_and_constants",
+    "test_repeat_and_stale_sidecar",
+    "test_reserved_receipt_name",
+    "test_rewrite_preserves_dag",
+    "test_structural_constants",
+    "test_tamper_proof_or_parent",
+    "test_tampered_output"
+  ]
+}

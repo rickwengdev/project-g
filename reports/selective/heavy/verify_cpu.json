@@ -1,0 +1,509 @@
+{
+  "scope": "Four synthetic BGR images, native DFL reconstruction, no benchmark data.",
+  "backend": "cpu",
+  "versions": {
+    "machine": "arm64",
+    "macos": "27.2.1",
+    "python": "3.12.15",
+    "numpy": "2.2.6",
+    "opencv": "4.14.0",
+    "onnx": "1.24.0",
+    "onnxruntime": "1.32.0",
+    "available_providers": [
+      "CoreMLExecutionProvider",
+      "AzureExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "CoreML": {
+      "CFBundleShortVersionString": "1.0",
+      "CFBundleVersion": "3600.25.2",
+      "DTPlatformVersion": "27.2"
+    }
+  },
+  "legacy_16_bin_control": true,
+  "17_bin_projection": true,
+  "source_sha256": "e889c26065e65b3a6d5ba48a05f6b85abe3d9e981df1a2ffe08b622ff2906e81",
+  "test_sha256": "94556e4f6986a394ee3525cb35730fdb92ddd8a3f80171c8ea8085a2e6162f12",
+  "models": {
+    "m6m": {
+      "source": {
+        "url": "https://github.com/meituan/YOLOv6/releases/download/0.3.1/yolov6m_face.onnx",
+        "sha256": "300938c36922003a556924db6b4dc7949d23d25337f6dc29a07fd3f6fef1fa11",
+        "bytes": 99788187
+      },
+      "probe": {
+        "file_sha256": "300938c36922003a556924db6b4dc7949d23d25337f6dc29a07fd3f6fef1fa11",
+        "runtime_sha256": "e2504cade34ce724f6d397a28c8a82293d64de76e1390aee4efdc84f2fb70501",
+        "nodes": 377,
+        "probe": true,
+        "outputs": [
+          "outputs",
+          "onnx::Slice_581",
+          "onnx::Slice_648",
+          "onnx::Slice_715"
+        ],
+        "renamed_tensor": false,
+        "onnx": "1.24.0",
+        "ort": "1.32.0",
+        "providers": [
+          "CPUExecutionProvider"
+        ]
+      },
+      "synthetic_images": 4,
+      "decoded_proposals": 33600,
+      "sparse_rows": 15336,
+      "reconstructed_max_xywh_landmark": [
+        0.0001294245578264963,
+        3.0517578125e-05
+      ],
+      "theta": [
+        [
+          0.008,
+          -0.013,
+          0.027,
+          -0.016,
+          -0.03
+        ],
+        [
+          -0.012,
+          0.004,
+          -0.014,
+          0.021,
+          0.0
+        ],
+        [
+          0.011,
+          0.015,
+          0.02,
+          -0.035,
+          -0.08
+        ]
+      ],
+      "original": {
+        "runtime": {
+          "file_sha256": "300938c36922003a556924db6b4dc7949d23d25337f6dc29a07fd3f6fef1fa11",
+          "runtime_sha256": "300938c36922003a556924db6b4dc7949d23d25337f6dc29a07fd3f6fef1fa11",
+          "nodes": 377,
+          "probe": false,
+          "outputs": [
+            "outputs"
+          ],
+          "renamed_tensor": false,
+          "onnx": "1.24.0",
+          "ort": "1.32.0",
+          "providers": [
+            "CPUExecutionProvider"
+          ]
+        },
+        "admitted": 3211,
+        "max_xywh_score": [
+          0.0,
+          0.0
+        ],
+        "max_landmark_abs": 0.0
+      },
+      "rename_cpu_exact": true,
+      "before": {
+        "nodes": 377,
+        "conv": 121,
+        "convtranspose": 2,
+        "matmul": 0,
+        "standard_mac": 34824379200,
+        "convtranspose_mac": 117964800,
+        "conv_mac": 34942344000,
+        "matmul_mac": 0,
+        "total_mac": 34942344000,
+        "all_shape_digest": "9c0d27a054e2fa839a50c5891e92161cf3545e82a1393d0f5aa99310a58a8574",
+        "matmul_or_transpose_detail": [
+          [
+            "ConvTranspose_132",
+            "ConvTranspose",
+            [
+              1,
+              192,
+              20,
+              20
+            ],
+            [
+              192,
+              192,
+              2,
+              2
+            ],
+            [
+              1,
+              192,
+              40,
+              40
+            ],
+            58982400
+          ],
+          [
+            "ConvTranspose_175",
+            "ConvTranspose",
+            [
+              1,
+              96,
+              40,
+              40
+            ],
+            [
+              96,
+              96,
+              2,
+              2
+            ],
+            [
+              1,
+              96,
+              80,
+              80
+            ],
+            58982400
+          ]
+        ],
+        "file_bytes": 99788187,
+        "sha256": "300938c36922003a556924db6b4dc7949d23d25337f6dc29a07fd3f6fef1fa11",
+        "deconv": 2
+      },
+      "changes": [
+        "detect.cls_preds.0.weight",
+        "detect.cls_preds.0.bias",
+        "detect.cls_preds.2.weight",
+        "detect.cls_preds.2.bias",
+        "detect.reg_preds.0.weight",
+        "detect.reg_preds.0.bias",
+        "detect.reg_preds.1.weight",
+        "detect.reg_preds.1.bias",
+        "detect.reg_preds.2.weight",
+        "detect.reg_preds.2.bias"
+      ],
+      "after": {
+        "nodes": 377,
+        "conv": 121,
+        "convtranspose": 2,
+        "matmul": 0,
+        "standard_mac": 34824379200,
+        "convtranspose_mac": 117964800,
+        "conv_mac": 34942344000,
+        "matmul_mac": 0,
+        "total_mac": 34942344000,
+        "all_shape_digest": "9c0d27a054e2fa839a50c5891e92161cf3545e82a1393d0f5aa99310a58a8574",
+        "matmul_or_transpose_detail": [
+          [
+            "ConvTranspose_132",
+            "ConvTranspose",
+            [
+              1,
+              192,
+              20,
+              20
+            ],
+            [
+              192,
+              192,
+              2,
+              2
+            ],
+            [
+              1,
+              192,
+              40,
+              40
+            ],
+            58982400
+          ],
+          [
+            "ConvTranspose_175",
+            "ConvTranspose",
+            [
+              1,
+              96,
+              40,
+              40
+            ],
+            [
+              96,
+              96,
+              2,
+              2
+            ],
+            [
+              1,
+              96,
+              80,
+              80
+            ],
+            58982400
+          ]
+        ],
+        "file_bytes": 99788187,
+        "sha256": "8e42270b1ca3328318eb0e8a5100d7c2e4a7da5549d9dd5ba43485ccd18e0333",
+        "deconv": 2
+      },
+      "folded": {
+        "runtime": {
+          "file_sha256": "8e42270b1ca3328318eb0e8a5100d7c2e4a7da5549d9dd5ba43485ccd18e0333",
+          "runtime_sha256": "8e42270b1ca3328318eb0e8a5100d7c2e4a7da5549d9dd5ba43485ccd18e0333",
+          "nodes": 377,
+          "probe": false,
+          "outputs": [
+            "outputs"
+          ],
+          "renamed_tensor": false,
+          "onnx": "1.24.0",
+          "ort": "1.32.0",
+          "providers": [
+            "CPUExecutionProvider"
+          ]
+        },
+        "admitted": 3211,
+        "max_xywh_score": [
+          0.000244140625,
+          6.556510925292969e-07
+        ],
+        "max_landmark_abs": 0.0
+      }
+    },
+    "m6l": {
+      "source": {
+        "url": "https://github.com/meituan/YOLOv6/releases/download/0.3.1/yolov6l_face.onnx",
+        "sha256": "d6e3bbf180590539d1664d97bf3a2105cdbc22c0a56a1cfa492cd519f248ae3d",
+        "bytes": 227474875
+      },
+      "probe": {
+        "file_sha256": "d6e3bbf180590539d1664d97bf3a2105cdbc22c0a56a1cfa492cd519f248ae3d",
+        "runtime_sha256": "45826d8d55ec8c6c8edc38ed0ec03fcc8df80eb3f1cd5b388a1059d5bf02f700",
+        "nodes": 588,
+        "probe": true,
+        "outputs": [
+          "outputs",
+          "onnx::Slice_867",
+          "onnx::Slice_934",
+          "onnx::Slice_1001"
+        ],
+        "renamed_tensor": false,
+        "onnx": "1.24.0",
+        "ort": "1.32.0",
+        "providers": [
+          "CPUExecutionProvider"
+        ]
+      },
+      "synthetic_images": 4,
+      "decoded_proposals": 33600,
+      "sparse_rows": 12174,
+      "reconstructed_max_xywh_landmark": [
+        0.00013264529798107105,
+        3.0517578125e-05
+      ],
+      "theta": [
+        [
+          0.008,
+          -0.013,
+          0.027,
+          -0.016,
+          -0.03
+        ],
+        [
+          -0.012,
+          0.004,
+          -0.014,
+          0.021,
+          0.0
+        ],
+        [
+          0.011,
+          0.015,
+          0.02,
+          -0.035,
+          -0.08
+        ]
+      ],
+      "original": {
+        "runtime": {
+          "file_sha256": "d6e3bbf180590539d1664d97bf3a2105cdbc22c0a56a1cfa492cd519f248ae3d",
+          "runtime_sha256": "d6e3bbf180590539d1664d97bf3a2105cdbc22c0a56a1cfa492cd519f248ae3d",
+          "nodes": 588,
+          "probe": false,
+          "outputs": [
+            "outputs"
+          ],
+          "renamed_tensor": false,
+          "onnx": "1.24.0",
+          "ort": "1.32.0",
+          "providers": [
+            "CPUExecutionProvider"
+          ]
+        },
+        "admitted": 1247,
+        "max_xywh_score": [
+          0.0,
+          0.0
+        ],
+        "max_landmark_abs": 0.0
+      },
+      "rename_cpu_exact": true,
+      "before": {
+        "nodes": 588,
+        "conv": 151,
+        "convtranspose": 2,
+        "matmul": 0,
+        "standard_mac": 78780884800,
+        "convtranspose_mac": 209715200,
+        "conv_mac": 78990600000,
+        "matmul_mac": 0,
+        "total_mac": 78990600000,
+        "all_shape_digest": "be8d6b1fcd845c738cb49bab546c91fe2dc354812ca65678ccd0d6ec9d885ac6",
+        "matmul_or_transpose_detail": [
+          [
+            "ConvTranspose_235",
+            "ConvTranspose",
+            [
+              1,
+              256,
+              20,
+              20
+            ],
+            [
+              256,
+              256,
+              2,
+              2
+            ],
+            [
+              1,
+              256,
+              40,
+              40
+            ],
+            104857600
+          ],
+          [
+            "ConvTranspose_305",
+            "ConvTranspose",
+            [
+              1,
+              128,
+              40,
+              40
+            ],
+            [
+              128,
+              128,
+              2,
+              2
+            ],
+            [
+              1,
+              128,
+              80,
+              80
+            ],
+            104857600
+          ]
+        ],
+        "file_bytes": 227474875,
+        "sha256": "d6e3bbf180590539d1664d97bf3a2105cdbc22c0a56a1cfa492cd519f248ae3d",
+        "deconv": 2
+      },
+      "changes": [
+        "detect.cls_preds.0.weight",
+        "detect.cls_preds.0.bias",
+        "detect.cls_preds.2.weight",
+        "detect.cls_preds.2.bias",
+        "detect.reg_preds.0.weight",
+        "detect.reg_preds.0.bias",
+        "detect.reg_preds.1.weight",
+        "detect.reg_preds.1.bias",
+        "detect.reg_preds.2.weight",
+        "detect.reg_preds.2.bias"
+      ],
+      "after": {
+        "nodes": 588,
+        "conv": 151,
+        "convtranspose": 2,
+        "matmul": 0,
+        "standard_mac": 78780884800,
+        "convtranspose_mac": 209715200,
+        "conv_mac": 78990600000,
+        "matmul_mac": 0,
+        "total_mac": 78990600000,
+        "all_shape_digest": "be8d6b1fcd845c738cb49bab546c91fe2dc354812ca65678ccd0d6ec9d885ac6",
+        "matmul_or_transpose_detail": [
+          [
+            "ConvTranspose_235",
+            "ConvTranspose",
+            [
+              1,
+              256,
+              20,
+              20
+            ],
+            [
+              256,
+              256,
+              2,
+              2
+            ],
+            [
+              1,
+              256,
+              40,
+              40
+            ],
+            104857600
+          ],
+          [
+            "ConvTranspose_305",
+            "ConvTranspose",
+            [
+              1,
+              128,
+              40,
+              40
+            ],
+            [
+              128,
+              128,
+              2,
+              2
+            ],
+            [
+              1,
+              128,
+              80,
+              80
+            ],
+            104857600
+          ]
+        ],
+        "file_bytes": 227474875,
+        "sha256": "5f00885e57d61d140651809ed53f6ad95d8981060e412f0ac764fc9d14f3070b",
+        "deconv": 2
+      },
+      "folded": {
+        "runtime": {
+          "file_sha256": "5f00885e57d61d140651809ed53f6ad95d8981060e412f0ac764fc9d14f3070b",
+          "runtime_sha256": "5f00885e57d61d140651809ed53f6ad95d8981060e412f0ac764fc9d14f3070b",
+          "nodes": 588,
+          "probe": false,
+          "outputs": [
+            "outputs"
+          ],
+          "renamed_tensor": false,
+          "onnx": "1.24.0",
+          "ort": "1.32.0",
+          "providers": [
+            "CPUExecutionProvider"
+          ]
+        },
+        "admitted": 1247,
+        "max_xywh_score": [
+          0.0001220703125,
+          7.152557373046875e-07
+        ],
+        "max_landmark_abs": 0.0
+      }
+    }
+  }
+}

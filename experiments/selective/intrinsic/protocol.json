@@ -1,0 +1,23 @@
+{
+  "version": "intrinsic-spatial-1",
+  "scope": "Synthetic score and center sensitivity alignment. No AP guarantee.",
+  "size": 640,
+  "fields": [[127.5,0,0],[96.0,2.0,92351],[159.0,2.0,94231]],
+  "cells": [[-1,-1],[0,0]],
+  "coordinates": "Index 0 has pixel footprint [0,1]. Use middle for raw and both ends for the bound.",
+  "roles": ["log_probability","decoded_center_x","decoded_center_y"],
+  "energy": "squared derivative summed over three input channels",
+  "origin_radius_px": 0.5,
+  "half_size_radius": 0.01,
+  "projection_tolerance": 0.000003,
+  "relative_weights": [0.5,2.0],
+  "fractions": [1.0,0.5,0.25,0.125],
+  "cap": 0.018,
+  "minimum_gain": 0.000001,
+  "raw": "Negative equal mean normalized residual between box and midpoint of score and matching coordinate energy centroids, over all usable cells/anchors/tied levels. Width and score unchanged.",
+  "acceptance": "All cells/anchors in a tied group must be finite with positive sizes and nonzero score and coordinate gradients. Bound the normalized squared edge risk decrease through the actual frozen decoder projection for any center between either score or coordinate energy centroid plus origin radius. Independently adversarial relative weights per cell and anchor. Require strict gain for every tied level. Select the supported fraction with largest lower bound.",
+  "controls": ["score only","coordinate only","decoder grid","absolute gradient","arbitrary channel mix","all rows strict","raw without gate","zero","structural terminal kernel moments"],
+  "heldout_diagnostics": {"fields":[[127.5,1.0,382101]], "cells":[[0,-1],[-1,0]], "use":"Evaluation only, never used in decisions."},
+  "no_threshold_on_foreground": true,
+  "no_image_or_label_or_external_prior": true
+}

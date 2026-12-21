@@ -1,0 +1,43 @@
+{
+  "scope": "Post hoc WIDER train-dev sensitivity only. No calibration, new data, selection or score adjustment.",
+  "member_sha256": "274e5f057d17a466b52cef87862e324a7a68bfec2e5c01f8cb1baeda4adc47c1",
+  "geometry_sha256": "c6b890d2f2ffbbe5feda13845d998bbdfdfd79f5da0282e15ceac36acf9fcc24",
+  "admission_by_pre_nms_cap": [
+    "capped_05",
+    "capped_005",
+    "open_05",
+    "open_005"
+  ],
+  "controls": [
+    "s640",
+    "s640_mirror",
+    "s960",
+    "rect1280",
+    "s1280",
+    "tile2",
+    "s640_s960",
+    "s640_rect1280",
+    "s640_s1280",
+    "s640_tile2",
+    "s1600",
+    "s640_s960_s1280",
+    "s640_s1600",
+    "s1280_mirror",
+    "tile2_s1280",
+    "tile3",
+    "s640_tile3",
+    "all_views"
+  ],
+  "score_thresholds": [
+    0.05,
+    0.005
+  ],
+  "pre_cap": [
+    5000,
+    null
+  ],
+  "post_cap": 750,
+  "iou": 0.4,
+  "report": "1000-bin AP50 and unbinned score-tie AP50, post-NMS recall, display false positives at .5.",
+  "tie_policy": "Stable descending admission. All previous rows must remain the exact initial prefix on lowering the threshold within each cap policy."
+}

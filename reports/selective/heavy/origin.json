@@ -1,0 +1,41 @@
+{
+  "source_commit": "c6fe32b4025efac354f1895f9c8b628d2d074df9",
+  "license_code": "https://github.com/meituan/YOLOv6/blob/c6fe32b4025efac354f1895f9c8b628d2d074df9/LICENSE",
+  "releases": {
+    "m6m": {
+      "url": "https://github.com/meituan/YOLOv6/releases/download/0.3.1/yolov6m_face.onnx",
+      "sha256": "300938c36922003a556924db6b4dc7949d23d25337f6dc29a07fd3f6fef1fa11",
+      "bytes": 99788187
+    },
+    "m6l": {
+      "url": "https://github.com/meituan/YOLOv6/releases/download/0.3.1/yolov6l_face.onnx",
+      "sha256": "d6e3bbf180590539d1664d97bf3a2105cdbc22c0a56a1cfa492cd519f248ae3d",
+      "bytes": 227474875
+    }
+  },
+  "labels": {
+    "url": "https://github.com/meituan/YOLOv6/releases/download/0.3.1/widerface_label_yoloformat.tar.gz",
+    "sha256": "0faa501266011d17e9e14210320d536316eade0b61c2a0dcb289a41b67a46b37",
+    "bytes": 7791790,
+    "train": 12880,
+    "val": 3226
+  },
+  "train_and_official_train_same_filename_set": true,
+  "official_train_count": 12880,
+  "official_val_count": 3226,
+  "intersection_training_label_stems_official_val": 0,
+  "training_stem_set_sha256": "6fb0db2c43ca2117878af7e59705b50a52ff9e104ad3f3ec4e3207a71b787563",
+  "official_train_stem_set_sha256": "6fb0db2c43ca2117878af7e59705b50a52ff9e104ad3f3ec4e3207a71b787563",
+  "official_val_stem_set_sha256": "cb732aaefacbac909c41d1d659243f174d6b3ba69f834f8549618549cb73f882",
+  "numeric_validation_label_names": 3226,
+  "reference_pins": {
+    "train": "e23b76129c825cafae8be944f65310b2e1ba1c76885afe732f179c41e5ed6d59",
+    "val": "f9efbd09f28c5d2d884be8c0eaef3967158c866a593fc36ab0413e4b2a58a17a"
+  },
+  "prior_archive_audit": {
+    "path": "reports/single/splits.json",
+    "sha256": "c50c074bc8c70a219357a6c1b507870afd754dcfdc00839f5e6ecabdda2133e4",
+    "train_content_duplicates_vs_validation": 1
+  },
+  "scope": "Verified published filename sets only, no image or label payloads read. The validation label filenames are numeric. Filename disjointness cannot exclude identical image content or establish actual training and model selection."
+}

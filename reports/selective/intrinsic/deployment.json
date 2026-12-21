@@ -1,0 +1,1389 @@
+{
+  "scope": "Post-hoc numerical veto only. No deployment accuracy claim.",
+  "sha256": {
+    "weights.json": "3665e645e0fe5f13b0314174c614835ab5f4c3159ae7f76832ae7b680ad2bf5f",
+    "projection.json": "02a7fb177489d12fda6cf8632b8d9136ad0d0b86dee56b491fd5b292e2c64245",
+    "evidence.json": "1f5f57824e8944f14113a75a235f72399929362494363078bfb0e5f762b4f662",
+    "decisions.json": "84fd7b6b3d972f00134e7b82134e17afbc1989b3807a9aaf59debdd00ddddb98"
+  },
+  "summary": {
+    "models": 26,
+    "active": 15,
+    "expanded_axes": 34,
+    "vetoes": 3,
+    "extra_math_forwards": 6
+  },
+  "models": {
+    "scrfd05": {
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.018,
+          0.018,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "source_sha256": "5e4447f50245bbd7966bd6c0fa52938c61474a04ec7def48753668a9d8b4ea3a",
+      "veto": [
+        {
+          "level": 2,
+          "axis": 1,
+          "reason": "width_or_height_below_pixel"
+        }
+      ],
+      "abstain": false,
+      "compiled_verification": {
+        "sha256": "fbd107117919871ba736d4c942bc9b48125bc0c11d1147aa99261c5c700b80d1",
+        "math_forwards": 6,
+        "changed_tensors": [
+          "bbox_head.stride_reg.(16, 16).bias",
+          "bbox_head.stride_reg.(16, 16).weight"
+        ],
+        "identity": false,
+        "score_error": 0.0,
+        "max_half_size_drift": 9.043235782435488e-08,
+        "axes": [
+          {
+            "levels": [
+              1
+            ],
+            "axis": 0,
+            "minimum_measured_bound": 0.0014640631869709663,
+            "max_normalized_motion_error": 1.349843991617361e-07,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          },
+          {
+            "levels": [
+              1
+            ],
+            "axis": 1,
+            "minimum_measured_bound": 0.002908694135385424,
+            "max_normalized_motion_error": 1.0645628684483044e-07,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "scrfd25": {
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "source_sha256": "3f1ac54e769cb5fd76eda11ac3c088eed78d1f51a935a839d04d49b0e770219e",
+      "veto": [],
+      "abstain": true,
+      "compiled_verification": {
+        "sha256": "3f1ac54e769cb5fd76eda11ac3c088eed78d1f51a935a839d04d49b0e770219e",
+        "math_forwards": 0,
+        "changed_tensors": [],
+        "identity": true
+      }
+    },
+    "scrfd10": {
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.018,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "source_sha256": "5838f7fe053675b1c7a08b633df49e7af5495cee0493c7dcf6697200b85b5b91",
+      "veto": [],
+      "abstain": false,
+      "compiled_verification": {
+        "sha256": "3bce744c7f8302f9d330d6c5def2856646feb2158f19b840fb9ed614f80f0744",
+        "math_forwards": 6,
+        "changed_tensors": [
+          "bbox_head.stride_reg.(16, 16).bias",
+          "bbox_head.stride_reg.(16, 16).weight"
+        ],
+        "identity": false,
+        "score_error": 0.0,
+        "max_half_size_drift": 8.228202508231419e-08,
+        "axes": [
+          {
+            "levels": [
+              1
+            ],
+            "axis": 1,
+            "minimum_measured_bound": 0.007166207608173371,
+            "max_normalized_motion_error": 8.228202508231419e-08,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "scrfd34": {
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "source_sha256": "aa19f0e7f4d120d4cf990086639ab74a0136adceaebd232e0dc4745e0cfd4257",
+      "veto": [],
+      "abstain": true,
+      "compiled_verification": {
+        "sha256": "aa19f0e7f4d120d4cf990086639ab74a0136adceaebd232e0dc4745e0cfd4257",
+        "math_forwards": 0,
+        "changed_tensors": [],
+        "identity": true
+      }
+    },
+    "scrfd34plain": {
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "source_sha256": "5fb6dce6dbdb3a2866ec401297fca008fbd48ea768ed2edb33546a8d7c3ae39d",
+      "veto": [],
+      "abstain": true,
+      "compiled_verification": {
+        "sha256": "5fb6dce6dbdb3a2866ec401297fca008fbd48ea768ed2edb33546a8d7c3ae39d",
+        "math_forwards": 0,
+        "changed_tensors": [],
+        "identity": true
+      }
+    },
+    "scrfd1g": {
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "source_sha256": "17c53cd387483b5b14f342568b1f23d9f15ee89b460e432c96dc1f273dc0ec92",
+      "veto": [],
+      "abstain": true,
+      "compiled_verification": {
+        "sha256": "17c53cd387483b5b14f342568b1f23d9f15ee89b460e432c96dc1f273dc0ec92",
+        "math_forwards": 0,
+        "changed_tensors": [],
+        "identity": true
+      }
+    },
+    "scrfd05plain": {
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "source_sha256": "72ce8732254ed6678d78e8a8c4b8bf2d4258128afe714edec877eaa90f7b7958",
+      "veto": [],
+      "abstain": true,
+      "compiled_verification": {
+        "sha256": "72ce8732254ed6678d78e8a8c4b8bf2d4258128afe714edec877eaa90f7b7958",
+        "math_forwards": 0,
+        "changed_tensors": [],
+        "identity": true
+      }
+    },
+    "yolo8n": {
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "source_sha256": "821cdbb1e65fbbabdde7dd0933f754797a343e56fd962729c61ffcefcd135929",
+      "veto": [],
+      "abstain": true,
+      "compiled_verification": {
+        "sha256": "821cdbb1e65fbbabdde7dd0933f754797a343e56fd962729c61ffcefcd135929",
+        "math_forwards": 0,
+        "changed_tensors": [],
+        "identity": true
+      }
+    },
+    "yolo11n": {
+      "theta": [
+        [
+          0.0,
+          -0.018,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.00225,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.018,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "source_sha256": "50a7bd72ef7eede3f0948eab1ea4b8dc0f8fc9dae01774e41bf437cf611204a5",
+      "veto": [],
+      "abstain": false,
+      "compiled_verification": {
+        "sha256": "3e1b9a437aebb297c03756b5cafb055d3c0a754ff7850fa57c16c03830e85080",
+        "math_forwards": 6,
+        "changed_tensors": [
+          "model.model.23.cv2.0.2.bias",
+          "model.model.23.cv2.0.2.weight",
+          "model.model.23.cv2.1.2.bias",
+          "model.model.23.cv2.1.2.weight",
+          "model.model.23.cv2.2.2.bias",
+          "model.model.23.cv2.2.2.weight"
+        ],
+        "identity": false,
+        "score_error": 0.0,
+        "max_half_size_drift": 0.01186762772451333,
+        "axes": [
+          {
+            "levels": [
+              0
+            ],
+            "axis": 1,
+            "minimum_measured_bound": 0.0012847063376958993,
+            "max_normalized_motion_error": 3.496324543217355e-07,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          },
+          {
+            "levels": [
+              1
+            ],
+            "axis": 1,
+            "minimum_measured_bound": 2.7047912395605608e-05,
+            "max_normalized_motion_error": 7.865227286641893e-07,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          },
+          {
+            "levels": [
+              2
+            ],
+            "axis": 1,
+            "minimum_measured_bound": 0.0036378214425299518,
+            "max_normalized_motion_error": 4.4062758719487505e-08,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "yolo11s": {
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.018,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.018,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "source_sha256": "f32d722e99d818c35d04a650a27f98e7f42a7010290542eb263fd79ae4bb148e",
+      "veto": [],
+      "abstain": false,
+      "compiled_verification": {
+        "sha256": "1a196dc9c366bfe246ae24347e3f0495024246386081b9004ed5b66297b48f57",
+        "math_forwards": 6,
+        "changed_tensors": [
+          "model.model.23.cv2.1.2.bias",
+          "model.model.23.cv2.1.2.weight",
+          "model.model.23.cv2.2.2.bias",
+          "model.model.23.cv2.2.2.weight"
+        ],
+        "identity": false,
+        "score_error": 0.0,
+        "max_half_size_drift": 0.006837696914225366,
+        "axes": [
+          {
+            "levels": [
+              1
+            ],
+            "axis": 1,
+            "minimum_measured_bound": 0.001767274347709877,
+            "max_normalized_motion_error": 3.069237935471314e-07,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          },
+          {
+            "levels": [
+              2
+            ],
+            "axis": 1,
+            "minimum_measured_bound": 0.00595769264442856,
+            "max_normalized_motion_error": 9.61304343072289e-07,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "yolo11m": {
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.018,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "source_sha256": "0c8d44c97d890fb3f199a818abf510c48fc0a937f0c3daec26c221ec802123f5",
+      "veto": [],
+      "abstain": false,
+      "compiled_verification": {
+        "sha256": "0059fa408f3e81fcd67e3d0897728b3163bff97350398874ebbaed2251300f01",
+        "math_forwards": 6,
+        "changed_tensors": [
+          "model.23.cv2.1.2.bias",
+          "model.23.cv2.1.2.weight"
+        ],
+        "identity": false,
+        "score_error": 0.0,
+        "max_half_size_drift": 0.0018831674683903454,
+        "axes": [
+          {
+            "levels": [
+              1
+            ],
+            "axis": 0,
+            "minimum_measured_bound": 0.0003730015062220571,
+            "max_normalized_motion_error": 2.362485707063655e-08,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "yolo12s": {
+      "theta": [
+        [
+          -0.009,
+          0.018,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.018,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.018,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "source_sha256": "eda67a31b399d663edb490f107ff72927ea56c8af263bccd6c9a432cc3d88b4e",
+      "veto": [],
+      "abstain": false,
+      "compiled_verification": {
+        "sha256": "13073e413d1f97931c5bf07061747fe1acac45eb12e42a75ff0e1b64d57565bd",
+        "math_forwards": 6,
+        "changed_tensors": [
+          "model.model.21.cv2.0.2.bias",
+          "model.model.21.cv2.0.2.weight",
+          "model.model.21.cv2.1.2.bias",
+          "model.model.21.cv2.1.2.weight",
+          "model.model.21.cv2.2.2.bias",
+          "model.model.21.cv2.2.2.weight"
+        ],
+        "identity": false,
+        "score_error": 0.0,
+        "max_half_size_drift": 0.027484395531702233,
+        "axes": [
+          {
+            "levels": [
+              0
+            ],
+            "axis": 0,
+            "minimum_measured_bound": 0.00028931557483963537,
+            "max_normalized_motion_error": 9.231052766622838e-08,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          },
+          {
+            "levels": [
+              0
+            ],
+            "axis": 1,
+            "minimum_measured_bound": 0.006225087043779699,
+            "max_normalized_motion_error": 4.7558857053930925e-08,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          },
+          {
+            "levels": [
+              1
+            ],
+            "axis": 0,
+            "minimum_measured_bound": 0.0004967997188706788,
+            "max_normalized_motion_error": 1.4996978603409872e-07,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          },
+          {
+            "levels": [
+              2
+            ],
+            "axis": 1,
+            "minimum_measured_bound": 0.00045997779023699615,
+            "max_normalized_motion_error": 9.879771642982982e-08,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "yolo12m": {
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "source_sha256": "293aaf9fd1498ff82fc3e3e166aecd152647c63669f1736c4d40879dda3b9cbd",
+      "veto": [],
+      "abstain": true,
+      "compiled_verification": {
+        "sha256": "293aaf9fd1498ff82fc3e3e166aecd152647c63669f1736c4d40879dda3b9cbd",
+        "math_forwards": 0,
+        "changed_tensors": [],
+        "identity": true
+      }
+    },
+    "y7s": {
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "source_sha256": "df058f9346d534403dfc0e64360be99f5e7afe8b408c6707c98c78f70babbf65",
+      "veto": [],
+      "abstain": true,
+      "compiled_verification": {
+        "sha256": "df058f9346d534403dfc0e64360be99f5e7afe8b408c6707c98c78f70babbf65",
+        "math_forwards": 0,
+        "changed_tensors": [],
+        "identity": true
+      }
+    },
+    "y7": {
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "source_sha256": "dfc48fa65e6b8f1ce645f2dc9080bfd993b5df1d5c0708cad057cf632190061d",
+      "veto": [],
+      "abstain": true,
+      "compiled_verification": {
+        "sha256": "dfc48fa65e6b8f1ce645f2dc9080bfd993b5df1d5c0708cad057cf632190061d",
+        "math_forwards": 0,
+        "changed_tensors": [],
+        "identity": true
+      }
+    },
+    "yolo5m": {
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "source_sha256": "034013964231fc6d9f14b1a03bab9986747ec8cc1c9c22ea8f50cdbf3455baa2",
+      "veto": [],
+      "abstain": true,
+      "compiled_verification": {
+        "sha256": "034013964231fc6d9f14b1a03bab9986747ec8cc1c9c22ea8f50cdbf3455baa2",
+        "math_forwards": 0,
+        "changed_tensors": [],
+        "identity": true
+      }
+    },
+    "y5n": {
+      "theta": [
+        [
+          -0.018,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.018,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.018,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "source_sha256": "c42beee6b9c3d3081de6545c0f18bae3dff0604638a63bee3eefe5f3813a2f7c",
+      "veto": [],
+      "abstain": false,
+      "compiled_verification": {
+        "sha256": "ff9d5912279791390be31b513a88dfa20710790c1be1dbebc164ce95abec3ac6",
+        "math_forwards": 6,
+        "changed_tensors": [
+          "model.21.m.0.bias",
+          "model.21.m.0.weight",
+          "model.21.m.1.bias",
+          "model.21.m.1.weight",
+          "model.21.m.2.bias",
+          "model.21.m.2.weight"
+        ],
+        "identity": false,
+        "score_error": 0.0,
+        "max_half_size_drift": 0.0,
+        "axes": [
+          {
+            "levels": [
+              0
+            ],
+            "axis": 0,
+            "minimum_measured_bound": 0.005356891292308397,
+            "max_normalized_motion_error": 8.550902569001706e-08,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          },
+          {
+            "levels": [
+              1
+            ],
+            "axis": 1,
+            "minimum_measured_bound": 0.0020998499534221793,
+            "max_normalized_motion_error": 1.9874286025928223e-08,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          },
+          {
+            "levels": [
+              2
+            ],
+            "axis": 0,
+            "minimum_measured_bound": 9.78724253044507e-05,
+            "max_normalized_motion_error": 1.9940617089833634e-08,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "y5s": {
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.018,
+          -0.018,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "source_sha256": "9d8f8755b1fd6e5716d44fea7ae36b5fc252cc5309f81531ce766417dcf11719",
+      "veto": [],
+      "abstain": false,
+      "compiled_verification": {
+        "sha256": "cfc7e65f4dba86dbebd8b89f4d7cc27b9dc205143ea7861f2516d16febc2d327",
+        "math_forwards": 6,
+        "changed_tensors": [
+          "model.23.m.1.bias",
+          "model.23.m.1.weight"
+        ],
+        "identity": false,
+        "score_error": 0.0,
+        "max_half_size_drift": 0.0,
+        "axes": [
+          {
+            "levels": [
+              1
+            ],
+            "axis": 0,
+            "minimum_measured_bound": 0.000507503657072591,
+            "max_normalized_motion_error": 1.9181566859177712e-08,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          },
+          {
+            "levels": [
+              1
+            ],
+            "axis": 1,
+            "minimum_measured_bound": 0.0018988931394070532,
+            "max_normalized_motion_error": 1.6121968877957915e-08,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "yunet": {
+      "theta": [
+        [
+          0.0,
+          0.018,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.018,
+          0.018,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "source_sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+      "veto": [],
+      "abstain": false,
+      "compiled_verification": {
+        "sha256": "5cc16c2d367b66aeeb33591ae2a09dc2b1821a4053ee9cf5a5b1a0c1e204f04b",
+        "math_forwards": 6,
+        "changed_tensors": [
+          "bbox_head.multi_level_bbox.0.conv2.bias",
+          "bbox_head.multi_level_bbox.2.conv2.bias"
+        ],
+        "identity": false,
+        "score_error": 0.0,
+        "max_half_size_drift": 0.0,
+        "axes": [
+          {
+            "levels": [
+              0
+            ],
+            "axis": 1,
+            "minimum_measured_bound": 0.004261298853484107,
+            "max_normalized_motion_error": 7.465300726552937e-09,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          },
+          {
+            "levels": [
+              2
+            ],
+            "axis": 0,
+            "minimum_measured_bound": 0.00013680523505795944,
+            "max_normalized_motion_error": 3.209653272762819e-09,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          },
+          {
+            "levels": [
+              2
+            ],
+            "axis": 1,
+            "minimum_measured_bound": 8.17571518462475e-05,
+            "max_normalized_motion_error": 1.2394890131633973e-09,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "retina50": {
+      "theta": [
+        [
+          0.0,
+          -0.018,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.009,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.00225,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "source_sha256": "ea3f7d12894980d52d3fd7f3f5cab463d48e9cfbcc06f40616bdeeab3e3f31d1",
+      "veto": [],
+      "abstain": false,
+      "compiled_verification": {
+        "sha256": "41dfe50be65f59a1b7c3d740d5906e9844100eb7277994c62638c67174d9513a",
+        "math_forwards": 6,
+        "changed_tensors": [
+          "BboxHead.0.conv1x1.bias",
+          "BboxHead.0.conv1x1.weight",
+          "BboxHead.1.conv1x1.bias",
+          "BboxHead.1.conv1x1.weight",
+          "BboxHead.2.conv1x1.bias",
+          "BboxHead.2.conv1x1.weight"
+        ],
+        "identity": false,
+        "score_error": 0.0,
+        "max_half_size_drift": 0.0,
+        "axes": [
+          {
+            "levels": [
+              0
+            ],
+            "axis": 1,
+            "minimum_measured_bound": 0.00391397228632603,
+            "max_normalized_motion_error": 2.19032043717593e-08,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          },
+          {
+            "levels": [
+              1
+            ],
+            "axis": 1,
+            "minimum_measured_bound": 0.000160258468913919,
+            "max_normalized_motion_error": 2.7315826205132065e-08,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          },
+          {
+            "levels": [
+              2
+            ],
+            "axis": 1,
+            "minimum_measured_bound": 2.8323369851062346e-06,
+            "max_normalized_motion_error": 1.7314717411145292e-08,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "yolo12l": {
+      "theta": [
+        [
+          -0.018,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.018,
+          -0.018,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.018,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "source_sha256": "de1959f477fa21471ec36173f3e0b4e3c9dee179aa20d0e461645bb963f51c1b",
+      "veto": [],
+      "abstain": false,
+      "compiled_verification": {
+        "sha256": "e32a4bd93d4049f1066bf3c184d4f031a09239f631fbbb620ab04322f8e9d464",
+        "math_forwards": 6,
+        "changed_tensors": [
+          "model.model.21.cv2.0.2.bias",
+          "model.model.21.cv2.0.2.weight",
+          "model.model.21.cv2.1.2.bias",
+          "model.model.21.cv2.1.2.weight",
+          "model.model.21.cv2.2.2.bias",
+          "model.model.21.cv2.2.2.weight"
+        ],
+        "identity": false,
+        "score_error": 0.0,
+        "max_half_size_drift": 0.024632064521044716,
+        "axes": [
+          {
+            "levels": [
+              0
+            ],
+            "axis": 0,
+            "minimum_measured_bound": 0.004674984127137222,
+            "max_normalized_motion_error": 1.3807964682754914e-07,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          },
+          {
+            "levels": [
+              1
+            ],
+            "axis": 0,
+            "minimum_measured_bound": 0.00116498074119092,
+            "max_normalized_motion_error": 5.7001944664403226e-08,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          },
+          {
+            "levels": [
+              1
+            ],
+            "axis": 1,
+            "minimum_measured_bound": 0.0013953429582688071,
+            "max_normalized_motion_error": 7.511499713896974e-08,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          },
+          {
+            "levels": [
+              2
+            ],
+            "axis": 1,
+            "minimum_measured_bound": 0.0025496682056473812,
+            "max_normalized_motion_error": 6.858249812502493e-08,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "m6n": {
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.018,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.018,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "source_sha256": "3378fdbb0c7e8b7057a8f8e2c3be9dfa5c7519b73f9399fc979ca45167f87445",
+      "veto": [],
+      "abstain": false,
+      "compiled_verification": {
+        "sha256": "0478ef22861e5e3b01b41949b2ac10b63ee69856941e3db58839c78bd1dbc61b",
+        "math_forwards": 6,
+        "changed_tensors": [
+          "detect.reg_preds.1.bias",
+          "detect.reg_preds.1.weight",
+          "detect.reg_preds.2.bias",
+          "detect.reg_preds.2.weight"
+        ],
+        "identity": false,
+        "score_error": 0.0,
+        "max_half_size_drift": 1.261798340257414e-07,
+        "axes": [
+          {
+            "levels": [
+              1
+            ],
+            "axis": 0,
+            "minimum_measured_bound": 0.0030580042669765464,
+            "max_normalized_motion_error": 1.5225699976501028e-07,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          },
+          {
+            "levels": [
+              2
+            ],
+            "axis": 1,
+            "minimum_measured_bound": 0.0004952786127407708,
+            "max_normalized_motion_error": 1.4949083230325622e-07,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "m6s": {
+      "theta": [
+        [
+          0.0,
+          0.018,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "source_sha256": "6d062e273bb411f6f5d169a4bb1d47bb6df897a380af63c0839f155b58e54660",
+      "veto": [
+        {
+          "level": 2,
+          "axis": 1,
+          "reason": "compiled_response_outside_original_guarantee"
+        }
+      ],
+      "abstain": false,
+      "compiled_verification": {
+        "sha256": "602202842e096d12e22062a8f88f3c14032f9a5bcc6f85ef79036f07d72e85ca",
+        "math_forwards": 6,
+        "changed_tensors": [
+          "detect.reg_preds.0.bias",
+          "detect.reg_preds.0.weight"
+        ],
+        "identity": false,
+        "score_error": 0.0,
+        "max_half_size_drift": 8.530673401008215e-08,
+        "axes": [
+          {
+            "levels": [
+              0
+            ],
+            "axis": 1,
+            "minimum_measured_bound": 0.0007181003008852466,
+            "max_normalized_motion_error": 2.8206707677544407e-07,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "ys05": {
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.018,
+          0.018,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "source_sha256": "ab65b098c3cf4f41d77b64ee8b4364166f981392820011137bd53b5e5e091925",
+      "veto": [],
+      "abstain": false,
+      "compiled_verification": {
+        "sha256": "2600c59157132074fed7624acea2f6624b6788b8c73030c34a8cb172d2604e6c",
+        "math_forwards": 6,
+        "changed_tensors": [
+          "bbox_head.bbox_head.1.bias",
+          "bbox_head.bbox_head.1.weight"
+        ],
+        "identity": false,
+        "score_error": 0.0,
+        "max_half_size_drift": 1.1979084790780803e-07,
+        "axes": [
+          {
+            "levels": [
+              1
+            ],
+            "axis": 0,
+            "minimum_measured_bound": 0.0020048727944342215,
+            "max_normalized_motion_error": 1.3226551708392376e-07,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          },
+          {
+            "levels": [
+              1
+            ],
+            "axis": 1,
+            "minimum_measured_bound": 0.0017730434491743652,
+            "max_normalized_motion_error": 1.1979084790780803e-07,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "ys25": {
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.018,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "source_sha256": "f1a55fb4f7406ddcfdf8e781eae232a518d449329f60ae5e4f169fbadbf6e333",
+      "veto": [
+        {
+          "level": 2,
+          "axis": 0,
+          "reason": "width_or_height_below_pixel"
+        }
+      ],
+      "abstain": false,
+      "compiled_verification": {
+        "sha256": "0cb724e78ea862cc454603f924fdbc6471b3b746faa7d3f8e69af0ec9df3ccc0",
+        "math_forwards": 6,
+        "changed_tensors": [
+          "bbox_head.bbox_head.1.bias",
+          "bbox_head.bbox_head.1.weight"
+        ],
+        "identity": false,
+        "score_error": 0.0,
+        "max_half_size_drift": 1.0991663002002383e-07,
+        "axes": [
+          {
+            "levels": [
+              1
+            ],
+            "axis": 1,
+            "minimum_measured_bound": 0.0002463095152419139,
+            "max_normalized_motion_error": 1.1361986450297845e-07,
+            "outside_motion_tolerance": 0.0,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "ys10": {
+      "theta": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "source_sha256": "479027021e80ac9d99ec8dd55ad0acf474d019a5550a9aef40d433e22a269e9b",
+      "veto": [],
+      "abstain": true,
+      "compiled_verification": {
+        "sha256": "479027021e80ac9d99ec8dd55ad0acf474d019a5550a9aef40d433e22a269e9b",
+        "math_forwards": 0,
+        "changed_tensors": [],
+        "identity": true
+      }
+    }
+  }
+}

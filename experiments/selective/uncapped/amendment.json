@@ -1,0 +1,14 @@
+{
+  "version":"uncapped-v1",
+  "time":"2026-12-20T20:45:49Z",
+  "reason":"User removed the maximum inference MAC budget during ongoing evaluation. Timing and provenance are preserved. Some model-level outputs had already been observed; this change is not a blind preregistration.",
+  "original":"522067d",
+  "prior_main":"c71b739753eadc1697ec61a076efd65d3dd5c0244669e792eba1c15c5d78d624",
+  "prior_reserve":"e37cf9287a9dee4195f23964e80cd8511e123831b1c1dc55dc6a885a366d7c9a",
+  "new_primary":"All 26 non-derived checkpoint files already locked in the original 27-model study, equal means within each of nine families, equal across families. Exclude the derived y5p from any vote. Report eight >24G models and the original 18 separately. Engineering additions, provenance-uncertain models and every student are outside this prior set.",
+  "equal_compute":"One physical ONNX graph with one backbone, centered 640px square, identical input, precision, thresholds, NMS, decoder, tensor layout, parameter count and graph topology per comparison. No increase in Conv, ConvTranspose or MatMul cost over each individual source. Report absolute compute. No ensemble, test augmentation, or adaptive computation at inference. No maximum MAC budget.",
+  "accuracy":"Diagnostic WIDER validation thresholds remain Easy >=96.5%, Medium >=95.5%, Hard >=87.0% simultaneously. No conclusion from a rounded value or from a baseline already above the targets. Public WIDER validation is development-only.",
+  "decision":"Preserve original A-C, D-E, F-G method definitions, abstentions, cutoffs and paired bootstrap samples. Change only the membership of the reported population to the 26 non-derived files, hence >13 updated and >4.5 positive families in each of five domains, mean AP75 delta >=-1pp, simultaneous lower bounds >0 (15 tests A-C, 10 D-E, 10 F-G). Also show all 35 tests together in confirmation. Absolute and relative error diagnostics include every refusal. Do not treat new aggregates as independent reruns.",
+  "forecast":"All eligible axis by stride by image-domain model cells >=12 valid matches on the main study. Report (i) direction under nonzero correction (ii) coverage (iii) harm prevented and gains lost against ungated rule (iv) prediction R2 against zero and after removing the shared domain component. No labels or held-out results for fitting. A rejected correction contributes exactly zero benefit.",
+  "independent_confirmation":"Preserve all original samples, also seek a separate untouched external release for new methods. There is no lower-bound or SOTA claim for an operator which misses these conditions."
+}
