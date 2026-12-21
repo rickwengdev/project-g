@@ -1,0 +1,274 @@
+{
+  "design": {
+    "architecture": {
+      "rt18": "RT-DETR",
+      "rt34": "RT-DETR",
+      "v10m": "YOLOv10",
+      "v10n": "YOLOv10",
+      "v10s": "YOLOv10",
+      "xm": "YOLOX",
+      "xnano": "YOLOX",
+      "xs": "YOLOX",
+      "xtiny": "YOLOX",
+      "ytiny": "YOLOS"
+    },
+    "categories": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      67,
+      70,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ],
+    "data": {
+      "coco": {
+        "md5": "f4bbac642086de4f52a3fdda2de5fa2c",
+        "size": 252907541,
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/annotations/annotations_trainval2017.zip"
+      },
+      "images": {
+        "md5": "442b8da7639aecaf257c1dceb8ba8c80",
+        "size": 815585330,
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip"
+      },
+      "rem": {
+        "listed_license": "cc-by-4.0",
+        "sha256": "a8064d71f6f4a9eb365c4e10f11772743829eac1eb32031d8b4038e2ce5d8f26",
+        "size": 10410664,
+        "url": "https://huggingface.co/datasets/kdexd/coco-rem/resolve/87e991af381412ae4b6fff5f017172d9fd206813/instances_valrem.json.zip"
+      },
+      "sama": {
+        "md5": "4d97178f9d2fc5f8ce498fc2bcc15480",
+        "size": 5744782,
+        "url": "https://sama-documentation-assets.s3.amazonaws.com/sama-coco/sama-coco-val.zip"
+      }
+    },
+    "files": {
+      "protocol.json": "6b127b8f1fc20173e722b9b768890720d347a7a52671f0af0965237ba3342e3e",
+      "protocol.py": "d82a3097b67f77518185e22b0c9152a79e50a2cbe7af1763580a13e4a9a1cf66",
+      "runtime.py": "f5906f5e4569e11645b1cae8f541301913fedb171542fc5c5763a5e4cc1b8d0e",
+      "sources.json": "45503228cafbefd286bfd93993fca38d61d17aaf43fc91befdd419559ef57b2c",
+      "sources.py": "b4018eacccb6e4044e1b9a6d00ac51012ac1cdb1c91acebf4830dc6dc55c1e50"
+    },
+    "models": {
+      "rt18": {
+        "listed_license": null,
+        "sha256": "11843b02455cc24009aed24d4c40db721b1093be5ccd6bbe7b9c441abb1d0558",
+        "size": 82572357,
+        "url": "https://huggingface.co/onnx-community/rtdetr_r18vd/resolve/f2bee7444f4c29003df7e9ef07c4c1c6632eca6f/onnx/model.onnx"
+      },
+      "rt34": {
+        "listed_license": null,
+        "sha256": "dae61195a44fbd0a68a1d80afa43fac057b24ac14affdcb93c9c615ef99cb119",
+        "size": 128224503,
+        "url": "https://huggingface.co/onnx-community/rtdetr_r34vd/resolve/39f1800a8db5bc1dd0d91423721c282f8b7878f5/onnx/model.onnx"
+      },
+      "v10m": {
+        "listed_license": "agpl-3.0",
+        "sha256": "89b526498a6d55f869a6ab52e3a2eb20ad45b3711c1f7de3dd9ca0b399dfd6d7",
+        "size": 61659339,
+        "url": "https://huggingface.co/onnx-community/yolov10m/resolve/ccbc5b387ba1bf7352fdd75c6fc2fec4220d6486/onnx/model.onnx"
+      },
+      "v10n": {
+        "listed_license": "agpl-3.0",
+        "sha256": "a77dd863933f184a19e84361c64b788228a7c7dacc2c78939239a96ad3efca3b",
+        "size": 9386116,
+        "url": "https://huggingface.co/onnx-community/yolov10n/resolve/57657320425ee34056408a57ad9d29c4d4815bd8/onnx/model.onnx"
+      },
+      "v10s": {
+        "listed_license": "agpl-3.0",
+        "sha256": "e2df1b4f5190e1ab4b7305181b2a80eb84ed7cc36d11aee0318781e91b0ad0b8",
+        "size": 29187904,
+        "url": "https://huggingface.co/onnx-community/yolov10s/resolve/7485ebdc9f6c8ffe6396a5b1ae02c09ac173be0c/onnx/model.onnx"
+      },
+      "xm": {
+        "listed_license": "apache-2.0",
+        "sha256": "21ff6cfdeb53b013bac2249599e55f00bff3cfdfdab37ed7a4620818c1d15b3f",
+        "size": 101259744,
+        "url": "https://huggingface.co/Heliosoph/yolox-onnx/resolve/9206d80cbad9ed54986edeff8d7457eb5333882a/yolox_m.onnx"
+      },
+      "xnano": {
+        "listed_license": "apache-2.0",
+        "sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+        "size": 3659407,
+        "url": "https://huggingface.co/Heliosoph/yolox-onnx/resolve/9206d80cbad9ed54986edeff8d7457eb5333882a/yolox_nano.onnx"
+      },
+      "xs": {
+        "listed_license": "apache-2.0",
+        "sha256": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+        "size": 35858002,
+        "url": "https://huggingface.co/Heliosoph/yolox-onnx/resolve/9206d80cbad9ed54986edeff8d7457eb5333882a/yolox_s.onnx"
+      },
+      "xtiny": {
+        "listed_license": "apache-2.0",
+        "sha256": "427cc366d34e27ff7a03e2899b5e3671425c262ea2291f88bb942bc1cc70b0f7",
+        "size": 20219662,
+        "url": "https://huggingface.co/Heliosoph/yolox-onnx/resolve/9206d80cbad9ed54986edeff8d7457eb5333882a/yolox_tiny.onnx"
+      },
+      "ytiny": {
+        "listed_license": "apache-2.0",
+        "sha256": "0dbdd37573fb6b6ed836aa980ab729c81b659deec900799f37b6a09a57762e88",
+        "size": 26227993,
+        "url": "https://huggingface.co/Xenova/yolos-tiny/resolve/4c9a10a995f309a4183e74e0f5e9963418e7462d/onnx/model.onnx"
+      }
+    },
+    "plan": {
+      "across": [
+        [
+          "xnano",
+          "v10n"
+        ],
+        [
+          "xtiny",
+          "ytiny"
+        ],
+        [
+          "xs",
+          "v10s"
+        ],
+        [
+          "xm",
+          "v10m"
+        ],
+        [
+          "rt18",
+          "v10s"
+        ],
+        [
+          "rt34",
+          "v10m"
+        ],
+        [
+          "rt18",
+          "xs"
+        ],
+        [
+          "rt34",
+          "xm"
+        ],
+        [
+          "ytiny",
+          "v10n"
+        ],
+        [
+          "ytiny",
+          "rt18"
+        ]
+      ],
+      "across_definition": "second original minus first original, 10 unordered pairs from distinct families. No assumption all gaps are large. Also diagnose all cross-family pairs stratified into calibration gap bins <1, 1..5 and >5 AP75 points plus nearest ten cross-family pairs by absolute first-1000 COCO gap. Report overlap of attainable gaps and do not attribute effects causally to backbone. Treat pairs sharing images and models as dependent.",
+      "decision": "Proceed to a flip-driven methods claim only if >=3/10 within-model updates have replicated material AP75 flips on Sama, span >=2 architecture families, exceed the across group by >=2 replicated material flips, and >=1 update has simultaneous support. If each group has <=1 replicated material flip and no simultaneous flip, stop the flip-driven methods path and scope the evidence to evaluation analysis. All other outcomes are inconclusive: do not claim success; consider an additional independent study before generalization. No replacing Sama with the supplement or changing this decision after unsealing.",
+      "detectors": "FP32 pinned public ONNX, local Core ML plus CPU fallback, batch one. CPU fallback for an entire file only if execution fails or numerics invalid, never on score. YOLOX n/tiny 416 and s/m 640, bgr 0..255 with 114 bottom/right pad, decode raw strides, objectness times best class, classwise NMS .65. YOLOv10 n/s/m letterbox centered RGB /255, end-to-end x1 y1 x2 y2 confidence and contiguous label. RT-DETR R18/R34 direct resize RGB /255, sigmoid logits, top query-class pairs. YOLOS tiny resized square 640 using ImageNet mean/std, normalized center-width-height, softmax with background then best valid category per query. These are execution settings, not equal compute or canonical leaderboards. Use one identical score >=.01, positive clipped original pixel extent, stable descending top 100 per image, reuse same candidates across all arms.",
+      "inference": "For each 20 primary pairs per panel report the two signed AP75 differences and their change. A point flip means opposite strict signs with tolerance 1e-8 percentage points. Material flip requires each absolute gap >=0.10 pp. Replication requires same pair, same signs under each policy, in both disjoint panels. 2000 paired image-level exponential reweightings per panel, shared across models/policies, 95% percentile ranges and approximate simultaneous bands via max absolute centered deviation standardized with per-contrast bootstrap SD across 2 panels x 20 pairs x 3 signed contrasts. A supported flip requires strict opposite directions in both panels and both simultaneous bands separated from zero per panel. No independent Bernoulli tests across pairs. Supplementary endpoints and sensitivity checks descriptive only.",
+      "metrics": "Primary bbox AP75 points, maxDets=100, all area, 101-point interpolation, canonical COCO greedy per image/category matching with crowd and ignore, no WIDER inclusive pixel rule. Secondary AP50. Report classes supported on both policies and common-class restriction when any class lacks positives. Verify against official pycocotools on both evaluation panels. Derive flip metrics on shared classes. AP scoring order is image ID then stable score sort. No selecting a different model or threshold from test results.",
+      "primary_dataset": "COCO val2017 versus Sama-COCO val, shared photo IDs. Sama began from COCO; not two independent annotation teams working from scratch. Use provided COCO xywh boxes for bbox evaluation. Map image IDs by numeric file stem and verify dimensions. Map categories by standard name or identical COCO ID ontology. Keep all images including empty, retain crowd semantics. Reject missing metadata or ambiguous IDs; record every exception before scoring.",
+      "primary_update": "Estimate a single box calibration independently for each detector using only calibration COCO labels. Within each image/class use reciprocal best pairs of noncrowd valid GT and predictions score >=.30 with continuous IoU >=.5. Take pooled coordinatewise median of normalized center displacement and log size ratios; clip each center component to +/-0.02 and each log size to +/-0.04. Require 100 pairs and 50 images. Apply after suppression without changing score, candidate ID or clipping again. A small geometry-only deployment update, not a new architecture, weight delta or genuine retraining. Fixed +2% width/height stress test is secondary only.",
+      "purpose": "Falsify a necessary premise for expensive work on ranking changes. Compare one small post-NMS detector update per frozen network with comparisons across different backbone families. All are conditional on this finite roster. This is not an external preregistration or an official evaluation. No claim that the models' authors never used COCO val.",
+      "seed": 351713,
+      "split": "Order common image IDs by ascending SHA256 UTF8 of 'projectg-shared-v1|' + decimal original image ID. First 1000 only COCO-original calibration, next 2000 evaluation A, remainder evaluation B. Require both tests >=1900, one-to-one image names and dimensions. On the entire intersection of all three for the three-way comparison; if alternative coverage differs, preserve the primary split then restrict the supplement only. No tuning or arm changes between A and B. No sample exclusion for difficulty. Check SHA-256 for identical bytes and exact decoded pixels across splits. If found, retain only earliest in the fixed order for all methods; log changes.",
+      "study": "Project G shared annotation feasibility / 1",
+      "supplement": "Repeat on COCO-ReM validation, a mask refinement set. Always check whether supplied bbox coordinates actually changed. Separately create a geometry-only version per alternative by replacing the original coordinates for equal-class unique-to-both noncrowd matches at bbox IoU >=0.5. Retain every original unmatched instance and crowd and category, never change the denominators. No segmentation metric, and do not treat changes in a complete annotation file as solely localization.",
+      "within": [
+        "xnano",
+        "xtiny",
+        "xs",
+        "xm",
+        "v10n",
+        "v10s",
+        "v10m",
+        "rt18",
+        "rt34",
+        "ytiny"
+      ]
+    }
+  },
+  "host": "macOS-27.2.1-arm64-arm-64bit",
+  "numpy": "2.2.6",
+  "onnxruntime": "1.32.0",
+  "scope": "Protocol and inputs before acquiring images or annotations. Evaluation code frozen separately before scoring. No AP results in model probes.",
+  "smoke_random_only": {
+    "rt18": "75b2302f33b48d89c2b52350116259b00adb01135e92e3ee49301d7cf1e91925",
+    "rt34": "24543e872ffa8c2f95c0995a5e4a0091d794197cb13105c6870950e6c51cb3b5",
+    "v10m": "34ebf792adc33dee5492be78473233bc6bd93765ee5e035f2be460bb5c84491d",
+    "v10n": "424d95ae2a04c52f003ed1366623df1a2e693deae462b6495e84d36e462c32e9",
+    "v10s": "6bd663f0998d6d2cfc1f5e8c468d6a544b096f5c0d4c44267edf5b28adfd1f20",
+    "xm": "409ba83f53aa5c36538db6dc76db9f2338dff27ca83484200e3eb2df82eea33b",
+    "xnano": "8521a36da24a9a5eb734b84923e16f9a9b4643bd55f8be0a0b660a9a5b8d8e89",
+    "xs": "acb0a71e913326522c0d06d2abbfea9007c25f8bad7c103d43f14c39e8aa125c",
+    "xtiny": "965b0482cbd80551b6b88ca31d3d4bcf0c88cc6015ab22cf5b85eae13ab052a5",
+    "ytiny": "018c66c71e78380ed3aabeb5cb13b9169fa89e8c0195bf2ac29231dadba3b738"
+  }
+}

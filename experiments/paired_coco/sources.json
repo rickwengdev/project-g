@@ -1,0 +1,87 @@
+{
+  "data": {
+    "coco": {
+      "md5": "f4bbac642086de4f52a3fdda2de5fa2c",
+      "size": 252907541,
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/annotations/annotations_trainval2017.zip"
+    },
+    "images": {
+      "md5": "442b8da7639aecaf257c1dceb8ba8c80",
+      "size": 815585330,
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip"
+    },
+    "rem": {
+      "listed_license": "cc-by-4.0",
+      "sha256": "a8064d71f6f4a9eb365c4e10f11772743829eac1eb32031d8b4038e2ce5d8f26",
+      "size": 10410664,
+      "url": "https://huggingface.co/datasets/kdexd/coco-rem/resolve/87e991af381412ae4b6fff5f017172d9fd206813/instances_valrem.json.zip"
+    },
+    "sama": {
+      "md5": "4d97178f9d2fc5f8ce498fc2bcc15480",
+      "size": 5744782,
+      "url": "https://sama-documentation-assets.s3.amazonaws.com/sama-coco/sama-coco-val.zip"
+    }
+  },
+  "models": {
+    "rt18": {
+      "listed_license": null,
+      "sha256": "11843b02455cc24009aed24d4c40db721b1093be5ccd6bbe7b9c441abb1d0558",
+      "size": 82572357,
+      "url": "https://huggingface.co/onnx-community/rtdetr_r18vd/resolve/f2bee7444f4c29003df7e9ef07c4c1c6632eca6f/onnx/model.onnx"
+    },
+    "rt34": {
+      "listed_license": null,
+      "sha256": "dae61195a44fbd0a68a1d80afa43fac057b24ac14affdcb93c9c615ef99cb119",
+      "size": 128224503,
+      "url": "https://huggingface.co/onnx-community/rtdetr_r34vd/resolve/39f1800a8db5bc1dd0d91423721c282f8b7878f5/onnx/model.onnx"
+    },
+    "v10m": {
+      "listed_license": "agpl-3.0",
+      "sha256": "89b526498a6d55f869a6ab52e3a2eb20ad45b3711c1f7de3dd9ca0b399dfd6d7",
+      "size": 61659339,
+      "url": "https://huggingface.co/onnx-community/yolov10m/resolve/ccbc5b387ba1bf7352fdd75c6fc2fec4220d6486/onnx/model.onnx"
+    },
+    "v10n": {
+      "listed_license": "agpl-3.0",
+      "sha256": "a77dd863933f184a19e84361c64b788228a7c7dacc2c78939239a96ad3efca3b",
+      "size": 9386116,
+      "url": "https://huggingface.co/onnx-community/yolov10n/resolve/57657320425ee34056408a57ad9d29c4d4815bd8/onnx/model.onnx"
+    },
+    "v10s": {
+      "listed_license": "agpl-3.0",
+      "sha256": "e2df1b4f5190e1ab4b7305181b2a80eb84ed7cc36d11aee0318781e91b0ad0b8",
+      "size": 29187904,
+      "url": "https://huggingface.co/onnx-community/yolov10s/resolve/7485ebdc9f6c8ffe6396a5b1ae02c09ac173be0c/onnx/model.onnx"
+    },
+    "xm": {
+      "listed_license": "apache-2.0",
+      "sha256": "21ff6cfdeb53b013bac2249599e55f00bff3cfdfdab37ed7a4620818c1d15b3f",
+      "size": 101259744,
+      "url": "https://huggingface.co/Heliosoph/yolox-onnx/resolve/9206d80cbad9ed54986edeff8d7457eb5333882a/yolox_m.onnx"
+    },
+    "xnano": {
+      "listed_license": "apache-2.0",
+      "sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+      "size": 3659407,
+      "url": "https://huggingface.co/Heliosoph/yolox-onnx/resolve/9206d80cbad9ed54986edeff8d7457eb5333882a/yolox_nano.onnx"
+    },
+    "xs": {
+      "listed_license": "apache-2.0",
+      "sha256": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+      "size": 35858002,
+      "url": "https://huggingface.co/Heliosoph/yolox-onnx/resolve/9206d80cbad9ed54986edeff8d7457eb5333882a/yolox_s.onnx"
+    },
+    "xtiny": {
+      "listed_license": "apache-2.0",
+      "sha256": "427cc366d34e27ff7a03e2899b5e3671425c262ea2291f88bb942bc1cc70b0f7",
+      "size": 20219662,
+      "url": "https://huggingface.co/Heliosoph/yolox-onnx/resolve/9206d80cbad9ed54986edeff8d7457eb5333882a/yolox_tiny.onnx"
+    },
+    "ytiny": {
+      "listed_license": "apache-2.0",
+      "sha256": "0dbdd37573fb6b6ed836aa980ab729c81b659deec900799f37b6a09a57762e88",
+      "size": 26227993,
+      "url": "https://huggingface.co/Xenova/yolos-tiny/resolve/4c9a10a995f309a4183e74e0f5e9963418e7462d/onnx/model.onnx"
+    }
+  }
+}
