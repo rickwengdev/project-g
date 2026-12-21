@@ -1,7 +1,7 @@
 ---
 title: Project G 研究筆記總索引
 updated: 2026-12-21
-head_commit: 72c6043
+head_commit: f43aa93
 language: zh-Hant
 audience: [human, ai-agent]
 parts:
@@ -75,8 +75,33 @@ conventions:
 | universal_delta | 共用 δ 能否同時改善各情境 | WIDER 26 份全升（座標版 Hard AP75 +2.662），外部零標註主判定兩批都失敗 | 封存，只當基線 | 05 |
 
 **狀態更正（分冊中可能已過時）：**
-- 04 分冊寫 finalset 的 3,827 張與 1,640 張「封存」。這兩批**已在 universal_delta 的外部初測與複驗打開使用**（`reports/universal_delta/face/outside/primary.json`、`confirm.json`），之後不能再當盲測資料。cohorts 的 1,248 張保留集據分冊記載仍是封存狀態，使用前先核對其鎖檔。
+- 04 分冊寫 finalset 的 3,827 張與 1,640 張「封存」。這兩批**已在 universal_delta 的外部初測與複驗打開使用**（`reports/universal_delta/face/outside/primary.json`、`confirm.json`），之後不能再當盲測資料。
+- 03、04 分冊寫 cohorts 的 1,248 張保留集「封存」，並把 cert／intrinsic 的保留集確認列為未完成。**這批已在 `234f6c3` 打開並評分**（`reports/selective/reserve/evaluation.json`）：cert、field、real、synthetic、photographic、contrast_field、contrast_real 七組方案全部 `pass: false`。專案目前**沒有任何未開封的人臉評估資料**，詳見第 2.1 節。
 - 04 分冊把「共同標註排名界限演算法」列為未完成。**單軸版本已經實作**：`experiments/universal_delta/ranking/`（事件掃描、有理數頂點、52 組實例上下界一致），見 05 分冊 E.1 §6。多參數版本仍未完成。
+
+### 2.1　資料開封總表
+
+「已開」表示評分結果已經看過，之後只能當開發或描述性資料，不能再宣稱盲測。開封 commit 是第一次寫入該批評分結果的提交；標「見分冊」者沒有逐一追到提交。
+
+| 資料 | 規模 | 用途 | 狀態 | 開封 commit／證據 |
+|---|---|---|---|---|
+| WIDER FACE val | 3,226 張；Easy/Medium/Hard 有效臉 7,211／13,319／31,958 | 所有偵測研究的開發集 | 已開，反覆使用 | 整個專案 |
+| WIDER FACE train 子集 | 2,048 張全域對照；前 320 張校準（224 擬合＋96 選增益）；160＋160 偏差預測；frontier dev 1,024 張 | 擬合與校準 | 訓練側，非評估資料 | 04 §1、§3；05 E.8 |
+| direction／robust 外部面板 | UFDD 1,024 張；Open Images V5 val 600 有臉＋600 無臉；探索版 OI 512＋512 | 方向修正與排序的盲測 | 已開 | direction 報告 `2fee43c`、robust 報告 `df77131`（02 分冊） |
+| budget24 外部面板 | UFDD 512 張（281 無臉）；OI 256 有臉＋256 無臉 | 24G 預算盲測 | 已開 | `feacb65`（01 §7） |
+| l4 面板 | UFDD 512、OI 512、FDDB 256；確認另 768 張 | 單來源遷移盲測與確認 | 已開 | `70d90ca`（02 分冊 L4） |
+| adapt 四面板 | UFDD、OI、FDDB、Make ML 口罩各 256 張，共 1,024 張 | 純權重自適應盲測 | 已開 | `f4ce0cf`（03 §1、§7） |
+| cohorts 主集 | 2,816 張，五來源 ufdd／fddb／mask／oi／dark | selective 三臂主測 | 已開 | 見 04 §7 |
+| cohorts 保留集（reserve） | 1,248 張、3,723 框；ufdd 128、fddb 256、mask 96、oi 512、dark 256 | cert／intrinsic 等七組方案的一次性確認 | **已開，全部未通過** | `234f6c3`，`reports/selective/reserve/evaluation.json` |
+| finalset 初測（primary） | 3,827 張：AFW 143、PASCAL-Faces 593、Medical Mask 2,950、Open Images 141 | universal_delta 外部主判定 | 已開，未通過 | `3baad13`，`reports/universal_delta/face/outside/primary.json` |
+| finalset 複驗（confirm） | 1,640 張：AFW 61、PASCAL-Faces 254、Medical Mask 1,266、Open Images 59 | 外部複驗、16／64 張少量標註研究 | 已開，未通過 | `a964a03`，`.../outside/confirm.json` |
+| AFW／PASCAL-Faces 新舊兩版標註 | 與 finalset 同批照片 | 真實標註修訂下的排名翻轉（描述性） | 已開 | `reports/universal_delta/ranking/revision.json`；兩版來自同一修訂研究，不是兩個獨立標註團隊 |
+| ImageNet-V2 MatchedFrequency | 10,000 張 | 1,000 類內部裁切確認 | 已開 | `0475d13` 鎖定（05 E.2「五」） |
+| CIFAR-10／10.1／100、STL-10、Oxford Pets、EuroSAT、DTD、RESISC45 | STL-10 等五來源各三輪、每類十張標註；CIFAR 為較早觀測 | 低標註分類 | 已開 | 05 E.2「五」 |
+| UCR／UEA 時間序列 | 35＋5＋20＋24 個任務 | 結構剪枝 | 已開 | 05 E.2「四」 |
+| COCO 重標（COCO-ReM、Sama-COCO、LVIS 等） | 未定 | 下一步的可行性檢查 | **從未使用**，授權與覆蓋範圍待查 | — |
+
+因為已經沒有未開封的人臉資料，任何新的確認性主張都必須使用新取得的資料，並先凍結計畫。
 
 ## 3　跨線結論（有報告支持）
 
@@ -123,6 +148,33 @@ $$
 
 **統計慣例**：以 61 個 WIDER 事件類別（或外部資料的場景）做配對重抽，通常 4,000 次，保留各模型的分數分桶。家族先在內部平均，再讓各家族同權。多重比較用單側 Bonferroni；同時區間取同一對模型各條件差值的最大絕對中心化偏差。
 
+### 4.1　全域記號表（跨分冊的多義記號）
+
+各分冊的記號沿用原報告，同一符號在不同地方意義不同。引用時先確認是哪一節。
+
+| 記號 | 意義與出處 |
+|---|---|
+| $d$ | ① 共用修正的位移向量（05 E.1 全節）；② Jaccard 距離 $d=1-J$（03 §2） |
+| $\delta$、$d^*$ | ① universal δ：$\max_d\min_s q_s(d)$ 的解（05 E.1 §2）；② selective δ 求解器 $\delta^*=(1-\rho/s)_+H^{-1}g$，$s=\sqrt{g^\top H^{-1}g}$（03 §11）；③ 更新決策中「足夠收益」的門檻，數值未定（04 §2） |
+| $\Delta$ | ① 概率單純形（05 E.1 §2）；② 差值，例如 $\Delta(\pi)=M(B,\pi)-M(A,\pi)$（04 §2）；③ ΔAP 表頭 |
+| $\rho$ | ① 共同偏差半徑，$\|e\|_{M^{-1}}\le\rho$（05 E.1 §3）；② selective δ 的收縮半徑（03 §11）；③ selective 的 theta 矩陣第五欄 rho，分數項（04 名詞表、§3）；④ CVRM 的 $\rho=0.075$（05 E.9） |
+| $\alpha$ | ① 對偶權重 $\alpha\in\Delta$（05 E.1 §2）；② 顯著水準，例如 $\alpha=0.05$（05 E.1 §7，和①同一頁）；③ Colab guard 的分層插值係數 $\alpha_g$（01 §8） |
+| $M$ | ① 範數矩陣，$M\succ0$（05 E.1 §3）；② 評估指標 $M(\cdot,\pi)$（04 §2）。本頁第 4 節兩者都出現 |
+| $A$、$B$ | ① 原方法與候選更新（04 §2）；② $B$ 為四維中位數區間 $\prod_j[z_{(k),j},z_{(n+1-k),j}]$（05 E.1 §7）；③ 框面積（05 E.1 §6）；④ CVRM 目標區塊的兩折（05 E.9） |
+| $\pi$、$\Pi$ | 評分用的標註規則，與實際資料支持的規則集合（04 §2） |
+| $s$ | ① 情境索引（05 E.1）；② $s=\sqrt{g^\top H^{-1}g}$（03 §11）；③ 分數 |
+| $g_s$、$H_s$、$q_s$ | 情境 $s$ 的梯度、阻尼曲率、局部二次收益（05 E.1 §1） |
+| $a$、$b$（CVRM） | 兩份 CVRM 文件相反：混合與回歸筆記中 $a$ 是斜率、$b$ 是截距，CVRM 報告相反（05 E.10） |
+
+### 4.2　容易誤讀的口徑
+
+- **外部主判定的「四個對照、八項檢驗」**：四個對照是 `worst4−base`、`worst4−constant4`、`folded−base`、`worst_affine−affine4`，在初測和複驗各做一次，共八項，用單側 $0.05/8$。每個對照要同時滿足三件事才算通過：四個資料來源的 AP75 方向全正、校正後的整體下界大於零、AP50 平均退步不超過 0.1 點。兩批資料的四個對照全部 `pass: false`（`experiments/universal_delta/face/external.json`、`reports/universal_delta/face/outside/primary.json`）。
+- **`delta-folded`／舊權重版用哪個解**：把多情境（minimax）解投影後寫入既有讀出權重。依據是 `outside_plan.json` 寫明投影平均解「使用與舊 minimax 相同的讀出基底」；WIDER 表中「多情境解寫入既有權重」的 Hard AP75 44.764，加 0.166 正好等於座標版的 44.930。「平均解寫入既有權重」（44.791）就是外部後續中的投影平均（average）。
+- **0.166 與 0.164**：README 的「固定原始 NMS 名單後相對畫布修正少 0.166」是固定 NMS 保留名單時的比較；真正重跑 NMS 補回 0.002，所以表上兩列相差 44.928 − 44.764 = 0.164。兩個數字都對，比較條件不同。
+- **原比例與實際比例**（04 §1）：原比例沿用原始程式的座標轉回比例；實際比例對寬、高各自使用取整後實際的縮放比例。兩者 Hard AP75 相差約 0.14 點。
+- **同時帶**（05 E.2「三」）：對完整位移曲線做 61 個事件類別的配對重抽，取 sup-norm 百分位，四條曲線再做 Bonferroni；在零處反演，得到「首次失去正領先」的位移界限（`reports/universal_delta/ranking/simultaneous.json`）。
+- **兩種 Hard AP75 基準不能直接比**：49.875／50.016 是 YOLOv7 640 單一模型（04 §1）；42.268 是 26 份權重先家族內平均、再家族同權的平均（05 E.2）。
+
 ## 5　本次 session（2026-12-21）新增的結果與判斷
 
 ### 5.1　座標版的外部後續（已完成，描述性）
@@ -164,7 +216,7 @@ $$
 
 - 外部照片不送往 Colab；本機 Core ML 推論，遠端只用公開 WIDER。
 - 不重設或覆寫既有鎖（`*_lock.json`、`freeze.json`、`.ok` 標記）；補充分析不得改寫主檢驗結論。
-- 已打開的資料（WIDER val、finalset 初測與複驗、cohorts 主集）不能再當盲測宣稱。
+- 第 2.1 節所有標「已開」的資料都不能再當盲測宣稱；目前沒有任何未開封的人臉評估資料。
 - 26 份權重不等於 26 次獨立訓練；以家族為獨立單位。
 - 原始圖片、個別臉部標註、身分資料、名單、Colab 憑證都不進 repo（`data/`、`models/`、`private/` 已 gitignore）。
 - 不宣稱：全面超越 SOTA、純權重或無標註方法、通用 L4 算子、官方隱藏測試成績。
@@ -178,7 +230,6 @@ $$
 | 同圖雙標註協定（非封存開發樣本上盲標） | 04 分冊 §2 表格第 1 項 | 高 |
 | 主動補標策略與基線比較 | 04 分冊 §2 | 中 |
 | 跨架構偏差預測在獨立影像上驗證 | `reports/selective/explore/transfer/forecast.json` | 中 |
-| cert / intrinsic 證書在 reserve 保留集做一次性 AP 確認 | 03 分冊 §8、§12 | 低 |
 | heavy 公開複驗包執行 | 04 分冊 §5 | 低 |
 | colab clean01 從零訓練（24/112 輪） | `reports/selective/scratch/clean01.json` | 暫停 |
 | retrain 學生真實訓練 | 03 分冊 §14 | 暫停 |
@@ -187,4 +238,4 @@ $$
 
 ## 8　維護方式
 
-新增實驗時，在對應分冊加一小節：問題、公式、數據（逐字）、結論與限制、想法、來源。狀態有變就同步更新本頁第 2、5、7 節與檔頭的 `updated`、`head_commit`。分冊之間記號若有衝突，例如 CVRM 兩份文件中 $a$、$b$ 的意義相反，就在小節裡註明。
+新增實驗時，在對應分冊加一小節：問題、公式、數據（逐字）、結論與限制、想法、來源。狀態有變就同步更新本頁第 2、2.1、5、7 節與檔頭的 `updated`、`head_commit`。分冊之間記號若有衝突，例如 CVRM 兩份文件中 $a$、$b$ 的意義相反，就在小節裡註明。
