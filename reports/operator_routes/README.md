@@ -107,3 +107,9 @@
 4. 兩條沒被獨立反駁的路線（`prior_damping`、`noise_metric`）結論都是「範圍窄或沒有用」，誤判成正面結果的風險低，但數字仍未經第二人檢查。
 
 各路線的原始結果在 `reports/operator_routes/<路線>/result.json`，凍結紀錄在同目錄的 `freeze.json`。人臉框校準效果的拆解另見 `reports/box_convention/README.md`。
+
+## 2026-12-23 整合補充
+
+- [追加消融與隔離重跑](pruning_ablation/README.md)顯示，校準樣本量會改變教師蒸餾相對帶截距最小平方的結果。
+- [機制式估計](../mech_estimate/README.md)在確認文字上通過第一道檢驗，但未通過第二道。少量實測提示的修正效果和完全不用實測的閉式預測應分開判讀。
+- [總結與驗算方式](../RESEARCH_STATUS_ZH.md)彙整應用、框畫法、COCO 評測與算子研究。

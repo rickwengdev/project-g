@@ -1,0 +1,42 @@
+{
+  "python": "3.12.15",
+  "torch": "2.16.0",
+  "numpy": "2.2.6",
+  "base_commit": "3662723",
+  "scope": "Isolated working copy, same task data and CPU. Exact comparison after dropping wall time only. No new independent observations.",
+  "results": {
+    "demo": {
+      "raw": "126120a5688593903fd908b8ecf51f983f1521bbfd82301ce4db1e8f55e8a262",
+      "original_statistics": "40e6af09eff03aefc871cdd78c8136eb7f7a55e5043d3ce9cfac23ac31b06f87",
+      "rerun_statistics": "40e6af09eff03aefc871cdd78c8136eb7f7a55e5043d3ce9cfac23ac31b06f87",
+      "original_seconds": 140.75084900856018,
+      "rerun_seconds": 120.21508312225342,
+      "tasks": 4,
+      "seeds": 3,
+      "compared": [
+        "mixers",
+        "per_task_mixers",
+        "repair",
+        "seeds",
+        "tasks",
+        "vote_mixed",
+        "vote_same"
+      ]
+    },
+    "ablation": {
+      "raw": "a90171cbe8d0610289291757e3ad1ea261c1a9e4ef2f38405e1b1ea2c53ad16d",
+      "original_statistics": "df50d7ea4665087cf227c8253e5a54ef61d1f6eae58b054ef5ef80dbdff348ce",
+      "rerun_statistics": "df50d7ea4665087cf227c8253e5a54ef61d1f6eae58b054ef5ef80dbdff348ce",
+      "original_seconds": 282.2206292152405,
+      "rerun_seconds": 222.1356132030487,
+      "tasks": 24,
+      "seeds": 2,
+      "compared": [
+        "curve",
+        "rows",
+        "seeds",
+        "tasks"
+      ]
+    }
+  }
+}

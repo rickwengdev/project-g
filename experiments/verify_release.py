@@ -157,6 +157,24 @@ def routes():
 
 def sweep():
     p = ROUTES / "pruning_ablation"
+    for k, record in read(p / "replay.json")["results"].items():
+        filename = p / (k + "_result.json")
+        assert digest(filename) == record["raw"]
+        data = read(filename)
+        assert data.pop("seconds") == record["original_seconds"]
+        value = json.dumps(
+            data,
+            sort_keys=True,
+            separators=(",", ":"),
+            ensure_ascii=False,
+            allow_nan=False,
+        ).encode()
+        assert (
+            hashlib.sha256(value).hexdigest()
+            == record["original_statistics"]
+            == record["rerun_statistics"]
+        )
+        assert sorted(data) == record["compared"]
     data = read(p / "ablation_result.json")
     groups = defaultdict(list)
     for row in data["rows"]:

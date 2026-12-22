@@ -26,3 +26,7 @@
 python3 experiments/operator_routes/pruning_ablation/ablation.py
 python3 experiments/operator_routes/pruning_ablation/demo.py
 ```
+
+## 隔離重跑
+
+公開版腳本在單獨目錄使用相同快取重跑。24 任務的 384 筆結果與曲線，以及四任務示範的修復、分類和投票數值都逐項一致。只有執行秒數不同。[重跑雜湊與版本](replay.json)列出比較欄位。示範程式在驗證損失轉成純量時收到 PyTorch 的梯度警告，該純量僅用於選取步數，沒有用來反向傳播。這次重跑驗證重現性，沒有增加獨立樣本。

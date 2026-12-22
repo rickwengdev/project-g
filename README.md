@@ -2,6 +2,17 @@
 
 [研究筆記總索引](research_notes/notebook/README.md)：所有研究線的公式、數據、結論與未完成事項，供人與 AI 接手。
 
+## 2026-12-23 研究整合
+
+[中文研究總結](reports/RESEARCH_STATUS_ZH.md) · [COCO 評測與消融](reports/paired_coco/README.md) · [第三套標註驗證](reports/paired_coco/triangle/README.md) · [算子與剪枝稽核](reports/operator_routes/README.md) · [GPT-2 機制式估計](reports/mech_estimate/README.md)
+
+- **人臉定位**　WIDER 的 26 份權重在座標校準後 Hard AP75 平均提高 2.662 點，對原圖四參數基準只高 0.013 點，區間跨零。兩批外部零目標標註檢驗均未通過。
+- **標註偏差**　原 COCO 與 Sama 間有 3/10 個小更新重現勝負翻轉，0/10 達到實質門檻。在 118,287 張不同影像的標註上，以第三套標註檢驗中點，12 個差值有 10 個下界達標，未達全面改善條件。
+- **剪枝修復**　對照組補上截距後，原先 +0.238 點變成 −0.029 點。另有 [384 筆剪枝與校準量消融](reports/operator_routes/pruning_ablation/README.md)。
+- **機制式估計**　GPT-2 的誤差定位通過第一道檢驗，閉式修正未達第二道門檻。以上研究均未更改應用的預設行為。
+
+下載[離線互動報告](reports/paired_coco/index.html)即可在本機檢查逐對結果。從儲存庫根目錄執行 `python3 -B experiments/verify_release.py` 可用 NumPy 重算主要表格與判定，不需要照片或模型。
+
 ## 共用 δ 與可驗證的拒絕條件
 
 [中文研究總結](reports/universal_delta/README.md)　[離線互動報告](reports/universal_delta/index.html)　[數學推導](reports/universal_delta/theory.md)　[程式與重現](experiments/universal_delta/README.md)
