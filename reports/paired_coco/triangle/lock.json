@@ -1,0 +1,11 @@
+{
+  "files": {
+    "acquire.py": "4cbf518d29daf679c2cea799fe77fbd97483339af28d3c8e7ac80bfd45c9d998",
+    "archives.json": "42a28b9b92fa897dcb78379c4b20e4917ca6302e20ef3c2c2ad7724c05a9cfa7",
+    "measure.py": "fbd95283fa13dd360f91759cfdad0a8e4625eac6c29054d935d65ed872b8c004",
+    "plan.json": "569ca6ad7ec6a301fdbc22cffbaf2969cbd46acc0e361cf02fff8e6b40478b76",
+    "stats.py": "30d15fc5d6bce65a8882f8d99c41fb39248c4851affb02aa2230f5a7d4175885"
+  },
+  "prior": "6bb7eddd29f128930eabfa41beb7a73fcd01f22e14463e3035d789f035519bb2",
+  "status": "Planned after val2017 label sensitivity study, before the new train-label analysis. Internal lock only."
+}

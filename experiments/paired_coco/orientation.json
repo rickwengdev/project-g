@@ -1,0 +1,8 @@
+{
+ "scope": "Diagnostic after viewing the primary and two-order decomposition. Fixed stock models and A/B again. No training, label selection by model output, or new main endpoint.",
+ "direction": "Among the same unambiguous COCO pairs require original U, revised V and its mirror 2U-V in raw xywh to have strictly positive sides and lie wholly inside the image. This fixes both absolute edge displacements and which objects move, keeping the comparison symmetric with respect to direction and the image boundary. Apply to that subset on the original annotation base, preserving all other entries, order, class and flags. Test V, 2U-V, and halfway (U+V)/2. For 64 random sign trials choose V or 2U-V equiprobably per object. The sign assignment is shared by all stock detectors. Absolute displacement is fixed, not IoU. No p-value or causal interpretation.",
+ "common": "On a separate support require U-Sama, U-ReM and Sama-ReM to be mutual single matches at the locked threshold in a consistent triangle. Use in-frame boxes. Report stock AP75 using the same original inventory with matched coordinates set to Sama, ReM or their raw edge midpoint. Report per-object cosine and acute fraction of the two nonzero edge displacement vectors normalized by original width/height. Since both subtract the same U, omit any independence or inter-rater reliability interpretation.",
+ "validation": "Compare AP75 for all ten stock detectors, 80 fixed classes. Keep both panels separate, also report equal-panel averages. Cross-check COCO API category AP for all deterministic counterfactuals on YOLOX-Nano and RT-DETR R34. No other tuning.",
+ "seed": 621747,
+ "draws": 64
+}

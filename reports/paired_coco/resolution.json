@@ -1,0 +1,258 @@
+{
+  "direction": "Sign of the original COCO gap",
+  "extra": "4c70da8e3c1f74085aa4a3608e915e332c9be6e4c161fd398d216d81c1225297",
+  "groups": {
+    "across": {
+      "allowed": 2,
+      "best_replicated_margin": null,
+      "max_halfwidth": 3.1223647850923797,
+      "median_halfwidth": 2.3138894370538394,
+      "min_halfwidth": 1.5659488682741598,
+      "pairs": [
+        {
+          "direction_allowed": [],
+          "key": "v10n stock - xnano stock",
+          "observed_margin": null
+        },
+        {
+          "direction_allowed": [],
+          "key": "ytiny stock - xtiny stock",
+          "observed_margin": null
+        },
+        {
+          "direction_allowed": [],
+          "key": "v10s stock - xs stock",
+          "observed_margin": null
+        },
+        {
+          "direction_allowed": [],
+          "key": "v10m stock - xm stock",
+          "observed_margin": null
+        },
+        {
+          "direction_allowed": [
+            -1,
+            1
+          ],
+          "key": "v10s stock - rt18 stock",
+          "observed_margin": null
+        },
+        {
+          "direction_allowed": [],
+          "key": "v10m stock - rt34 stock",
+          "observed_margin": null
+        },
+        {
+          "direction_allowed": [],
+          "key": "xs stock - rt18 stock",
+          "observed_margin": null
+        },
+        {
+          "direction_allowed": [
+            -1,
+            1
+          ],
+          "key": "xm stock - rt34 stock",
+          "observed_margin": null
+        },
+        {
+          "direction_allowed": [],
+          "key": "v10n stock - ytiny stock",
+          "observed_margin": null
+        },
+        {
+          "direction_allowed": [],
+          "key": "rt18 stock - ytiny stock",
+          "observed_margin": null
+        }
+      ]
+    },
+    "within": {
+      "allowed": 7,
+      "best_replicated_margin": 0.01921682002421221,
+      "max_halfwidth": 0.8913891616700753,
+      "median_halfwidth": 0.2020661330260504,
+      "min_halfwidth": 0.09059667278571382,
+      "pairs": [
+        {
+          "direction_allowed": [
+            1
+          ],
+          "key": "xnano update - xnano stock",
+          "observed_margin": null
+        },
+        {
+          "direction_allowed": [
+            1
+          ],
+          "key": "xtiny update - xtiny stock",
+          "observed_margin": null
+        },
+        {
+          "direction_allowed": [
+            1
+          ],
+          "key": "xs update - xs stock",
+          "observed_margin": null
+        },
+        {
+          "direction_allowed": [],
+          "key": "xm update - xm stock",
+          "observed_margin": null
+        },
+        {
+          "direction_allowed": [
+            -1
+          ],
+          "key": "v10n update - v10n stock",
+          "observed_margin": 0.01921682002421221
+        },
+        {
+          "direction_allowed": [
+            1
+          ],
+          "key": "v10s update - v10s stock",
+          "observed_margin": null
+        },
+        {
+          "direction_allowed": [],
+          "key": "v10m update - v10m stock",
+          "observed_margin": null
+        },
+        {
+          "direction_allowed": [
+            1
+          ],
+          "key": "rt18 update - rt18 stock",
+          "observed_margin": 0.0013309411636299728
+        },
+        {
+          "direction_allowed": [],
+          "key": "rt34 update - rt34 stock",
+          "observed_margin": null
+        },
+        {
+          "direction_allowed": [
+            -1,
+            1
+          ],
+          "key": "ytiny update - ytiny stock",
+          "observed_margin": 0.002366782656253008
+        }
+      ]
+    }
+  },
+  "main": "e94514416b62ff88aebe864b9e1cbeab2d3367d4c7a5f8de8dbadde02fc7e1e1",
+  "role": "After unsealing. Local feasibility within the simultaneous bands for one pair at a time. Different true magnitudes allowed by panel, sign assignment held fixed. No probability, equivalence test or simultaneous feasibility across pairs.",
+  "sensitivity": {
+    "rem": {
+      "across": {
+        "by_class": {
+          "median_width": 4.832871555158606,
+          "stable_both": 7,
+          "stable_by_split": [
+            8,
+            7
+          ]
+        },
+        "global": {
+          "median_width": 0.8905867195472499,
+          "stable_both": 10,
+          "stable_by_split": [
+            10,
+            10
+          ]
+        },
+        "independent": {
+          "median_width": 9.844795768746039,
+          "stable_both": 6,
+          "stable_by_split": [
+            6,
+            6
+          ]
+        }
+      },
+      "within": {
+        "by_class": {
+          "median_width": 1.0465486073432362,
+          "stable_both": 0,
+          "stable_by_split": [
+            0,
+            0
+          ]
+        },
+        "global": {
+          "median_width": 0.18529912058441406,
+          "stable_both": 0,
+          "stable_by_split": [
+            0,
+            0
+          ]
+        },
+        "independent": {
+          "median_width": 9.68482078429465,
+          "stable_both": 0,
+          "stable_by_split": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "sama": {
+      "across": {
+        "by_class": {
+          "median_width": 4.925586721075069,
+          "stable_both": 7,
+          "stable_by_split": [
+            8,
+            7
+          ]
+        },
+        "global": {
+          "median_width": 0.8551106084933107,
+          "stable_both": 9,
+          "stable_by_split": [
+            9,
+            10
+          ]
+        },
+        "independent": {
+          "median_width": 10.449095933649975,
+          "stable_both": 6,
+          "stable_by_split": [
+            6,
+            6
+          ]
+        }
+      },
+      "within": {
+        "by_class": {
+          "median_width": 0.9651644692301444,
+          "stable_both": 0,
+          "stable_by_split": [
+            0,
+            0
+          ]
+        },
+        "global": {
+          "median_width": 0.19414999402047894,
+          "stable_both": 0,
+          "stable_by_split": [
+            1,
+            0
+          ]
+        },
+        "independent": {
+          "median_width": 10.126924596574726,
+          "stable_both": 0,
+          "stable_by_split": [
+            0,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "threshold": 0.1
+}

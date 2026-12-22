@@ -1,0 +1,17 @@
+{
+  "coco": {
+    "sha256": "113a836d90195ee1f884e704da6304dfaaecff1f023f49b6ca93c4aaae470268",
+    "size": 252907541,
+    "url": "https://s3.amazonaws.com/images.cocodataset.org/annotations/annotations_trainval2017.zip"
+  },
+  "sama": {
+    "etag": "bf3a639bc762cf484e0f7e40acc156ed-9",
+    "size": 154437504,
+    "url": "https://sama-documentation-assets.s3.amazonaws.com/sama-coco/sama-coco-train.zip"
+  },
+  "rem": {
+    "sha256": "557dd46e93668aec8283c3873c9ec040d14ee4d03fff4e6943459ee8557e5a37",
+    "size": 253819886,
+    "url": "https://huggingface.co/datasets/kdexd/coco-rem/resolve/87e991af381412ae4b6fff5f017172d9fd206813/instances_trainrem.json.zip"
+  }
+}

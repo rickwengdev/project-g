@@ -1,0 +1,14 @@
+{
+  "bounds": "4c70da8e3c1f74085aa4a3608e915e332c9be6e4c161fd398d216d81c1225297",
+  "bytes": 8869013,
+  "code": "45bde309d161037318004c4846812e9dd6e0b4839271703488c69546844c5edf",
+  "extra": "b28a34fdffb917b59767fd04f5e1c32b4230400d59abd0fac22a8f4e968c5c10",
+  "formats": {
+    "evaluation": "AP50, AP75 by observed + 2000 paired reweights. Expand is observed only.",
+    "finite": "16 common coordinate choices x 80 class AP75 values, stock and update.",
+    "followup": "UV paired AP and per-class observations. Replay is global, class, 64 permutations."
+  },
+  "main": "e94514416b62ff88aebe864b9e1cbeab2d3367d4c7a5f8de8dbadde02fc7e1e1",
+  "role": "Fixed-model aggregate paired draws, reverse-cell diagnostics and finite-policy class AP. No image-level arrays, labels or model files.",
+  "sha256": "15a3526fe6053feef4f79e30b6dcc6b1ebb7da5f0609b5221e567b4238adffc1"
+}
