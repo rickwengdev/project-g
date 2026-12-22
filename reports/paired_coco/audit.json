@@ -1,0 +1,28 @@
+{
+  "checked": {
+    "boxes": 2523609,
+    "calls": 50000,
+    "compared_class_AP": 16320,
+    "hypotheses": 20,
+    "images_per_model": {
+      "rt18": 5000,
+      "rt34": 5000,
+      "v10m": 5000,
+      "v10n": 5000,
+      "v10s": 5000,
+      "xm": 5000,
+      "xnano": 5000,
+      "xs": 5000,
+      "xtiny": 5000,
+      "ytiny": 5000
+    },
+    "official_max_abs_pp": 1.4210854715202004e-14,
+    "runtime": {
+      "coreml": 10
+    },
+    "verified_pair_curves": 80
+  },
+  "extra": "4c70da8e3c1f74085aa4a3608e915e332c9be6e4c161fd398d216d81c1225297",
+  "main": "e94514416b62ff88aebe864b9e1cbeab2d3367d4c7a5f8de8dbadde02fc7e1e1",
+  "program": "b47a50bb7811b87e927642d54b94e3728b725cb1595ea8340d7925034ed651b2"
+}
