@@ -7,6 +7,11 @@ from .protocol import COCO_IDS
 
 
 class TestMetric(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        # Fresh checkouts have no local data directory for the C++ test build.
+        metric.DATA.mkdir(parents=True, exist_ok=True)
+
     def test_crowd_priority_and_duplicate(self):
         q = np.array([[0, 0, 20, 20, 1, 1], [0, 0, 12, 10, 1, 0]], "d")
         p = np.array(
