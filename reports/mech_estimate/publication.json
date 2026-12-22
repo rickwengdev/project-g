@@ -1,0 +1,5 @@
+{
+  "original_data_py": "855d53c00bfb10f5f912233eefb2b780eb8155a5c39a4f1fcc275b5e6afb1694",
+  "public_data_py": "2e6d6c860e7a839d6861d615e09549034d7e1db36829c5cbbf18e7b5dad4deab",
+  "edits": "One location constant only. The frozen local lookup for probe rows used to exclude prior text is relocated to data/mech_estimate/probe_archive. blocks.json includes the frozen indices and is read first. No original probe rows included. Neither freeze file was rewritten."
+}

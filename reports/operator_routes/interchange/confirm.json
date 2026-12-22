@@ -1,0 +1,429 @@
+{
+ "plan": "d5360d418fdb49e3a4087a6ebb4da710c1da7534b5fe1342e4d89e853079c279",
+ "networks": 1100,
+ "macro": {
+  "equal": 69.18488408220436,
+  "cross": 69.7944782357063,
+  "attention": 68.62117241196215,
+  "conv": 70.47629821145769,
+  "none": 69.81613019581863
+ },
+ "mixer_F": 6.031917553697494,
+ "mixer_p": 0.00014481129920543385,
+ "relabel_p": 4.999750012499375e-05,
+ "macro_arms": {
+  "single": 69.57859262742983,
+  "vote_same": 71.06231603295262,
+  "vote_mixed": 71.3816161766914,
+  "soft_same": 71.5175309709182,
+  "soft_mixed": 71.97040394817013,
+  "vote_best_single": 71.9644511098145
+ },
+ "primary_vote_mixed_minus_same": {
+  "mean": 0.3193001437387737,
+  "ci95": [
+   0.09945387090501766,
+   0.5273837214762898
+  ],
+  "wins": 35,
+  "losses": 8,
+  "sign_p": 4.1934157934520044e-05
+ },
+ "soft_mixed_minus_same": {
+  "mean": 0.45287297725191417,
+  "ci95": [
+   0.20251619404720636,
+   0.6930668627678082
+  ],
+  "wins": 37,
+  "losses": 5,
+  "sign_p": 4.4337048166198656e-07
+ },
+ "vote_same_minus_single": {
+  "mean": 1.4837234055228072,
+  "ci95": [
+   1.0914485582232296,
+   1.905528502684892
+  ],
+  "wins": 41,
+  "losses": 3,
+  "sign_p": 1.6183321349672042e-09
+ },
+ "addendum": {
+  "excess_disagreement": 1.4968216176227693,
+  "excess_ci95": [
+   1.157769065636649,
+   1.8535667204279525
+  ],
+  "null_macro_quantiles": [
+   -0.12586225613096988,
+   -0.00995251194767951,
+   0.12075377781930792
+  ],
+  "best_single_vote_minus_mixed": {
+   "mean": 0.5828349331230899,
+   "ci95": [
+    -0.023689317431290838,
+    1.177348563847487
+   ],
+   "wins": 30,
+   "losses": 13,
+   "sign_p": 0.0137181850586785
+  }
+ },
+ "per_task": {
+  "ACSF1": {
+   "single": 57.76,
+   "vote_same": 60.0,
+   "vote_mixed": 60.71666666666667,
+   "soft_same": 60.6,
+   "soft_mixed": 62.083333333333336,
+   "vote_best_single": 64.5
+  },
+  "Adiac": {
+   "single": 32.0613810741688,
+   "vote_same": 33.294117647058826,
+   "vote_mixed": 33.30988917306053,
+   "soft_same": 34.83375959079284,
+   "soft_mixed": 34.54390451832907,
+   "vote_best_single": 33.631713554987215
+  },
+  "Car": {
+   "single": 71.86666666666667,
+   "vote_same": 72.83333333333334,
+   "vote_mixed": 72.71527777777777,
+   "soft_same": 72.99999999999999,
+   "soft_mixed": 73.0,
+   "vote_best_single": 73.33333333333333
+  },
+  "ChlorineConcentration": {
+   "single": 56.84374999999999,
+   "vote_same": 57.223958333333336,
+   "vote_mixed": 57.114583333333336,
+   "soft_same": 57.21875,
+   "soft_mixed": 57.260416666666664,
+   "vote_best_single": 57.395833333333336
+  },
+  "Computers": {
+   "single": 71.008,
+   "vote_same": 72.08,
+   "vote_mixed": 72.40333333333334,
+   "soft_same": 71.92,
+   "soft_mixed": 71.97333333333333,
+   "vote_best_single": 71.6
+  },
+  "ECG5000": {
+   "single": 93.36355555555556,
+   "vote_same": 93.54222222222222,
+   "vote_mixed": 93.63831481481482,
+   "soft_same": 93.57333333333335,
+   "soft_mixed": 93.63407407407408,
+   "vote_best_single": 93.65555555555557
+  },
+  "Earthquakes": {
+   "single": 74.96402877697842,
+   "vote_same": 74.82014388489209,
+   "vote_mixed": 74.82014388489209,
+   "soft_same": 74.82014388489209,
+   "soft_mixed": 74.82014388489209,
+   "vote_best_single": 74.82014388489209
+  },
+  "FiftyWords": {
+   "single": 59.24395604395604,
+   "vote_same": 62.465934065934064,
+   "vote_mixed": 62.43388278388277,
+   "soft_same": 62.81318681318682,
+   "soft_mixed": 63.41941391941392,
+   "vote_best_single": 62.1978021978022
+  },
+  "FreezerSmallTrain": {
+   "single": 78.21894736842106,
+   "vote_same": 78.3157894736842,
+   "vote_mixed": 78.4985380116959,
+   "soft_same": 78.30175438596491,
+   "soft_mixed": 78.41988304093569,
+   "vote_best_single": 82.28070175438596
+  },
+  "Fungi": {
+   "single": 83.26881720430109,
+   "vote_same": 89.19354838709678,
+   "vote_mixed": 89.8853046594982,
+   "soft_same": 88.27956989247312,
+   "soft_mixed": 90.27777777777777,
+   "vote_best_single": 94.6236559139785
+  },
+  "InsectWingbeatSound": {
+   "single": 47.038383838383844,
+   "vote_same": 47.92626262626263,
+   "vote_mixed": 48.025336700336695,
+   "soft_same": 47.949494949494955,
+   "soft_mixed": 48.254629629629626,
+   "vote_best_single": 49.19191919191919
+  },
+  "MedicalImages": {
+   "single": 63.2,
+   "vote_same": 64.55263157894737,
+   "vote_mixed": 64.56600877192982,
+   "soft_same": 64.92105263157895,
+   "soft_mixed": 65.22916666666667,
+   "vote_best_single": 65.52631578947368
+  },
+  "PowerCons": {
+   "single": 95.4,
+   "vote_same": 95.55555555555557,
+   "vote_mixed": 95.63425925925925,
+   "soft_same": 95.55555555555557,
+   "soft_mixed": 96.04166666666667,
+   "vote_best_single": 96.66666666666667
+  },
+  "Rock": {
+   "single": 43.36,
+   "vote_same": 42.6,
+   "vote_mixed": 43.983333333333334,
+   "soft_same": 46.0,
+   "soft_mixed": 44.55,
+   "vote_best_single": 47.0
+  },
+  "SwedishLeaf": {
+   "single": 86.208,
+   "vote_same": 88.576,
+   "vote_mixed": 89.19,
+   "soft_same": 89.248,
+   "soft_mixed": 89.932,
+   "vote_best_single": 90.0
+  },
+  "TwoPatterns": {
+   "single": 99.536,
+   "vote_same": 99.7725,
+   "vote_mixed": 99.88520833333334,
+   "soft_same": 99.795,
+   "soft_mixed": 99.9,
+   "vote_best_single": 99.9625
+  },
+  "UMD": {
+   "single": 97.02777777777777,
+   "vote_same": 97.36111111111111,
+   "vote_mixed": 98.32175925925927,
+   "soft_same": 97.36111111111111,
+   "soft_mixed": 98.125,
+   "vote_best_single": 97.22222222222221
+  },
+  "UWaveGestureLibraryX": {
+   "single": 76.40089335566724,
+   "vote_same": 77.52484645449469,
+   "vote_mixed": 77.60810999441652,
+   "soft_same": 77.8001116694584,
+   "soft_mixed": 77.95156337241765,
+   "vote_best_single": 77.90898939140145
+  },
+  "Wafer": {
+   "single": 99.52109020116808,
+   "vote_same": 99.58468526930565,
+   "vote_mixed": 99.60604585766818,
+   "soft_same": 99.59117456197275,
+   "soft_mixed": 99.6101016655851,
+   "vote_best_single": 99.6268656716418
+  },
+  "Yoga": {
+   "single": 70.85066666666667,
+   "vote_same": 71.73333333333333,
+   "vote_mixed": 72.30083333333333,
+   "soft_same": 72.42666666666668,
+   "soft_mixed": 72.93194444444444,
+   "vote_best_single": 71.63333333333334
+  },
+  "ArticularyWordRecognition": {
+   "single": 94.14666666666668,
+   "vote_same": 97.73999999999998,
+   "vote_mixed": 97.91111111111113,
+   "soft_same": 98.26666666666668,
+   "soft_mixed": 98.225,
+   "vote_best_single": 97.33333333333334
+  },
+  "BasicMotions": {
+   "single": 98.1,
+   "vote_same": 99.25,
+   "vote_mixed": 99.1875,
+   "soft_same": 99.0,
+   "soft_mixed": 99.47916666666667,
+   "vote_best_single": 100.0
+  },
+  "BirdChicken": {
+   "single": 78.8,
+   "vote_same": 81.0,
+   "vote_mixed": 78.25,
+   "soft_same": 81.0,
+   "soft_mixed": 78.66666666666667,
+   "vote_best_single": 85.0
+  },
+  "CricketX": {
+   "single": 62.15384615384615,
+   "vote_same": 64.58461538461538,
+   "vote_mixed": 65.0215811965812,
+   "soft_same": 65.7948717948718,
+   "soft_mixed": 66.32905982905983,
+   "vote_best_single": 63.717948717948715
+  },
+  "EOGHorizontalSignal": {
+   "single": 45.90055248618784,
+   "vote_same": 46.408839779005525,
+   "vote_mixed": 47.375,
+   "soft_same": 47.23756906077348,
+   "soft_mixed": 48.30340699815838,
+   "vote_best_single": 49.86187845303867
+  },
+  "ERing": {
+   "single": 84.74074074074073,
+   "vote_same": 87.37037037037037,
+   "vote_mixed": 87.83333333333333,
+   "soft_same": 87.77777777777777,
+   "soft_mixed": 88.1574074074074,
+   "vote_best_single": 87.96296296296296
+  },
+  "ElectricDevices": {
+   "single": 66.1387628063805,
+   "vote_same": 67.25690571910259,
+   "vote_mixed": 67.42891107941037,
+   "soft_same": 67.61768901569187,
+   "soft_mixed": 67.8775991008516,
+   "vote_best_single": 68.2725975878615
+  },
+  "Epilepsy": {
+   "single": 93.24637681159422,
+   "vote_same": 94.4927536231884,
+   "vote_mixed": 95.22342995169082,
+   "soft_same": 94.4927536231884,
+   "soft_mixed": 95.30193236714976,
+   "vote_best_single": 94.92753623188406
+  },
+  "EthanolLevel": {
+   "single": 32.488,
+   "vote_same": 34.1,
+   "vote_mixed": 34.7125,
+   "soft_same": 41.36,
+   "soft_mixed": 42.044999999999995,
+   "vote_best_single": 35.5
+  },
+  "FingerMovements": {
+   "single": 50.96,
+   "vote_same": 51.6,
+   "vote_mixed": 51.208333333333336,
+   "soft_same": 50.4,
+   "soft_mixed": 51.30833333333333,
+   "vote_best_single": 49.0
+  },
+  "HandMovementDirection": {
+   "single": 51.35135135135135,
+   "vote_same": 55.54054054054054,
+   "vote_mixed": 55.748873873873876,
+   "soft_same": 54.5945945945946,
+   "soft_mixed": 56.216216216216225,
+   "vote_best_single": 55.4054054054054
+  },
+  "HandOutlines": {
+   "single": 89.77297297297298,
+   "vote_same": 90.43243243243244,
+   "vote_mixed": 90.27027027027027,
+   "soft_same": 90.32432432432432,
+   "soft_mixed": 90.01801801801801,
+   "vote_best_single": 91.08108108108108
+  },
+  "Handwriting": {
+   "single": 29.849411764705884,
+   "vote_same": 34.06588235294117,
+   "vote_mixed": 34.37107843137255,
+   "soft_same": 35.364705882352936,
+   "soft_mixed": 36.06176470588235,
+   "vote_best_single": 35.09411764705882
+  },
+  "Haptics": {
+   "single": 41.55844155844156,
+   "vote_same": 42.07792207792208,
+   "vote_mixed": 42.637716450216445,
+   "soft_same": 42.7922077922078,
+   "soft_mixed": 42.913961038961034,
+   "vote_best_single": 45.12987012987013
+  },
+  "Heartbeat": {
+   "single": 69.40487804878049,
+   "vote_same": 70.14634146341464,
+   "vote_mixed": 70.78048780487805,
+   "soft_same": 69.85365853658536,
+   "soft_mixed": 71.0650406504065,
+   "vote_best_single": 69.7560975609756
+  },
+  "HouseTwenty": {
+   "single": 92.43697478991596,
+   "vote_same": 93.78151260504201,
+   "vote_mixed": 96.26750700280112,
+   "soft_same": 94.11764705882351,
+   "soft_mixed": 96.28151260504202,
+   "vote_best_single": 89.07563025210085
+  },
+  "InlineSkate": {
+   "single": 26.29818181818182,
+   "vote_same": 26.927272727272726,
+   "vote_mixed": 27.491666666666667,
+   "soft_same": 27.236363636363638,
+   "soft_mixed": 27.728787878787877,
+   "vote_best_single": 28.000000000000004
+  },
+  "Libras": {
+   "single": 75.02222222222223,
+   "vote_same": 77.72222222222221,
+   "vote_mixed": 78.1111111111111,
+   "soft_same": 76.88888888888889,
+   "soft_mixed": 78.9675925925926,
+   "vote_best_single": 77.22222222222223
+  },
+  "Mallat": {
+   "single": 66.36759061833689,
+   "vote_same": 69.39019189765459,
+   "vote_mixed": 71.57455579246626,
+   "soft_same": 71.317697228145,
+   "soft_mixed": 73.53909026297087,
+   "vote_best_single": 72.92110874200426
+  },
+  "MixedShapesSmallTrain": {
+   "single": 76.3101030927835,
+   "vote_same": 77.03917525773196,
+   "vote_mixed": 77.13092783505155,
+   "soft_same": 77.17113402061855,
+   "soft_mixed": 77.24845360824743,
+   "vote_best_single": 78.53608247422682
+  },
+  "NATOPS": {
+   "single": 85.97777777777777,
+   "vote_same": 89.16666666666666,
+   "vote_mixed": 88.97685185185186,
+   "soft_same": 89.22222222222221,
+   "soft_mixed": 89.35648148148148,
+   "vote_best_single": 90.27777777777779
+  },
+  "Phoneme": {
+   "single": 24.812236286919827,
+   "vote_same": 26.46518987341772,
+   "vote_mixed": 26.708728902953588,
+   "soft_same": 26.888185654008435,
+   "soft_mixed": 27.180907172995784,
+   "vote_best_single": 26.11286919831224
+  },
+  "RacketSports": {
+   "single": 85.42105263157893,
+   "vote_same": 88.2236842105263,
+   "vote_mixed": 88.2922149122807,
+   "soft_same": 88.28947368421052,
+   "soft_mixed": 88.50328947368419,
+   "vote_best_single": 88.48684210526315
+  },
+  "SelfRegulationSCP1": {
+   "single": 83.0580204778157,
+   "vote_same": 83.00341296928326,
+   "vote_mixed": 83.62059158134244,
+   "soft_same": 83.75426621160408,
+   "soft_mixed": 83.96473265073946,
+   "vote_best_single": 84.98293515358361
+  }
+ },
+ "confirmed": true
+}

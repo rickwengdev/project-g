@@ -1,0 +1,17 @@
+{
+  "question": "Are the eleven neural token mixers of round 2 distinguishable in the saved runs, or are they interchangeable in this testbed?",
+  "data": "Existing predictions only: 15 UCR tasks, 11 neural mixers, 5 seeds, width 24 (data/phase2/trials). No new training.",
+  "already_seen": "The two-way variance split and the macro table were computed before this plan was written. The ensemble comparison and the seed-relabelling test were not.",
+  "analysis": {
+    "variance": "Task, mixer, task x mixer, seed sums of squares and the F test of mixer against task x mixer.",
+    "relabel": "Within each task, permute mixer labels over the 11 mixers (whole five-seed blocks, 20000 draws) and compare the spread (max minus min) of macro accuracy. Two-sided question reduced to one tail: is the observed spread larger than chance?",
+    "ensemble": "Plurality vote with exact expected accuracy under uniform tie breaking. Arm S: five seeds of one mixer, averaged over the 11 mixers. Arm M: five different mixers, one per seed index, averaged over 400 fixed random assignments without replacement. Single: mean single-run accuracy.",
+    "primary": "Macro accuracy M minus S, 95 percent interval from 20000 task resamples."
+  },
+  "decision": {
+    "interchangeable": "Relabelling p >= 0.05 and the upper end of the M minus S interval below 1.0 point.",
+    "distinguishable": "Relabelling p < 0.05, or the lower end of the M minus S interval above 0.",
+    "otherwise": "Undecided."
+  },
+  "seed": 20261222
+}

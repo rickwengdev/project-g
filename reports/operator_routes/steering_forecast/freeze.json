@@ -1,0 +1,109 @@
+{
+ "time": "2026-12-22T09:02:04+0800",
+ "plan_sha256": "f77aacbe58be4764b624b865c0527e24a13976e7bb1945f4e5f9287c55b47012",
+ "sha256": {
+  "experiments/operator_routes/steering_forecast/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "experiments/operator_routes/steering_forecast/arms.py": "1462089fffe08b5536cafb2daed8b3b6190cc30436d0c6af2dafd1f39fe4f66c",
+  "experiments/operator_routes/steering_forecast/checks.py": "2b2a173afb6865b631e8cb0b98101ff7d8c4c214c525ad503c67719b23a874ad",
+  "experiments/operator_routes/steering_forecast/forecast.py": "e5a1783ccf64e5c54f3f8f68c7e5514358392173b8084f6a051b9a8494829c25",
+  "experiments/operator_routes/steering_forecast/freeze.py": "83e66ee4f097de7c5aa99a6369758f995dcd3a2b246fcb7c73cac34507415f70",
+  "experiments/operator_routes/steering_forecast/heads.py": "0b8ad6967bbc08c31742b209c995d2e7e9cf1e7239f027b880089f2dc3fe9365",
+  "experiments/operator_routes/steering_forecast/measure.py": "8038420452b7905d3df220ef1a54ce01ba454830cdb81a3a2f5e08b700c50d9d",
+  "experiments/operator_routes/steering_forecast/report.py": "882a530f27182ada724f46274fec6024bc5c4e4cd0850d12486e9a6f85c53d2a",
+  "experiments/operator_routes/steering_forecast/blocks.json": "59aee55074d8598655e18fb520d468eda1342b75165bd0d6fa0214b8b3a71fdd",
+  "experiments/operator_routes/common/gpt2.py": "1a957d5606732015a77691568538270f5a2dac00a8c0253c15a2917e71fbd631",
+  "reports/operator_routes/steering_forecast/coefficients.json": "4a3f3c99f8b55602ab8d5815f16d035f180b100df8dd0c0db27cd8fd1c37ab7f"
+ },
+ "choices": {
+  "layers": [
+   3,
+   6,
+   9
+  ],
+  "doses": [
+   0.3,
+   0.6,
+   1.0
+  ],
+  "small_dose": 0.05,
+  "k": [
+   1,
+   4,
+   8
+  ],
+  "prompt_groups": 8,
+  "directions_per_layer": 24,
+  "judged_k": [
+   1,
+   4
+  ],
+  "bootstrap": "5,000 crossed resamples of directions and prompt groups, percentile, seed 0",
+  "prompts": "group g owns test rows 2kg to 2k(g+1); raw k uses the first k of them, raw 2k all of them",
+  "truth": "mean over the test sequences outside the prompts an arm steers, so S2 has its own truth",
+  "fitted_arms": "least mean log relative error over dev directions, groups and k; grid -0.50 to 2.00 step 0.01",
+  "kl": "mean over 64 fixed test positions, then geometric mean over directions and groups",
+  "extra_arms": "X1 and X2 give S6 and S7 the same fitted coefficient S10 gives S3; they enter no decision"
+ },
+ "coefficients": {
+  "3": {
+   "0.3": {
+    "forecast": 0.91,
+    "linear": 0.82,
+    "second": 0.82,
+    "gain": 1.0
+   },
+   "0.6": {
+    "forecast": 0.9,
+    "linear": 0.43,
+    "second": 0.4,
+    "gain": 1.03
+   },
+   "1.0": {
+    "forecast": 0.81,
+    "linear": 0.13,
+    "second": 0.13,
+    "gain": 1.01
+   }
+  },
+  "6": {
+   "0.3": {
+    "forecast": 0.88,
+    "linear": 0.83,
+    "second": 0.82,
+    "gain": 0.96
+   },
+   "0.6": {
+    "forecast": 0.87,
+    "linear": 0.5,
+    "second": 0.49,
+    "gain": 0.96
+   },
+   "1.0": {
+    "forecast": 0.79,
+    "linear": 0.21,
+    "second": 0.21,
+    "gain": 0.87
+   }
+  },
+  "9": {
+   "0.3": {
+    "forecast": 0.88,
+    "linear": 0.83,
+    "second": 0.84,
+    "gain": 0.95
+   },
+   "0.6": {
+    "forecast": 0.87,
+    "linear": 0.58,
+    "second": 0.54,
+    "gain": 0.92
+   },
+   "1.0": {
+    "forecast": 0.85,
+    "linear": 0.34,
+    "second": 0.26,
+    "gain": 0.94
+   }
+  }
+ }
+}

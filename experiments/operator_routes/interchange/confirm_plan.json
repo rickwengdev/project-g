@@ -1,0 +1,13 @@
+{
+  "written": "2026-12-22, before any of these networks was trained",
+  "finding_to_confirm": "On 15 tasks no mixer was better on average, yet five different mixers voted better than five seeds of one mixer (+0.72 [0.29, 1.25], 13 wins, 1 loss, 1 tie).",
+  "tasks": "The 44 confirmation tasks of common/series.py (20 UCR, 12 UCR, 12 multichannel UEA). They were used earlier for pruning, never for comparing or combining mixers.",
+  "networks": "experiments/phase2/model.py classifier, width 24, trainer identical to phase2/study.py (AdamW .003, decay .01, cosine to .0003, 40 epochs, batch 64, last epoch, no selection).",
+  "mixers": ["equal", "cross", "attention", "conv", "none"],
+  "seeds": [137, 281, 523, 733, 947],
+  "arms": "S: five seeds of one mixer, averaged over the five mixers. M: the five mixers with one seed each, averaged over all 120 seed assignments. Both arms use the same 25 networks, so member quality is equal by construction.",
+  "primary": "Plurality vote, exact expected accuracy under uniform tie breaking, macro average over 44 tasks, M minus S, 95 percent interval from 20000 task resamples.",
+  "success": "Lower end above 0.",
+  "secondary": "Mean-softmax ensembles; mixer main effect F test and relabelling test; each mixer's macro accuracy; two-sided sign test over tasks; number of extra seeds of the same mixer needed is not estimated.",
+  "seed": 20261223
+}

@@ -1,0 +1,13 @@
+[
+ {
+  "time": "2026-12-22T09:59:30+0800",
+  "reason": "Referee: S6 and S7 are weak at dose .6 because of the .05 step; arms N1 to N5 added after confirmation numbers were seen",
+  "confirmation_seen": true,
+  "sha256": {
+   "experiments/operator_routes/steering_forecast/checks.py": "707481c0cc17c71300fd258c1549e09abf306fdfd4eea8cc38a6e1b68cc1bcf0",
+   "experiments/operator_routes/steering_forecast/freeze.py": "1eb55d04199eae848449aac8ce99a379881fcf8a6f28d07ca254fe660974a4c8",
+   "experiments/operator_routes/steering_forecast/report.py": "42ce7e0d35d445368a0bd3615ba5af0fb546ee63b806770eab31aee3dcf20064",
+   "experiments/operator_routes/steering_forecast/wide.py": "bed9e9cdbc39bc3201b5ad14d805f222544a1de9e6717b0af827f5c09909e352"
+  }
+ }
+]

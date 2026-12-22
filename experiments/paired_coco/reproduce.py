@@ -324,6 +324,62 @@ def mechanism(z, bank, roster):
     return f["family_size"]
 
 
+def direction_and_midpoint(keys):
+    label = read("orientation.json")
+    plan = read("orientation_lock.json")
+    assert plan["source"] == sha(HERE / "orientation.py")
+    assert plan["plan"] == sha(HERE / "orientation.json")
+    assert plan["factorial"] == sha("factorial.json")
+    assert plan["parent"] == sha("followup_lock.json")
+    assert label["lock"] == sha("orientation_lock.json")
+    assert label["checks"] == 2880 and label["max_error"] < EPS
+    for name, record in label["results"].items():
+        batches = []
+        for s in "AB":
+            x = np.array([record[s]["models"][k] for k in keys])
+            assert x.shape == (10, 3 if name == "common" else 67)
+            batches.append(x.mean(0))
+        for row, stats in zip(
+            [*batches, np.mean(batches, axis=0)],
+            [record["A"]["mean"], record["B"]["mean"], record["average"]],
+            strict=True,
+        ):
+            close(row[:3], [stats[t] for t in label["spec"][name]])
+            if len(row) > 3:
+                close(row[3:].mean(), stats["random_sign_mean"])
+                close(np.quantile(row[3:], [0.05, 0.95]), stats["random_sign_q05_q95"])
+    table = read("midpoint.json")
+    pin = read("midpoint_lock.json")
+    assert table["lock"] == sha("midpoint_lock.json")
+    assert pin["parent"] == sha("orientation.json") and pin["design"] == label["lock"]
+    assert pin["code"] == sha(HERE / "midpoint.py")
+    assert table["traces"] == sha("midpoint_draws.zip")
+    with np.load(REPORT / "midpoint_draws.zip", allow_pickle=False) as a:
+        assert a.files == ["contrasts"]
+        gap = a["contrasts"]
+    assert gap.shape == (2, 10, 2, 2, 2001)
+    full = np.concatenate((gap, gap.mean(axis=1, keepdims=True)), axis=1)
+    assert table["family"] == 88
+    c = critical(full)
+    close(c, table["critical"])
+    for i, s in enumerate("AB"):
+        common = label["results"]["common"][s]
+        for j, k in enumerate([*keys, "mean"]):
+            a = full[i, j]
+            if k != "mean":
+                u, v, w = common["models"][k]
+                close(a[:, 1, 0], [w - u, w - v])
+            for h, other in enumerate(["sama", "rem"]):
+                for l, cut in enumerate(["AP50", "AP75"]):
+                    x = a[h, l]
+                    radius = c * np.std(x[1:], ddof=1)
+                    close(
+                        [x[0], x[0] - radius, x[0] + radius],
+                        table["bands"][s][k][other + "_" + cut],
+                    )
+    return table["family"]
+
+
 def main():
     if not __debug__:
         raise RuntimeError("Assertions required")
@@ -365,6 +421,8 @@ def main():
         state, n = replay(p, bank, d)
         count = finite_checks(finite, p)
         m = mechanism(z, bank, names)
+    extra = direction_and_midpoint(names)
+    print(f"PASS {extra} midpoint intervals")
     print(
         f"PASS {state} | {n} pair rows | {count} policy curves | {m} follow-up contrasts"
     )

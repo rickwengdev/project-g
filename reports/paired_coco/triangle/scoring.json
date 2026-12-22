@@ -1,0 +1,10 @@
+{
+  "code": {
+    "reader.py": "40b0d88d19801b20e9b7d402857c17c0895e0c59dfee16338f39777c1d5b6aca",
+    "run.py": "3d34cbc6cfa216b03243d3fe36fe078267fd62d198692f5d5b3a1a79cf2a321f"
+  },
+  "inventory": "a500e5e707f7ef079228a316e079308ec3c50aa0f95e524fef66c0b4b0598451",
+  "lock": "63d6ca6507a70e2788c87f2bb454c8a3457dec288dccbc7860010a57615c49f4",
+  "numpy": "2.2.6",
+  "scipy": "1.18.1"
+}

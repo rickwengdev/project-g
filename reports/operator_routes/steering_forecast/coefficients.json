@@ -1,0 +1,62 @@
+{
+ "3": {
+  "0.3": {
+   "forecast": 0.91,
+   "linear": 0.82,
+   "second": 0.82,
+   "gain": 1.0
+  },
+  "0.6": {
+   "forecast": 0.9,
+   "linear": 0.43,
+   "second": 0.4,
+   "gain": 1.03
+  },
+  "1.0": {
+   "forecast": 0.81,
+   "linear": 0.13,
+   "second": 0.13,
+   "gain": 1.01
+  }
+ },
+ "6": {
+  "0.3": {
+   "forecast": 0.88,
+   "linear": 0.83,
+   "second": 0.82,
+   "gain": 0.96
+  },
+  "0.6": {
+   "forecast": 0.87,
+   "linear": 0.5,
+   "second": 0.49,
+   "gain": 0.96
+  },
+  "1.0": {
+   "forecast": 0.79,
+   "linear": 0.21,
+   "second": 0.21,
+   "gain": 0.87
+  }
+ },
+ "9": {
+  "0.3": {
+   "forecast": 0.88,
+   "linear": 0.83,
+   "second": 0.84,
+   "gain": 0.95
+  },
+  "0.6": {
+   "forecast": 0.87,
+   "linear": 0.58,
+   "second": 0.54,
+   "gain": 0.92
+  },
+  "1.0": {
+   "forecast": 0.85,
+   "linear": 0.34,
+   "second": 0.26,
+   "gain": 0.94
+  }
+ }
+}

@@ -1,0 +1,7 @@
+{
+  "code": "e39606b3f7e4f2d46bb562e9df9b7556247c8bc9e3aa8588bddf16e97ddc80a7",
+  "contrasts": "Midpoint versus each revised endpoint on the same triple support. Keep original inventory. Fixed stock predictions only. Original shared exponential draws. Max standardized critical value across 2 panels x 2 endpoints x 2 IoUs x (10 individual models + roster mean). Report each batch. No adjustment for earlier selection.",
+  "design": "9d5f04541d449b0b1a939798c360edb6806717fcb0dbd578bfe9cc2ce4768f9c",
+  "observation": "AP75 observed before choosing this check. New AP50 values are exploratory too. No fresh detector holdout.",
+  "parent": "6bb7eddd29f128930eabfa41beb7a73fcd01f22e14463e3035d789f035519bb2"
+}

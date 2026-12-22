@@ -1,0 +1,60 @@
+{
+ "time": "2026-12-22T09:16:34+08:00",
+ "plan_sha256": "4b2bb89ba4d6e253a25b581942e832aa5438c80641a562dc5ca22ddcd6151f24",
+ "choices": {
+  "series_keep_count": 12,
+  "series_draws": 5,
+  "photo_draws": {
+   "small": 20,
+   "large": 10
+  },
+  "photo_sizes": [
+   16,
+   64,
+   256,
+   1000
+  ],
+  "a4_mean": "ten views",
+  "mask": "all calibration inputs of the draw, shared by folds",
+  "bootstrap": 5000,
+  "seed": 20261222,
+  "gpt2": {
+   "layers": [
+    2,
+    5,
+    8
+   ],
+   "passages": [
+    4,
+    16
+   ],
+   "draws": 3
+  },
+  "stop_rules": "n = 64, both layers of the small network; A13 share above 1/3 on either layer; A6 or A7 at most 1.02 times A14 on both",
+  "series_unit": "tasks and draws resampled together, ratio of mean KL"
+ },
+ "scripts": {
+  "experiments/operator_routes/prior_damping/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "experiments/operator_routes/prior_damping/checks.py": "19de0b02e7417705f457e13b98895c777e2aa64686b649fd20cb94823e815bae",
+  "experiments/operator_routes/prior_damping/core.py": "b6884a4acd0d521105157a5945f438ff67b5391a8b1d7c9358c7459427d9f281",
+  "experiments/operator_routes/prior_damping/files.py": "5f7bcf42e0bf25130487729b1d2fc599eb31e8320d0b3c5336d120c24c001473",
+  "experiments/operator_routes/prior_damping/freeze.py": "5702eca5b632c11ad2722509d1be5901a4a90db02b7d15d5bbeb9f8f598e859a",
+  "experiments/operator_routes/prior_damping/nets.py": "56daf804534663eb6469aff3c98b6ed71005b64eff9286a9c07d3ccdbac530ab",
+  "experiments/operator_routes/prior_damping/photos.py": "924aaa8010d1930ca57ddaaac6aef114c954cc35aa2f9eafc201840f66e889b4",
+  "experiments/operator_routes/prior_damping/report.py": "2c0b41abda729070df3d117f4eb30ec5074158508b6da96884858ebe9df53376",
+  "experiments/operator_routes/prior_damping/run.py": "e3ef02edb43aa327ea1107e6abb6e991fcbde2afd4d7fc67a11ea9b9d70ff6c5",
+  "experiments/operator_routes/prior_damping/series_cut.py": "46df189b266361e7e42a7301fb10f5272156c6c246680c039630e3902b11ba73",
+  "experiments/operator_routes/prior_damping/threads.py": "42a769ab44ec7e88142b79460a72dc88191874bbba534a4243c3927f161a511c",
+  "experiments/operator_routes/prior_damping/tokens.py": "1d281cb65028f0e3acd0bf9b033405d838b018dbf520a52faec3c0814314ded0",
+  "experiments/operator_routes/prior_damping/blocks.json": "77da5857ba1a598fcbe3426798da6460ced856bb627d1135a2089df4f8bc4588",
+  "experiments/operator_routes/prior_damping/DEVIATIONS.md": "a1ee03dc2cdc57341fd16bea21b85827f15b141b2285a98521fdb0a04def7875",
+  "experiments/operator_routes/common/series.py": "345cd71ee6b1e003ec824877476fcfd8631c357ed2c08aaf5dd56018a0abb5e1",
+  "experiments/operator_routes/common/images.py": "628bb2f4e468bd5acf4356283172429d145da697646c5c8b3fa1624069e81388",
+  "experiments/operator_routes/common/mobilenet.py": "d47ff4a0bfcdfd51c7d9261e5f6964f1a3377e6109efcaaa0b6ea33e5ca468f4",
+  "experiments/operator_routes/common/gpt2.py": "1a957d5606732015a77691568538270f5a2dac00a8c0253c15a2917e71fbd631",
+  "experiments/universal_delta/prior.py": "bfaf989e80a6091cbc38780f49f3ed6bd314960d2a234a14e5592c15b9546ade",
+  "experiments/universal_delta/bench.py": "9f3f49b976dc227ceaf5b947a92154b351f2803b4b539b69ad421c3ab77d964b",
+  "experiments/cvrm/train.py": "4fdc3738dc7d90ea2c15537dd6decdae7d9130e05b0076c3607112f6e7a0bbc1"
+ },
+ "development": "a218f2310c5b1073d25201fd34a2bcea10d0843526cb2e2394f0512113a99c5d"
+}

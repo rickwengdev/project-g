@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>更換標註後，模型排名還成立嗎？｜Project G</title>
+<style>
+:root{--paper:#f6f6f1;--ink:#142f36;--quiet:#486169;--line:#cedbd8;--green:#046d62;--orange:#b14724;--plain:#fffefa;--pale:#e2f0e9;--serif:Georgia,'Songti TC','Noto Serif TC',serif}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,'PingFang TC','Noto Sans TC',sans-serif;margin:0;font-variant-numeric:tabular-nums}
+body>header,main,footer{width:min(1190px,93%);margin:auto}
+header,nav,.control,.row,.legend,footer,.steps{display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+header{justify-content:space-between;border-bottom:1px solid var(--ink);padding:18px 0 13px}
+.brand{font:bold 18px Georgia;letter-spacing:.08em}
+.brand i{font:italic 33px Georgia;color:var(--green);padding-right:13px;vertical-align:middle}
+.mono,small{font:500 12px/1.5 ui-monospace,Menlo,monospace;letter-spacing:.07em;color:var(--quiet)}
+h1,h2,h3{margin:0;font-family:var(--serif);line-height:1.38;text-wrap:balance}
+h1{font-size:clamp(28px,3.2vw,43px);letter-spacing:-.02em;margin:7px 0 13px}
+h2{font-size:22px;margin-bottom:8px}
+h3{font-size:18px;margin:0 0 7px}
+.hd{max-width:910px;margin:31px 0 23px}
+.hd p.fine{font-size:14px;margin-top:8px}.hd p{color:var(--quiet);font-size:17px}
+p{margin:7px 0 14px}
+a{color:var(--green);text-underline-offset:3px}
+button,input,select{font:inherit;accent-color:var(--green)}
+button,select{border:1px solid #b6c9c5;border-radius:6px;background:var(--plain);color:var(--ink);cursor:pointer;padding:7px 13px;min-height:41px;max-width:100%;font-size:14px}
+button:hover,select:hover{border-color:var(--green)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #6ec9b8;outline-offset:3px}
+nav{gap:4px;border-bottom:1px solid var(--line);margin:18px 0 24px}
+nav button{background:none;white-space:nowrap;border:0;border-bottom:3px solid transparent;border-radius:0;font-size:15px;padding:9px 22px}
+nav button[aria-pressed=true]{font-weight:600;color:var(--green);border-color:var(--green)}
+label{font-size:14px;display:flex;gap:10px;align-items:center}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0}
+.stat{padding:2px 20px;border-left:1px solid var(--line)}
+.stat:first-child{padding-left:0;border:0}
+.stat b{font:500 32px/1.25 -apple-system,'PingFang TC',sans-serif;display:block;margin:2px 0 7px;color:var(--green)}
+.stat span{font-size:14px;font-weight:600}
+.stat p,.fine,.legend,footer,.caption{font-size:13px;color:var(--quiet);margin:0;line-height:1.62}
+.grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px;margin:19px 0}
+.panel{background:var(--plain);border:1px solid var(--line);border-radius:10px;padding:22px;margin:18px 0}
+.grid .panel{margin:0}
+.panel p{font-size:14px}
+.control{gap:12px 21px;justify-content:flex-start;margin-bottom:17px}
+.scroll{max-width:100%;overflow:auto;margin-top:13px}
+table{width:100%;text-align:right;font-size:14px;white-space:nowrap;border-collapse:collapse}
+th,td{padding:9px 11px;border-bottom:1px solid #e2e7e4}
+th{background:#f0f4f0;color:#3e555b;font-size:12px}
+th:first-child,td:first-child{text-align:left}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover,tr.focus{background:var(--pale)}
+.btn{min-height:0;background:none;border:0;padding:0;color:var(--green);text-decoration:underline;text-underline-offset:3px}
+.yes,.plus{color:var(--green)}.neg{color:var(--orange)}
+.call{padding:12px 16px;background:var(--pale);font-size:14px;border-left:3px solid var(--green);margin:14px 0 4px}
+.call.warning{background:#f8ede7;border-color:var(--orange)}
+.graph{width:100%;display:block;margin:14px auto 6px}
+.graph text{font:13px -apple-system,'PingFang TC',sans-serif;fill:var(--quiet)}
+.graph .strong{font-weight:600;fill:var(--ink)}
+.sw{display:inline-block;border-radius:50%;width:10px;height:10px;margin-right:6px}
+.legend{gap:15px;margin-top:15px}
+.steps{gap:8px;margin:12px 0}
+.steps label{border:1px solid var(--line);border-radius:6px;padding:8px;gap:5px;cursor:pointer}
+.steps label:has(input:checked){background:var(--pale);border-color:#559784}
+.value{font:400 34px/1.3 Georgia}
+.note{font-size:14px}
+.minor{margin:35px 0 5px}
+.bars{margin:26px 0 21px}
+.bars>div{display:grid;grid-template-columns:114px 1fr 66px;align-items:center;gap:10px;font-size:14px;min-height:39px}
+.bars>div>span:last-child{text-align:right;font-weight:600}
+.track{position:relative;height:100%;background:linear-gradient(90deg,transparent 49.7%,#98aba9 49.7%,#98aba9 50.3%,transparent 50.3%)}
+.track i{position:absolute;top:30%;height:40%;border-radius:2px}
+.scrollHint{color:var(--green);padding-top:7px;font-size:12px}
+#midKey,#thirdKey{margin:13px 0 0}
+footer{margin:24px auto 0;border-top:1px solid var(--line);padding:18px 0 38px;justify-content:space-between}
+details{font-size:14px;line-height:1.7}
+summary{cursor:pointer;color:var(--green);font-weight:600}
+@media(max-width:890px){.grid{grid-template-columns:minmax(0,1fr)}.panel{min-width:0}nav button{padding:9px 11px}.stat{padding:0 10px}.stat b{font-size:29px}}
+@media(max-width:660px){h1 span{display:block}.panel{padding:15px}.stat,.stat:first-child{border-left:0;padding:8px 0;display:grid;grid-template-columns:1.5fr 1fr;align-items:center}.stat:not(:last-child){border-bottom:1px solid var(--line)}.stat b{grid-column:2;grid-row:1/3;text-align:right;margin:0}.stat p{font-size:11px}.stats{grid-template-columns:1fr;padding:3px 0}nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;margin:15px 0}.bars>div{grid-template-columns:97px 1fr 55px;gap:5px;font-size:13px}nav button{padding:7px 5px;font-size:13px;flex:auto}.hd{margin:20px 0}.hd p{font-size:15px}.control label{width:100%;justify-content:space-between;flex-wrap:wrap}.mono{font-size:10px}th,td{padding:8px 7px}.graph text{font-size:18px}header{gap:6px}.wide text{font-size:12px}h2{font-size:20px}.brand{font-size:16px}.panel .scroll{margin-top:6px}}
+</style>
+</head>
+<body>
+<header><span class="brand"><i>Δ</i> PROJECT G</span><span class="mono">COCO · SAME IMAGES / 01</span></header>
+<main>
+<div class="hd"><small>物件偵測　/　標註敏感度研究</small>
+<h1>換一套標註，<span>模型排名還成立嗎？</span></h1>
+<p id="lead"></p></div>
+<div class="stats" id="summary"></div>
+<nav aria-label="研究內容"></nav>
+<div id="body"></div><noscript>請啟用 JavaScript，或閱讀下方的研究說明與逐對數值。</noscript>
+</main>
+<footer><span>Project G　·　本機封存研究，非官方榜單</span><a href="README.md">研究說明</a><a href="comparisons.csv">逐對 CSV</a><a href="methods.csv">逐模型 CSV</a><a href="envelope.csv">座標界限</a><a href="design_lock.json">事前設定</a><a href="factorial.json">交換對照</a></footer>
+<script>
+const D=DATA_SLOT;
+const R=D.main, G=R.main, models=D.names;
+const el=k=>document.getElementById(k);
+const fmt=(n,p=3)=>Number(n).toFixed(p),sg=(n,p=3)=>(n>0?'+':'')+fmt(n,p);
+const delta=n=>'<span class="'+(n>0?'plus':n<0?'neg':'')+'">'+sg(n)+'</span>';
+const ci=(lo,hi)=>'['+sg(lo)+', '+sg(hi)+']';
+function stat(label,x,caption){return '<div class="stat"><span>'+label+'</span><b>'+x+'</b><p>'+caption+'</p></div>'}
+function panel(title,caption,content){return '<section class="panel"><h2>'+title+'</h2><div class="fine">'+caption+'</div>'+content+'</section>'}
+const grid=(a,b)=>'<div class="grid">'+a+b+'</div>';
+const warn=(x,w=false)=>'<div class="call'+(w?' warning':'')+'">'+x+'</div>';
+const controls=x=>'<div class="control">'+x.join('')+'</div>';
+function table(headers,rows,focus=-1){return '<div class="scroll"><table><thead><tr>'+headers.map(t=>'<th>'+t+'</th>').join('')+'</tr></thead><tbody>'+rows.map((r,i)=>'<tr class="'+(i===focus?'focus':'')+'">'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'}
+function select(k,label,values,selected){return '<label>'+label+'<select id="'+k+'" aria-label="'+label+'">'+Object.entries(values).map(([key,t])=>'<option value="'+key+'" '+(key==selected?'selected':'')+'>'+t+'</option>').join('')+'</select></label>'}
+function bind(k,cb){el(k).onchange=e=>{cb(e.target.value);render();el(k).focus({preventScroll:true})}}
+function title(r){let [a,u,b,v]=r.spec;return a===b?models[a]:models[b]+' − '+models[a]}
+const policies={sama:'Sama 完整標註',sama_geom:'Sama 只換配對框',rem:'COCO-ReM 完整標註',rem_geom:'COCO-ReM 只換配對框'};
+const tags={within:'同模型小更新',across:'跨骨幹配對',expand:'固定放大 2%',nearest:'校準分數最接近的十對',gap_lt_1:'跨家族差距 < 1 點',gap_1_to_5:'跨家族差距 1 至 5 點',gap_gt_5:'跨家族差距 > 5 點'};
+const hashes=['overview','pairs','scores','effects','bounds','third'];
+const tabs=['主檢驗','逐對差值','模型分數','標註拆解','共用規則'];
+if(D.triangle)tabs.push('第三套標註');
+let midKey='mean',thirdKey='F1_75';
+let page=0,policy='sama',group='within',level='AP75',which=0,split=0,kind='stock',axis=0,modelGroup='within',alt='sama',modelIndex=0,measure='stock',metricLevel='AP75';
+const decision={proceed:'達到進一步研究的門檻。',stop_flip_methods:'沒有一對能在兩批都重現至少 0.10 點的翻轉，已達預定停止條件。',inconclusive:'沒有達到推進或停止門檻，證據尚不明確。'};
+el('lead').textContent='固定同一批模型輸出，比較 COCO 原版與 Sama 重標。兩批各 2,000 張圖，分別檢驗 20 對比較。'+decision[G.decision];
+el('summary').innerHTML=stat('同模型實質翻轉',G.within.replicated_material+' / 10','兩批同向，四個分差均 ≥ 0.10 點')+stat('跨架構實質翻轉',G.across.replicated_material+' / 10','相同門檻，模型來自不同家族')+stat('同時區間支持翻轉',(G.within.supported+G.across.supported)+' / 20','兩批都排除零，且兩套標註的方向相反');
+const compact=matchMedia('(max-width:660px)');
+const svg=(h,x)=>'<div class="scroll"><svg class="graph wide" viewBox="0 0 '+(compact.matches?331:610)+' '+h+'" role="img" aria-label="各方法在兩種標註下的分數差">'+x+'</svg></div>';
+const text=(x,y,v,align='start',emph='')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+align+'" class="'+emph+'">'+v+'</text>';
+function chart(rows,panel,short=false){
+ let vals=rows.map(t=>t.values[panel].slice(0,2));
+ let limit=Math.max(.01,...vals.flat().map(Math.abs))*1.12;
+ const origin=compact.matches?213:365,span=compact.matches?94:200;
+ let scale=x=>origin+span*x/limit;
+ let g='<path d="M'+origin+' 23V'+(rows.length*36+34)+'" stroke="#97a9a8" stroke-dasharray="4 3"/>'+text(origin,16,'0','middle');
+ rows.forEach((r,i)=>{let [a,b]=vals[i],y=44+i*36;
+ let name=short?title(r):r.spec[0]===r.spec[2]?models[r.spec[0]]:r.spec[2]+' − '+r.spec[0];
+ g+=text(0,y+4,name,'start',page===1&&i===which?'strong':'')+'<line x1="'+scale(a)+'" x2="'+scale(b)+'" y1="'+y+'" y2="'+y+'" stroke="#859c99" stroke-width="2"/><circle cx="'+scale(a)+'" cy="'+y+'" fill="#084861" r="5.6"/><circle cx="'+scale(b)+'" cy="'+y+'" fill="#bc512d" stroke="#fffefa" r="4.5"/>';
+ });
+ let y=rows.length*36+50;
+ g+=text(origin-span,y,sg(-limit,2),'middle')+text(origin+span,y,sg(limit,2),'middle');
+ return svg(y+12,g)+'<div class="legend"><span><i class="sw" style="background:#084861"></i>原始 COCO</span><span><i class="sw" style="background:#bc512d"></i>替換標註</span><span>單位為百分點</span></div>'
+}
+function overview(){
+ let root=R.all.sama_AP75;
+ let names=['within','across','nearest','expand'];
+ const within=D.precision.groups.within;let counts=names.map(k=>{let v=root[k];return [tags[k],...v.flips,v.replicated,v.replicated_material,v.supported??'補充']});
+ return grid(panel('同模型更新的差值','評估 A · 校準後減原版。兩圓點分居零線兩側，代表這一批翻轉。',chart(root.within.details,0)),
+ panel('怎麼認定翻轉？','每個模型各自固定候選框、類別和信心分數。','<h3 style="margin-top:20px">01　點估計</h3><p>同一對方法的 AP75 差值在兩套標註下正負號相反。打平不算翻轉。</p><h3>02　重現與實質差異</h3><p>A 和 B 必須是相同配對、同方向翻轉，且四個差值的絕對值都至少 0.10 個百分點。</p><h3>03　統計支持</h3><p>對 120 個差值和交互作用一起校正。兩批中兩側的同時區間都必須排除零。</p>'+warn('20 對共享模型與照片，不能當作 20 個獨立試驗。主檢驗只使用前兩組。',true)))+
+ panel('同一對能否在另一批照片重現？','每列各十對。最接近的十對僅由 1,000 張校準照片決定。',table(['配對方式','A 翻轉','B 翻轉','兩批同向','實質翻轉','同時帶支持'],counts))+
+ panel('0 對達標，還有哪些情況無法排除？','固定模型名單，以影像為單位進行配對重抽。','<p>同模型更新在原始 COCO 的分差絕對值中位數只有 <b>'+fmt(D.diag.gap.sama_AP75.within.abs_gap_median[0])+'</b> 點，跨家族對照則是 <b>'+fmt(D.diag.gap.sama_AP75.across.abs_gap_median[0])+'</b> 點。起始差距很不一樣，無法分離架構本身的影響。</p>'+warn('同模型分差的 95% 同時區間半寬中位數為 '+fmt(within.median_halfwidth)+' 點。逐對檢查後，仍有 '+within.allowed+' 對的區間容許達到 0.10 點的翻轉。這個數字不代表觀察到的翻轉，也不能用來估計發生率。',true))+
+ panel('評分設定','模型來源及完整雜湊見頁尾事前設定。','<p>按影像 ID 雜湊固定 1,000 張校準與兩批各 2,000 張評估。校準只看原版 COCO。十個更新只對最終候選框做中心與尺寸校準，保持分數、順序、類別與候選數。跨骨幹比較未限制計算量。</p><p>共用 80 類，採連續座標、群組忽略、101 點插值。每批 2,000 組配對指數權重。'+D.audit.compared_class_AP.toLocaleString()+' 個逐類別 AP 值與官方工具交叉核對，最大絕對誤差 '+D.audit.official_max_abs_pp.toExponential(2)+' 點。</p>')
+}
+function comparisons(){
+ const data=R.all[policy+'_'+level][group],rows=data.details;
+ if(which>=rows.length)which=0;
+ let intro=controls([select('policy','標註',policies,policy),select('group','配對',tags,group),select('level','分數',{AP75:'AP75',AP50:'AP50'},level),select('split','畫面',{0:'評估 A',1:'評估 B'},split)]);
+ if(!data.pairs)return intro+warn('校準集沒有這個差距的配對，未補入其他模型。');
+ const r=rows[which];
+ const values=rows.map((q,i)=>['<button class="btn" data-pair="'+i+'">'+title(q)+'</button>',...q.values[0].slice(0,2).map(delta),...q.values[1].slice(0,2).map(delta),q.replicated_material?'實質':q.replicated?'同向':'未重現']);
+ const z=r.values[split];
+ const intervals=['COCO','替換標註','兩者之差'].map((k,j)=>[k,delta(z[j]),r.lower?ci(r.lower[split][j],r.upper[split][j]):r.pointwise95?ci(r.pointwise95[0][split][j],r.pointwise95[1][split][j]):'未計算']);
+ return intro+grid(panel('差值分布 · '+(split?'B':'A'),'兩點落在零的相反側，表示改變標註後領先方不同。',chart(rows,split)),
+ panel(title(r),r.lower?'近似 95% 同時區間，已校正 120 項。':'補充分析，不影響主判定。',table(['來源','點差',r.lower?'同時區間':'逐項區間'],intervals)+warn('此組在兩批都同向翻轉的有 '+data.replicated+' 對，達到實質門檻的有 '+data.replicated_material+' 對。')+'<p>兩者之差等於替換標註後的分數差減去 COCO 下的分數差。正值代表替換後更有利於更新版或算式左邊的模型。</p>'))+
+ panel('逐對查詢','點選任一列查看差值和區間。同模型取更新減原版，跨骨幹按列出的順序相減。',table(['比較','A 原版','A 替換','B 原版','B 替換','重現'],values,which))
+}
+function scores(){
+ const t=D.diag.by_model;
+ let j=level==='AP75'?1:0;
+ let rows=Object.keys(models).map(k=>{let p=t[k],v=q=>p[kind+'_'+q][j];return [models[k],D.info[k].side,...['coco','sama','sama_geom','rem','rem_geom'].map(q=>fmt(v(q))),delta(v('sama')-v('coco'))]});
+ return controls([select('kind','模型版本',{stock:'原版',update:'校準版',expand:'放大 2%'},kind),select('level','分數',{AP75:'AP75',AP50:'AP50'},level)])+
+ panel('模型絕對分數','A 與 B 各自計分後等權平均，不等於合併 4,000 張重算。檔案使用各自的前處理與輸入尺寸。',table(['模型','輸入','COCO','Sama','Sama 框','ReM','ReM 框','Sama − COCO'],rows))+
+ panel('只改共同物件的框','同一類別，兩邊都只能有一個 IoU ≥ 0.5 的非群組配對。其餘原框、群組和未配對框保持不動。',table(['來源','批次','原有效框','替換版有效框','可配對','覆蓋率','中位 IoU'],['sama','rem'].flatMap(k=>['A','B'].map(s=>{let m=D.geometry[s][k];return [k==='rem'?'COCO-ReM':'Sama',s,m.reference_valid,m.alternative_valid,m.matches,fmt(m.coverage_pct,2)+'%',fmt(m.iou_q10_q50_q90[1])]})))+warn('完整替換同時影響群組框、遺漏物件、類別與未配對框的位置，不能把差額全部歸因於漏標。',true))
+}
+function bars(entries){
+ const peak=Math.max(.01,...entries.map(row=>Math.abs(row[1])));
+ return '<div class="bars">'+entries.map(([name,x])=>{
+ let w=Math.abs(x)*48/peak;
+ let y=x>=0?50:50-w;
+ return '<div><span>'+name+'</span><span class="track"><i style="left:'+y+'%;width:'+w+'%;background:'+(x>=0?'#04705f':'#b14724')+'"></i></span>'+delta(x)+'</div>';
+ }).join('')+'</div>'
+}
+function composition(){
+ let z=D.effects.results[alt],data=z.equal_panel[measure+'_'+metricLevel],ctr=z.controls;
+ let orient=D.orientation.results[alt],p=orient.average;
+ let common=D.orientation.results.common;
+ let pick=controls([select('alt','重標來源',{sama:'Sama',rem:'COCO-ReM'},alt),select('measure','觀察量',{stock:'原模型分數',update_minus_stock:'校準版減原版'},measure),select('metricLevel','分數',{AP75:'AP75',AP50:'AP50'},metricLevel)]);
+ let items=[['可配對的座標','geometry'],['其餘變更','rest'],['完整替換','total']];
+ let show=table(['換標註','點差','95% 同時區間'],items.map(([t,key])=>{let v=data[key];return [t,delta(v[0]),ci(v[1],v[2])]}));
+ let effect=measure==='stock'?'原模型的分數變化':'校準相對原版的分差變化';
+ let dim=measure==='stock'?'完整替換減原標註。':'替換後的校準收益，減去原標註下的校準收益。';
+ let order=table(['項目','先換這一項','最後換這一項'],items.slice(0,2).map(([t,key])=>[t,delta(data[key+'_first'][0]),delta(data[key+'_last'][0])]));
+ let result=pick+warn('事後分析 · 下列實驗只修改評分標註，模型輸出完全固定。所有點差均以百分點表示。',true)+grid(
+ panel(metricLevel+'　'+effect,dim+'取兩種替換順序的平均。',bars(items.map(([name,key])=>[name,data[key][0]]))+show+'<p>10 份權重及 A、B 等權。區間以共享的 2,000 組配對權重估計，同時涵蓋本分析的 64 個比較。</p>'),
+ panel('交換順序的影響','先換某部分，再換其餘內容，最後都抵達同一套完整標註。',order+'<p>兩種順序下，座標貢獻相差 '+sg(data.interaction[0])+' 點（後換減先換）。</p>'+warn('其餘變更包含未配對物件、其座標、類別與群組標記。無法單獨識別漏標效應。')));
+ const held='下列對照固定看原模型 AP75，與上方分數選單分開。';
+ let other=grid(
+ panel('四個參數能重現多少？','在原標註上只動能配對的框。從 1,000 張校準圖估計標註之間的變換。',bars([['實際修訂',z.equal_panel.stock_AP75.geometry_first[0]],['全域中位數',ctr.global],['類別中位數',ctr.by_class],['類內打亂',ctr.shuffled_mean]])+'<p>類內打亂保留物件類別與面積分組，交換水平和垂直位移及寬高變化。每個物件得到的移動幅度可以不同。</p>'),
+ panel('固定每條邊移動的距離','限定正向與反向都在影像內。A 有 '+orient.A.support.changed_subset.toLocaleString()+' 對，B 有 '+orient.B.support.changed_subset.toLocaleString()+' 對。',bars([['實際方向',p.forward],['移動一半',p.midpoint],['隨機正反',p.random_sign_mean],['反向移動',p.reverse]])+'<p>隨機正反的 64 次試驗中，第 5 至 95 百分位為 '+ci(...p.random_sign_q05_q95)+'。這呈現方向選擇的差異，沒有估計母體不確定性。</p>'));
+ let same=panel('三套標註都能配對的物件','額外要求三個來源兩兩都有唯一對應，三者的座標都在圖內。',table(['評估批次','共同配對數','改成 Sama','改成 ReM','兩版本的中點'],['A','B'].map(s=>[s,common[s].support.changed_subset.toLocaleString(),...['sama','rem','midpoint'].map(t=>delta(common[s].mean[t]))]))+warn('每組對照保留其餘原始物件。能夠配對的物件不同，各圖中的絕對點差不宜直接互減。'));
+ let cf=D.midpoint.bands;
+ const ss=['sama','rem'];
+ const passes=(s,k)=>ss.every(t=>cf[s][k][t+'_AP75'][1]>0);
+ let supported=Object.keys(models).filter(k=>passes('A',k)&&passes('B',k)).map(k=>models[k]);
+ const checks=ss.flatMap((t,i)=>['AP75','AP50'].map(scale=>{
+ let row=[(i?'ReM':'Sama')+' · '+scale];
+ for(const s of ['A','B']){
+ const x=cf[s][midKey][t+'_'+scale];
+ row.push(delta(x[0]),ci(...x.slice(1)));
+ }
+ return row;
+ }));
+ const checksPanel=panel('中點相對兩個端點的差值','事後分析。以同一批影像配對重抽，一起校正 88 個比較。'+
+ '<br>每格為中點評分減去對應標註評分。',controls([select('midKey','查看模型',{mean:'十個模型平均',...models},midKey)])+
+ table(['相減的端點','A 點差','A 同時區間','B 點差','B 同時區間'],checks)+warn('十份權重中，AP75 在兩批、兩個端點的差值下界都大於零的有 '+supported.length+' 份'+(supported.length?'（'+supported.join('、')+'）':'')+'。單靠平均分數無法判定每個模型都成立。'));
+ return result+'<h2 class="minor">座標對照</h2><p class="fine">'+held+'</p>'+other+same+checksPanel;
+}
+function envelope(){
+ const details=D.bounds.results[alt][modelGroup],items=details.pairs;
+ const r=items[modelIndex],data=r.policies[split?'B':'A'];
+ let labels=Object.fromEntries(items.map((u,i)=>[i,title(R.all.sama_AP75[modelGroup].details[i])]));
+ let pickers=controls([select('alt','配對框',{sama:'Sama',rem:'COCO-ReM'},alt),select('modelGroup','配對',{within:tags.within,across:tags.across},modelGroup),select('modelIndex','比較',labels,modelIndex),select('split','分組',{0:'評估 A',1:'評估 B'},split)]);
+ let ranges=table(['共用範圍','下界','上界'],[['全體類別同規則','global'],['每類各自選規則','by_class'],['兩模型各自取極值','independent']].map(([t,k])=>[t,delta(data[k][0]),delta(data[k][1])]));
+ let sets=['水平中心','垂直中心','寬度','高度'].map((t,i)=>'<label><input type="checkbox" data-bit="'+(8>>i)+'" '+(axis&(8>>i)?'checked':'')+'>'+t+'</label>');
+ let h='<div class="steps">'+sets.join('')+'</div><div id="res" aria-live="polite"></div>';
+ let price=r.review.counts;
+ return pickers+grid(panel('逐軸替換共同標註','只換打勾的座標分量。兩個方法使用相同標註，未配對者維持原樣。',h+warn('有 16 個全域組合。不同類別各自選擇，便有 16 的 80 次方個組合。由於 AP 對類別取平均，可以直接逐類取極值。')),
+ panel('AP75 差值界限','界限只適用於這套有限規則。',ranges+warn('最後一列放寬了規則，允許兩個模型在不同標註下比較。這可能擴大決策區間。',true)))+
+ panel('評估 B 的類別覆核模擬','每次將某一類固定回原版，其餘類別仍允許 16 種規則。算到差值的正負號確定為止，單位是類別數。',table(['排序','依 A 的風險','隨機平均','物件數','置信度接近 0.5','命中分歧','已知答案下限'],[['選定配對',...['from_A','random','frequency','uncertainty','disagreement','oracle'].map(k=>price[k]===81?'原版打平':fmt(price[k],k==='random'?1:0))]])+warn('這是類別層級的成本代理，每類物件數也不同。不能解讀為人工補標工時或主動標註成效。'))
+}
+function third(){
+ const c=D.triangle.outcome,inv=D.triangle.inventory;
+ const labels={coco:'COCO',sama:'Sama',rem:'ReM'};
+ const names={F1_75:'F1 @ 0.75',F1_50:'F1 @ 0.50',F1_90:'F1 @ 0.90',matched_IoU_pct:'配對 IoU 均值 × 100'};
+ const reasons={uniform_gain:'所有預定對照都達到門檻，支持中點在這三種輪替下改善一致性。',counterexample:'至少一種參照與端點組合在兩批都落後超過 0.10 點。中點沒有普遍優勢。',not_established:'資料未能證實中點在全部組合都更好，也未達預設的反例條件。'};
+ const detail=Object.entries(c.contrasts).flatMap(([target,pairs])=>Object.entries(pairs).map(([key,z])=>
+ [labels[target],labels[key],delta(z.C[0]),ci(...z.C.slice(1)),delta(z.D[0]),ci(...z.D.slice(1))]));
+ let pooled=Object.entries(c.pooled).map(([key,q])=>{
+  const m=q.descriptive[thirdKey];
+  return [labels[key],q.sources.map(z=>labels[z]).join(' ＋ '),q.totals.candidates.toLocaleString(),q.totals.reference.toLocaleString(),...m.map(v=>fmt(v)),delta(m[2]-Math.max(m[0],m[1]))]
+ });
+ const hits=detail.length;
+ return panel('中點能否更接近第三份標註？','COCO train2017 · '+inv.common.toLocaleString()+' 張影像的標註，與前面 val2017 的影像 ID 不重疊。','<p>依序保留一份標註當參照，另外兩份各取能一對一配對的框，再把同一對框的四條邊逐一平均。選框過程完全不看第三份標註。保留參照中的全部有效物件，每個框最多配對一次。</p>'+warn(reasons[c.decision],c.decision!=='uniform_gain')+
+ '<p>這輪只比較標註。沒有推論或訓練模型。F1 是命中數的兩倍，除以候選數與參照物件數之和。兩批 C、D 各有 '+inv.images.C.toLocaleString()+'、'+inv.images.D.toLocaleString()+' 張影像。</p>')+
+ panel('預先固定的判定 · F1 @ 0.75','中點減各端點，單位為百分點。'+(hits*2)+' 個差值一起校正，列出 95% 同時區間。',table(['保留參照','減去端點','C 點差','C 區間','D 點差','D 區間'],detail)+
+ '<p>全部下界都高於 +0.10 點才算全面支持。同一個參照與端點在兩批的上界都低於 −0.10 點，便是反例。各組共用影像及來源。</p>')+
+ panel('合併 C、D 的描述性比較','各列的候選只從該列兩個來源產生。兩個端點與中點、幾何平均對照的候選數相同。',controls([select('thirdKey','統計量',names,thirdKey)])+
+ table(['保留參照','來源一 ＋ 來源二','候選框','參照框','來源一','來源二','中點','幾何平均','中點減較好端點'],pooled)+
+ '<p>幾何平均對照採兩個中心的平均值，寬高則各取幾何平均。配對 IoU 取同類一對一最大總和，未配對候選記零。不同參照對應的物件清單不同，應看同一列內的差值。</p>'+warn('三套標註有共同來源。相合程度無法單獨判定哪一版最符合真實邊界。',true))
+}
+function showRule(){
+ let p=D.bounds.results[alt][modelGroup].pairs[modelIndex].policies[split?'B':'A'];
+ let val=p.global_scores[axis];
+ el('res').innerHTML='<p class="fine">所選規則的 AP75 差值</p><div class="value">'+delta(val)+'</div><p>原規則 '+sg(p.original)+' 點。'+(val*p.original<0?'此組合改變了領先方。':Math.abs(val)<1e-8?'此組合下兩者打平。':'此組合沒有改變領先方。')+'</p>'
+}
+function render(){
+ document.querySelectorAll('nav button').forEach((b,i)=>b.setAttribute('aria-pressed',page===i));
+ el('body').innerHTML=[overview,comparisons,scores,composition,envelope,third][page]();
+ document.querySelectorAll('.scroll').forEach(node=>{
+  if(node.scrollWidth>node.clientWidth+2){
+   node.setAttribute('tabindex',0);
+   node.insertAdjacentHTML('beforebegin','<div class="fine scrollHint">左右捲動可查看完整欄位 →</div>');
+  }
+ });
+ if(page===1){
+ bind('policy',x=>policy=x);bind('group',x=>{group=x;which=0});
+ document.querySelectorAll('[data-pair]').forEach(b=>b.onclick=()=>{which=+b.dataset.pair;render();document.querySelector('nav').scrollIntoView()})
+ }
+ if(page===1||page===2)bind('level',x=>level=x);
+ if(page===2)bind('kind',x=>kind=x);
+ if(page===1||page===4)bind('split',x=>split=+x);
+ if(page===3||page===4)bind('alt',x=>alt=x);
+ if(page===5)bind('thirdKey',x=>thirdKey=x);
+ if(page===3){bind('midKey',x=>midKey=x);bind('metricLevel',x=>metricLevel=x);bind('measure',x=>measure=x)}
+ if(page===4){
+  bind('modelGroup',x=>{modelGroup=x;modelIndex=0});bind('modelIndex',x=>modelIndex=+x);
+  document.querySelectorAll('[data-bit]').forEach(b=>b.onchange=()=>{axis^=+b.dataset.bit;showRule()});showRule();
+ }
+}
+el('lead').insertAdjacentHTML('afterend','<p class="fine">只改標註就能改變 AP。選「標註拆解」查看可配對框與其餘物件如何影響分數。</p>');
+document.querySelector('nav').innerHTML=tabs.map((t,i)=>'<button type="button" data-page="'+i+'">'+t+'</button>').join('');
+compact.addEventListener('change',render);
+function displayPage(){
+ const i=hashes.indexOf(location.hash.slice(1));
+ page=i>=0&&i<tabs.length?i:0;
+ render();
+}
+window.addEventListener('hashchange',displayPage);
+document.querySelectorAll('nav button').forEach((b,i)=>b.onclick=()=>{location.hash=hashes[i]});
+displayPage();
+</script>
+</body></html>

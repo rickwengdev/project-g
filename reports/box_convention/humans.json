@@ -1,0 +1,39 @@
+{
+ "faces": 394,
+ "images": 248,
+ "rule_old_to_revised": [
+  0.0,
+  0.0,
+  -0.04,
+  0.0
+ ],
+ "median_iou_to_revised": {
+  "older_human_labels_raw": 0.821,
+  "older_human_labels_after_rule": 0.819,
+  "one_detector_before_rule": 0.711,
+  "one_detector_after_rule": 0.849
+ },
+ "share_at_or_above_0.75": {
+  "older_human_labels": 76.14,
+  "one_detector_after_rule": 85.42,
+  "median_of_26_detectors": 87.56,
+  "detector_minus_human": [
+   9.28,
+   4.25,
+   14.47
+  ]
+ },
+ "share_at_or_above_0.50": {
+  "older_human_labels": 98.98,
+  "one_detector_after_rule": 99.76,
+  "median_of_26_detectors": 100.0,
+  "detector_minus_human": [
+   0.78,
+   -0.15,
+   1.91
+  ]
+ },
+ "median_iou_detector_to_older_labels_after_both_rules": 0.78,
+ "best_single_detector_at_0.75": 88.27,
+ "worst_single_detector_at_0.75": 79.33
+}

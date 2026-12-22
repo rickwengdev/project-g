@@ -1,0 +1,23 @@
+{
+ "gate": "B",
+ "time": "2026-12-23T01:57:12+0800",
+ "chosen": "R1+R2",
+ "reason": "lowest geometric-mean relative error over the three layers on development text; R3 was not built because Gate A points at no positional source",
+ "development_mean_ratio": {
+  "R1": 0.8868073892343149,
+  "R2": 0.9603540507513261,
+  "R4": 1.0047741424729892,
+  "R1+R2": 0.8489909984641864,
+  "R1+R4": 0.8890004162027688
+ },
+ "files": {
+  "PLAN.md": "2a554b2e8a7ffff82cb4d6f302e24250a0e1c7e71792a04b3bb48668975538a7",
+  "blocks.json": "5f091aa8b7acc469bf7a353e73184cb32fc3db0c6598e9c2bffce3b2702a950b",
+  "data.py": "855d53c00bfb10f5f912233eefb2b780eb8155a5c39a4f1fcc275b5e6afb1694",
+  "ledger.py": "f4739cef92173f0d5027fd9d28374541ebe89d3eacfd26e979f71c5eb6fb9895",
+  "refine.py": "873031439885b794575f7ae28689a524ca82e0cf94733c645be040c057e6a160",
+  "truth.py": "552b9934b7619a39c311f5c7f9b33e7385806ffbcc86bd2db18a329419fcef8b",
+  "gate_b.py": "2388999dd0d99ca3824d9bc840cb84033704a12ecfe05a58c442fd70dd473d63"
+ },
+ "confirmation_truth_files_before": 0
+}

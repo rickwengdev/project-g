@@ -1,0 +1,473 @@
+{
+ "scope": "Descriptive. Saved detections of 26 WIDER-trained detectors on cohorts opened earlier; rules fitted on the first 64 primary images per source, everything else measured on the confirmation cohort.",
+ "vectors": {
+  "afw": {
+   "16": {
+    "models": 26,
+    "families": 9,
+    "median": [
+     -0.0025,
+     0.1282,
+     0.0221,
+     -0.2853
+    ],
+    "sd_over_models": [
+     0.0041,
+     0.0075,
+     0.0268,
+     0.0166
+    ],
+    "sd_over_families": [
+     0.0054,
+     0.0069,
+     0.0272,
+     0.0146
+    ],
+    "rule_iou_of_median": 0.732,
+    "rule_iou_range_over_models": [
+     0.669,
+     0.742
+    ]
+   },
+   "64": {
+    "models": 26,
+    "families": 9,
+    "median": [
+     -0.005,
+     0.1232,
+     0.0329,
+     -0.2737
+    ],
+    "sd_over_models": [
+     0.0024,
+     0.0044,
+     0.026,
+     0.0144
+    ],
+    "sd_over_families": [
+     0.0031,
+     0.0049,
+     0.0267,
+     0.0142
+    ],
+    "rule_iou_of_median": 0.736,
+    "rule_iou_range_over_models": [
+     0.686,
+     0.744
+    ]
+   }
+  },
+  "pascal": {
+   "16": {
+    "models": 26,
+    "families": 9,
+    "median": [
+     -0.0115,
+     0.0916,
+     0.0425,
+     -0.1816
+    ],
+    "sd_over_models": [
+     0.0066,
+     0.0073,
+     0.0286,
+     0.014
+    ],
+    "sd_over_families": [
+     0.0047,
+     0.0055,
+     0.03,
+     0.0121
+    ],
+    "rule_iou_of_median": 0.79,
+    "rule_iou_range_over_models": [
+     0.767,
+     0.817
+    ]
+   },
+   "64": {
+    "models": 26,
+    "families": 9,
+    "median": [
+     0.0003,
+     0.107,
+     0.0408,
+     -0.2164
+    ],
+    "sd_over_models": [
+     0.0019,
+     0.0044,
+     0.0204,
+     0.0158
+    ],
+    "sd_over_families": [
+     0.0015,
+     0.0058,
+     0.0202,
+     0.0185
+    ],
+    "rule_iou_of_median": 0.763,
+    "rule_iou_range_over_models": [
+     0.745,
+     0.786
+    ]
+   }
+  },
+  "mmd": {
+   "16": {
+    "models": 26,
+    "families": 9,
+    "median": [
+     -0.0017,
+     -0.0935,
+     0.2854,
+     0.26
+    ],
+    "sd_over_models": [
+     0.0136,
+     0.0152,
+     0.033,
+     0.0205
+    ],
+    "sd_over_families": [
+     0.011,
+     0.01,
+     0.0382,
+     0.0134
+    ],
+    "rule_iou_of_median": 0.58,
+    "rule_iou_range_over_models": [
+     0.552,
+     0.65
+    ]
+   },
+   "64": {
+    "models": 26,
+    "families": 9,
+    "median": [
+     0.0045,
+     -0.0684,
+     0.2765,
+     0.2431
+    ],
+    "sd_over_models": [
+     0.0059,
+     0.0053,
+     0.0224,
+     0.0109
+    ],
+    "sd_over_families": [
+     0.0028,
+     0.0037,
+     0.0231,
+     0.0092
+    ],
+    "rule_iou_of_median": 0.595,
+    "rule_iou_range_over_models": [
+     0.574,
+     0.649
+    ]
+   }
+  },
+  "oi": {
+   "16": {
+    "models": 26,
+    "families": 9,
+    "median": [
+     0.0005,
+     0.02,
+     -0.002,
+     -0.0563
+    ],
+    "sd_over_models": [
+     0.0072,
+     0.0156,
+     0.0201,
+     0.031
+    ],
+    "sd_over_families": [
+     0.0063,
+     0.016,
+     0.0201,
+     0.0325
+    ],
+    "rule_iou_of_median": 0.943,
+    "rule_iou_range_over_models": [
+     0.831,
+     0.966
+    ]
+   },
+   "64": {
+    "models": 26,
+    "families": 9,
+    "median": [
+     0.0037,
+     0.0122,
+     0.0328,
+     -0.0064
+    ],
+    "sd_over_models": [
+     0.0031,
+     0.0055,
+     0.0187,
+     0.0166
+    ],
+    "sd_over_families": [
+     0.0028,
+     0.0051,
+     0.02,
+     0.0146
+    ],
+    "rule_iou_of_median": 0.945,
+    "rule_iou_range_over_models": [
+     0.915,
+     0.961
+    ]
+   }
+  },
+  "between_sources_sd": [
+   0.0043,
+   0.0892,
+   0.1206,
+   0.2344
+  ]
+ },
+ "anatomy": {
+  "afw": {
+   "labelled_faces": 140,
+   "matched_share_per_model": 100.0,
+   "median_iou_before": 0.713,
+   "median_iou_after": 0.893,
+   "pairs_at_or_above_0.50": [
+    100.0,
+    100.0
+   ],
+   "pairs_at_or_above_0.75": [
+    23.24,
+    97.88
+   ],
+   "faces_found_by_20_models": 140,
+   "offset_sd_shared_by_detectors": [
+    0.0235,
+    0.0307,
+    0.0433,
+    0.0638
+   ],
+   "offset_sd_between_detectors": [
+    0.0119,
+    0.016,
+    0.025,
+    0.0284
+   ],
+   "shared_share_of_variance_percent": [
+    79.7,
+    78.7,
+    75.0,
+    83.4
+   ],
+   "on_common_faces": {
+    "mean_iou_detector_to_label": 0.886,
+    "mean_iou_detector_to_detector_other_family": 0.924,
+    "mean_iou_detector_median_to_label": 0.897,
+    "median_box_at_or_above_0.75_percent": 99.29,
+    "single_detector_at_or_above_0.75_percent": 97.88
+   }
+  },
+  "pascal": {
+   "labelled_faces": 477,
+   "matched_share_per_model": 98.65,
+   "median_iou_before": 0.711,
+   "median_iou_after": 0.842,
+   "pairs_at_or_above_0.50": [
+    99.72,
+    99.72
+   ],
+   "pairs_at_or_above_0.75": [
+    25.68,
+    82.99
+   ],
+   "faces_found_by_20_models": 471,
+   "offset_sd_shared_by_detectors": [
+    0.0511,
+    0.0467,
+    0.0964,
+    0.0957
+   ],
+   "offset_sd_between_detectors": [
+    0.0161,
+    0.0203,
+    0.034,
+    0.0359
+   ],
+   "shared_share_of_variance_percent": [
+    91.0,
+    84.1,
+    88.9,
+    87.7
+   ],
+   "on_common_faces": {
+    "mean_iou_detector_to_label": 0.826,
+    "mean_iou_detector_to_detector_other_family": 0.915,
+    "mean_iou_detector_median_to_label": 0.835,
+    "median_box_at_or_above_0.75_percent": 85.14,
+    "single_detector_at_or_above_0.75_percent": 83.36
+   }
+  },
+  "mmd": {
+   "labelled_faces": 2133,
+   "matched_share_per_model": 89.34,
+   "median_iou_before": 0.545,
+   "median_iou_after": 0.747,
+   "pairs_at_or_above_0.50": [
+    62.57,
+    96.45
+   ],
+   "pairs_at_or_above_0.75": [
+    5.9,
+    49.08
+   ],
+   "faces_found_by_20_models": 1836,
+   "offset_sd_shared_by_detectors": [
+    0.1012,
+    0.0713,
+    0.1481,
+    0.1282
+   ],
+   "offset_sd_between_detectors": [
+    0.0173,
+    0.0203,
+    0.0399,
+    0.0499
+   ],
+   "shared_share_of_variance_percent": [
+    97.2,
+    92.5,
+    93.2,
+    86.8
+   ],
+   "on_common_faces": {
+    "mean_iou_detector_to_label": 0.736,
+    "mean_iou_detector_to_detector_other_family": 0.899,
+    "mean_iou_detector_median_to_label": 0.744,
+    "median_box_at_or_above_0.75_percent": 53.7,
+    "single_detector_at_or_above_0.75_percent": 51.09
+   }
+  },
+  "oi": {
+   "labelled_faces": 44,
+   "matched_share_per_model": 87.33,
+   "median_iou_before": 0.843,
+   "median_iou_after": 0.85,
+   "pairs_at_or_above_0.50": [
+    98.4,
+    98.8
+   ],
+   "pairs_at_or_above_0.75": [
+    75.78,
+    76.58
+   ],
+   "faces_found_by_20_models": 37,
+   "offset_sd_shared_by_detectors": [
+    0.0477,
+    0.0492,
+    0.1178,
+    0.1089
+   ],
+   "offset_sd_between_detectors": [
+    0.0177,
+    0.0215,
+    0.0417,
+    0.0437
+   ],
+   "shared_share_of_variance_percent": [
+    87.9,
+    84.0,
+    88.9,
+    86.1
+   ],
+   "on_common_faces": {
+    "mean_iou_detector_to_label": 0.825,
+    "mean_iou_detector_to_detector_other_family": 0.897,
+    "mean_iou_detector_median_to_label": 0.842,
+    "median_box_at_or_above_0.75_percent": 83.78,
+    "single_detector_at_or_above_0.75_percent": 79.45
+   }
+  }
+ },
+ "geometry_r2": {
+  "afw": [
+   -0.023,
+   0.067,
+   0.005,
+   0.058
+  ],
+  "pascal": [
+   0.008,
+   0.054,
+   0.227,
+   0.03
+  ],
+  "mmd": [
+   0.0,
+   0.072,
+   0.111,
+   0.223
+  ],
+  "oi": [
+   0.067,
+   0.048,
+   -0.328,
+   0.053
+  ]
+ },
+ "two_labellings": {
+  "afw": {
+   "rule_old_to_revised": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rule_iou": 1.0,
+   "faces": 140,
+   "median_iou": [
+    0.996,
+    0.996
+   ],
+   "at_or_above_0.75_percent": [
+    100.0,
+    100.0
+   ],
+   "residual_sd_after_rule": [
+    0.0014,
+    0.0015,
+    0.0018,
+    0.0016
+   ]
+  },
+  "pascal": {
+   "rule_old_to_revised": [
+    0.0,
+    0.0,
+    -0.04,
+    0.0
+   ],
+   "rule_iou": 0.961,
+   "faces": 399,
+   "median_iou": [
+    0.822,
+    0.818
+   ],
+   "at_or_above_0.75_percent": [
+    76.19,
+    75.94
+   ],
+   "residual_sd_after_rule": [
+    0.0479,
+    0.044,
+    0.1232,
+    0.1234
+   ]
+  }
+ }
+}

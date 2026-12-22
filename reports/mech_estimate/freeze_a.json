@@ -1,0 +1,14 @@
+{
+ "gate": "A",
+ "time": "2026-12-23T01:48:33+0800",
+ "files": {
+  "PLAN.md": "2a554b2e8a7ffff82cb4d6f302e24250a0e1c7e71792a04b3bb48668975538a7",
+  "DEVIATIONS.md": "92dbc32f75a317ff1beb3564e2473d1ad30d15f7ec16ab10b241fb47310854e4",
+  "blocks.json": "5f091aa8b7acc469bf7a353e73184cb32fc3db0c6598e9c2bffce3b2702a950b",
+  "data.py": "855d53c00bfb10f5f912233eefb2b780eb8155a5c39a4f1fcc275b5e6afb1694",
+  "ledger.py": "f4739cef92173f0d5027fd9d28374541ebe89d3eacfd26e979f71c5eb6fb9895",
+  "ledger_report.py": "fea7cbd9105e723df7620778a8ff47238092107e45f0e3bd11856545833afefd"
+ },
+ "confirmation_cells_before": 0,
+ "note": "Frozen after development on blocks used on 2026-12-22; no confirmation text has passed through any model in this study."
+}
