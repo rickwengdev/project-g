@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><title>不重新訓練，能把神經網路修好嗎？</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<style>
+body { margin:0; background:#2B2F36; zoom:0.6; }
+section { width:1920px; height:1080px; box-sizing:border-box; position:relative; overflow:hidden; margin:0 auto 32px; }
+aside { display:none; }
+@media print { body { zoom:1; background:none; } section { margin:0; page-break-after:always; } @page { size:1920px 1080px; margin:0; } }
+
+section { padding:112px 128px 128px; background:#FBFBF8; color:#14213D; font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei',Arial,sans-serif; }
+.dark { background:#14213D; color:#FBFBF8; }
+.eyebrow { font-size:24px; font-weight:700; color:#C2410C; letter-spacing:2px; margin:0 0 16px; }
+.dark .eyebrow { color:#F5B971; }
+h1 { font-size:104px; line-height:1.2; font-weight:700; margin:0 0 40px; }
+h2 { font-size:60px; line-height:1.25; font-weight:700; margin:0 0 44px; }
+h3 { font-size:40px; line-height:1.3; font-weight:700; margin:0 0 18px; }
+.lead { font-size:44px; line-height:1.4; margin:0; }
+.body { font-size:32px; line-height:1.55; color:#4A5568; margin:0; }
+.dark .body { color:#D5DCE8; }
+.gap { margin-top:40px; }
+.cards { display:flex; gap:40px; }
+.card { flex:1; background:#EEF1F5; border-radius:24px; padding:44px; box-sizing:border-box; display:flex; flex-direction:column; }
+.dark .card { background:#1F2F52; }
+.grow { flex:1; }
+.num { font-size:104px; line-height:1.1; font-weight:700; margin:0 0 16px; }
+.num.huge { font-size:176px; }
+.num.mid { font-size:88px; }
+.hot { color:#C2410C; }
+.dark .hot { color:#F5B971; }
+.flow { display:flex; align-items:stretch; gap:20px; }
+.box { flex:1; background:#EEF1F5; border-radius:20px; padding:36px 32px; box-sizing:border-box; min-height:280px; }
+.box.mark { background:#FBE3D3; }
+.arrow { font-size:44px; color:#9AA5B8; margin:0; align-self:center; }
+.tag { font-size:28px; line-height:1.45; font-weight:700; color:#C2410C; margin:20px 0 0; }
+.facts { display:flex; gap:40px; margin-top:48px; }
+.fact { flex:1; border-top:3px solid #14213D; padding-top:24px; box-sizing:border-box; }
+.fact .n { font-size:60px; line-height:1.15; font-weight:700; margin:0 0 8px; }
+.plot { position:relative; }
+.plot svg { position:absolute; left:0; top:0; }
+.plot p { position:absolute; margin:0; white-space:nowrap; line-height:1.3; }
+.t { font-size:24px; color:#5B6677; }
+.l { font-size:32px; color:#14213D; }
+.s { font-size:28px; color:#14213D; }
+.b { font-weight:700; }
+.footer { position:absolute; left:128px; bottom:56px; width:1664px; font-size:24px; color:#5B6677; margin:0; }
+.dark .footer { color:#B9C4D6; }
+.code { font-family:'Courier New',monospace; font-size:28px; background:#14213D; color:#FBFBF8; border-radius:12px; padding:22px 28px; margin:0 0 32px; }
+.steps { margin:0; padding-left:40px; }
+.steps li { font-size:32px; line-height:1.5; margin:0 0 14px; color:#14213D; }
+.table { width:100%; border-collapse:collapse; }
+.table th, .table td { font-size:30px; padding:20px 16px; text-align:left; border-bottom:2px solid #D8DEE8; }
+.table .r { text-align:right; }
+.claims { display:flex; flex-direction:column; gap:28px; margin-top:12px; }
+.claim { display:flex; align-items:center; gap:56px; border-top:2px solid #33456E; padding-top:28px; }
+.claim .n { width:360px; font-size:88px; line-height:1.1; font-weight:700; margin:0; color:#F5B971; }
+.claim .w { flex:1; font-size:36px; line-height:1.5; margin:0; color:#FBFBF8; }
+
+</style></head><body>
+<section id="cover" class="dark">
+<p class="eyebrow">深度學習期末報告</p>
+<h1>不重新訓練，能把神經網路修好嗎？</h1>
+<p class="lead">剪枝後的修復，以及混合層的比較</p>
+<div style="margin-top:150px"><svg width="1048" height="80" viewBox="0 0 1048 80" aria-label="48 個通道裡只留下 12 個"><rect x="0" y="0" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="44" y="0" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="88" y="0" width="32" height="32" rx="6" fill="#F5B971"/><rect x="132" y="0" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="176" y="0" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="220" y="0" width="32" height="32" rx="6" fill="#F5B971"/><rect x="264" y="0" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="308" y="0" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="352" y="0" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="396" y="0" width="32" height="32" rx="6" fill="#F5B971"/><rect x="440" y="0" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="484" y="0" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="528" y="0" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="572" y="0" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="616" y="0" width="32" height="32" rx="6" fill="#F5B971"/><rect x="660" y="0" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="704" y="0" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="748" y="0" width="32" height="32" rx="6" fill="#F5B971"/><rect x="792" y="0" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="836" y="0" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="880" y="0" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="924" y="0" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="968" y="0" width="32" height="32" rx="6" fill="#F5B971"/><rect x="1012" y="0" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="0" y="44" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="44" y="44" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="88" y="44" width="32" height="32" rx="6" fill="#F5B971"/><rect x="132" y="44" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="176" y="44" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="220" y="44" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="264" y="44" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="308" y="44" width="32" height="32" rx="6" fill="#F5B971"/><rect x="352" y="44" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="396" y="44" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="440" y="44" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="484" y="44" width="32" height="32" rx="6" fill="#F5B971"/><rect x="528" y="44" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="572" y="44" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="616" y="44" width="32" height="32" rx="6" fill="#F5B971"/><rect x="660" y="44" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="704" y="44" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="748" y="44" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="792" y="44" width="32" height="32" rx="6" fill="#F5B971"/><rect x="836" y="44" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="880" y="44" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="924" y="44" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="968" y="44" width="32" height="32" rx="6" fill="none" stroke="#4A5C86" stroke-width="2"/><rect x="1012" y="44" width="32" height="32" rx="6" fill="#F5B971"/></svg></div>
+<p class="body" style="margin-top:28px">前饋層的 48 個隱藏通道，只留下 12 個。</p>
+<p class="footer">[姓名／學號]　·　2026 年 12 月</p>
+<aside>開場：這份報告用兩個小實驗，回答「不重新訓練能把網路修到什麼程度」，以及「網路裡的混合層選哪一種有多重要」。下面的方塊就是實驗一裁掉的比例。</aside>
+</section>
+
+<section id="questions">
+<p class="eyebrow">動機</p>
+<h2>兩個問題</h2>
+<div class="cards">
+<div class="card" style="min-height:560px"><h3>一、裁掉通道之後，不重新訓練能修回多少？</h3><p class="body">只用少量沒有標註的輸入，比較最小平方、加上截距、梯度蒸餾。</p><div class="grow"></div><p class="num hot">288</p><p class="body">次裁切，涵蓋 24 個任務、144 個網路</p></div>
+<div class="card" style="min-height:560px"><h3>二、混合層換成卷積、注意力，或乾脆不用，差多少？</h3><p class="body">同一個小網路，只換負責讓不同位置交換資訊的那一層。</p><div class="grow"></div><p class="num hot">1,100</p><p class="body">個網路，涵蓋 44 個時間序列分類任務</p></div>
+</div>
+<p class="footer">部署時常要把網路縮小，但重新訓練需要資料、標註和算力。</p>
+<aside>兩個實驗用同一套小網路和訓練設定。主要的比較都先寫下判準再執行。</aside>
+</section>
+
+<section id="network">
+<p class="eyebrow">共同設定</p>
+<h2>兩個實驗動的是同一個網路的中間兩層</h2>
+<div class="flow">
+<div class="box"><h3>前端</h3><p class="body">兩層一維卷積</p></div>
+<p class="arrow">→</p>
+<div class="box mark"><h3>混合層</h3><p class="body">讓不同位置交換資訊</p><p class="tag">實驗一：裁到三分之一<br>實驗二：換成五種之一</p></div>
+<p class="arrow">→</p>
+<div class="box mark"><h3>前饋層</h3><p class="body">24→48→24，逐位置計算</p><p class="tag">實驗一：裁到四分之一</p></div>
+<p class="arrow">→</p>
+<div class="box"><h3>讀出</h3><p class="body">平均與最大池化，再接兩層分類器</p></div>
+</div>
+<div class="facts">
+<div class="fact"><p class="n">1 萬～1.7 萬</p><p class="body">個參數，依混合層與輸入通道數而定</p></div>
+<div class="fact"><p class="n">40 輪</p><p class="body">AdamW，學習率 0.003，批次 64</p></div>
+<div class="fact"><p class="n">UCR、UEA</p><p class="body">公開的時間序列分類資料庫</p></div>
+</div>
+<aside>混合層和前饋層都有殘差連接，所以拿掉或裁小其中一層，資訊仍能從旁邊通過。</aside>
+</section>
+
+<section id="repair">
+<p class="eyebrow">實驗一</p>
+<h2>修復不會找回通道，只調整保留的權重</h2>
+<div class="cards" style="gap:32px">
+<div class="card" style="padding:40px 44px;min-height:560px"><h3>原網路</h3><svg width="300" height="244" viewBox="0 0 300 244" aria-label="原網路的示意圖"><rect x="4" y="6" width="20" height="20" rx="4" fill="#7C879A"/><line x1="34.0" y1="16.0" x2="262.0" y2="16.0" stroke="#B8C0CE" stroke-width="3"/><rect x="4" y="36" width="20" height="20" rx="4" fill="#7C879A"/><line x1="34.0" y1="46.0" x2="262.0" y2="46.0" stroke="#B8C0CE" stroke-width="3"/><rect x="4" y="66" width="20" height="20" rx="4" fill="#7C879A"/><line x1="34.0" y1="76.0" x2="262.0" y2="76.0" stroke="#B8C0CE" stroke-width="3"/><rect x="4" y="96" width="20" height="20" rx="4" fill="#7C879A"/><line x1="34.0" y1="106.0" x2="262.0" y2="106.0" stroke="#B8C0CE" stroke-width="3"/><rect x="4" y="126" width="20" height="20" rx="4" fill="#7C879A"/><line x1="34.0" y1="136.0" x2="262.0" y2="136.0" stroke="#B8C0CE" stroke-width="3"/><rect x="4" y="156" width="20" height="20" rx="4" fill="#7C879A"/><line x1="34.0" y1="166.0" x2="262.0" y2="166.0" stroke="#B8C0CE" stroke-width="3"/><rect x="4" y="186" width="20" height="20" rx="4" fill="#7C879A"/><line x1="34.0" y1="196.0" x2="262.0" y2="196.0" stroke="#B8C0CE" stroke-width="3"/><rect x="4" y="216" width="20" height="20" rx="4" fill="#7C879A"/><line x1="34.0" y1="226.0" x2="262.0" y2="226.0" stroke="#B8C0CE" stroke-width="3"/><rect x="270" y="4" width="26" height="236" rx="6" fill="#7C879A"/></svg><p class="body" style="margin-top:28px">輸出包含所有通道的貢獻。</p></div>
+<div class="card" style="padding:40px 44px;min-height:560px"><h3>直接裁切</h3><svg width="300" height="244" viewBox="0 0 300 244" aria-label="直接裁切的示意圖"><rect x="4" y="6" width="20" height="20" rx="4" fill="#7C879A"/><line x1="34.0" y1="16.0" x2="262.0" y2="16.0" stroke="#B8C0CE" stroke-width="3"/><rect x="4" y="36" width="20" height="20" rx="4" fill="#7C879A"/><line x1="34.0" y1="46.0" x2="262.0" y2="46.0" stroke="#B8C0CE" stroke-width="3"/><rect x="4" y="66" width="20" height="20" rx="4" fill="#7C879A"/><line x1="34.0" y1="76.0" x2="262.0" y2="76.0" stroke="#B8C0CE" stroke-width="3"/><rect x="4" y="96" width="20" height="20" rx="4" fill="#7C879A"/><line x1="34.0" y1="106.0" x2="262.0" y2="106.0" stroke="#B8C0CE" stroke-width="3"/><rect x="4" y="126" width="20" height="20" rx="4" fill="#7C879A"/><line x1="34.0" y1="136.0" x2="262.0" y2="136.0" stroke="#B8C0CE" stroke-width="3"/><rect x="4" y="156" width="20" height="20" rx="4" fill="none" stroke="#B8C0CE" stroke-width="2" stroke-dasharray="4 4"/><rect x="4" y="186" width="20" height="20" rx="4" fill="none" stroke="#B8C0CE" stroke-width="2" stroke-dasharray="4 4"/><rect x="4" y="216" width="20" height="20" rx="4" fill="none" stroke="#B8C0CE" stroke-width="2" stroke-dasharray="4 4"/><rect x="270" y="4" width="26" height="236" rx="6" fill="#7C879A"/></svg><p class="body" style="margin-top:28px">被裁通道的貢獻直接消失。</p></div>
+<div class="card" style="padding:40px 44px;min-height:560px"><h3>最小平方加截距</h3><svg width="300" height="244" viewBox="0 0 300 244" aria-label="最小平方加截距的示意圖"><rect x="4" y="6" width="20" height="20" rx="4" fill="#7C879A"/><line x1="34.0" y1="16.0" x2="262.0" y2="16.0" stroke="#C2410C" stroke-width="5"/><rect x="4" y="36" width="20" height="20" rx="4" fill="#7C879A"/><line x1="34.0" y1="46.0" x2="262.0" y2="46.0" stroke="#C2410C" stroke-width="5"/><rect x="4" y="66" width="20" height="20" rx="4" fill="#7C879A"/><line x1="34.0" y1="76.0" x2="262.0" y2="76.0" stroke="#C2410C" stroke-width="5"/><rect x="4" y="96" width="20" height="20" rx="4" fill="#7C879A"/><line x1="34.0" y1="106.0" x2="262.0" y2="106.0" stroke="#C2410C" stroke-width="5"/><rect x="4" y="126" width="20" height="20" rx="4" fill="#7C879A"/><line x1="34.0" y1="136.0" x2="262.0" y2="136.0" stroke="#C2410C" stroke-width="5"/><rect x="4" y="156" width="20" height="20" rx="4" fill="none" stroke="#B8C0CE" stroke-width="2" stroke-dasharray="4 4"/><rect x="4" y="186" width="20" height="20" rx="4" fill="none" stroke="#B8C0CE" stroke-width="2" stroke-dasharray="4 4"/><rect x="4" y="216" width="20" height="20" rx="4" fill="none" stroke="#B8C0CE" stroke-width="2" stroke-dasharray="4 4"/><rect x="270" y="4" width="26" height="236" rx="6" fill="#7C879A"/><circle cx="150" cy="196" r="20" fill="#FBE3D3" stroke="#C2410C" stroke-width="3"/><line x1="141.0" y1="196.0" x2="159.0" y2="196.0" stroke="#C2410C" stroke-width="3"/><line x1="150.0" y1="187.0" x2="150.0" y2="205.0" stroke="#C2410C" stroke-width="3"/><line x1="172.0" y1="196.0" x2="262.0" y2="196.0" stroke="#C2410C" stroke-width="5"/></svg><p class="body" style="margin-top:28px">解一次方程式，補回這一層的輸出。</p></div>
+<div class="card" style="padding:40px 44px;min-height:560px"><h3>梯度蒸餾</h3><svg width="300" height="244" viewBox="0 0 300 244" aria-label="梯度蒸餾的示意圖"><rect x="4" y="6" width="20" height="20" rx="4" fill="#7C879A"/><line x1="34.0" y1="16.0" x2="262.0" y2="16.0" stroke="#C2410C" stroke-width="5"/><rect x="4" y="36" width="20" height="20" rx="4" fill="#7C879A"/><line x1="34.0" y1="46.0" x2="262.0" y2="46.0" stroke="#C2410C" stroke-width="5"/><rect x="4" y="66" width="20" height="20" rx="4" fill="#7C879A"/><line x1="34.0" y1="76.0" x2="262.0" y2="76.0" stroke="#C2410C" stroke-width="5"/><rect x="4" y="96" width="20" height="20" rx="4" fill="#7C879A"/><line x1="34.0" y1="106.0" x2="262.0" y2="106.0" stroke="#C2410C" stroke-width="5"/><rect x="4" y="126" width="20" height="20" rx="4" fill="#7C879A"/><line x1="34.0" y1="136.0" x2="262.0" y2="136.0" stroke="#C2410C" stroke-width="5"/><rect x="4" y="156" width="20" height="20" rx="4" fill="none" stroke="#B8C0CE" stroke-width="2" stroke-dasharray="4 4"/><rect x="4" y="186" width="20" height="20" rx="4" fill="none" stroke="#B8C0CE" stroke-width="2" stroke-dasharray="4 4"/><rect x="4" y="216" width="20" height="20" rx="4" fill="none" stroke="#B8C0CE" stroke-width="2" stroke-dasharray="4 4"/><rect x="270" y="4" width="26" height="236" rx="6" fill="#7C879A"/><circle cx="150" cy="196" r="20" fill="#FBE3D3" stroke="#C2410C" stroke-width="3"/><line x1="141.0" y1="196.0" x2="159.0" y2="196.0" stroke="#C2410C" stroke-width="3"/><line x1="150.0" y1="187.0" x2="150.0" y2="205.0" stroke="#C2410C" stroke-width="3"/><line x1="172.0" y1="196.0" x2="262.0" y2="196.0" stroke="#C2410C" stroke-width="5"/></svg><p class="body" style="margin-top:28px">從最小平方出發，對準最終輸出。</p></div>
+</div>
+<p class="footer">小方塊是隱藏通道，虛線是被裁掉的；橘色是被更新的權重，加號是截距。修復最多只用 128 筆未標註輸入。</p>
+<aside>保留哪些通道，依平均平方激活乘上輸出權重的平方範數決定。所有修復方法用同一組保留通道，所以差別只來自修復。</aside>
+</section>
+
+<section id="why">
+<p class="eyebrow">實驗一：為什麼需要截距</p>
+<h2>被裁通道的平均不是零，直線不該硬過原點</h2>
+<div class="cards">
+<div class="card" style="min-height:560px"><h3>沒有截距</h3><div class="plot" style="width:724px;height:376px">
+<svg width="724" height="376" viewBox="0 0 724 376" aria-label="沒有截距的直線必須通過原點，兩端都偏離資料"><line x1="40.0" y1="330.0" x2="716.0" y2="330.0" stroke="#7C879A" stroke-width="3"/><line x1="40.0" y1="330.0" x2="40.0" y2="10.0" stroke="#7C879A" stroke-width="3"/><line x1="104.4" y1="208.9" x2="104.4" y2="298.0" stroke="#B8C0CE" stroke-width="3"/><line x1="132.8" y1="211.9" x2="132.8" y2="284.0" stroke="#B8C0CE" stroke-width="3"/><line x1="173.4" y1="199.7" x2="173.4" y2="263.8" stroke="#B8C0CE" stroke-width="3"/><line x1="198.6" y1="169.4" x2="198.6" y2="251.3" stroke="#B8C0CE" stroke-width="3"/><line x1="228.3" y1="181.2" x2="228.3" y2="236.6" stroke="#B8C0CE" stroke-width="3"/><line x1="270.1" y1="192.2" x2="270.1" y2="215.8" stroke="#B8C0CE" stroke-width="3"/><line x1="317.2" y1="150.4" x2="317.2" y2="192.4" stroke="#B8C0CE" stroke-width="3"/><line x1="346.0" y1="150.5" x2="346.0" y2="178.1" stroke="#B8C0CE" stroke-width="3"/><line x1="377.1" y1="153.5" x2="377.1" y2="162.7" stroke="#B8C0CE" stroke-width="3"/><line x1="393.7" y1="145.8" x2="393.7" y2="154.5" stroke="#B8C0CE" stroke-width="3"/><line x1="434.9" y1="130.9" x2="434.9" y2="134.0" stroke="#B8C0CE" stroke-width="3"/><line x1="459.6" y1="116.5" x2="459.6" y2="121.7" stroke="#B8C0CE" stroke-width="3"/><line x1="488.8" y1="113.9" x2="488.8" y2="107.2" stroke="#B8C0CE" stroke-width="3"/><line x1="519.1" y1="99.3" x2="519.1" y2="92.2" stroke="#B8C0CE" stroke-width="3"/><line x1="554.4" y1="67.1" x2="554.4" y2="74.7" stroke="#B8C0CE" stroke-width="3"/><line x1="607.1" y1="86.9" x2="607.1" y2="48.5" stroke="#B8C0CE" stroke-width="3"/><line x1="636.5" y1="79.1" x2="636.5" y2="34.0" stroke="#B8C0CE" stroke-width="3"/><line x1="668.0" y1="63.5" x2="668.0" y2="18.3" stroke="#B8C0CE" stroke-width="3"/><line x1="40.0" y1="330.0" x2="702.4" y2="1.3" stroke="#C2410C" stroke-width="6"/><circle cx="104.4" cy="208.9" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="132.8" cy="211.9" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="173.4" cy="199.7" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="198.6" cy="169.4" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="228.3" cy="181.2" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="270.1" cy="192.2" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="317.2" cy="150.4" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="346.0" cy="150.5" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="377.1" cy="153.5" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="393.7" cy="145.8" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="434.9" cy="130.9" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="459.6" cy="116.5" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="488.8" cy="113.9" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="519.1" cy="99.3" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="554.4" cy="67.1" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="607.1" cy="86.9" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="636.5" cy="79.1" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="668.0" cy="63.5" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/></svg>
+<p class="t" style="left:416px;top:340px;width:300px;text-align:right;">保留通道的激活</p>
+<p class="t" style="left:56px;top:4px;">被裁通道的貢獻</p>
+</div><p class="body" style="margin-top:20px">一條線要同時補平均、又補變化，兩頭都對不準。</p></div>
+<div class="card" style="min-height:560px"><h3>有截距</h3><div class="plot" style="width:724px;height:376px">
+<svg width="724" height="376" viewBox="0 0 724 376" aria-label="有截距的直線穿過資料中央"><line x1="40.0" y1="330.0" x2="716.0" y2="330.0" stroke="#7C879A" stroke-width="3"/><line x1="40.0" y1="330.0" x2="40.0" y2="10.0" stroke="#7C879A" stroke-width="3"/><line x1="104.4" y1="208.9" x2="104.4" y2="215.0" stroke="#B8C0CE" stroke-width="3"/><line x1="132.8" y1="211.9" x2="132.8" y2="207.4" stroke="#B8C0CE" stroke-width="3"/><line x1="173.4" y1="199.7" x2="173.4" y2="196.5" stroke="#B8C0CE" stroke-width="3"/><line x1="198.6" y1="169.4" x2="198.6" y2="189.8" stroke="#B8C0CE" stroke-width="3"/><line x1="228.3" y1="181.2" x2="228.3" y2="181.8" stroke="#B8C0CE" stroke-width="3"/><line x1="270.1" y1="192.2" x2="270.1" y2="170.6" stroke="#B8C0CE" stroke-width="3"/><line x1="317.2" y1="150.4" x2="317.2" y2="157.9" stroke="#B8C0CE" stroke-width="3"/><line x1="346.0" y1="150.5" x2="346.0" y2="150.2" stroke="#B8C0CE" stroke-width="3"/><line x1="377.1" y1="153.5" x2="377.1" y2="141.8" stroke="#B8C0CE" stroke-width="3"/><line x1="393.7" y1="145.8" x2="393.7" y2="137.4" stroke="#B8C0CE" stroke-width="3"/><line x1="434.9" y1="130.9" x2="434.9" y2="126.3" stroke="#B8C0CE" stroke-width="3"/><line x1="459.6" y1="116.5" x2="459.6" y2="119.7" stroke="#B8C0CE" stroke-width="3"/><line x1="488.8" y1="113.9" x2="488.8" y2="111.9" stroke="#B8C0CE" stroke-width="3"/><line x1="519.1" y1="99.3" x2="519.1" y2="103.7" stroke="#B8C0CE" stroke-width="3"/><line x1="554.4" y1="67.1" x2="554.4" y2="94.3" stroke="#B8C0CE" stroke-width="3"/><line x1="607.1" y1="86.9" x2="607.1" y2="80.1" stroke="#B8C0CE" stroke-width="3"/><line x1="636.5" y1="79.1" x2="636.5" y2="72.2" stroke="#B8C0CE" stroke-width="3"/><line x1="668.0" y1="63.5" x2="668.0" y2="63.8" stroke="#B8C0CE" stroke-width="3"/><line x1="40.0" y1="232.3" x2="702.4" y2="54.5" stroke="#C2410C" stroke-width="6"/><circle cx="104.4" cy="208.9" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="132.8" cy="211.9" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="173.4" cy="199.7" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="198.6" cy="169.4" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="228.3" cy="181.2" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="270.1" cy="192.2" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="317.2" cy="150.4" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="346.0" cy="150.5" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="377.1" cy="153.5" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="393.7" cy="145.8" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="434.9" cy="130.9" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="459.6" cy="116.5" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="488.8" cy="113.9" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="519.1" cy="99.3" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="554.4" cy="67.1" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="607.1" cy="86.9" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="636.5" cy="79.1" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/><circle cx="668.0" cy="63.5" r="7" fill="#14213D" stroke="#14213D" stroke-width="3"/></svg>
+<p class="t" style="left:416px;top:340px;width:300px;text-align:right;">保留通道的激活</p>
+<p class="t" style="left:56px;top:4px;">被裁通道的貢獻</p>
+</div><p class="body" style="margin-top:20px">先把平均補齊，斜率只管變化。只多 24 個數字。</p></div>
+</div>
+<p class="footer">示意圖，不是實驗資料。</p>
+<aside>對截距微分並令其為零，最佳的截距剛好把平均值補齊。前饋層可以把它併入原有的偏置，幾乎沒有成本。</aside>
+</section>
+
+<section id="result1">
+<p class="eyebrow">實驗一：結果</p>
+<h2>有截距的最小平方，修回三分之二的損失</h2>
+<div class="plot" style="width:1664px;height:612px">
+<svg width="1664" height="612" viewBox="0 0 1664 612" aria-label="六種做法相對於最小平方加截距的差與區間"><line x1="708.0" y1="52.0" x2="708.0" y2="568.0" stroke="#DDE2EA" stroke-width="2"/><line x1="788.0" y1="52.0" x2="788.0" y2="568.0" stroke="#DDE2EA" stroke-width="2"/><line x1="868.0" y1="52.0" x2="868.0" y2="568.0" stroke="#DDE2EA" stroke-width="2"/><line x1="948.0" y1="52.0" x2="948.0" y2="568.0" stroke="#DDE2EA" stroke-width="2"/><line x1="1028.0" y1="52.0" x2="1028.0" y2="568.0" stroke="#14213D" stroke-width="3"/><line x1="1108.0" y1="52.0" x2="1108.0" y2="568.0" stroke="#DDE2EA" stroke-width="2"/><line x1="1188.0" y1="52.0" x2="1188.0" y2="568.0" stroke="#DDE2EA" stroke-width="2"/><line x1="1104.0" y1="95.0" x2="1183.2" y2="95.0" stroke="#7C879A" stroke-width="6"/><circle cx="1142.4" cy="95.0" r="11" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><line x1="694.4" y1="181.0" x2="864.0" y2="181.0" stroke="#7C879A" stroke-width="6"/><circle cx="785.6" cy="181.0" r="11" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><line x1="993.6" y1="267.0" x2="1018.4" y2="267.0" stroke="#7C879A" stroke-width="6"/><circle cx="1006.4" cy="267.0" r="11" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="1028.0" cy="353.0" r="9" fill="#14213D" stroke="#14213D" stroke-width="3"/><line x1="1015.2" y1="439.0" x2="1036.8" y2="439.0" stroke="#7C879A" stroke-width="6"/><circle cx="1025.6" cy="439.0" r="11" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><line x1="1063.2" y1="525.0" x2="1113.6" y2="525.0" stroke="#C2410C" stroke-width="6"/><circle cx="1087.2" cy="525.0" r="11" fill="#C2410C" stroke="#C2410C" stroke-width="3"/></svg>
+<p class="t" style="left:0px;top:-2px;">做法</p>
+<p class="t" style="left:390px;top:-2px;width:200px;text-align:right;">正確率 %</p>
+<p class="t" style="left:660px;top:-2px;">對「最小平方加截距」的差</p>
+<p class="t" style="left:1290px;top:-2px;">百分點與 95% 區間</p>
+<p class="t" style="left:668px;top:576px;width:80px;text-align:center;">−4</p>
+<p class="t" style="left:748px;top:576px;width:80px;text-align:center;">−3</p>
+<p class="t" style="left:828px;top:576px;width:80px;text-align:center;">−2</p>
+<p class="t" style="left:908px;top:576px;width:80px;text-align:center;">−1</p>
+<p class="t" style="left:988px;top:576px;width:80px;text-align:center;">0</p>
+<p class="t" style="left:1068px;top:576px;width:80px;text-align:center;">+1</p>
+<p class="t" style="left:1148px;top:576px;width:80px;text-align:center;">+2</p>
+<p class="l" style="left:0px;top:74px;">未裁切</p>
+<p class="l b" style="left:440px;top:74px;width:150px;text-align:right;">67.33</p>
+<p class="s" style="left:1290px;top:77px;">+1.43 [+0.95, +1.94]</p>
+<p class="l" style="left:0px;top:160px;">直接裁切</p>
+<p class="l b" style="left:440px;top:160px;width:150px;text-align:right;">62.87</p>
+<p class="s" style="left:1290px;top:163px;">−3.03 [−4.17, −2.05]</p>
+<p class="l" style="left:0px;top:246px;">最小平方，無截距</p>
+<p class="l b" style="left:440px;top:246px;width:150px;text-align:right;">65.63</p>
+<p class="s" style="left:1290px;top:249px;">−0.27 [−0.43, −0.12]</p>
+<p class="l" style="left:0px;top:332px;">最小平方加截距</p>
+<p class="l b" style="left:440px;top:332px;width:150px;text-align:right;">65.90</p>
+<p class="s" style="left:1290px;top:335px;color:#5B6677;">基準</p>
+<p class="l" style="left:0px;top:418px;">較複雜的閉式方法</p>
+<p class="l b" style="left:440px;top:418px;width:150px;text-align:right;">65.87</p>
+<p class="s" style="left:1290px;top:421px;">−0.03 [−0.16, +0.11]</p>
+<p class="l b" style="left:0px;top:504px;">梯度蒸餾</p>
+<p class="l b" style="left:440px;top:504px;width:150px;text-align:right;">66.64</p>
+<p class="s b" style="left:1290px;top:507px;">+0.74 [+0.44, +1.07]</p>
+</div>
+<p class="footer">24 個任務等權平均；區間來自 10,000 次任務重抽。</p>
+<aside>直接裁切掉 4.46 點。有截距的最小平方補回 3.03 點，約三分之二。較複雜的閉式方法沒有更好。梯度蒸餾再多 0.74 點。</aside>
+</section>
+
+<section id="intercept" class="dark">
+<p class="eyebrow">對照組決定結論</p>
+<h2>少了一個截距，複雜方法就看起來有效</h2>
+<div class="cards">
+<div class="card" style="min-height:440px"><h3>對照組沒有截距</h3><div class="grow"></div><p class="num huge hot">+0.24</p><p class="body">區間 [0.07, 0.42]，看起來是可靠的進步</p></div>
+<div class="card" style="min-height:440px"><h3>對照組有截距</h3><div class="grow"></div><p class="num huge">−0.03</p><p class="body">區間 [−0.16, 0.11]，優勢消失</p></div>
+</div>
+<p class="lead gap">方法和資料都沒變，變的只有對照組。截距本身就值 0.27 點。</p>
+<aside>這是整份報告最重要的一頁。原本的比較在統計上是顯著的，問題不在統計，在對照組太弱。</aside>
+</section>
+
+<section id="tasks">
+<p class="eyebrow">實驗一：每個任務</p>
+<h2>損失越大的任務，救回的越多</h2>
+<div class="plot" style="width:1664px;height:560px">
+<svg width="1664" height="560" viewBox="0 0 1664 560" aria-label="24 個任務在三種做法下相對於未裁切的正確率差"><circle cx="14.0" cy="16.0" r="9" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="202.0" cy="16.0" r="9" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="474.0" cy="16.0" r="9" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><line x1="80.0" y1="115.4" x2="1664.0" y2="115.4" stroke="#14213D" stroke-width="3"/><line x1="80.0" y1="219.9" x2="1664.0" y2="219.9" stroke="#DDE2EA" stroke-width="2"/><line x1="80.0" y1="324.5" x2="1664.0" y2="324.5" stroke="#DDE2EA" stroke-width="2"/><line x1="80.0" y1="429.0" x2="1664.0" y2="429.0" stroke="#DDE2EA" stroke-width="2"/><line x1="80.0" y1="533.5" x2="1664.0" y2="533.5" stroke="#DDE2EA" stroke-width="2"/><line x1="110.0" y1="128.4" x2="110.0" y2="538.8" stroke="#B8C0CE" stroke-width="4"/><circle cx="110.0" cy="538.8" r="9" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="110.0" cy="218.3" r="9" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="110.0" cy="128.4" r="9" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><line x1="176.0" y1="159.0" x2="176.0" y2="378.0" stroke="#B8C0CE" stroke-width="4"/><circle cx="176.0" cy="378.0" r="9" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="176.0" cy="200.0" r="9" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="176.0" cy="159.0" r="9" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><line x1="242.0" y1="195.3" x2="242.0" y2="331.0" stroke="#B8C0CE" stroke-width="4"/><circle cx="242.0" cy="331.0" r="9" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="242.0" cy="224.9" r="9" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="242.0" cy="195.3" r="9" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><line x1="308.0" y1="142.3" x2="308.0" y2="309.0" stroke="#B8C0CE" stroke-width="4"/><circle cx="308.0" cy="309.0" r="9" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="308.0" cy="173.9" r="9" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="308.0" cy="142.3" r="9" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><line x1="374.0" y1="100.5" x2="374.0" y2="274.5" stroke="#B8C0CE" stroke-width="4"/><circle cx="374.0" cy="274.5" r="9" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="374.0" cy="100.5" r="9" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="374.0" cy="128.7" r="9" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><line x1="440.0" y1="167.1" x2="440.0" y2="260.4" stroke="#B8C0CE" stroke-width="4"/><circle cx="440.0" cy="260.4" r="9" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="440.0" cy="179.9" r="9" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="440.0" cy="167.1" r="9" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><line x1="506.0" y1="139.7" x2="506.0" y2="251.3" stroke="#B8C0CE" stroke-width="4"/><circle cx="506.0" cy="251.3" r="9" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="506.0" cy="160.8" r="9" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="506.0" cy="139.7" r="9" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><line x1="572.0" y1="129.5" x2="572.0" y2="246.3" stroke="#B8C0CE" stroke-width="4"/><circle cx="572.0" cy="246.3" r="9" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="572.0" cy="145.4" r="9" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="572.0" cy="129.5" r="9" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><line x1="638.0" y1="126.3" x2="638.0" y2="246.0" stroke="#B8C0CE" stroke-width="4"/><circle cx="638.0" cy="246.0" r="9" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="638.0" cy="180.7" r="9" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="638.0" cy="126.3" r="9" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><line x1="704.0" y1="174.2" x2="704.0" y2="244.7" stroke="#B8C0CE" stroke-width="4"/><circle cx="704.0" cy="244.7" r="9" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="704.0" cy="189.1" r="9" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="704.0" cy="174.2" r="9" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><line x1="770.0" y1="123.7" x2="770.0" y2="224.6" stroke="#B8C0CE" stroke-width="4"/><circle cx="770.0" cy="224.6" r="9" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="770.0" cy="138.9" r="9" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="770.0" cy="123.7" r="9" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><line x1="836.0" y1="128.7" x2="836.0" y2="223.6" stroke="#B8C0CE" stroke-width="4"/><circle cx="836.0" cy="223.6" r="9" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="836.0" cy="147.0" r="9" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="836.0" cy="128.7" r="9" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><line x1="902.0" y1="117.2" x2="902.0" y2="221.7" stroke="#B8C0CE" stroke-width="4"/><circle cx="902.0" cy="221.7" r="9" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="902.0" cy="156.9" r="9" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="902.0" cy="117.2" r="9" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><line x1="968.0" y1="102.6" x2="968.0" y2="219.6" stroke="#B8C0CE" stroke-width="4"/><circle cx="968.0" cy="219.6" r="9" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="968.0" cy="148.3" r="9" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="968.0" cy="102.6" r="9" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><line x1="1034.0" y1="118.2" x2="1034.0" y2="213.1" stroke="#B8C0CE" stroke-width="4"/><circle cx="1034.0" cy="213.1" r="9" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="1034.0" cy="118.2" r="9" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="1034.0" cy="119.0" r="9" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><line x1="1100.0" y1="119.8" x2="1100.0" y2="189.3" stroke="#B8C0CE" stroke-width="4"/><circle cx="1100.0" cy="189.3" r="9" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="1100.0" cy="150.4" r="9" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="1100.0" cy="119.8" r="9" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><line x1="1166.0" y1="114.1" x2="1166.0" y2="181.2" stroke="#B8C0CE" stroke-width="4"/><circle cx="1166.0" cy="181.2" r="9" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="1166.0" cy="114.1" r="9" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="1166.0" cy="114.1" r="9" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><line x1="1232.0" y1="118.2" x2="1232.0" y2="179.1" stroke="#B8C0CE" stroke-width="4"/><circle cx="1232.0" cy="179.1" r="9" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="1232.0" cy="129.2" r="9" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="1232.0" cy="118.2" r="9" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><line x1="1298.0" y1="120.3" x2="1298.0" y2="157.7" stroke="#B8C0CE" stroke-width="4"/><circle cx="1298.0" cy="157.7" r="9" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="1298.0" cy="120.3" r="9" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="1298.0" cy="121.4" r="9" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><line x1="1364.0" y1="126.3" x2="1364.0" y2="148.0" stroke="#B8C0CE" stroke-width="4"/><circle cx="1364.0" cy="148.0" r="9" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="1364.0" cy="131.6" r="9" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="1364.0" cy="126.3" r="9" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><line x1="1430.0" y1="116.4" x2="1430.0" y2="143.1" stroke="#B8C0CE" stroke-width="4"/><circle cx="1430.0" cy="143.1" r="9" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="1430.0" cy="116.4" r="9" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="1430.0" cy="116.4" r="9" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><line x1="1496.0" y1="117.5" x2="1496.0" y2="134.4" stroke="#B8C0CE" stroke-width="4"/><circle cx="1496.0" cy="134.4" r="9" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="1496.0" cy="126.6" r="9" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="1496.0" cy="117.5" r="9" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><line x1="1562.0" y1="130.0" x2="1562.0" y2="137.1" stroke="#B8C0CE" stroke-width="4"/><circle cx="1562.0" cy="130.0" r="9" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="1562.0" cy="136.3" r="9" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="1562.0" cy="137.1" r="9" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><line x1="1628.0" y1="121.9" x2="1628.0" y2="159.0" stroke="#B8C0CE" stroke-width="4"/><circle cx="1628.0" cy="121.9" r="9" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="1628.0" cy="159.0" r="9" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="1628.0" cy="150.1" r="9" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><line x1="1595.0" y1="253.9" x2="1595.0" y2="172.9" stroke="#B8C0CE" stroke-width="3"/></svg>
+<p class="s" style="left:34px;top:-4px;">直接裁切</p>
+<p class="s" style="left:222px;top:-4px;">最小平方加截距</p>
+<p class="s b" style="left:494px;top:-4px;color:#C2410C;">梯度蒸餾</p>
+<p class="t" style="left:-6px;top:100px;width:70px;text-align:right;">0</p>
+<p class="t" style="left:-6px;top:204px;width:70px;text-align:right;">−4</p>
+<p class="t" style="left:-6px;top:309px;width:70px;text-align:right;">−8</p>
+<p class="t" style="left:-6px;top:413px;width:70px;text-align:right;">−12</p>
+<p class="t" style="left:-6px;top:518px;width:70px;text-align:right;">−16</p>
+<p class="s" style="left:136px;top:463px;">Mallat：直接裁切掉 16.2 點，蒸餾後只差 0.5 點</p>
+<p class="s" style="left:904px;top:254px;width:760px;text-align:right;">右端兩個任務：裁切幾乎沒有損失，修復反而略降</p>
+</div>
+<p class="body" style="margin-top:12px">24 個任務中，最小平方有 22 個比直接裁切好；蒸餾有 18 個再更好、4 個較差。</p>
+<p class="footer">縱軸是正確率相對於未裁切的差（百分點）；每一欄是一個任務，依直接裁切的損失排序。</p>
+<aside>修完之後，與未裁切相差在 1 點以內的任務，從 3 個增加到最小平方的 10 個、蒸餾的 18 個。</aside>
+</section>
+
+<section id="where">
+<p class="eyebrow">實驗一：裁在哪裡</p>
+<h2>蒸餾的好處，幾乎都來自裁混合層</h2>
+<div class="plot" style="width:1664px;height:566px">
+<svg width="1664" height="566" viewBox="0 0 1664 566" aria-label="四種裁切情況下三種做法的正確率差"><line x1="643.3" y1="52.0" x2="643.3" y2="460.0" stroke="#DDE2EA" stroke-width="2"/><line x1="759.6" y1="52.0" x2="759.6" y2="460.0" stroke="#DDE2EA" stroke-width="2"/><line x1="876.0" y1="52.0" x2="876.0" y2="460.0" stroke="#DDE2EA" stroke-width="2"/><line x1="992.4" y1="52.0" x2="992.4" y2="460.0" stroke="#DDE2EA" stroke-width="2"/><line x1="1108.7" y1="52.0" x2="1108.7" y2="460.0" stroke="#DDE2EA" stroke-width="2"/><line x1="1225.1" y1="52.0" x2="1225.1" y2="460.0" stroke="#14213D" stroke-width="3"/><line x1="663.6" y1="103.0" x2="1125.6" y2="103.0" stroke="#B8C0CE" stroke-width="5"/><circle cx="663.6" cy="103.0" r="10" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="1002.3" cy="103.0" r="10" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="1125.6" cy="103.0" r="10" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><line x1="1051.7" y1="205.0" x2="1189.0" y2="205.0" stroke="#B8C0CE" stroke-width="5"/><circle cx="1051.7" cy="205.0" r="10" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="1146.0" cy="205.0" r="10" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="1189.0" cy="205.0" r="10" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><line x1="1090.7" y1="307.0" x2="1200.7" y2="307.0" stroke="#B8C0CE" stroke-width="5"/><circle cx="1090.7" cy="307.0" r="10" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="1195.4" cy="307.0" r="10" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="1200.7" cy="307.0" r="10" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><line x1="1055.8" y1="409.0" x2="1224.5" y2="409.0" stroke="#B8C0CE" stroke-width="5"/><circle cx="1055.8" cy="409.0" r="10" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="1223.9" cy="409.0" r="10" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="1224.5" cy="409.0" r="10" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><circle cx="14.0" cy="544.0" r="9" fill="#FBFBF8" stroke="#7C879A" stroke-width="3"/><circle cx="202.0" cy="544.0" r="9" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="474.0" cy="544.0" r="9" fill="#C2410C" stroke="#C2410C" stroke-width="3"/></svg>
+<p class="t" style="left:0px;top:-2px;">網路與裁切位置</p>
+<p class="t" style="left:340px;top:-2px;width:200px;text-align:right;">省下的乘加</p>
+<p class="t" style="left:620px;top:-2px;">相對於未裁切的差（百分點）</p>
+<p class="t" style="left:1330px;top:-2px;">蒸餾多出多少</p>
+<p class="t" style="left:603px;top:468px;width:80px;text-align:center;">−10</p>
+<p class="t" style="left:720px;top:468px;width:80px;text-align:center;">−8</p>
+<p class="t" style="left:836px;top:468px;width:80px;text-align:center;">−6</p>
+<p class="t" style="left:952px;top:468px;width:80px;text-align:center;">−4</p>
+<p class="t" style="left:1069px;top:468px;width:80px;text-align:center;">−2</p>
+<p class="t" style="left:1185px;top:468px;width:80px;text-align:center;">0</p>
+<p class="l" style="left:0px;top:82px;">注意力，裁混合層</p>
+<p class="l" style="left:380px;top:82px;width:160px;text-align:right;">51%</p>
+<p class="s b" style="left:1330px;top:85px;color:#C2410C;">+2.12 [0.98, 3.34]</p>
+<p class="l" style="left:0px;top:184px;">卷積，裁混合層</p>
+<p class="l" style="left:380px;top:184px;width:160px;text-align:right;">9%</p>
+<p class="s b" style="left:1330px;top:187px;color:#C2410C;">+0.74 [0.14, 1.51]</p>
+<p class="l" style="left:0px;top:286px;">注意力，裁前饋層</p>
+<p class="l" style="left:380px;top:286px;width:160px;text-align:right;">9%</p>
+<p class="s" style="left:1330px;top:289px;color:#14213D;">+0.09 [−0.07, 0.27]</p>
+<p class="l" style="left:0px;top:388px;">卷積，裁前饋層</p>
+<p class="l" style="left:380px;top:388px;width:160px;text-align:right;">36%</p>
+<p class="s" style="left:1330px;top:391px;color:#14213D;">+0.01 [−0.32, 0.30]</p>
+<p class="s" style="left:34px;top:524px;">直接裁切</p>
+<p class="s" style="left:222px;top:524px;">最小平方加截距</p>
+<p class="s b" style="left:494px;top:524px;color:#C2410C;">梯度蒸餾</p>
+</div>
+<p class="body gap" style="margin-top:20px">裁前饋層時，閉式解已經足夠；裁注意力頭時，單層輸出補不完，直接對準最終輸出才有差。</p>
+<p class="footer">看過總結果之後才加做的分組。</p>
+<aside>前面說蒸餾多 0.74 點是四種情況的平均。前饋層的通道重複度高，留下四分之一就夠；注意力頭各看各的地方，留下一個頭補不出另外兩個。</aside>
+</section>
+
+<section id="ablation">
+<p class="eyebrow">實驗一：消融</p>
+<h2>裁得越兇、輸入越少，方法之間差越多</h2>
+<div class="cards" style="gap:84px">
+<div class="plot" style="width:790px;height:560px">
+<svg width="790" height="560" viewBox="0 0 790 560" aria-label="保留通道數與正確率損失"><line x1="70.0" y1="106.4" x2="540.0" y2="106.4" stroke="#14213D" stroke-width="2"/><line x1="70.0" y1="197.3" x2="540.0" y2="197.3" stroke="#DDE2EA" stroke-width="2"/><line x1="70.0" y1="288.2" x2="540.0" y2="288.2" stroke="#DDE2EA" stroke-width="2"/><line x1="70.0" y1="379.1" x2="540.0" y2="379.1" stroke="#DDE2EA" stroke-width="2"/><line x1="70.0" y1="470.0" x2="540.0" y2="470.0" stroke="#DDE2EA" stroke-width="2"/><polyline points="90.0,135.5 233.3,211.8 376.7,313.6 520.0,437.3" fill="none" stroke="#B8C0CE" stroke-width="5"/><circle cx="90.0" cy="135.5" r="7" fill="#B8C0CE" stroke="#B8C0CE" stroke-width="3"/><circle cx="233.3" cy="211.8" r="7" fill="#B8C0CE" stroke="#B8C0CE" stroke-width="3"/><circle cx="376.7" cy="313.6" r="7" fill="#B8C0CE" stroke="#B8C0CE" stroke-width="3"/><circle cx="520.0" cy="437.3" r="7" fill="#B8C0CE" stroke="#B8C0CE" stroke-width="3"/><polyline points="90.0,100.9 233.3,120.0 376.7,140.9 520.0,260.0" fill="none" stroke="#7C879A" stroke-width="5" stroke-dasharray="12 8"/><circle cx="90.0" cy="100.9" r="7" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="233.3" cy="120.0" r="7" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="376.7" cy="140.9" r="7" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="520.0" cy="260.0" r="7" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><polyline points="90.0,100.0 233.3,114.5 376.7,131.8 520.0,201.8" fill="none" stroke="#7C879A" stroke-width="5"/><circle cx="90.0" cy="100.0" r="7" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="233.3" cy="114.5" r="7" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="376.7" cy="131.8" r="7" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="520.0" cy="201.8" r="7" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><polyline points="90.0,97.3 233.3,113.6 376.7,124.5 520.0,156.4" fill="none" stroke="#C2410C" stroke-width="5"/><circle cx="90.0" cy="97.3" r="7" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><circle cx="233.3" cy="113.6" r="7" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><circle cx="376.7" cy="124.5" r="7" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><circle cx="520.0" cy="156.4" r="7" fill="#C2410C" stroke="#C2410C" stroke-width="3"/></svg>
+<p class="s b" style="left:0px;top:-4px;">正確率相對於未裁切的差（百分點）</p>
+<p class="t" style="left:-24px;top:91px;width:80px;text-align:right;">0</p>
+<p class="t" style="left:-24px;top:182px;width:80px;text-align:right;">−1</p>
+<p class="t" style="left:-24px;top:273px;width:80px;text-align:right;">−2</p>
+<p class="t" style="left:-24px;top:363px;width:80px;text-align:right;">−3</p>
+<p class="t" style="left:-24px;top:454px;width:80px;text-align:right;">−4</p>
+<p class="t" style="left:50px;top:484px;width:80px;text-align:center;">36</p>
+<p class="t" style="left:193px;top:484px;width:80px;text-align:center;">24</p>
+<p class="t" style="left:337px;top:484px;width:80px;text-align:center;">12</p>
+<p class="t" style="left:480px;top:484px;width:80px;text-align:center;">6</p>
+<p class="t" style="left:75px;top:524px;width:460px;text-align:center;">保留的隱藏通道數（原本 48 個）</p>
+<p class="t" style="left:556px;top:422px;color:#14213D;">直接裁切</p>
+<p class="t" style="left:556px;top:250px;color:#14213D;">最小平方，無截距</p>
+<p class="t" style="left:556px;top:188px;color:#14213D;">最小平方加截距</p>
+<p class="t b" style="left:556px;top:137px;color:#C2410C;">梯度蒸餾</p>
+</div>
+<div class="plot" style="width:790px;height:560px">
+<svg width="790" height="560" viewBox="0 0 790 560" aria-label="校準輸入筆數與輸出誤差"><line x1="70.0" y1="470.0" x2="540.0" y2="470.0" stroke="#14213D" stroke-width="2"/><line x1="70.0" y1="397.3" x2="540.0" y2="397.3" stroke="#DDE2EA" stroke-width="2"/><line x1="70.0" y1="324.5" x2="540.0" y2="324.5" stroke="#DDE2EA" stroke-width="2"/><line x1="70.0" y1="251.8" x2="540.0" y2="251.8" stroke="#DDE2EA" stroke-width="2"/><line x1="70.0" y1="179.1" x2="540.0" y2="179.1" stroke="#DDE2EA" stroke-width="2"/><line x1="70.0" y1="106.4" x2="540.0" y2="106.4" stroke="#DDE2EA" stroke-width="2"/><polyline points="90.0,92.5 197.5,243.1 305.0,287.5 412.5,306.4 520.0,299.1" fill="none" stroke="#7C879A" stroke-width="5" stroke-dasharray="12 8"/><circle cx="90.0" cy="92.5" r="7" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="197.5" cy="243.1" r="7" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="305.0" cy="287.5" r="7" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="412.5" cy="306.4" r="7" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="520.0" cy="299.1" r="7" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><polyline points="90.0,309.3 197.5,310.7 305.0,330.4 412.5,347.8 520.0,343.5" fill="none" stroke="#7C879A" stroke-width="5"/><circle cx="90.0" cy="309.3" r="7" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="197.5" cy="310.7" r="7" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="305.0" cy="330.4" r="7" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="412.5" cy="347.8" r="7" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="520.0" cy="343.5" r="7" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><polyline points="90.0,324.5 197.5,329.6 305.0,359.5 412.5,388.5 520.0,397.3" fill="none" stroke="#C2410C" stroke-width="5"/><circle cx="90.0" cy="324.5" r="7" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><circle cx="197.5" cy="329.6" r="7" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><circle cx="305.0" cy="359.5" r="7" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><circle cx="412.5" cy="388.5" r="7" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><circle cx="520.0" cy="397.3" r="7" fill="#C2410C" stroke="#C2410C" stroke-width="3"/></svg>
+<p class="s b" style="left:0px;top:-4px;">與原網路輸出的 KL 散度，越低越好</p>
+<p class="t" style="left:-24px;top:454px;width:80px;text-align:right;">0</p>
+<p class="t" style="left:-24px;top:382px;width:80px;text-align:right;">0.01</p>
+<p class="t" style="left:-24px;top:309px;width:80px;text-align:right;">0.02</p>
+<p class="t" style="left:-24px;top:236px;width:80px;text-align:right;">0.03</p>
+<p class="t" style="left:-24px;top:163px;width:80px;text-align:right;">0.04</p>
+<p class="t" style="left:-24px;top:91px;width:80px;text-align:right;">0.05</p>
+<p class="t" style="left:50px;top:484px;width:80px;text-align:center;">8</p>
+<p class="t" style="left:158px;top:484px;width:80px;text-align:center;">16</p>
+<p class="t" style="left:265px;top:484px;width:80px;text-align:center;">32</p>
+<p class="t" style="left:372px;top:484px;width:80px;text-align:center;">64</p>
+<p class="t" style="left:480px;top:484px;width:80px;text-align:center;">128</p>
+<p class="t" style="left:75px;top:524px;width:460px;text-align:center;">校準輸入的筆數</p>
+<p class="t" style="left:556px;top:277px;color:#14213D;">最小平方，無截距</p>
+<p class="t" style="left:556px;top:328px;color:#14213D;">最小平方加截距</p>
+<p class="t b" style="left:556px;top:386px;color:#C2410C;">梯度蒸餾</p>
+</div>
+</div>
+<p class="footer">事後加做的探索：卷積網路的前饋層，24 個任務、2 個種子。右圖保留 12 個通道。只有 2 個種子，相鄰兩種方法的正確率差距還分不出來。</p>
+<aside>留下一半以上的通道時，任何一種修復都能回到原本的水準。只有 8 筆輸入時，沒有截距的 KL 是 0.052，加了截距降到 0.022。</aside>
+</section>
+
+<section id="mixers">
+<p class="eyebrow">實驗二</p>
+<h2>只有簡單卷積穩定贏過「不混合」</h2>
+<div class="plot" style="width:1664px;height:536px">
+<svg width="1664" height="536" viewBox="0 0 1664 536" aria-label="五種混合層相對於不混合的差與區間"><line x1="718.9" y1="52.0" x2="718.9" y2="492.0" stroke="#DDE2EA" stroke-width="2"/><line x1="866.3" y1="52.0" x2="866.3" y2="492.0" stroke="#DDE2EA" stroke-width="2"/><line x1="1013.7" y1="52.0" x2="1013.7" y2="492.0" stroke="#14213D" stroke-width="3"/><line x1="1161.1" y1="52.0" x2="1161.1" y2="492.0" stroke="#DDE2EA" stroke-width="2"/><line x1="1040.2" y1="96.0" x2="1181.7" y2="96.0" stroke="#C2410C" stroke-width="6"/><circle cx="1110.9" cy="96.0" r="11" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><circle cx="1013.7" cy="184.0" r="9" fill="#14213D" stroke="#14213D" stroke-width="3"/><line x1="909.1" y1="272.0" x2="1115.4" y2="272.0" stroke="#7C879A" stroke-width="6"/><circle cx="1010.7" cy="272.0" r="11" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><line x1="825.1" y1="360.0" x2="1024.0" y2="360.0" stroke="#7C879A" stroke-width="6"/><circle cx="920.8" cy="360.0" r="11" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><line x1="696.8" y1="448.0" x2="968.0" y2="448.0" stroke="#7C879A" stroke-width="6"/><circle cx="836.8" cy="448.0" r="11" fill="#7C879A" stroke="#7C879A" stroke-width="3"/></svg>
+<p class="t" style="left:0px;top:-2px;">混合層</p>
+<p class="t" style="left:390px;top:-2px;width:200px;text-align:right;">正確率 %</p>
+<p class="t" style="left:660px;top:-2px;">對「不混合」的差</p>
+<p class="t" style="left:1290px;top:-2px;">百分點與 95% 區間</p>
+<p class="t" style="left:679px;top:500px;width:80px;text-align:center;">−2</p>
+<p class="t" style="left:826px;top:500px;width:80px;text-align:center;">−1</p>
+<p class="t" style="left:974px;top:500px;width:80px;text-align:center;">0</p>
+<p class="t" style="left:1121px;top:500px;width:80px;text-align:center;">+1</p>
+<p class="l b" style="left:0px;top:75px;">逐通道卷積</p>
+<p class="l b" style="left:440px;top:75px;width:150px;text-align:right;">70.48</p>
+<p class="s b" style="left:1290px;top:78px;">+0.66 [+0.18, +1.14]</p>
+<p class="l" style="left:0px;top:163px;">不混合</p>
+<p class="l b" style="left:440px;top:163px;width:150px;text-align:right;">69.82</p>
+<p class="s" style="left:1290px;top:166px;color:#5B6677;">基準</p>
+<p class="l" style="left:0px;top:251px;">區塊預測，動態權重</p>
+<p class="l b" style="left:440px;top:251px;width:150px;text-align:right;">69.79</p>
+<p class="s" style="left:1290px;top:254px;">−0.02 [−0.71, +0.69]</p>
+<p class="l" style="left:0px;top:339px;">區塊預測，固定各半</p>
+<p class="l b" style="left:440px;top:339px;width:150px;text-align:right;">69.18</p>
+<p class="s" style="left:1290px;top:342px;">−0.63 [−1.28, +0.07]</p>
+<p class="l" style="left:0px;top:427px;">自注意力</p>
+<p class="l b" style="left:440px;top:427px;width:150px;text-align:right;">68.62</p>
+<p class="s" style="left:1290px;top:430px;">−1.20 [−2.15, −0.31]</p>
+</div>
+<p class="body" style="margin-top:20px">訓練樣本的中位數只有 209 筆。資料少的時候，卷積「鄰近比較相關」的假設比注意力的彈性有用。</p>
+<p class="footer">44 個任務、1,100 個網路；變異數分析 F = 6.03，p = 0.00014。區間來自 20,000 次任務重抽。</p>
+<aside>五種混合層最好和最差只差 1.9 點。訓練樣本不到 200 筆的任務上，注意力落後最多，不過這是事後的分組。</aside>
+</section>
+
+<section id="votes">
+<p class="eyebrow">實驗二：集成</p>
+<h2>想再提高正確率，投票比換混合層有效</h2>
+<div class="cards">
+<div class="card" style="min-height:400px"><h3>單一網路</h3><div class="grow"></div><p class="num mid">69.58</p><p class="body">不投票</p></div>
+<div class="card" style="min-height:400px"><h3>同一種</h3><div class="grow"></div><p class="num mid">71.06</p><p class="body">5 個種子投票</p></div>
+<div class="card" style="min-height:400px"><h3>五種混搭</h3><div class="grow"></div><p class="num mid">71.38</p><p class="body">每種各一個網路</p></div>
+<div class="card" style="min-height:400px;background:#FBE3D3"><h3>只用卷積</h3><div class="grow"></div><p class="num mid hot">71.96</p><p class="body">5 個種子投票</p></div>
+</div>
+<p class="lead gap">混搭比同種多 0.32 點 [0.10, 0.53]，表示不同結構犯的錯不完全一樣；但把名額全給卷積，至少一樣好。</p>
+<p class="footer">數字是 44 個任務的平均正確率（%），投票用多數決。「同一種」是五種混合層各自投票後再平均。</p>
+<aside>光是多訓練幾個種子就多 1.48 點，比把「不混合」換成任何一種混合層都多。只用卷積比混搭高 0.58 點，區間是 −0.02 到 1.18。</aside>
+</section>
+
+<section id="demo">
+<p class="eyebrow">示範程式</p>
+<h2>兩分半鐘重現縮小版</h2>
+<div class="cards">
+<div class="card" style="min-height:560px"><p class="code">python course_final/demo.py</p><ol class="steps"><li>在 4 個任務上訓練 36 個小網路</li><li>把前饋層從 48 個通道裁到 12 個</li><li>用三種方式修復，和直接裁切比較</li><li>比較三種混合層，再投票</li></ol><div class="grow"></div><p class="body">單一檔案，只用筆電的 CPU。種子固定，重跑會得到相同的數字。</p></div>
+<div class="card" style="min-height:560px"><table class="table">
+<tr><th>做法</th><th class="r">正確率 %</th><th class="r">KL</th></tr>
+<tr><td>未裁切</td><td class="r">64.12</td><td class="r">0</td></tr>
+<tr><td>直接裁切</td><td class="r">57.73</td><td class="r">0.282</td></tr>
+<tr><td>最小平方，無截距</td><td class="r">62.90</td><td class="r">0.050</td></tr>
+<tr><td>最小平方加截距</td><td class="r">62.81</td><td class="r">0.040</td></tr>
+<tr><td>梯度蒸餾</td><td class="r">63.96</td><td class="r">0.018</td></tr>
+</table></div>
+</div>
+<p class="footer">只有 4 個任務，數字和完整實驗不同；0.09 點的差距屬於小樣本的波動。</p>
+<aside>可以現場執行。示範裡截距讓輸出更接近原網路，但 4 個任務不足以分辨 0.3 點的正確率差。</aside>
+</section>
+
+<section id="limits">
+<p class="eyebrow">限制</p>
+<h2>這些結果說不到的地方</h2>
+<div class="cards">
+<div class="card" style="min-height:270px"><h3>規模小</h3><p class="body">網路只有一萬多個參數，資料只有時間序列分類，不能直接推到大型模型。</p></div>
+<div class="card" style="min-height:270px"><h3>不是盲測</h3><p class="body">測試集在先前的實驗用過；主要比較的判準都在執行前寫下。</p></div>
+</div>
+<div class="cards gap">
+<div class="card" style="min-height:270px"><h3>校準輸入來自訓練集</h3><p class="body">部署後的輸入如果差很多，修復效果可能較差，這裡沒有測。</p></div>
+<div class="card" style="min-height:270px"><h3>蒸餾只更新一層</h3><p class="body">更新更多層、用更多輸入，可能還能再進步，這裡也沒有測。</p></div>
+</div>
+<aside>分位置、分任務類型和消融的結果都是事後加做的，只能當線索。</aside>
+</section>
+
+<section id="conclusion" class="dark">
+<p class="eyebrow">結論</p>
+<h2>先把最簡單的方法做到最好</h2>
+<div class="claims">
+<div class="claim"><p class="n">+3.03</p><p class="w">有截距的最小平方救回的正確率：62.87% 回到 65.90%。</p></div>
+<div class="claim"><p class="n">+0.74</p><p class="w">梯度蒸餾再多救的部分，到 66.64%；未裁切是 67.33%。</p></div>
+<div class="claim"><p class="n">1.9</p><p class="w">五種混合層之間最大的差距，最簡單的卷積最好。</p></div>
+<div class="claim"><p class="n">0.27</p><p class="w">一個截距的價值，足以讓一個方法「看起來有效」。</p></div>
+</div>
+<p class="footer">數字的單位都是正確率的百分點。</p>
+<aside>謝謝。歡迎提問。</aside>
+</section>
+
+</body></html>

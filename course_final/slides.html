@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><title>各種方式對一個神經網路的影響</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<style>
+body { margin:0; background:#2B2F36; zoom:0.6; }
+section { width:1920px; height:1080px; box-sizing:border-box; position:relative; overflow:hidden; margin:0 auto 32px; }
+aside { display:none; }
+@media print { body { zoom:1; background:none; } section { margin:0; page-break-after:always; } @page { size:1920px 1080px; margin:0; } }
+
+section { padding:112px 128px 128px; background:#FBFBF8; color:#14213D; font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei',Arial,sans-serif; }
+.dark { background:#14213D; color:#FBFBF8; }
+.eyebrow { font-size:24px; font-weight:700; color:#C2410C; letter-spacing:2px; margin:0 0 16px; }
+.dark .eyebrow { color:#F5B971; }
+h1 { font-size:104px; line-height:1.2; font-weight:700; margin:0 0 40px; }
+h2 { font-size:60px; line-height:1.25; font-weight:700; margin:0 0 44px; }
+h3 { font-size:40px; line-height:1.3; font-weight:700; margin:0 0 18px; }
+.lead { font-size:44px; line-height:1.4; margin:0; }
+.body { font-size:32px; line-height:1.55; color:#4A5568; margin:0; }
+.dark .body { color:#D5DCE8; }
+.gap { margin-top:40px; }
+.cards { display:flex; gap:40px; }
+.card { flex:1; background:#EEF1F5; border-radius:24px; padding:44px; box-sizing:border-box; display:flex; flex-direction:column; }
+.dark .card { background:#1F2F52; }
+.grow { flex:1; }
+.num { font-size:104px; line-height:1.1; font-weight:700; margin:0 0 16px; }
+.num.huge { font-size:176px; }
+.num.mid { font-size:88px; }
+.hot { color:#C2410C; }
+.dark .hot { color:#F5B971; }
+.flow { display:flex; align-items:stretch; gap:20px; }
+.box { flex:1; background:#EEF1F5; border-radius:20px; padding:36px 32px; box-sizing:border-box; min-height:280px; }
+.box.mark { background:#FBE3D3; }
+.arrow { font-size:44px; color:#9AA5B8; margin:0; align-self:center; }
+.tag { font-size:28px; line-height:1.45; font-weight:700; color:#C2410C; margin:20px 0 0; }
+.facts { display:flex; gap:40px; margin-top:48px; }
+.fact { flex:1; border-top:3px solid #14213D; padding-top:24px; box-sizing:border-box; }
+.fact .n { font-size:60px; line-height:1.15; font-weight:700; margin:0 0 8px; }
+.plot { position:relative; }
+.plot svg { position:absolute; left:0; top:0; }
+.plot p { position:absolute; margin:0; white-space:nowrap; line-height:1.3; }
+.t { font-size:24px; color:#5B6677; }
+.l { font-size:32px; color:#14213D; }
+.s { font-size:28px; color:#14213D; }
+.b { font-weight:700; }
+.footer { position:absolute; left:128px; bottom:56px; width:1664px; font-size:24px; color:#5B6677; margin:0; }
+.dark .footer { color:#B9C4D6; }
+.code { font-family:'Courier New',monospace; font-size:28px; background:#14213D; color:#FBFBF8; border-radius:12px; padding:22px 28px; margin:0 0 32px; }
+.steps { margin:0; padding-left:40px; }
+.steps li { font-size:32px; line-height:1.5; margin:0 0 14px; color:#14213D; }
+.table { width:100%; border-collapse:collapse; }
+.table th, .table td { font-size:30px; padding:20px 16px; text-align:left; border-bottom:2px solid #D8DEE8; }
+.table .r { text-align:right; }
+.claims { display:flex; flex-direction:column; gap:28px; margin-top:12px; }
+.claim { display:flex; align-items:center; gap:56px; border-top:2px solid #33456E; padding-top:28px; }
+.claim .n { width:360px; font-size:88px; line-height:1.1; font-weight:700; margin:0; color:#F5B971; }
+.claim .w { flex:1; font-size:36px; line-height:1.5; margin:0; color:#FBFBF8; }
+
+.small { font-size:26px; line-height:1.5; color:#5B6677; margin:0; }
+.dark .small { color:#B9C4D6; }
+.card .table th, .card .table td { font-size:28px; padding:16px 8px; }
+.card .table tr:last-child td { border-bottom:none; }
+.table .hotcell { color:#C2410C; font-weight:700; }
+
+</style></head><body>
+<section id="cover" class="dark">
+<p class="eyebrow">深度學習期末專題</p>
+<h1>各種方式對一個神經網路的影響</h1>
+<p class="lead">以從零訓練的人臉偵測 CNN 為例</p>
+<div style="margin-top:72px"><svg width="1400" height="236" viewBox="0 0 1400 236" aria-label="五種方式在兩份資料上的 AP50 變化"><rect x="0" y="98.5" width="88" height="51.5" rx="8" fill="#F5B971"/><rect x="104" y="138.6" width="88" height="11.4" rx="8" fill="#6F83B5"/><rect x="300" y="147.6" width="88" height="5.0" rx="8" fill="#F5B971"/><rect x="404" y="132.0" width="88" height="18.0" rx="8" fill="#6F83B5"/><rect x="600" y="120.7" width="88" height="29.3" rx="8" fill="#F5B971"/><rect x="704" y="150.0" width="88" height="5.0" rx="8" fill="#6F83B5"/><rect x="900" y="108.5" width="88" height="41.5" rx="8" fill="#F5B971"/><rect x="1004" y="150.0" width="88" height="78.2" rx="8" fill="#6F83B5"/><rect x="1200" y="68.2" width="88" height="81.8" rx="8" fill="#F5B971"/><rect x="1304" y="19.6" width="88" height="130.4" rx="8" fill="#6F83B5"/><line x1="0" y1="150" x2="1400" y2="150" stroke="#4A5C86" stroke-width="3"/></svg></div>
+<p class="body" style="margin-top:20px">五種方式讓 AP50 改變多少。最右邊、最長的一組是推論時的融合。</p>
+<p class="footer">[作者]　·　2026 年 12 月</p>
+<aside>開場：同一個網路，從訓練到部署有很多地方可以動手。這份報告量測每一種方式的影響，並且看它在不同資料上是不是一致。圖上黃色是 WIDER Hard，藍色是 FDDB。</aside>
+</section>
+
+<section id="kinds">
+<p class="eyebrow">問題</p>
+<h2>三類方式，各有多少影響？</h2>
+<div class="cards">
+<div class="card" style="min-height:540px"><h3>訓練時</h3><p class="body">改架構、損失、資料增強或訓練長度。每改一次都要重新訓練。</p><div class="grow"></div><p class="tag" style="margin:0 0 20px">FPN<br>CIoU<br>Mosaic<br>多訓練 96 輪</p><p class="small">人臉偵測 CNN</p></div>
+<div class="card" style="min-height:540px"><h3>推論時</h3><p class="body">權重不變，只改使用方式。</p><div class="grow"></div><p class="tag" style="margin:0 0 20px">分數門檻<br>近照縮小補邊<br>多尺度近照<br>六視角融合</p><p class="small">人臉偵測 CNN</p></div>
+<div class="card" style="min-height:540px"><h3>訓練後</h3><p class="body">直接改權重，不重新訓練。</p><div class="grow"></div><p class="tag" style="margin:0 0 20px">剪枝<br>閉式修復<br>梯度蒸餾</p><p class="small">小型時序分類網路（輔助）</p></div>
+</div>
+<p class="footer">第三類需要重複幾百次才能估計誤差範圍，所以改在訓練只要幾秒的小網路上做。</p>
+<aside>主角是人臉偵測 CNN，前兩類的八種方式都在它上面量。它只訓練了一個隨機種子，所以剪枝與修復這一類改用小網路。</aside>
+</section>
+
+<section id="cnn">
+<p class="eyebrow">主角</p>
+<h2>50 萬個參數的人臉偵測 CNN，從隨機權重訓練</h2>
+<div class="flow">
+<div class="box"><h3>輸入</h3><p class="body">640 × 640 灰階，等比例縮放後補灰邊</p></div>
+<p class="arrow">→</p>
+<div class="box"><h3>骨幹</h3><p class="body">三階殘差卷積，步長 8、16、32</p></div>
+<p class="arrow">→</p>
+<div class="box mark"><h3>FPN</h3><p class="body">深層特徵上採樣後，加到淺層</p><p class="tag">不增加參數</p></div>
+<p class="arrow">→</p>
+<div class="box"><h3>三個預測頭</h3><p class="body">小臉、中臉、大臉各一個，共 8,400 格</p></div>
+</div>
+<div class="facts">
+<div class="fact"><p class="n">499,615</p><p class="body">個參數</p></div>
+<div class="fact"><p class="n">約 90 秒</p><p class="body">訓練 16 輪，RTX 4080</p></div>
+<div class="fact"><p class="n">12,362 張</p><p class="body">WIDER FACE 訓練影像，151,279 張臉</p></div>
+</div>
+<aside>每一格輸出五個數字：人臉分數、中心偏移兩個、對數寬和對數高。分數用焦點損失，框用 CIoU，資料增強有翻轉、亮度對比和 Mosaic。評估固定用最後一輪的 EMA 權重。</aside>
+</section>
+
+<section id="data">
+<p class="eyebrow">資料</p>
+<h2>兩份資料的臉，大小差很多</h2>
+<div class="cards">
+<div class="card" style="min-height:460px"><h3>WIDER 驗證集</h3><div class="grow"></div><p class="num hot">86%</p><p class="body">的臉短邊不到 32 像素。3,226 張影像，31,958 張臉。</p></div>
+<div class="card" style="min-height:460px"><h3>FDDB</h3><div class="grow"></div><p class="num">97%</p><p class="body">的臉短邊在 32 像素以上。2,838 張影像，5,156 張臉。</p></div>
+<div class="card" style="min-height:460px"><h3>COCO-WholeBody</h3><div class="grow"></div><p class="num">1,168 張</p><p class="body">影像，2,012 張臉。規則凍結後才評估，當作獨立驗證。</p></div>
+</div>
+<p class="footer">臉的大小以 640 像素的輸入計算。FDDB 有 852 張參與過門檻的選擇，屬於回測。</p>
+<aside>這個差別是後面所有結果的關鍵：幫小臉的方式在 WIDER 上有效，在 FDDB 上未必。</aside>
+</section>
+
+<section id="overview">
+<p class="eyebrow">總覽</p>
+<h2>融合的影響最大；多訓練在兩份資料上方向相反</h2>
+<div class="plot" style="width:1664px;height:634px">
+<svg width="1664" height="634" viewBox="0 0 1664 634" aria-label="五種方式在 WIDER Hard 與 FDDB 上的 AP50 變化"><rect x="760" y="4" width="26" height="26" rx="5" fill="#14213D"/><rect x="1150" y="4" width="26" height="26" rx="5" fill="#C2410C"/><line x1="760.0" y1="70.0" x2="760.0" y2="590.0" stroke="#DDE2EA" stroke-width="2"/><line x1="912.0" y1="70.0" x2="912.0" y2="590.0" stroke="#DDE2EA" stroke-width="2"/><line x1="1064.0" y1="70.0" x2="1064.0" y2="590.0" stroke="#14213D" stroke-width="3"/><line x1="1216.0" y1="70.0" x2="1216.0" y2="590.0" stroke="#DDE2EA" stroke-width="2"/><line x1="1368.0" y1="70.0" x2="1368.0" y2="590.0" stroke="#DDE2EA" stroke-width="2"/><line x1="1520.0" y1="70.0" x2="1520.0" y2="590.0" stroke="#DDE2EA" stroke-width="2"/><rect x="1064.0" y="88.0" width="163.0" height="30" rx="5" fill="#14213D"/><rect x="1064.0" y="126.0" width="36.1" height="30" rx="5" fill="#C2410C"/><rect x="1064.0" y="192.0" width="7.6" height="30" rx="5" fill="#14213D"/><rect x="1064.0" y="230.0" width="57.0" height="30" rx="5" fill="#C2410C"/><rect x="1064.0" y="296.0" width="92.7" height="30" rx="5" fill="#14213D"/><rect x="1061.3" y="334.0" width="4.0" height="30" rx="5" fill="#C2410C"/><rect x="1064.0" y="400.0" width="131.5" height="30" rx="5" fill="#14213D"/><rect x="816.2" y="438.0" width="247.8" height="30" rx="5" fill="#C2410C"/><rect x="1064.0" y="504.0" width="259.2" height="30" rx="5" fill="#14213D"/><rect x="1064.0" y="542.0" width="413.1" height="30" rx="5" fill="#C2410C"/></svg>
+<p class="t" style="left:798px;top:2px;">WIDER Hard（小臉為主）</p>
+<p class="t" style="left:1188px;top:2px;">FDDB（大臉為主）</p>
+<p class="t" style="left:720px;top:598px;width:80px;text-align:center;">−8</p>
+<p class="t" style="left:872px;top:598px;width:80px;text-align:center;">−4</p>
+<p class="t" style="left:1024px;top:598px;width:80px;text-align:center;">0</p>
+<p class="t" style="left:1176px;top:598px;width:80px;text-align:center;">+4</p>
+<p class="t" style="left:1328px;top:598px;width:80px;text-align:center;">+8</p>
+<p class="t" style="left:1480px;top:598px;width:80px;text-align:center;">+12</p>
+<p class="l b" style="left:0px;top:83px;">加上 FPN</p>
+<p class="t" style="left:0px;top:128px;">訓練時 · 架構</p>
+<p class="s b" style="left:1241px;top:85px;">+4.29</p>
+<p class="s b" style="left:1114px;top:123px;">+0.95</p>
+<p class="l b" style="left:0px;top:187px;">CIoU 取代 Smooth L1</p>
+<p class="t" style="left:0px;top:232px;">訓練時 · 損失</p>
+<p class="s b" style="left:1086px;top:189px;">+0.20</p>
+<p class="s b" style="left:1135px;top:227px;">+1.50</p>
+<p class="l b" style="left:0px;top:291px;">加上 Mosaic</p>
+<p class="t" style="left:0px;top:336px;">訓練時 · 資料增強</p>
+<p class="s b" style="left:1171px;top:293px;">+2.44</p>
+<p class="s b" style="left:927px;top:331px;width:120px;text-align:right;">−0.07</p>
+<p class="l b" style="left:0px;top:395px;">多訓練 96 輪</p>
+<p class="t" style="left:0px;top:440px;">訓練時 · 訓練長度</p>
+<p class="s b" style="left:1209px;top:397px;">+3.46</p>
+<p class="s b" style="left:682px;top:435px;width:120px;text-align:right;">−6.52</p>
+<p class="l b" style="left:0px;top:499px;">六視角融合</p>
+<p class="t" style="left:0px;top:544px;">推論時 · 不改權重</p>
+<p class="s b" style="left:1337px;top:501px;">+6.82</p>
+<p class="s b" style="left:1491px;top:539px;">+10.87</p>
+</div>
+<p class="footer">AP50 的變化（百分點）。WIDER Hard 用分組 AP，FDDB 用統一計分。每組設定只有一個隨機種子。</p>
+<aside>這一頁是整份報告的摘要。訓練時的四種方式裡，沒有一種在兩份資料上都明顯有幫助。推論時的融合在兩份資料上都最大。</aside>
+</section>
+
+<section id="fpn">
+<p class="eyebrow">訓練時 · 架構</p>
+<h2>FPN：幫小臉，傷大臉</h2>
+<div class="cards">
+<div class="card" style="min-height:420px"><h3>短邊不到 10 像素</h3><div class="grow"></div><p class="num mid hot">+705 張</p><p class="body">1,035 → 1,740，共 12,926 張</p></div>
+<div class="card" style="min-height:420px"><h3>10 到 32 像素</h3><div class="grow"></div><p class="num mid hot">+957 張</p><p class="body">4,383 → 5,340，共 14,406 張</p></div>
+<div class="card" style="min-height:420px"><h3>32 像素以上</h3><div class="grow"></div><p class="num mid">−300 張</p><p class="body">2,810 → 2,510，共 4,626 張</p></div>
+</div>
+<p class="lead gap">WIDER Hard 的 AP50 多 4.29 點，Easy 卻少 6.18 點。</p>
+<p class="footer">門檻 0.50 時在 WIDER 驗證集找到的臉數：有 FPN 的版本對比拿掉 FPN 的版本。兩個版本的參數一樣多。</p>
+<aside>FPN 把深層看到的大範圍內容加進淺層，小臉在淺層只佔幾格。這可能是小臉受益的原因；大臉為什麼變差，這個實驗無法確定。FDDB 在同一個門檻下召回率較低，但精確率較高、AP50 還多 0.95 點，比較像分數整體變低。</aside>
+</section>
+
+<section id="lossaug">
+<p class="eyebrow">訓練時 · 損失與資料增強</p>
+<h2>CIoU 只在 FDDB 上有幫助，Mosaic 只在 WIDER Hard 上</h2>
+<div class="cards">
+<div class="card" style="min-height:540px"><h3>CIoU 取代 Smooth L1</h3><p class="body">直接計算兩個框重疊得好不好。</p><div class="grow"></div><table class="table"><tr><td>WIDER Hard AP50</td><td class="r">+0.20</td></tr><tr><td>WIDER Hard AP75</td><td class="r">−0.28</td></tr><tr><td>FDDB AP50</td><td class="r">+1.50</td></tr><tr><td>FDDB AP75</td><td class="r hotcell">+2.36</td></tr></table></div>
+<div class="card" style="min-height:540px"><h3>加上 Mosaic</h3><p class="body">四張圖各縮一半再拼起來，等於製造更多小臉。</p><div class="grow"></div><table class="table"><tr><td>WIDER Hard AP50</td><td class="r hotcell">+2.44</td></tr><tr><td>WIDER Hard 召回率</td><td class="r">+2.32</td></tr><tr><td>FDDB AP50</td><td class="r">−0.07</td></tr><tr><td>FDDB AP75</td><td class="r">−1.70</td></tr></table></div>
+</div>
+<p class="footer">差值的單位是百分點。只有一個隨機種子，種子之間的波動有多大並不知道。</p>
+<aside>CIoU 在 FDDB 上的 AP50 和 AP75 都比較高，在 WIDER 三組的 AP75 卻低 0.28 到 1.10 點。方向不一致，又只有一個種子，不足以說它有幫助。Mosaic 只在以小臉為主的 WIDER Hard 上有效，可能是因為它製造了更多小臉。</aside>
+</section>
+
+<section id="epochs">
+<p class="eyebrow">訓練時 · 訓練長度</p>
+<h2>多訓練 96 輪：找到更多臉，也多了誤報</h2>
+<div class="cards" style="gap:32px">
+<div class="card" style="min-height:400px"><h3>WIDER Hard 的 AP50</h3><div class="grow"></div><p class="body">16 輪 47.69%</p><p class="num mid hot">51.15</p><p class="body">112 輪，+3.46 點</p></div>
+<div class="card" style="min-height:400px"><h3>FDDB 的 AP50</h3><div class="grow"></div><p class="body">16 輪 83.89%</p><p class="num mid">77.37</p><p class="body">112 輪，−6.52 點</p></div>
+<div class="card" style="min-height:400px"><h3>FDDB 的召回率</h3><div class="grow"></div><p class="body">16 輪 64.24%</p><p class="num mid">72.01</p><p class="body">112 輪，+7.78 點</p></div>
+<div class="card" style="min-height:400px"><h3>FDDB 的誤報數</h3><div class="grow"></div><p class="body">16 輪 149 個</p><p class="num mid">805</p><p class="body">112 輪，多 656 個</p></div>
+</div>
+<p class="lead gap">訓練資料只有 WIDER，多訓練可能只是更貼近 WIDER。第 16 輪的權重要留著。</p>
+<p class="footer">從第 16 輪的 EMA 權重接著訓練，96 輪約 9 分鐘（RTX 4080）。召回率與誤報數是門檻 0.50 時的數字。</p>
+<aside>WIDER 三組的 AP50 和 AP75 全部進步。FDDB 上多找到 401 張臉，卻多了 656 個誤報，和 AP50 下降的方向一致。這也是後面融合要同時用兩份權重的原因。</aside>
+</section>
+
+<section id="infer">
+<p class="eyebrow">推論時</p>
+<h2>不改權重：調門檻，或把近照縮小再補邊</h2>
+<div class="cards">
+<div class="card" style="min-height:540px"><h3>分數門檻 0.50 → 0.52</h3><p class="body">拿召回率換精確率，AP 不變。</p><div class="grow"></div><table class="table"><tr><td>WIDER Hard 的誤報</td><td class="r">4,242 → 3,339</td></tr><tr><td>WIDER Hard 漏掉的臉</td><td class="r">18,919 → 19,712</td></tr><tr><td>FDDB 的誤報</td><td class="r">805 → 721</td></tr><tr><td>FDDB 漏掉的臉</td><td class="r">1,443 → 1,497</td></tr></table></div>
+<div class="card" style="min-height:540px"><h3>近照的命中率</h3><p class="body">臉佔滿畫面時，超出模型訓練時看過的大小。</p><div class="grow"></div><table class="table"><tr><td>原圖</td><td class="r">52.33%</td></tr><tr><td>縮到三分之一再補邊</td><td class="r">78.09%</td></tr><tr><td>三種尺度擇優，加上備援</td><td class="r hotcell">97.16%</td></tr></table></div>
+</div>
+<p class="footer">第 112 輪的權重。近照是 2,679 張從 FDDB 裁出的照片，屬於壓力測試。前兩列的門檻同為 0.52；第三列是 0.40，規則是在這批照片上試出來的。</p>
+<aside>門檻是在保留集上選的：精確率至少 75% 的候選中取 F2 最高的。近照的做法是把圖縮小、置中，周圍補灰邊，讓臉回到模型熟悉的尺寸。</aside>
+</section>
+
+<section id="fusehow">
+<p class="eyebrow">推論時 · 六視角融合</p>
+<h2>多個視角都看到的框，才拿得到高分</h2>
+<div class="flow">
+<div class="box"><h3>六個視角</h3><p class="body">兩份權重各看原圖與水平翻轉；第 112 輪的權重再看縮小一半的圖</p></div>
+<p class="arrow">→</p>
+<div class="box"><h3>配對</h3><p class="body">還原到原圖座標，交並比 0.35 以上視為同一張臉</p></div>
+<p class="arrow">→</p>
+<div class="box mark"><h3>融合分數</h3><p class="body">0.65 × 加權平均 + 0.35 × 最高分</p><p class="tag">沒看到的視角算 0 分</p></div>
+<p class="arrow">→</p>
+<div class="box"><h3>輸出</h3><p class="body">去掉重複的框，分數 0.491 以上才留下</p></div>
+</div>
+<div class="facts">
+<div class="fact"><p class="n">6 次推論</p><p class="body">用既有的兩份權重，不必重新訓練</p></div>
+<div class="fact"><p class="n">7 倍時間</p><p class="body">單張中位時間從 2.67 到 18.67 毫秒</p></div>
+<div class="fact"><p class="n">兩份權重</p><p class="body">第 16 輪和第 112 輪各有長處</p></div>
+</div>
+<aside>單一模型的誤報多半只在一個視角出現，真正的臉在翻轉、縮小或換一份權重後通常還在。把沒看到算成 0 分，孤立的候選分數就被壓低。</aside>
+</section>
+
+<section id="fuseres" class="dark">
+<p class="eyebrow">推論時 · 融合的結果</p>
+<h2>AP50 多 7 到 11 點，誤報還變少</h2>
+<div class="cards" style="gap:32px">
+<div class="card" style="min-height:400px"><h3>FDDB</h3><div class="grow"></div><p class="body">單一模型 77.37%</p><p class="num mid hot">88.24</p><p class="body">誤報 805 → 432</p></div>
+<div class="card" style="min-height:400px"><h3>FDDB 未參與選門檻的部分</h3><div class="grow"></div><p class="body">單一模型 78.00%</p><p class="num mid hot">88.64</p><p class="body">誤報 565 → 300</p></div>
+<div class="card" style="min-height:400px"><h3>WIDER Hard</h3><div class="grow"></div><p class="body">單一模型 49.17%</p><p class="num mid hot">55.96</p><p class="body">誤報 4,242 → 2,709</p></div>
+<div class="card" style="min-height:400px"><h3>COCO-WholeBody</h3><div class="grow"></div><p class="body">單一模型 46.43%</p><p class="num mid hot">54.89</p><p class="body">獨立資料</p></div>
+</div>
+<p class="lead gap">這是整套部署設定之間的比較：候選下限和門檻也一起換了。</p>
+<p class="footer">大數字是融合後的 AP50（%）。單一模型是第 112 輪、門檻 0.50；融合的門檻是 0.491。WIDER Hard 為統一計分。</p>
+<aside>FDDB 多找到 677 張臉，誤報少 46%。在沒有參與選門檻的 1,986 張上結果幾乎相同。COCO 是規則凍結後才評估的獨立資料，AP50 多 8.46 點。</aside>
+</section>
+
+<section id="indep">
+<p class="eyebrow">推論時 · 獨立資料</p>
+<h2>沒看過的資料上：融合成立，多尺度近照不穩</h2>
+<div class="cards">
+<div class="card" style="min-height:400px"><h3>融合</h3><div class="grow"></div><p class="num mid hot">+8.46</p><p class="body">COCO-WholeBody 的 AP50<br>46.43% → 54.89%</p></div>
+<div class="card" style="min-height:400px"><h3>多尺度近照：置中裁切</h3><div class="grow"></div><p class="num mid">+18 張</p><p class="body">314 張中命中 247 → 265<br>&nbsp;</p></div>
+<div class="card" style="min-height:400px"><h3>多尺度近照：未裁切的大臉</h3><div class="grow"></div><p class="num mid">−5 張</p><p class="body">51 張中命中 43 → 38<br>&nbsp;</p></div>
+</div>
+<p class="lead gap">COCO 的 AP75 不到 1%，可能是因為它的臉框畫法和 WIDER 不同。</p>
+<p class="footer">融合規則與門檻凍結後才評估。未裁切組只有 51 張（多找到 2 張、少 7 張），還分不出是不是真的退步。</p>
+<aside>融合在 COCO 上多找到 226 張臉。多尺度模式只挑位置居中、大小在一定範圍內的框，這可能是未裁切組變差的原因，但沒有驗證。COCO 的臉框取自 WholeBody 標註，有效標註沒有涵蓋每一張看得到的臉。</aside>
+</section>
+
+<section id="repair">
+<p class="eyebrow">訓練後改權重 · 小型時序分類網路</p>
+<h2>裁掉通道後，不重新訓練也能修回三分之二</h2>
+<div class="plot" style="width:1664px;height:612px">
+<svg width="1664" height="612" viewBox="0 0 1664 612" aria-label="六種做法相對於最小平方加截距的差與區間"><line x1="708.0" y1="52.0" x2="708.0" y2="568.0" stroke="#DDE2EA" stroke-width="2"/><line x1="788.0" y1="52.0" x2="788.0" y2="568.0" stroke="#DDE2EA" stroke-width="2"/><line x1="868.0" y1="52.0" x2="868.0" y2="568.0" stroke="#DDE2EA" stroke-width="2"/><line x1="948.0" y1="52.0" x2="948.0" y2="568.0" stroke="#DDE2EA" stroke-width="2"/><line x1="1028.0" y1="52.0" x2="1028.0" y2="568.0" stroke="#14213D" stroke-width="3"/><line x1="1108.0" y1="52.0" x2="1108.0" y2="568.0" stroke="#DDE2EA" stroke-width="2"/><line x1="1188.0" y1="52.0" x2="1188.0" y2="568.0" stroke="#DDE2EA" stroke-width="2"/><line x1="1104.0" y1="95.0" x2="1183.2" y2="95.0" stroke="#7C879A" stroke-width="6"/><circle cx="1142.4" cy="95.0" r="11" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><line x1="694.4" y1="181.0" x2="864.0" y2="181.0" stroke="#7C879A" stroke-width="6"/><circle cx="785.6" cy="181.0" r="11" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><line x1="993.6" y1="267.0" x2="1018.4" y2="267.0" stroke="#7C879A" stroke-width="6"/><circle cx="1006.4" cy="267.0" r="11" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><circle cx="1028.0" cy="353.0" r="9" fill="#14213D" stroke="#14213D" stroke-width="3"/><line x1="1015.2" y1="439.0" x2="1036.8" y2="439.0" stroke="#7C879A" stroke-width="6"/><circle cx="1025.6" cy="439.0" r="11" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><line x1="1063.2" y1="525.0" x2="1113.6" y2="525.0" stroke="#C2410C" stroke-width="6"/><circle cx="1087.2" cy="525.0" r="11" fill="#C2410C" stroke="#C2410C" stroke-width="3"/></svg>
+<p class="t" style="left:0px;top:-2px;">做法</p>
+<p class="t" style="left:390px;top:-2px;width:200px;text-align:right;">正確率 %</p>
+<p class="t" style="left:660px;top:-2px;">對「最小平方加截距」的差</p>
+<p class="t" style="left:1290px;top:-2px;">百分點與 95% 區間</p>
+<p class="t" style="left:668px;top:576px;width:80px;text-align:center;">−4</p>
+<p class="t" style="left:748px;top:576px;width:80px;text-align:center;">−3</p>
+<p class="t" style="left:828px;top:576px;width:80px;text-align:center;">−2</p>
+<p class="t" style="left:908px;top:576px;width:80px;text-align:center;">−1</p>
+<p class="t" style="left:988px;top:576px;width:80px;text-align:center;">0</p>
+<p class="t" style="left:1068px;top:576px;width:80px;text-align:center;">+1</p>
+<p class="t" style="left:1148px;top:576px;width:80px;text-align:center;">+2</p>
+<p class="l" style="left:0px;top:74px;">未裁切</p>
+<p class="l b" style="left:440px;top:74px;width:150px;text-align:right;">67.33</p>
+<p class="s" style="left:1290px;top:77px;">+1.43 [+0.95, +1.94]</p>
+<p class="l" style="left:0px;top:160px;">直接裁切</p>
+<p class="l b" style="left:440px;top:160px;width:150px;text-align:right;">62.87</p>
+<p class="s" style="left:1290px;top:163px;">−3.03 [−4.17, −2.05]</p>
+<p class="l" style="left:0px;top:246px;">最小平方，無截距</p>
+<p class="l b" style="left:440px;top:246px;width:150px;text-align:right;">65.63</p>
+<p class="s" style="left:1290px;top:249px;">−0.27 [−0.43, −0.12]</p>
+<p class="l" style="left:0px;top:332px;">最小平方加截距</p>
+<p class="l b" style="left:440px;top:332px;width:150px;text-align:right;">65.90</p>
+<p class="s" style="left:1290px;top:335px;color:#5B6677;">基準</p>
+<p class="l" style="left:0px;top:418px;">較複雜的閉式方法</p>
+<p class="l b" style="left:440px;top:418px;width:150px;text-align:right;">65.87</p>
+<p class="s" style="left:1290px;top:421px;">−0.03 [−0.16, +0.11]</p>
+<p class="l b" style="left:0px;top:504px;">梯度蒸餾</p>
+<p class="l b" style="left:440px;top:504px;width:150px;text-align:right;">66.64</p>
+<p class="s b" style="left:1290px;top:507px;">+0.74 [+0.44, +1.07]</p>
+</div>
+<p class="footer">小網路約 1 萬到 1.7 萬個參數。24 個任務、288 次裁切，修復最多只用 128 筆未標註的輸入；區間來自 10,000 次任務重抽。</p>
+<aside>這一類方式在小型時序分類網路上做，因為要重複很多次才分得出效果和隨機波動。直接裁切掉 4.46 點。有截距的最小平方補回 3.03 點，約三分之二。較複雜的閉式方法沒有更好。梯度蒸餾再多 0.74 點。</aside>
+</section>
+
+<section id="intercept" class="dark">
+<p class="eyebrow">小網路 · 對照組決定結論</p>
+<h2>少了一個截距，複雜方法就看起來有效</h2>
+<div class="cards">
+<div class="card" style="min-height:440px"><h3>對照組沒有截距</h3><div class="grow"></div><p class="num huge hot">+0.24</p><p class="body">區間 [0.07, 0.42]，看起來是可靠的進步</p></div>
+<div class="card" style="min-height:440px"><h3>對照組有截距</h3><div class="grow"></div><p class="num huge">−0.03</p><p class="body">區間 [−0.16, 0.11]，優勢消失</p></div>
+</div>
+<p class="lead gap">方法和資料都沒變，變的只有對照組。截距本身就值 0.27 點。</p>
+<aside>較複雜的方法是本專題先前設計的閉式修復。原本的比較在統計上是顯著的，問題不在統計，在對照組太弱。</aside>
+</section>
+
+<section id="mixers">
+<p class="eyebrow">小網路 · 換混合層與投票</p>
+<h2>換混合層差不到 2 點，投票比換架構有用</h2>
+<div class="plot" style="width:1664px;height:536px">
+<svg width="1664" height="536" viewBox="0 0 1664 536" aria-label="五種混合層相對於不混合的差與區間"><line x1="718.9" y1="52.0" x2="718.9" y2="492.0" stroke="#DDE2EA" stroke-width="2"/><line x1="866.3" y1="52.0" x2="866.3" y2="492.0" stroke="#DDE2EA" stroke-width="2"/><line x1="1013.7" y1="52.0" x2="1013.7" y2="492.0" stroke="#14213D" stroke-width="3"/><line x1="1161.1" y1="52.0" x2="1161.1" y2="492.0" stroke="#DDE2EA" stroke-width="2"/><line x1="1040.2" y1="96.0" x2="1181.7" y2="96.0" stroke="#C2410C" stroke-width="6"/><circle cx="1110.9" cy="96.0" r="11" fill="#C2410C" stroke="#C2410C" stroke-width="3"/><circle cx="1013.7" cy="184.0" r="9" fill="#14213D" stroke="#14213D" stroke-width="3"/><line x1="909.1" y1="272.0" x2="1115.4" y2="272.0" stroke="#7C879A" stroke-width="6"/><circle cx="1010.7" cy="272.0" r="11" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><line x1="825.1" y1="360.0" x2="1024.0" y2="360.0" stroke="#7C879A" stroke-width="6"/><circle cx="920.8" cy="360.0" r="11" fill="#7C879A" stroke="#7C879A" stroke-width="3"/><line x1="696.8" y1="448.0" x2="968.0" y2="448.0" stroke="#7C879A" stroke-width="6"/><circle cx="836.8" cy="448.0" r="11" fill="#7C879A" stroke="#7C879A" stroke-width="3"/></svg>
+<p class="t" style="left:0px;top:-2px;">混合層</p>
+<p class="t" style="left:390px;top:-2px;width:200px;text-align:right;">正確率 %</p>
+<p class="t" style="left:660px;top:-2px;">對「不混合」的差</p>
+<p class="t" style="left:1290px;top:-2px;">百分點與 95% 區間</p>
+<p class="t" style="left:679px;top:500px;width:80px;text-align:center;">−2</p>
+<p class="t" style="left:826px;top:500px;width:80px;text-align:center;">−1</p>
+<p class="t" style="left:974px;top:500px;width:80px;text-align:center;">0</p>
+<p class="t" style="left:1121px;top:500px;width:80px;text-align:center;">+1</p>
+<p class="l b" style="left:0px;top:75px;">逐通道卷積</p>
+<p class="l b" style="left:440px;top:75px;width:150px;text-align:right;">70.48</p>
+<p class="s b" style="left:1290px;top:78px;">+0.66 [+0.18, +1.14]</p>
+<p class="l" style="left:0px;top:163px;">不混合</p>
+<p class="l b" style="left:440px;top:163px;width:150px;text-align:right;">69.82</p>
+<p class="s" style="left:1290px;top:166px;color:#5B6677;">基準</p>
+<p class="l" style="left:0px;top:251px;">區塊預測，動態權重</p>
+<p class="l b" style="left:440px;top:251px;width:150px;text-align:right;">69.79</p>
+<p class="s" style="left:1290px;top:254px;">−0.02 [−0.71, +0.69]</p>
+<p class="l" style="left:0px;top:339px;">區塊預測，固定各半</p>
+<p class="l b" style="left:440px;top:339px;width:150px;text-align:right;">69.18</p>
+<p class="s" style="left:1290px;top:342px;">−0.63 [−1.28, +0.07]</p>
+<p class="l" style="left:0px;top:427px;">自注意力</p>
+<p class="l b" style="left:440px;top:427px;width:150px;text-align:right;">68.62</p>
+<p class="s" style="left:1290px;top:430px;">−1.20 [−2.15, −0.31]</p>
+</div>
+<p class="body" style="margin-top:20px">多訓練幾個種子來投票多 1.48 點 [1.09, 1.91]，超過任何一種混合層帶來的差距。和 CNN 上一樣：把多次推論合起來，比改架構有效。</p>
+<p class="footer">44 個任務、1,100 個網路；變異數分析 F = 6.03，p = 0.00014。區間來自 20,000 次任務重抽。</p>
+<aside>五種混合層最好和最差只差 1.9 點。訓練樣本不到 200 筆的任務上，注意力落後最多，不過這是事後的分組。</aside>
+</section>
+
+<section id="observe" class="dark">
+<p class="eyebrow">觀察</p>
+<h2>同一個方式，換一份資料方向就可能相反</h2>
+<div class="claims">
+<div class="claim"><p class="n">+10.87</p><p class="w">融合在 FDDB 上的 AP50 變化。同一份資料上，訓練時的方式最多只多 1.50 點。</p></div>
+<div class="claim"><p class="n">−6.52</p><p class="w">多訓練 96 輪在 FDDB 上的 AP50 變化；在 WIDER Hard 上是 +3.46。</p></div>
+<div class="claim"><p class="n">小臉</p><p class="w">FPN 和 Mosaic 在小臉為主的 WIDER Hard 上有效，在大臉為主的 FDDB 上幾乎沒有。</p></div>
+<div class="claim"><p class="n">0.27</p><p class="w">小網路上一個截距的價值。對照組不夠強，複雜的方法就顯得有效。</p></div>
+</div>
+<p class="footer">數字的單位都是百分點。</p>
+<aside>如果只看 WIDER Hard，FPN 和多訓練都會被判定為單純有效。只有融合在三份資料上都進步。至少要在兩份性質不同的資料上看過。</aside>
+</section>
+
+<section id="limits">
+<p class="eyebrow">限制</p>
+<h2>這些結果說不到的地方</h2>
+<div class="cards">
+<div class="card" style="min-height:270px"><h3>CNN 只有一個隨機種子</h3><p class="body">差值沒有誤差範圍，對原因的解釋都還是推測。</p></div>
+<div class="card" style="min-height:270px"><h3>FDDB 不是全新的資料</h3><p class="body">它參與過門檻的選擇，屬於回測。獨立的驗證只有 COCO-WholeBody。</p></div>
+</div>
+<div class="cards gap">
+<div class="card" style="min-height:270px"><h3>融合不是單一因素的對照</h3><p class="body">候選下限、候選數和門檻一起變，只能說整套設定比較好。</p></div>
+<div class="card" style="min-height:270px"><h3>剪枝與修復換了網路</h3><p class="body">結論來自小型時序分類網路，沒有在 CNN 上驗證。</p></div>
+</div>
+<aside>另外，近照的獨立樣本少，未裁切的大臉只有 51 張；也沒有測完全沒有人臉的照片，無法估計空景的誤報率。</aside>
+</section>
+
+<section id="conclusion" class="dark">
+<p class="eyebrow">結論</p>
+<h2>先試不改權重的方式，再決定要不要重新訓練</h2>
+<div class="claims">
+<div class="claim"><p class="n">1</p><p class="w">先試融合和門檻：不必重新訓練，融合的效果最大，代價是推論時間。</p></div>
+<div class="claim"><p class="n">2</p><p class="w">訓練時的模組要對著目標資料驗證：這次 FPN 和 Mosaic 只在小臉為主的資料上有效。</p></div>
+<div class="claim"><p class="n">3</p><p class="w">多訓練不一定更好，較早的權重要留著。</p></div>
+<div class="claim"><p class="n">4</p><p class="w">要縮小網路時，先裁重複的部分，用有截距的最小平方修復，再做蒸餾。</p></div>
+</div>
+<p class="footer">每一個判斷，都至少要在兩份性質不同的資料上看過。</p>
+<aside>謝謝。歡迎提問。</aside>
+</section>
+
+</body></html>
