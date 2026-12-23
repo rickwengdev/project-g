@@ -1,3 +1,4 @@
+import os
 import tempfile
 import unittest
 from pathlib import Path
@@ -34,7 +35,8 @@ class TestWorkflow(unittest.TestCase):
             path = Path(tmp) / "nested" / "gallery.npz"
             v = np.arange(513, dtype=np.float32)
             save_db(path, "version", {"單元測試": v})
-            self.assertEqual(path.stat().st_mode & 0o077, 0)
+            if os.name == "posix":
+                self.assertEqual(path.stat().st_mode & 0o077, 0)
             np.testing.assert_equal(load_db(path, "version")["單元測試"], v)
             with self.assertRaises(ValueError):
                 load_db(path, "changed")

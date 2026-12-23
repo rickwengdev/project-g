@@ -1,0 +1,78 @@
+{
+  "screen": {
+    "candidates": 1169,
+    "exact": 0,
+    "near": 1,
+    "manifest": "3e38382709c2bd9717da737d0243acc7b62db5e8c3a2fc8f990133c71142762b"
+  },
+  "baseline": {
+    "images": 1168,
+    "faces": 2012,
+    "ap50": 0.4643352300078281,
+    "precision": 0.36528497409326427,
+    "recall": 0.6307157057654076,
+    "tp": 1269,
+    "fp": 2205,
+    "recall_counts_by_short_side_lt10_10to32_ge32": [
+      [
+        11,
+        32
+      ],
+      [
+        584,
+        999
+      ],
+      [
+        674,
+        981
+      ]
+    ],
+    "ap75": 0.004491417925022545
+  },
+  "consensus": {
+    "images": 1168,
+    "faces": 2012,
+    "ap50": 0.5488964167151641,
+    "precision": 0.4423076923076923,
+    "recall": 0.7430417495029821,
+    "tp": 1495,
+    "fp": 1885,
+    "recall_counts_by_short_side_lt10_10to32_ge32": [
+      [
+        13,
+        32
+      ],
+      [
+        670,
+        999
+      ],
+      [
+        812,
+        981
+      ]
+    ],
+    "ap75": 0.006223003782517045
+  },
+  "cropped": {
+    "n": 314,
+    "standard": 9,
+    "old": 247,
+    "new": 265,
+    "misses": 49,
+    "wrong": 24,
+    "gained": 22,
+    "lost": 4,
+    "fallback": 8
+  },
+  "native": {
+    "n": 51,
+    "standard": 30,
+    "old": 43,
+    "new": 38,
+    "misses": 13,
+    "wrong": 2,
+    "gained": 2,
+    "lost": 7,
+    "fallback": 1
+  }
+}

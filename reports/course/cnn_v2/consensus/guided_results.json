@@ -1,0 +1,178 @@
+{
+  "device": "NVIDIA GeForce RTX 4080",
+  "manifest": "df5fbb398a3630d62119c52000371d3d916cd076b0f9d3408c5dcdfa842eb83b",
+  "results": {
+    "helen_testset": {
+      "screen": {
+        "total": 330,
+        "exact": 0,
+        "near": 5
+      },
+      "general": {
+        "n": 325,
+        "hits": 316,
+        "wrong": 1,
+        "empty": 8,
+        "mean_iou": 0.670960553800203,
+        "hits75": 25
+      },
+      "general_on_close": {
+        "n": 325,
+        "hits": 316,
+        "wrong": 1,
+        "empty": 8,
+        "mean_iou": 0.670960553800203,
+        "hits75": 25
+      },
+      "natural": {
+        "before": {
+          "n": 325,
+          "hits": 315,
+          "wrong": 10,
+          "empty": 0,
+          "mean_iou": 0.6771942557844923,
+          "hits75": 35,
+          "median_ms": 28.210700023919344
+        },
+        "after": {
+          "n": 325,
+          "hits": 313,
+          "wrong": 12,
+          "empty": 0,
+          "mean_iou": 0.6665256160616829,
+          "hits75": 29,
+          "median_ms": 14.745799941010773
+        }
+      }
+    },
+    "lfpw_testset": {
+      "screen": {
+        "total": 224,
+        "exact": 0,
+        "near": 2
+      },
+      "general": {
+        "n": 222,
+        "hits": 220,
+        "wrong": 1,
+        "empty": 1,
+        "mean_iou": 0.6774904330351209,
+        "hits75": 18
+      },
+      "general_on_close": {
+        "n": 219,
+        "hits": 217,
+        "wrong": 1,
+        "empty": 1,
+        "mean_iou": 0.6772799179518418,
+        "hits75": 18
+      },
+      "natural": {
+        "before": {
+          "n": 219,
+          "hits": 201,
+          "wrong": 18,
+          "empty": 0,
+          "mean_iou": 0.6283291865940989,
+          "hits75": 12,
+          "median_ms": 10.24520001374185
+        },
+        "after": {
+          "n": 219,
+          "hits": 201,
+          "wrong": 18,
+          "empty": 0,
+          "mean_iou": 0.6277200202015724,
+          "hits75": 16,
+          "median_ms": 3.709500073455274
+        }
+      }
+    },
+    "helen_trainset": {
+      "screen": {
+        "total": 200,
+        "exact": 0,
+        "near": 0
+      },
+      "general": {
+        "n": 200,
+        "hits": 195,
+        "wrong": 0,
+        "empty": 5,
+        "mean_iou": 0.6710084584362214,
+        "hits75": 19
+      },
+      "general_on_close": {
+        "n": 200,
+        "hits": 195,
+        "wrong": 0,
+        "empty": 5,
+        "mean_iou": 0.6710084584362214,
+        "hits75": 19
+      },
+      "natural": {
+        "before": {
+          "n": 200,
+          "hits": 195,
+          "wrong": 5,
+          "empty": 0,
+          "mean_iou": 0.6786773842914454,
+          "hits75": 24,
+          "median_ms": 22.84285007044673
+        },
+        "after": {
+          "n": 200,
+          "hits": 192,
+          "wrong": 8,
+          "empty": 0,
+          "mean_iou": 0.6638310568468582,
+          "hits75": 22,
+          "median_ms": 12.848349986597896
+        }
+      }
+    },
+    "lfpw_trainset": {
+      "screen": {
+        "total": 200,
+        "exact": 0,
+        "near": 10
+      },
+      "general": {
+        "n": 190,
+        "hits": 186,
+        "wrong": 2,
+        "empty": 2,
+        "mean_iou": 0.6681126387781363,
+        "hits75": 15
+      },
+      "general_on_close": {
+        "n": 187,
+        "hits": 183,
+        "wrong": 2,
+        "empty": 2,
+        "mean_iou": 0.6676552093926225,
+        "hits75": 14
+      },
+      "natural": {
+        "before": {
+          "n": 187,
+          "hits": 175,
+          "wrong": 12,
+          "empty": 0,
+          "mean_iou": 0.6403525544518818,
+          "hits75": 12,
+          "median_ms": 9.796699974685907
+        },
+        "after": {
+          "n": 187,
+          "hits": 171,
+          "wrong": 16,
+          "empty": 0,
+          "mean_iou": 0.6248911195164565,
+          "hits75": 12,
+          "median_ms": 5.606199963949621
+        }
+      }
+    }
+  }
+}

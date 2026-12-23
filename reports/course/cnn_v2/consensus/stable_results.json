@@ -1,0 +1,92 @@
+{
+  "device": "NVIDIA GeForce RTX 4080",
+  "manifest": "4f7b1f050e69bb2ea35a562c6f1bd30264a21e9f2b9caae2e0a6d7a45164d997",
+  "results": {
+    "helen_trainset": {
+      "screen": {
+        "total": 300,
+        "exact": 0,
+        "near": 1
+      },
+      "general": {
+        "n": 299,
+        "hits": 292,
+        "wrong": 0,
+        "empty": 7,
+        "mean_iou": 0.677140454340852,
+        "hits75": 40
+      },
+      "general_on_close": {
+        "n": 299,
+        "hits": 292,
+        "wrong": 0,
+        "empty": 7,
+        "mean_iou": 0.677140454340852,
+        "hits75": 40
+      },
+      "natural": {
+        "before": {
+          "n": 299,
+          "hits": 292,
+          "wrong": 7,
+          "empty": 0,
+          "mean_iou": 0.6823595826863792,
+          "hits75": 41,
+          "median_ms": 26.106700068339705
+        },
+        "after": {
+          "n": 299,
+          "hits": 292,
+          "wrong": 7,
+          "empty": 0,
+          "mean_iou": 0.7148694055178106,
+          "hits75": 99,
+          "median_ms": 26.583499973639846
+        }
+      }
+    },
+    "lfpw_trainset": {
+      "screen": {
+        "total": 300,
+        "exact": 0,
+        "near": 20
+      },
+      "general": {
+        "n": 280,
+        "hits": 276,
+        "wrong": 0,
+        "empty": 4,
+        "mean_iou": 0.6779217911111017,
+        "hits75": 19
+      },
+      "general_on_close": {
+        "n": 275,
+        "hits": 271,
+        "wrong": 0,
+        "empty": 4,
+        "mean_iou": 0.6781589211126278,
+        "hits75": 19
+      },
+      "natural": {
+        "before": {
+          "n": 275,
+          "hits": 262,
+          "wrong": 13,
+          "empty": 0,
+          "mean_iou": 0.6514257273849642,
+          "hits75": 17,
+          "median_ms": 10.060600005090237
+        },
+        "after": {
+          "n": 275,
+          "hits": 262,
+          "wrong": 13,
+          "empty": 0,
+          "mean_iou": 0.6852049762838947,
+          "hits75": 63,
+          "median_ms": 10.000999900512397
+        }
+      }
+    }
+  }
+}

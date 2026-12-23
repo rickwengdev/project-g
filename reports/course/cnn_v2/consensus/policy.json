@@ -1,0 +1,23 @@
+{
+  "config": {
+    "views": [
+      "112",
+      "112 flipped",
+      "16",
+      "16 flipped",
+      "112 half",
+      "112 half flipped"
+    ],
+    "base_min": 0.1,
+    "limit": 350,
+    "match": 0.35,
+    "nms": 0.4,
+    "seed_nms": 0.35,
+    "checkpoint112": "ebacdd4e4b687263b0e72d8756617a2f13542856bc71d5b74c2406de742ae4da",
+    "checkpoint16": "e6213ec90bc97a1778abbbcfe0c27efbf8426abb3bebd598da8946ceab86fe2f"
+  },
+  "threshold": 0.491,
+  "monitor": 0.491,
+  "fddb_dev": 0.685,
+  "protocol": "Min of largest thresholds achieving recall 33.2% on WIDER monitor and 72.2% on 852 hashed FDDB development images. Full FDDB is retrospective."
+}

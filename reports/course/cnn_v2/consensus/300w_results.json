@@ -1,0 +1,92 @@
+{
+  "device": "NVIDIA GeForce RTX 4080",
+  "manifest": "95cf7fcbf8b9e0af8452b7b9835e1457134cdc22bba706dac7e1475223282629",
+  "results": {
+    "helen": {
+      "screen": {
+        "total": 330,
+        "exact": 0,
+        "near": 5
+      },
+      "general": {
+        "n": 325,
+        "hits": 316,
+        "wrong": 1,
+        "empty": 8,
+        "mean_iou": 0.670960553800203,
+        "hits75": 25
+      },
+      "general_on_close": {
+        "n": 325,
+        "hits": 316,
+        "wrong": 1,
+        "empty": 8,
+        "mean_iou": 0.670960553800203,
+        "hits75": 25
+      },
+      "natural": {
+        "before": {
+          "n": 325,
+          "hits": 315,
+          "wrong": 10,
+          "empty": 0,
+          "mean_iou": 0.6771942557844923,
+          "hits75": 35,
+          "median_ms": 29.82020005583763
+        },
+        "after": {
+          "n": 325,
+          "hits": 307,
+          "wrong": 18,
+          "empty": 0,
+          "mean_iou": 0.6597419676390931,
+          "hits75": 34,
+          "median_ms": 30.865299981087446
+        }
+      }
+    },
+    "lfpw": {
+      "screen": {
+        "total": 224,
+        "exact": 0,
+        "near": 2
+      },
+      "general": {
+        "n": 222,
+        "hits": 220,
+        "wrong": 1,
+        "empty": 1,
+        "mean_iou": 0.6774904330351209,
+        "hits75": 18
+      },
+      "general_on_close": {
+        "n": 219,
+        "hits": 217,
+        "wrong": 1,
+        "empty": 1,
+        "mean_iou": 0.6772799179518418,
+        "hits75": 18
+      },
+      "natural": {
+        "before": {
+          "n": 219,
+          "hits": 201,
+          "wrong": 18,
+          "empty": 0,
+          "mean_iou": 0.6283291865940989,
+          "hits75": 12,
+          "median_ms": 9.929099935106933
+        },
+        "after": {
+          "n": 219,
+          "hits": 200,
+          "wrong": 19,
+          "empty": 0,
+          "mean_iou": 0.6260166842449896,
+          "hits75": 13,
+          "median_ms": 10.10600000154227
+        }
+      }
+    }
+  }
+}

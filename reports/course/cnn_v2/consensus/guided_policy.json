@@ -1,0 +1,43 @@
+{
+  "weights": {
+    "views": [
+      "112",
+      "112 flipped",
+      "16",
+      "16 flipped",
+      "112 half",
+      "112 half flipped"
+    ],
+    "base_min": 0.1,
+    "limit": 350,
+    "match": 0.35,
+    "nms": 0.4,
+    "seed_nms": 0.35,
+    "checkpoint112": "ebacdd4e4b687263b0e72d8756617a2f13542856bc71d5b74c2406de742ae4da",
+    "checkpoint16": "e6213ec90bc97a1778abbbcfe0c27efbf8426abb3bebd598da8946ceab86fe2f"
+  },
+  "urls": {
+    "300w.zip": "https://www.kaggle.com/api/v1/datasets/download/toxicloser/ibug-300w-large-face-landmark-dataset",
+    "300boxes.zip": "https://ibug.doc.ic.ac.uk/media/uploads/competitions/bounding_boxes.zip"
+  },
+  "sha": {
+    "300w.zip": "4b72d8e4a9261b372664b1e2f1bbd29553496b6886f3412294b38ad3cbec3a18",
+    "300boxes.zip": "33b30a892d2c50371de517c75e23bebe7bef8695ec8059d749e04bf87f20a4b6"
+  },
+  "scripts": {
+    "guided_portrait.py": "4f0707a1923674d7ae4fe716872cd373c39e3de91982a7d2b2bda30fe7975e29",
+    "verified_portrait.py": "73d3933637f1e36702950cb7f0dea68dffc1e245556c9073cbfdb073db07ed99",
+    "adaptive_portrait.py": "9a9affe0bd56afed4178b6d9d644df998f56faab77edb70c51019ad1c42973bf",
+    "fast_consensus.py": "98fa1ed0b42c1d7d7123986576c422022365533e7b1355baa65ca648d276d40f",
+    "consensus.py": "c457719498d62068d234e2888d989b17b1b3c9fa1865b3f3fa14bada5ed90a93"
+  },
+  "threshold": 0.491,
+  "portrait": 0.4,
+  "splits": [
+    "testset retrospective",
+    "first 200 per trainset by SHA256 of filename, held out from this project"
+  ],
+  "natural": "single annotated target fully contained with short side >=60px and >=25% of shorter edge",
+  "general": "best IoU with designated target at fixed threshold, all images; no penalty for other detections",
+  "dedup": "WIDER train+val, AgeDB, FDDB, COCO val2017 and accepted images, identical pixels or phash<=10 and dhash<=12"
+}

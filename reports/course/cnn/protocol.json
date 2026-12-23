@@ -1,0 +1,20 @@
+{
+  "seed": 721006,
+  "epochs": 112,
+  "batch": 256,
+  "input": 224,
+  "stride": 8,
+  "initialization": "random",
+  "selection": "final EMA",
+  "source": "WIDER fit",
+  "external": "FDDB all 10 folds excluding WIDER exact and near duplicates",
+  "threshold": 0.05,
+  "nms": 0.4,
+  "iou": [
+    0.5,
+    0.75
+  ],
+  "fixed_score": 0.5,
+  "primary": "pooled AP50 on axis-aligned boxes; WIDER Hard and FDDB",
+  "labels": "b3de1adffec8396cedcb8f709a9805b81d3249420532d7b707d4902c69a56518"
+}

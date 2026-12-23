@@ -51,3 +51,20 @@ class Heads:
     def estimate(self, v, z, original):
         x = age_features(v, z, original)
         return np.clip(x @ self.params["age_weights"] + self.params["age_bias"], 0, 110)
+
+
+class DeepAge:
+    """NumPy inference for the optional residual MLP."""
+    def __init__(self):
+        with np.load(MODELS / "deep_age.npz") as f:
+            self.params = dict(f)
+        self.radius = float(self.params["radius"])
+
+    def estimate(self, v, z, original):
+        p = self.params
+        x = (age_features(v, z, original).astype("f") - p["mu"]) / p["std"]
+        for layer in ("0", "3", "5"):
+            x = x @ p[layer + ".weight"].T + p[layer + ".bias"]
+            if layer != "5":
+                x = np.maximum(0, x)
+        return np.clip(original + x[..., 0], 0, 110)

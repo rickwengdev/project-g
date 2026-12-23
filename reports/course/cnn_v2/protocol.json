@@ -1,0 +1,22 @@
+{
+  "seed": 721006,
+  "epochs": 16,
+  "batch": 96,
+  "resolution": 640,
+  "channels": 1,
+  "variants": [
+    "full",
+    "no_fpn",
+    "no_ciou",
+    "no_mosaic"
+  ],
+  "labels": "b3de1adffec8396cedcb8f709a9805b81d3249420532d7b707d4902c69a56518",
+  "mosaic": "25% of batch uses 4 images, disabled last 3 epochs",
+  "optimizer": "AdamW OneCycle peak .003",
+  "selection": "final EMA, deploy full",
+  "primary": "WIDER Hard AP50",
+  "external": "FDDB box AP50, same filtered data as v1",
+  "min_score": 0.05,
+  "score": 0.5,
+  "nms": 0.4
+}

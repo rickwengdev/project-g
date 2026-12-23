@@ -1,13 +1,13 @@
 """Extract reference features. No fitted weights or test labels are used at inference."""
 
 from dataset import decode, images
-from engine import DATA, MODELS, Detector, cv2, np, primary, unit
+from engine import cv_path, DATA, MODELS, Detector, cv2, np, primary, unit
 from protocol import selected
 
 
 class SFace:
     def __init__(self):
-        self.net = cv2.FaceRecognizerSF.create(str(MODELS / "sface.onnx"), "")
+        self.net = cv2.FaceRecognizerSF.create(cv_path(MODELS / "sface.onnx"), "")
 
     def __call__(self, img, row):
         return unit(self.net.feature(self.net.alignCrop(img, row))[0])
@@ -16,7 +16,7 @@ class SFace:
 class CaffeAge:
     def __init__(self):
         self.net = cv2.dnn.readNetFromCaffe(
-            str(MODELS / "age_deploy.prototxt"), str(MODELS / "age_net.caffemodel")
+            cv_path(MODELS / "age_deploy.prototxt"), cv_path(MODELS / "age_net.caffemodel")
         )
 
     def __call__(self, img, row):

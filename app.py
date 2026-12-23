@@ -36,7 +36,8 @@ def save_db(path, version, db, width=513):
 
 
 def read_image(file):
-    img = cv2.imread(str(file))
+    raw = np.frombuffer(Path(file).read_bytes(), np.uint8)
+    img = cv2.imdecode(raw, cv2.IMREAD_COLOR) if raw.size else None
     if img is None:
         raise ValueError(f"無法讀取圖片 {file}")
     return img
@@ -190,7 +191,14 @@ class Pipeline:
         frontier=False,
         coreml=False,
         precise_age=False,
+        deep_age=False,
     ):
+        self.deep_age = None
+        if deep_age:
+            if any((fp32, portrait, native, frontier, crowd)):
+                raise ValueError("--deep-age requires the standard INT8 detector")
+            from model import DeepAge
+            self.deep_age = DeepAge()
         self.age_fusion = None
         if precise_age and not frontier:
             raise ValueError("請搭配 --frontier 使用 --precise-age。")
@@ -275,8 +283,11 @@ class Pipeline:
                 continue
             features = self.encoder(img, row)
             v = features[0]
-            age = float(self.heads.estimate(*features))
-            r = self.heads.radius
+            age_head = self.deep_age or self.heads
+            age = float(age_head.estimate(*features))
+            r = age_head.radius
+            if self.deep_age:
+                result["age_model"] = "residual_mlp"
             if self.age_fusion is not None:
                 age = self.age_fusion(img, row, age)
                 r = self.age_fusion.radius
@@ -310,7 +321,7 @@ def draw(img, results):
     brush = ImageDraw.Draw(canvas)
     size = max(14, min(26, img.shape[1] // 42))
     try:
-        font = ImageFont.truetype("/System/Library/Fonts/STHeiti Medium.ttc", size)
+        font = ImageFont.truetype("msjh.ttc" if os.name == "nt" else "/System/Library/Fonts/STHeiti Medium.ttc", size)
     except OSError:
         font = ImageFont.load_default(size=size)
     for r in results:
@@ -351,13 +362,13 @@ def live(pipe, index):
         cv2.destroyAllWindows()
 
 
-def demo(pipe):
+def demo_frames(portrait=False):
     from dataset import decode, images
     from engine import DATA
     from protocol import trials
 
     # Temporary one-person gallery using the first enrolled subject of the first test fold.
-    cache = "portraits.npz" if isinstance(pipe.heads, PortraitHeads) else "features_int8.npz"
+    cache = "portraits.npz" if portrait else "features_int8.npz"
     with np.load(DATA / cache) as data:
         ids = data["ids"]
     e, q, labels = list(trials(ids))[1]
@@ -370,10 +381,15 @@ def demo(pipe):
             frames[i] = decode(raw)
         if len(frames) == len(ix):
             break
-    pipe.db = {"Demo": pipe.pool(np.stack([pipe.encode_one(frames[j]) for j in e[0]]))}
+    return [frames[j] for j in e[0]], frames[known], frames[unknown]
+
+
+def demo(pipe):
+    enrollment, known, unknown = demo_frames(isinstance(pipe.heads, PortraitHeads))
+    pipe.db = {"Demo": pipe.pool(np.stack([pipe.encode_one(frame) for frame in enrollment]))}
     return {
-        "enrolled_probe": pipe.analyze(frames[known]),
-        "unregistered_probe": pipe.analyze(frames[unknown]),
+        "enrolled_probe": pipe.analyze(known),
+        "unregistered_probe": pipe.analyze(unknown),
     }
 
 
@@ -399,6 +415,7 @@ def main():
     p.add_argument("--coreml", action="store_true", help="用 Core ML 加速 --frontier 或 detect")
     modes.add_argument("--native", action="store_true", help="Apple Silicon 原生辨識與估齡")
     modes.add_argument("--portrait", action="store_true", help="近距離人像，辨識與估齡共用網路")
+    modes.add_argument("--deep-age", action="store_true", help="Use the course residual age MLP")
     modes.add_argument("--fp32", action="store_true", help="使用全精度偵測與對應的名單")
     sub = p.add_subparsers(dest="command", required=True)
     register = sub.add_parser("enroll", help="登錄已同意的對象，建議三張不同照片")
@@ -482,11 +499,11 @@ def main():
         if args.command == "calibrate-boxes":
             from experiments.universal_delta.face.box_rule import fit
 
-            if any((args.frontier, args.portrait, args.native, args.fp32, args.precise_age, args.db)):
+            if any((args.frontier, args.portrait, args.native, args.fp32, args.deep_age, args.precise_age, args.db)):
                 p.error("calibrate-boxes 只接受 --coreml 及其子命令選項。")
             result = fit(args.manifest, args.out, args.backbone, args.method, read_image, args.coreml)
         elif args.command == "detect":
-            if any((args.frontier, args.portrait, args.native, args.fp32, args.precise_age, args.db)):
+            if any((args.frontier, args.portrait, args.native, args.fp32, args.deep_age, args.precise_age, args.db)):
                 p.error("detect 只支援 --coreml 及其子命令選項。")
             if args.camera is not None and args.out:
                 p.error("--out 只適用於照片。")
@@ -508,6 +525,7 @@ def main():
                     Pipeline(
                         Path(tmp) / "temporary.npz",
                         fp32=args.fp32,
+                        deep_age=args.deep_age,
                         portrait=args.portrait,
                         native=args.native,
                         frontier=args.frontier,
@@ -530,6 +548,7 @@ def main():
                 db_file,
                 crowd=getattr(args, "crowd", False),
                 fp32=args.fp32,
+                deep_age=args.deep_age,
                 portrait=args.portrait,
                 native=args.native,
                 frontier=args.frontier,

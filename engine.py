@@ -41,6 +41,15 @@ def age_crop(image, face):
     return cv2.warpAffine(image, mat, (96, 96))
 
 
+def cv_path(path):
+    # OpenCV on Windows may fail to open absolute paths containing CJK names.
+    import os
+    try:
+        return os.path.relpath(path)
+    except ValueError:
+        return str(path)
+
+
 class Net:
     def __init__(self, filename):
         opt = ort.SessionOptions()
@@ -84,7 +93,7 @@ class Detector:
         self.name, self.size, self.threshold = name, size, threshold
         if name == "yunet":
             self.net = cv2.FaceDetectorYN.create(
-                str(MODELS / "yunet.onnx"), "", (size, size), threshold, 0.4, 5000
+                cv_path(MODELS / "yunet.onnx"), "", (size, size), threshold, 0.4, 5000
             )
         elif name == "yolo":
             if size != 640:
