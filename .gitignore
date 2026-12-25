@@ -18,6 +18,7 @@ private/
 *.jpg
 *.jpeg
 *.png
+!course_final/figures/*.png
 *.webp
 *.mp4
 reports/demo*.json
