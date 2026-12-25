@@ -1,6 +1,6 @@
 # 報告數據的圖檔
 
-共 28 張 PNG，寬 2,400 像素、白底，可以直接貼進文件或投影片。數字都由 `course_final/figures.py` 讀結果檔畫出；重新產生：
+共 31 張 PNG，寬 2,400 像素、白底，可以直接貼進文件或投影片。前 28 張是數據圖，由 `course_final/figures.py` 讀結果檔畫出；最後 3 張是結構圖。重新產生：
 
 ```bash
 .venv/bin/python course_final/figures.py
@@ -173,3 +173,21 @@ demo.py 用 4 個任務、3 個種子訓練 36 個小網路的平均正確率（
 現成的人臉偵測器在四個資料來源上的平均 AP（%），不含 FDDB 與 COCO。資料：reports/box_convention/README.md。這是另一項分析，還沒有用在本報告的 CNN 上。橫軸不是等比例。
 
 ![用 16 張照片校準框的畫法，AP75 從 19.3% 升到 64.8%](28_box_convention.png)
+
+## 29　三個尺度各自預測，FPN 把深層特徵往淺層送
+
+人臉偵測 CNN 的結構。FPN 是圖中兩個向上的箭頭，不增加任何參數；消融實驗拿掉的就是它們。程式：cnn2.py 的 Detector。每格的 5 個數字是人臉分數、中心偏移兩個、對數寬與對數高。合計 8,400 格，499,615 個參數。
+
+![三個尺度各自預測，FPN 把深層特徵往淺層送](29_detector_structure.png)
+
+## 30　多個視角都看到的框，才拿得到高分
+
+六視角融合的流程。兩份權重各看原圖與翻轉，第 112 輪的權重再看縮小一半的圖；共六次推論，不必重新訓練。程式：consensus.py 的 fusion，門檻見 reports/course/cnn_v2/consensus/policy.json。
+
+![多個視角都看到的框，才拿得到高分](30_fusion_flow.png)
+
+## 31　剪枝和混合層比較，動的都是中間兩層
+
+小型時序分類網路的結構，以及兩個實驗各自改動的位置。程式：結構同 course_final/demo.py 的 Net；完整實驗用 24 個任務（剪枝）與 44 個任務（混合層）。
+
+![剪枝和混合層比較，動的都是中間兩層](31_small_network_structure.png)

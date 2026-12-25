@@ -1,4 +1,4 @@
-"""Draw every table and chart of the final report as a PNG in course_final/figures/.
+"""Draw the data charts and structure diagrams of the final report as PNGs in course_final/figures/.
 
     .venv/bin/python course_final/figures.py            # read the result files, write the PNGs and the gallery
     .venv/bin/python course_final/figures.py --where    # rebuild repair_where.json from the local raw cut records
@@ -71,9 +71,10 @@ def legend(items, y, x=M):
     return out
 
 
-def figure(name, title, sub, body, height, source):
+def figure(name, title, sub, body, height, source, label="資料"):
     """body(top) returns SVG parts drawn below y = top; height is the room they need."""
-    heads, subs, notes = wrap(title, 32, W - 2 * M), wrap(sub, 20, W - 2 * M), wrap("資料：" + source, 16, W - 2 * M)
+    source = f"{label}：{source}"
+    heads, subs, notes = wrap(title, 32, W - 2 * M), wrap(sub, 20, W - 2 * M), wrap(source, 16, W - 2 * M)
     parts, y = [], 58
     for s in heads:
         parts.append(text(M, y, s, 32, weight=600)); y += 42
@@ -445,6 +446,76 @@ def small():
            "reports/box_convention/README.md。這是另一項分析，還沒有用在本報告的 CNN 上。橫軸不是等比例。")
 
 
+# ---------------------------------------------------------------- structure
+
+def box(x, y, w, h, title, lines=(), hot=False, left=False):
+    """Rounded box with a bold first line; hot marks the part the report changes or explains."""
+    at, anchor = (x + 20, "start") if left else (x + w / 2, "middle")
+    out = [f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="10" fill="{"#eaf1fa" if hot else "#fff"}" stroke="{BLUE if hot else "#b9c4d6"}" stroke-width="{2.5 if hot else 2}"/>']
+    first = y + h / 2 + 7 - 13.5 * len(lines)
+    out.append(text(at, first, title, 20, anchor, weight=600 if lines else 400))
+    return out + [text(at, first + 27 * (i + 1), s, 17, anchor, SOFT) for i, s in enumerate(lines)]
+
+
+def arrow(x1, y1, x2, y2, color="#8a97ab", w=2):
+    """Straight horizontal or vertical arrow."""
+    dx, dy = (x2 > x1) - (x2 < x1), (y2 > y1) - (y2 < y1)
+    a, b = 5 + w, 9 + w
+    head = f"{x2},{y2} {x2 - b * dx - a * dy},{y2 - b * dy - a * dx} {x2 - b * dx + a * dy},{y2 - b * dy + a * dx}"
+    return [line(x1, y1, x2 - (b - 1) * dx, y2 - (b - 1) * dy, color, w), f'<polygon points="{head}" fill="{color}"/>']
+
+
+def diagrams():
+    def cnn(top):
+        x, wide, h, step = (M, 250, 562, 826), (150, 256, 208, 318), 88, 136
+        out = box(x[0], top, wide[0], h, "輸入", ["640 × 640 灰階"]) + arrow(x[0] + wide[0], top + h / 2, x[1], top + h / 2)
+        for i, (stride, grid, channels, face, cells) in enumerate(((8, 80, 48, "小臉 · 長邊不到 40 像素", 6400), (16, 40, 80, "中臉 · 長邊 40 到 96 像素", 1600), (32, 20, 128, "大臉 · 長邊 96 像素以上", 400))):
+            y = top + i * step
+            out += box(x[1], y, wide[1], h, f"骨幹第 {i + 1} 階 · 步長 {stride}", [f"{grid} × {grid} 格 · {channels} 通道"])
+            out += box(x[2], y, wide[2], h, "1 × 1 卷積", ["投影到 48 通道"], hot=True) + box(x[3], y, wide[3], h, face, [f"{cells:,} 格，每格 5 個數字"])
+            out += arrow(x[1] + wide[1], y + h / 2, x[2], y + h / 2) + arrow(x[2] + wide[2], y + h / 2, x[3], y + h / 2)
+            if i:
+                out += arrow(x[1] + wide[1] / 2, y - step + h, x[1] + wide[1] / 2, y) + arrow(x[2] + 50, y, x[2] + 50, y - step + h, BLUE, 3.5)
+                out.append(text(x[2] + 68, y - (step - h) / 2 + 6, "上採樣後相加", 17, weight=600))
+        return out
+    figure("detector_structure", "三個尺度各自預測，FPN 把深層特徵往淺層送", "人臉偵測 CNN 的結構。FPN 是圖中兩個向上的箭頭，不增加任何參數；消融實驗拿掉的就是它們", cnn, 2 * 136 + 88,
+           "cnn2.py 的 Detector。每格的 5 個數字是人臉分數、中心偏移兩個、對數寬與對數高。合計 8,400 格，499,615 個參數。", "程式")
+
+    def fusion(top):
+        out = box(M, top + 144, 152, 88, "一張照片", ["640 × 640"]) + arrow(M + 152, top + 188, 252, top + 188)
+        out.append(f'<rect x="252" y="{top}" width="450" height="376" rx="10" fill="none" stroke="{RULE}" stroke-width="2"/>')
+        for y, head, views in ((0, "第 112 輪的權重 · 四個視角", ("原圖", "水平翻轉", "縮小一半", "縮小一半＋翻轉")), (220, "第 16 輪的權重 · 兩個視角", ("原圖", "水平翻轉"))):
+            out.append(text(276, top + y + 38, head, 18, weight=600))
+            for i, v in enumerate(views):
+                out += box(276 + 206 * (i % 2), top + y + 56 + 70 * (i // 2), 196, 58, v)
+        x, w = 756, W - M - 756
+        out += arrow(702, top + 56, x, top + 56)
+        out += box(x, top, w, 112, "1　配對", ["還原到原圖座標，IoU 0.35 以上", "視為同一張臉"], left=True) + arrow(x + w / 2, top + 112, x + w / 2, top + 138)
+        out += box(x, top + 138, w, 112, "2　融合分數", ["0.65 × 加權平均 ＋ 0.35 × 最高分", "沒看到這個框的視角算 0 分"], hot=True, left=True) + arrow(x + w / 2, top + 250, x + w / 2, top + 276)
+        return out + box(x, top + 276, w, 100, "3　輸出", ["去掉重複的框，分數 0.491 以上才留下"], left=True)
+    figure("fusion_flow", "多個視角都看到的框，才拿得到高分", "六視角融合的流程。兩份權重各看原圖與翻轉，第 112 輪的權重再看縮小一半的圖；共六次推論，不必重新訓練", fusion, 376,
+           f"consensus.py 的 fusion，門檻見 {CNN}consensus/policy.json。", "程式")
+
+    def series(top):
+        w, gap, y, h = 188, 37, top + 74, 124
+        parts = (("輸入序列", ["32 到 256 個位置", "1 到 61 個通道"]), ("前端", ["兩層一維卷積", "核寬 3，GELU"]), ("混合層", ["讓不同位置", "交換資訊"]), ("前饋層", ["24 → 48 → 24", "逐位置計算"]), ("讀出", ["平均與最大池化", "兩層分類器"]))
+        notes = {2: ("剪枝：裁到三分之一", "比較：換成五種之一"), 3: ("剪枝：裁到四分之一",)}
+        out = []
+        for i, (title, rows) in enumerate(parts):
+            x = M + i * (w + gap)
+            out += box(x, y, w, h, title, rows, hot=i in notes)
+            if i:
+                out += arrow(x - gap, y + h / 2, x, y + h / 2)
+            if i in notes:
+                a, b, up = x - 16, x + w + 8, y - 38
+                out += [f'<path d="M{a} {y + h / 2}V{up}H{b}V{y + h / 2 - 12}" fill="none" stroke="#8a97ab" stroke-width="2" stroke-dasharray="6 4"/>', f'<polygon points="{b},{y + h / 2 - 3} {b - 6},{y + h / 2 - 14} {b + 6},{y + h / 2 - 14}" fill="#8a97ab"/>']
+                out += [text(x + w / 2, up - 12, "殘差連接", 17, "middle", SOFT), line(x + w / 2, y + h, x + w / 2, y + h + 22, BLUE, 2.5)]
+                out += [text(x + w / 2, y + h + 46 + 27 * j, s, 18, "middle") for j, s in enumerate(notes[i])]
+        return out
+    figure("small_network_structure", "剪枝和混合層比較，動的都是中間兩層", "小型時序分類網路的結構，以及兩個實驗各自改動的位置", series, 74 + 124 + 80,
+           "結構同 course_final/demo.py 的 Net；完整實驗用 24 個任務（剪枝）與 44 個任務（混合層）。", "程式")
+
+
 # ---------------------------------------------------------------- files
 
 def rebuild_where():
@@ -483,7 +554,7 @@ def browser():
 def main():
     if "--where" in sys.argv:
         return rebuild_where()
-    detector(); small()
+    detector(); small(); diagrams()
     OUT.mkdir(exist_ok=True)
     chrome = browser()
     with tempfile.TemporaryDirectory() as tmp:
@@ -492,10 +563,10 @@ def main():
             page.write_text(f'<!doctype html><meta charset="utf-8"><style>body{{margin:0}}svg{{display:block}}</style>{svg}')
             subprocess.run([chrome, "--headless", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=2", f"--user-data-dir={tmp}/profile", f"--window-size={W},{height}",
                             f"--screenshot={OUT / (name + '.png')}", page.as_uri()], check=True, capture_output=True, timeout=120)
-    lines = ["# 報告數據的圖檔", "", f"共 {len(FIGURES)} 張 PNG，寬 2,400 像素、白底，可以直接貼進文件或投影片。數字都由 `course_final/figures.py` 讀結果檔畫出；重新產生：", "",
+    lines = ["# 報告數據的圖檔", "", f"共 {len(FIGURES)} 張 PNG，寬 2,400 像素、白底，可以直接貼進文件或投影片。前 {len(FIGURES) - 3} 張是數據圖，由 `course_final/figures.py` 讀結果檔畫出；最後 3 張是結構圖。重新產生：", "",
              "```bash", ".venv/bin/python course_final/figures.py", "```", ""]
     for name, title, sub, source, _, _ in FIGURES:
-        lines += [f"## {name[:2]}　{title}", "", f"{sub}。資料：{source}", "", f"![{title}]({name}.png)", ""]
+        lines += [f"## {name[:2]}　{title}", "", f"{sub}。{source}", "", f"![{title}]({name}.png)", ""]
     (OUT / "README.md").write_text("\n".join(lines))
     print(len(FIGURES), "figures")
 

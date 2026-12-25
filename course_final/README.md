@@ -8,7 +8,7 @@
 | 報告的 PDF | `report.pdf` | 從上面那份匯出，A4 共 22 頁。改過線上版之後要重新匯出 |
 | 簡報 | https://claude.ai/artifact/KmJ4GyCjPFPtFAUosX5J2V | 18 張，每張有講稿備註。可匯出成 PowerPoint 或 PDF |
 | 簡報的離線版 | `slides.html` | 用瀏覽器開啟；列印成 PDF 時一張一頁 |
-| 數據圖檔 | `figures/` | 28 張 PNG，報告的實驗數據（網路結構圖與附錄 B 的任務清單除外），總覽在 [figures/README.md](figures/README.md) |
+| 數據圖檔 | `figures/` | 31 張 PNG：28 張實驗數據圖、3 張結構圖（附錄 B 的任務清單除外），總覽在 [figures/README.md](figures/README.md) |
 | 畫圖的程式 | `figures.py`、`repair_where.json` | 直接讀結果檔畫圖，需要 Chrome 或 Chromium。後者是 5.3 節分組表的數字，由本機的原始裁切紀錄彙整 |
 | 小網路的示範程式 | `demo.py`、`demo_result.json` | 單一檔案，筆電 CPU 約 2 分半鐘跑完 |
 | 小網路的補充實驗 | `ablation.py`、`ablation_result.json` | 報告附錄 A 的程式與結果，約 5 分鐘。資料讀自專案的 `data/universal_delta/unseen/` |
