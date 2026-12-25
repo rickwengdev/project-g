@@ -4,8 +4,8 @@
 
 | 項目 | 位置 | 說明 |
 |---|---|---|
-| 書面報告 | https://claude.ai/artifact/SLEdnLdyPx2wUvCpqYzb59 | 7 章加 4 個附錄，10 張圖。可在頁面上直接修改，再匯出成 Word 或 PDF |
-| 報告的 PDF | `report.pdf` | 從上面那份匯出，A4 共 19 頁。改過線上版之後要重新匯出 |
+| 書面報告 | https://claude.ai/artifact/SLEdnLdyPx2wUvCpqYzb59 | 7 章加 5 個附錄，11 張圖。可在頁面上直接修改，再匯出成 Word 或 PDF |
+| 報告的 PDF | `report.pdf` | 從上面那份匯出，A4 共 22 頁。改過線上版之後要重新匯出 |
 | 簡報 | https://claude.ai/artifact/KmJ4GyCjPFPtFAUosX5J2V | 18 張，每張有講稿備註。可匯出成 PowerPoint 或 PDF |
 | 簡報的離線版 | `slides.html` | 用瀏覽器開啟；列印成 PDF 時一張一頁 |
 | 小網路的示範程式 | `demo.py`、`demo_result.json` | 單一檔案，筆電 CPU 約 2 分半鐘跑完 |
@@ -17,17 +17,17 @@
 
 ## 報告的結構
 
-1. 前言：三類方式（訓練時、推論時、訓練後）
+1. 前言：三類方式（訓練時、推論時、訓練後），以及每一種方式對應的深度學習概念
 2. 主角：人臉偵測 CNN（資料、網路、損失與訓練、計分方式）
-3. 訓練時的方式：FPN、CIoU、Mosaic、多訓練 96 輪
-4. 推論時的方式：分數門檻、近照、六視角融合、獨立資料上的驗證
-5. 訓練後直接改權重：小網路上的剪枝與修復，換混合層與投票
-6. 討論與限制
+3. 訓練時的方式：FPN（架構的歸納偏置）、CIoU（損失函數的設計）、Mosaic（資料增強）、多訓練 96 輪（過度擬合與泛化，含訓練曲線）
+4. 推論時的方式：六視角融合（測試時增強與集成）、獨立資料上的驗證。分數門檻與近照的細節在附錄 D
+5. 訓練後直接改權重：小網路上的剪枝與修復（模型壓縮與知識蒸餾），換混合層與投票（歸納偏置與集成）
+6. 討論、回到深度學習的幾個概念、限制
 7. 結論
 
 ## 數字的來源
 
-- 人臉偵測 CNN（第 2 到 4 節）：`reports/course/cnn_v2/` 的 JSON 檔。四組消融是 `*_eval.json`，續訓是 `long/`，融合與獨立驗證是 `consensus/`，第一代是 `reports/course/cnn/eval.json`。這些結果是在另一台有 NVIDIA GPU 的機器上跑的，模型權重不在版本庫裡，這份報告沒有重跑，只讀結果檔。
+- 人臉偵測 CNN（第 2 到 4 節）：`reports/course/cnn_v2/` 的 JSON 檔。四組消融是 `*_eval.json`，續訓是 `long/`，融合與獨立驗證是 `consensus/`，第一代是 `reports/course/cnn/eval.json`。圖 3 的訓練曲線讀自 `long/training.json`。這些結果是在另一台有 NVIDIA GPU 的機器上跑的，模型權重不在版本庫裡，這份報告沒有重跑，只讀結果檔。
 - 小網路（第 5 節與附錄 A）：`reports/operator_routes/` 的 `repair_audit/result.json`、`referee/repair_intercept.json`、`interchange/confirm.json` 與 `interchange/where.json`，以及本資料夾的 `ablation_result.json`。
 - 第 6 節引用的框畫法校準（AP75 從 19.3% 到 64.8%）：`reports/box_convention/README.md`。
 
@@ -50,4 +50,4 @@ mkdir -p course_final/data && cp data/universal_delta/unseen/{CricketX,EOGHorizo
 ## 交出去之前要自己補的
 
 - 簡報封面的 `[作者]`。
-- 報告附錄 D「AI 工具使用說明」，依實際需要調整。
+- 報告附錄 E「AI 工具使用說明」，依實際需要調整。
